@@ -1,7 +1,20 @@
 {
-  "obtenido": "2026-11-28T14:29:08Z",
+  "obtenido": "2026-11-29T14:31:27Z",
   "fuente": "https://ll.thespacedevs.com/2.3.0/launches/previous/?ordering=-net&limit=100&include_suborbital=false",
   "lanzamientos": [
+    {
+      "id": "13270554-4bdb-42ae-916f-1bb54492204f",
+      "nombre": "Long March 6C | 4 satellites",
+      "net": "2026-11-29T03:53:00Z",
+      "proveedor": "China Aerospace Science and Technology Corporation",
+      "cohete": "Long March 6C",
+      "sitio": "Taiyuan Satellite Launch Center, People's Republic of China",
+      "pais": "CHN",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/13270554-4bdb-42ae-916f-1bb54492204f/",
+      "lat": 38.86913,
+      "lon": 111.57956,
+      "starlink": false
+    },
     {
       "id": "a6421db3-7c8a-4cf7-a659-cec195140f7f",
       "nombre": "Long March 6A | Yaogan 50-04",
@@ -1287,19 +1300,6 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/24675e3d-2458-48a3-8c70-5196e44d4dc3/",
       "lat": 28.56194122,
       "lon": -80.57735736,
-      "starlink": false
-    },
-    {
-      "id": "394d2745-610b-409e-b4ea-2071a35f8668",
-      "nombre": "Long March 6A | TJSW-27A & B",
-      "net": "2026-07-30T01:00:00Z",
-      "proveedor": "China Aerospace Science and Technology Corporation",
-      "cohete": "Long March 6A",
-      "sitio": "Taiyuan Satellite Launch Center, People's Republic of China",
-      "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/394d2745-610b-409e-b4ea-2071a35f8668/",
-      "lat": 38.8583,
-      "lon": 111.5802,
       "starlink": false
     }
   ]
