@@ -1,6 +1,6 @@
 {
   "nota": "Instantánea del feed de NEREO generada por la tarea de vigilancia.",
-  "generado": "2026-11-29T00:57:56Z",
+  "generado": "2026-11-29T18:54:31Z",
   "zonas": [
     {
       "n": "Chile central y sur",
@@ -11,6 +11,56 @@
   ],
   "alertas": [],
   "items": [
+    {
+      "agua": true,
+      "clase": "prensa",
+      "creado": "2026-11-29T18:40:00Z",
+      "descarte": [],
+      "descarteRevisado": false,
+      "enlaces": [
+        [
+          "Roads Turn to Rivers in Famagusta District Ahead of Storm Argos (Politis en inglés, 29 nov 14:24): la misma cobertura con los 17 incidentes de bomberos, el comunicado policial de las 13:15 y el video publicado hacia las 13:20 «en dirección al aeropuerto de Lárnaca»",
+          "https://en.politis.com.cy/news/environment/1076334/roads-turn-to-rivers-in-famagusta-district-ahead-of-storm-argos"
+        ],
+        [
+          "Waterspout forms over the sea off Larnaca during stormy weather (Cyprus Inform, 29 nov 14:14): única descripción del video como columna en forma de embudo; el propio portal declara que el texto está asistido por IA y que su imagen es una ilustración generada con IA",
+          "https://www.kiprinform.com/en/news/waterspout-forms-over-the-sea-off-larnaca-during-stormy-weather/"
+        ],
+        [
+          "Storm Argos to hit Cyprus with hail and heavy rain (Cyprus Mail, 29 nov): contexto de la tormenta, no consultado en esta ejecución",
+          "https://cyprus-mail.com/2026/11/29/storm-argos-to-hit-cyprus-with-hail-and-heavy-rain"
+        ],
+        [
+          "Η κακοκαιρία έφερε και εντυποσιακές εικόνες στη Λάρνακα με την εμφάνιση υδροστρόβιλου (Cyprus Times; la página no pudo abrirse desde esta ejecución)",
+          "https://cyprustimes.com/koinonia/i-kakokairia-efere-kai-entyposiakes-eikones-sti-larnaka-me-tin-emfanisi-ydrostrovilou-video/"
+        ],
+        [
+          "Απίστευτο θέαμα στη Λάρνακα: Υδροστρόβιλος έκανε την εμφάνισή του στη θάλασσα (ANT1; la página no pudo abrirse desde esta ejecución)",
+          "https://www.ant1live.com/kypros/koinonia/706540_apisteyto-theama-sti-larnaka-ydrostrobilos-ekane-tin-emfanisi-toy-sti"
+        ],
+        [
+          "Filman una tromba sobre el río Kama, en la región de Perm, Rusia (entrada previa del feed, caso comparable sin confirmación de servicio meteorológico)",
+          "https://sundayguardianlive.com/world/watch-viral-video-massive-waterspout-spotted-over-russias-kama-river-as-towering-tornado-like-funnel-emerges-from-dark-storm-clouds-327434/"
+        ],
+        [
+          "Una cascada de nubes baja por el Corcovado y deja al Cristo Redentor flotando sobre Río de Janeiro, otro fenómeno natural del feed explicado por el propio medio y no por un servicio meteorológico (entrada previa del feed)",
+          "https://www.euronews.com/2026/11/26/cloud-waterfall-cascades-down-christ-the-redeemer-in-rio-and-its-all-natural"
+        ]
+      ],
+      "estado": "identificado como tromba marina (υδροστρόβιλος) por los propios medios chipriotas; el Departamento de Meteorología de Chipre se cita solo para el contexto de la baja presión y de la tormenta «ARGOS», sin pronunciarse sobre este caso concreto ni clasificar la tromba, y ninguna fuente describe el contenido del video, confirma la hora de formación ni si tocó tierra o causó daños",
+      "fechaEvento": "2026-11-29",
+      "fechaPub": "2026-11-29T13:20:00Z",
+      "fuente": "Politis (politis.com.cy, firma «ΠΟΛΙΤΗΣ NEWS», sin periodista nombrado) y su edición en inglés · video de la página de Facebook «Καιρόφιλοι Κύπρου», con crédito «κωνσταντινος αντωνιαδης / ΚΑΙΡΟΦΙΛΟΙ ΚΥΠΡΟΥ /FB» · boletín del Departamento de Meteorología de Chipre, citado para el contexto general · Cyprus Inform, nota declaradamente asistida por IA · portavoz de Bomberos Andreas Kettis y comunicado de la Policía",
+      "lat": 34.8751,
+      "lon": 33.6249,
+      "lugar": "Mar frente a Lárnaca, en dirección a la zona del aeropuerto, Chipre",
+      "por": "tarea",
+      "rareza": "natural",
+      "resumen": "Una tromba marina (υδροστρόβιλος) apareció el domingo 29 de noviembre frente a la costa de Lárnaca, en Chipre, mientras lluvias torrenciales y granizo azotaban el sureste de la isla. Lo publicó el diario chipriota Politis el mismo día a las 13:20, en una nota firmada solo por su redacción («ΠΟΛΙΤΗΣ NEWS»), dentro de una cobertura más amplia sobre las inundaciones en el distrito de Famagusta; la versión en inglés del mismo medio se publicó a las 14:24. El dato concreto que da la nota es escueto y conviene citarlo tal cual: «Το φαινόμενο καταγράφηκε σε βίντεο που δημοσιεύθηκε γύρω στις 13:20 το μεσημέρι της Κυριακής, προς την περιοχή του αεροδρομίου Λάρνακας», es decir, el fenómeno quedó registrado en un video publicado hacia las 13:20 del mediodía del domingo, en dirección a la zona del aeropuerto de Lárnaca. El registro audiovisual es real pero su cadena de atribución es débil: el video proviene de una publicación en la página de Facebook «Καιρόφιλοι Κύπρου» (Kairófiloi Kýprou, «amantes del tiempo de Chipre»), el crédito que publica Politis es «κωνσταντινος αντωνιαδης / ΚΑΙΡΟΦΙΛΟΙ ΚΥΠΡΟΥ /FB», y el video incrustado en esa sección enlaza a un perfil personal distinto que el artículo no nombra como autor, de modo que no queda establecido quién grabó las imágenes. Ninguno de los medios consultados describe lo que se ve en el video: solo la nota del portal Cyprus Inform, publicada el 29 de noviembre a las 14:14, habla de «a funnel-shaped column extending from thick clouds toward the sea surface» (una columna en forma de embudo que se extiende desde nubes densas hacia la superficie del mar), y ese portal declara expresamente que su texto está elaborado con ayuda de inteligencia artificial a partir de fuentes públicas y que su imagen de portada es una ilustración generada con IA, no una fotografía del hecho. La identificación del fenómeno como tromba marina es de los propios medios chipriotas: el Departamento de Meteorología de Chipre (Τμήμα Μετεωρολογίας) aparece citado solo para el contexto general —los fenómenos del domingo se deben a una baja presión al sureste de la isla, y el sistema «ARGOS», con centro en Creta, se desplaza al sureste y empezará a afectar a Chipre el lunes— sin que ningún meteorólogo con nombre se pronuncie sobre esta tromba, sin clasificarla como tornádica o de buen tiempo y sin aviso oficial con nivel de color en la nota. El contexto meteorológico sí está documentado y es fuerte: el portavoz de Bomberos Andreas Kettis dijo en X que habían sido llamados a 17 incidentes en el distrito de Famagusta, la Defensa Civil fue alertada y los grupos de voluntarios SupportCY y Blue Heart aportaron vehículos y bombas de achique; la Policía informó a las 13:15 de acumulación de agua y poca visibilidad sobre todo en Sotira, Paralimni y Deryneia; y desde las 10:45 se registraban fenómenos intensos en la zona de Agios Nikolaos (Paralimni), con reportes vecinales de granizo que la propia nota no verifica. Quedan sin establecer la hora de formación y la duración de la tromba, su tamaño, la distancia a la costa, si tocó tierra o la superficie del mar, si causó daños, y cualquier medición o confirmación institucional. Las versiones del caso en Cyprus Times y ANT1 no pudieron abrirse desde esta ejecución. Por tratarse de un fenómeno meteorológico identificado como tromba, y no de una luz sin identificar, no se cruzó con los calendarios de lanzamientos, reentradas ni lluvias de meteoros. Las coordenadas corresponden al aeropuerto de Lárnaca de manera aproximada, porque la fuente solo indica una dirección y no un punto.",
+      "titulo": "Una tromba marina frente a Lárnaca, en Chipre, queda grabada en video en plena tormenta",
+      "url": "https://www.politis.com.cy/politis-news/koinonia/1076319/katarraktwdeis-vrokhes-stin-eparkhia-ammokhwstoy-dromoi-metatrapikan-se-potamia-i-pirosvestiki-antapokrinetai-se-plimmyres-ydrostrovilos-sti-thalassa-tis-larnakas-vinteo",
+      "id": "natural-larnaca-tromba-20261129"
+    },
     {
       "agua": false,
       "clase": "prensa",
@@ -1958,36 +2008,6 @@
       "titulo": "Un bólido con estruendo cruza el cielo de Paraíba y la asociación de astronomía prevé posible caída de meteoritos",
       "url": "https://olhardigital.com.br/2026/11/20/ciencia-e-espaco/clarao-no-ceu-e-estrondo-intrigam-moradores-em-cidades-da-paraiba",
       "id": "br-paraiba-bolido-20261119"
-    },
-    {
-      "agua": false,
-      "clase": "prensa",
-      "creado": "2026-11-21T06:47:22Z",
-      "descarte": [],
-      "descarteRevisado": false,
-      "enlaces": [
-        [
-          "Yeni Şafak, con una docena de fotografías de İHA",
-          "https://www.yenisafak.com/gundem/bursada-ufo-gorunumlu-mercek-bulutlari-goruldu-4874688"
-        ],
-        [
-          "Nubes con forma de platillo sobre los Altos del Golán el día anterior (entrada previa del feed)",
-          "https://segodnya.co.il/subjects/nlo-nad-golanami-v-nebe-zametili-neobychnye-oblaka/"
-        ]
-      ],
-      "estado": "identificadas como nubes lenticulares (altocumulus lenticularis) por los propios medios; la MGM se cita solo para el mecanismo general, sin pronunciamiento sobre este episodio",
-      "fechaEvento": "",
-      "fechaPub": "2026-11-20T06:04:00Z",
-      "fuente": "Sputnik Türkiye (anlatilaninotesi.com.tr) · Yeni Şafak (Zeynep Karçığa, fotografías de İHA) · fotografía de Anadolu Ajansı · Dirección General de Meteorología de Turquía (MGM), citada para la explicación general",
-      "lat": 40.1826,
-      "lon": 29.0665,
-      "lugar": "Bursa (distritos de Osmangazi, Nilüfer, Kestel, Gürsu y Yıldırım), Turquía",
-      "por": "tarea",
-      "rareza": "natural",
-      "resumen": "Los cielos de Bursa, en el noroeste de Turquía, amanecieron el 20 de noviembre con nubes redondeadas y apiladas que mantuvieron su forma durante largo rato y que vecinos de cinco distritos —Osmangazi, Nilüfer, Kestel, Gürsu y Yıldırım— fotografiaron con sus teléfonos; en algunas imágenes la formación aparece sobre el Timsah Arena y, según Yeni Şafak, el rojo del amanecer sumó al efecto. El registro es solo fotográfico, con créditos de las agencias İHA y Anadolu, y ninguna de las dos coberturas consultadas nombra a quien tomó las imágenes ni publica video. La identificación como nube lenticular (altocumulus lenticularis) es de los propios medios: la Dirección General de Meteorología de Turquía (MGM) se cita únicamente para el mecanismo general —ondas de viento sobre relieves accidentados, que pueden además indicar turbulencia descendente en el lado protegido del terreno—, y no hay pronunciamiento de un meteorólogo con nombre, de una universidad ni de ningún organismo sobre este episodio concreto; Sputnik atribuye a la altura y lo escarpado del Uludağ que Bursa sea propensa a estas formaciones. Ninguna fuente da fecha ni hora exacta del fenómeno —solo «las horas de la mañana»—, por lo que no se registra fecha de evento; las coordenadas corresponden a Bursa de manera aproximada.",
-      "titulo": "Nubes lenticulares con aspecto de platillo sobre Bursa, vistas desde cinco distritos",
-      "url": "https://anlatilaninotesi.com.tr/20261120/bursa-semalarinda-ufoyu-andiran-bulut-sirri-ortaya-cikti-1110481969.html",
-      "id": "tr-bursa-lenticulares-20261120"
     },
     {
       "agua": false,
