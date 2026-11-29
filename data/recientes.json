@@ -1,6 +1,6 @@
 {
   "nota": "Instantánea del feed de NEREO generada por la tarea de vigilancia.",
-  "generado": "2026-11-28T18:49:25Z",
+  "generado": "2026-11-29T00:57:56Z",
   "zonas": [
     {
       "n": "Chile central y sur",
@@ -173,6 +173,51 @@
     {
       "agua": false,
       "clase": "prensa",
+      "creado": "2026-11-29T00:56:00Z",
+      "descarte": [
+        {
+          "detalle": "La explicación la da la propia fuente y es una actividad humana programada: tres paracaidistas con bengalas descendiendo al estadio Kyle Field como parte del programa del Lone Star Showdown entre Texas A&M y Texas. El medio no la atribuye a ninguna persona ni organización nombrada, y añade que el seguimiento de las radios de emergencia no indicaba ninguna emergencia aérea.",
+          "fuente": "https://www.kbtx.com/2026/11/28/fireball-seen-skies-over-bryan-college-station/",
+          "tipo": "otro"
+        },
+        {
+          "detalle": "Revisado el calendario de lluvias de meteoros 2026/2027 de la American Meteor Society: el 27 de noviembre de 2026 figuran activas las Táuridas del Norte (20 de octubre al 10 de diciembre de 2026, máximo la noche del 11 al 12 de noviembre) y las Leónidas (6 al 30 de noviembre de 2026, máximo la noche del 16 al 17). La coincidencia de calendario es real, pero tres luces que descienden juntas hasta un estadio no corresponden al perfil de un meteoro y la explicación que da la fuente es un salto en paracaídas.",
+          "fuente": "https://amsmeteors.org/calendar/",
+          "tipo": "meteoros"
+        }
+      ],
+      "descarteRevisado": true,
+      "enlaces": [
+        [
+          "Calendario de lluvias de meteoros 2026/2027 de la American Meteor Society, consultado para el descarte",
+          "https://amsmeteors.org/calendar/"
+        ],
+        [
+          "Un meteoro aparece sobre el espectáculo de drones de Fort Wayne, en Indiana, otro caso del feed en que un fenómeno del cielo coincide con un espectáculo programado (entrada previa del feed)",
+          "https://wisevoter.com/world/us/in/fort-wayne/2026/11/26/meteor-fort-wayne-night-of-lights-drone-show"
+        ],
+        [
+          "Las luces que inquietan al condado de York, en Pensilvania, se atribuyen a un espectáculo de luces de una casa (entrada previa del feed)",
+          "https://yahoo.com/news/articles/those-ufos-over-york-county-090455982.html"
+        ]
+      ],
+      "estado": "explicado por KBTX como el salto de tres paracaidistas con bengalas dentro del programa del Lone Star Showdown en el estadio Kyle Field; la propia nota no atribuye esa explicación a ninguna persona, organización ni autoridad, y solo añade que las radios de emergencia no indicaban ninguna emergencia aérea",
+      "fechaEvento": "2026-11-27",
+      "fechaPub": "2026-11-28T01:13:53Z",
+      "fuente": "KBTX (Rusty Surette), Texas · videos aportados por espectadores (Kellyh N., Andre R., Lachelle R., Karsyn K. y Krystla O.)",
+      "lat": 30.628,
+      "lon": -96.334,
+      "lugar": "Bryan-College Station, Texas, Estados Unidos (descenso al estadio Kyle Field)",
+      "por": "tarea",
+      "rareza": "cielo",
+      "resumen": "Varios vecinos del área de Bryan-College Station, en Texas, enviaron a la cadena KBTX videos de lo que describieron como bolas de fuego en el cielo nocturno del viernes 27 de noviembre: según el texto, «objetos brillantes que se desplazaban por el cielo nocturno y parecían dividirse en tres piezas luminosas». La nota, firmada por el reportero Rusty Surette y publicada el 27 de noviembre a las 19:13 hora central (01:13 UTC del 28), afirma que el episodio «estaba todo planeado» y que se trataba de tres paracaidistas con bengalas que descendieron al estadio Kyle Field como parte del programa del Lone Star Showdown, el partido entre Texas A&M y Texas. Conviene ser estricto con la atribución, porque es el punto débil del caso: el medio no cita a ninguna persona, club de paracaidismo, universidad ni autoridad que respalde esa explicación, de modo que la afirmación aparece sin fuente nombrada; lo único verificable que publica es que el propio reportero, en su cuenta de X, escribió que estaban escuchando las radios de emergencia y «nada indica una emergencia aérea ni nada similar». El registro audiovisual es real y múltiple: los videos los aportaron espectadores, acreditados solo por nombre de pila e inicial —«Kellyh N., Andre R., Lachelle R., Karsyn K. y Krystla O.»—, y la cadena publicó además un video propio. Quedan sin establecer la hora exacta del hecho, el nombre del grupo de paracaidistas, la confirmación independiente del salto y si las imágenes enviadas por los vecinos corresponden al mismo momento; la nota sitúa el hecho en «viernes por la noche» mientras la publicación de X que reproduce habla de «esta noche» y lleva fecha del 28. Las coordenadas corresponden al área de College Station de manera aproximada, porque la fuente no da un punto más preciso que la ciudad y el estadio.",
+      "titulo": "Las tres bolas de fuego que inquietaron a Bryan-College Station, en Texas, eran paracaidistas con bengalas entrando al estadio",
+      "url": "https://www.kbtx.com/2026/11/28/fireball-seen-skies-over-bryan-college-station/",
+      "id": "cielo-bryan-paracaidistas-20261127"
+    },
+    {
+      "agua": false,
+      "clase": "prensa",
       "creado": "2026-11-28T00:55:00Z",
       "descarte": [],
       "descarteRevisado": false,
@@ -340,6 +385,50 @@
     {
       "agua": false,
       "clase": "prensa",
+      "creado": "2026-11-29T00:56:00Z",
+      "descarte": [
+        {
+          "detalle": "El propio objeto está registrado como bólido por una red científica: la SPMN-CSIC lo catalogó como SPMN261126B, con magnitud absoluta -8 ± 1, captado por dos estaciones en Estepa (Sevilla) y Sanlúcar de Barrameda (Cádiz). No hay por tanto objeto sin identificar: lo que falta son los datos de trayectoria.",
+          "fuente": "https://www.estrelladigital.es/sociedad/bolido-csic-cielo-espana-pupidas-noviembre-2026/20261127100906453974.html",
+          "tipo": "bolido"
+        },
+        {
+          "detalle": "Revisado el calendario de lluvias de meteoros 2026/2027 de la American Meteor Society: el 26 de noviembre de 2026 figuran activas las Táuridas del Norte (actividad del 20 de octubre al 10 de diciembre de 2026, máximo la noche del 11 al 12 de noviembre) y las Leónidas (6 al 30 de noviembre de 2026, máximo la noche del 16 al 17), y las Gemínidas aún no empiezan (4 al 17 de diciembre). Esa página no da tasa horaria ni velocidad para ninguna de las tres y no incluye las Púpidas de noviembre, la corriente a la que la propia red del CSIC vincula este bólido, de modo que la coincidencia de calendario es real pero esa asignación concreta no pudo contrastarse con el calendario consultado.",
+          "fuente": "https://amsmeteors.org/calendar/",
+          "tipo": "meteoros"
+        }
+      ],
+      "descarteRevisado": true,
+      "enlaces": [
+        [
+          "Calendario de lluvias de meteoros 2026/2027 de la American Meteor Society, consultado para el descarte",
+          "https://amsmeteors.org/calendar/"
+        ],
+        [
+          "Un bólido con estruendo cruza el cielo de Paraíba y la asociación de astronomía prevé posible caída de meteoritos (entrada previa del feed)",
+          "https://olhardigital.com.br/2026/11/20/ciencia-e-espaco/clarao-no-ceu-e-estrondo-intrigam-moradores-em-cidades-da-paraiba"
+        ],
+        [
+          "Cinco cámaras de monitoreo filman un meteoro sobre Ceará y Pernambuco la misma noche del 26 de noviembre, evento distinto y sin relación establecida (entrada de esta misma ejecución)",
+          "https://www.climaaovivo.com.br/noticias/meteoro-risca-o-ceu-do-ceara-e-de-pernambuco-e-e-registrado-por-cameras-de-monitoramento-veja-o-video-26-11-26"
+        ]
+      ],
+      "estado": "explicado como bólido por la Red de Investigación sobre Bólidos y Meteoritos del CSIC, que lo registra como SPMN261126B, le asigna magnitud absoluta -8 ± 1 y vincula su origen con las Púpidas de noviembre (NPU); la nota precisa que la información publicada no confirma la recuperación de ningún meteorito",
+      "fechaEvento": "2026-11-26",
+      "fechaPub": "2026-11-27T09:09:06Z",
+      "fuente": "Estrella Digital (Nieves García), España · registro de la Red de Investigación sobre Bólidos y Meteoritos (SPMN-CSIC) · fotografía de Miguel A. García",
+      "lat": null,
+      "lon": null,
+      "lugar": "Sur de España (estaciones de Estepa, Sevilla, y Sanlúcar de Barrameda, Cádiz)",
+      "por": "tarea",
+      "resumen": "La Red de Investigación sobre Bólidos y Meteoritos (SPMN-CSIC) registró un fenómeno luminoso sobre el sur de España en la madrugada del jueves 26 de noviembre, a las 00:52:10 UTC (01:52:10 en la España peninsular), con la designación SPMN261126B. Lo publicó Estrella Digital el 27 de noviembre a las 10:09 en hora de España (09:09 UTC), en una nota firmada por Nieves García que se apoya en el registro oficial de la red y no en reportería propia. Dos estaciones de Andalucía captaron el bólido, una en Estepa (Sevilla) y otra en Sanlúcar de Barrameda (Cádiz), y la red le atribuye una magnitud absoluta de -8 «con un margen de incertidumbre de una unidad» y vincula su origen con las Púpidas de noviembre, la corriente identificada como NPU. El medio precisa que el rango de observación abarca Andalucía, Castilla-La Mancha, Extremadura, la Región de Murcia y el sur de Portugal, y advierte expresamente que eso «no implica que el objeto sobrevolara necesariamente todos esos territorios ni que existan testimonios confirmados de avistamientos en cada uno de ellos». El caso es sólido en la atribución institucional y escueto en datos de vuelo: no se publican altura inicial, velocidad, punto de extinción, duración ni trayectoria, no se nombra a ningún investigador ni cargo del CSIC, y la nota señala que «la información publicada no confirma la recuperación de ningún meteorito». El registro disponible es una fotografía del bólido tomada desde Sanlúcar de Barrameda y acreditada a Miguel A. García; la nota no menciona video. No se asignan coordenadas porque la fuente no da la trayectoria del objeto y solo sitúa las dos estaciones que lo detectaron.",
+      "titulo": "La red del CSIC registra un bólido de magnitud -8 sobre el sur de España y lo asocia a las Púpidas de noviembre",
+      "url": "https://www.estrelladigital.es/sociedad/bolido-csic-cielo-espana-pupidas-noviembre-2026/20261127100906453974.html",
+      "id": "es-bolido-spmn-20261126"
+    },
+    {
+      "agua": false,
+      "clase": "prensa",
       "creado": "2026-11-27T13:05:00Z",
       "descarte": [
         {
@@ -501,6 +590,49 @@
       "resumen": "El portal Expreso de Tamaulipas publicó el 26 de noviembre, a las 18:26 hora del centro de México, un video de una esfera de apariencia metálica y color plateado suspendida a plena luz del día sobre el cielo de Monterrey, Nuevo León. Según la nota, la grabación la atribuye a un usuario identificado como Gabriel Contreras y corresponde al 4 de noviembre de 2026; el material lo difundió el periodista y ufólogo Jaime Maussan en su cuenta de X el 24 de noviembre con el texto «¡Un nuevo avistamiento en Monterrey!». El texto describe un objeto de silueta definida, sin hélices, cables ni estructuras visibles, que avanza a ritmo constante y de pronto se detiene en el aire, estático, sin que el viento parezca empujarlo. El caso es muy débil en verificación: la nota no está firmada, declara basarse en información de El Heraldo de México, no da hora del avistamiento ni un punto más preciso que la ciudad, y no aporta tamaño, altitud, distancia, duración, dirección ni datos del equipo con que se grabó; tampoco publica metadatos del archivo original ni un enlace verificable al video. No hay análisis de ningún especialista: el propio portal afirma que ninguna autoridad aeronáutica o meteorológica local emitió reporte oficial sobre objetos no identificados en Monterrey en esa fecha, sin citar la fuente de esa afirmación, y las únicas hipótesis que recoge —efectos ópticos o globos de helio que reflejan la luz solar— son comentarios de usuarios en redes. El descarte con calendarios no pudo completarse: los listados de lanzamientos y de lluvias de meteoros consultados en esta ejecución cubren la segunda mitad de noviembre y no la fecha del avistamiento, el 4 de noviembre, de modo que no se cruzó el caso con lanzamientos, reentradas ni flujos de meteoros de esa fecha; en todo caso, una esfera que se detiene en el aire de día no corresponde al perfil de ninguno de esos fenómenos. Las coordenadas corresponden al centro de Monterrey de manera aproximada.",
       "titulo": "Una esfera plateada filmada de día sobre Monterrey, difundida por Jaime Maussan",
       "id": "mx-monterrey-esfera-20261104"
+    },
+    {
+      "agua": false,
+      "clase": "prensa",
+      "creado": "2026-11-29T00:56:00Z",
+      "descarte": [
+        {
+          "detalle": "Revisado el calendario de lluvias de meteoros 2026/2027 de la American Meteor Society: el 26 de noviembre de 2026 figuran activas las Táuridas del Norte (20 de octubre al 10 de diciembre de 2026, máximo la noche del 11 al 12 de noviembre) y las Leónidas (6 al 30 de noviembre de 2026, máximo la noche del 16 al 17). La coincidencia de calendario es real y concuerda con que el fenómeno sea un meteoro, pero el propio medio no lo asigna a ningún flujo y la página del calendario no publica tasa horaria ni velocidad para esas lluvias.",
+          "fuente": "https://amsmeteors.org/calendar/",
+          "tipo": "meteoros"
+        }
+      ],
+      "descarteRevisado": true,
+      "enlaces": [
+        [
+          "Video del evento en la propia red de cámaras de Clima ao Vivo (no consultado en esta ejecución)",
+          "https://www.climaaovivo.com.br/videos/meteoro-risca-o-ceu-do-ceara-e-de-pernambuco-e-e-registrado-por-cameras-de-monitoramento-26-11-26"
+        ],
+        [
+          "Calendario de lluvias de meteoros 2026/2027 de la American Meteor Society, consultado para el descarte",
+          "https://amsmeteors.org/calendar/"
+        ],
+        [
+          "Un bólido con estruendo cruza el cielo de Paraíba, en el mismo nordeste brasileño, una semana antes (entrada previa del feed)",
+          "https://olhardigital.com.br/2026/11/20/ciencia-e-espaco/clarao-no-ceu-e-estrondo-intrigam-moradores-em-cidades-da-paraiba"
+        ],
+        [
+          "La red del CSIC registra un bólido sobre el sur de España la madrugada del mismo 26 de noviembre, evento distinto y sin relación establecida (entrada de esta misma ejecución)",
+          "https://www.estrelladigital.es/sociedad/bolido-csic-cielo-espana-pupidas-noviembre-2026/20261127100906453974.html"
+        ]
+      ],
+      "estado": "sin verificar; el medio lo describe como meteoro registrado por su propia red de cámaras, sin magnitud, trayectoria ni velocidad medidas, sin atribución a ningún flujo y sin pronunciamiento de BRAMON, de un observatorio ni de ningún especialista",
+      "fechaEvento": "2026-11-26",
+      "fechaPub": "2026-11-27T00:00:00Z",
+      "fuente": "Clima ao Vivo (Thalyta Araújo), Brasil · red de cámaras de monitoreo de Clima ao Vivo",
+      "lat": null,
+      "lon": null,
+      "lugar": "Juazeiro do Norte, Penaforte y Jaguaruana (Ceará) y Araripina y Floresta (Pernambuco), Brasil",
+      "por": "tarea",
+      "resumen": "Un meteoro cruzó el cielo del nordeste brasileño en la noche del jueves 26 de noviembre, «às 19h52 (horário de Brasília) 22h52 UTC», y quedó registrado por cinco cámaras de monitoreo de la red del portal meteorológico Clima ao Vivo repartidas entre dos estados: Juazeiro do Norte, Penaforte y Jaguaruana, en Ceará, y Araripina y Floresta, en Pernambuco. La nota, publicada el 27 de noviembre y firmada por Thalyta Araújo, describe que «el brillo llamó la atención al inicio de la noche, en una franja que conectó distintos puntos del interior nordestino» y enlaza el video de sus propias cámaras, sin acreditarlo a una persona. El caso tiene registro audiovisual real y múltiple pero es muy pobre en datos instrumentales: el medio no da magnitud, altura, velocidad, radiante ni trayectoria calculada, no atribuye el fenómeno a ningún flujo de meteoros, no menciona caída de fragmentos y no cita a BRAMON, a ningún observatorio ni a ningún especialista; apunta solo que «los ángulos distintos ayudan a reconstruir el camino aparente del objeto», que es una explicación general y no un cálculo hecho para este evento. La página no publica hora de publicación ni declara zona horaria para ella, de modo que la hora registrada aquí es un marcador de medianoche sobre la fecha que sí consta; hay además una incoherencia menor entre el texto y la URL, que fechan el hecho el 26, y los metadatos de la imagen, que llevan «27-11-26». No se asignan coordenadas porque el fenómeno se vio en una franja amplia entre dos estados y la fuente no precisa la ubicación exacta de cada cámara.",
+      "titulo": "Cinco cámaras de monitoreo filman un meteoro sobre Ceará y Pernambuco, en el nordeste de Brasil",
+      "url": "https://www.climaaovivo.com.br/noticias/meteoro-risca-o-ceu-do-ceara-e-de-pernambuco-e-e-registrado-por-cameras-de-monitoramento-veja-o-video-26-11-26",
+      "id": "br-ceara-pernambuco-meteoro-20261126"
     },
     {
       "agua": false,
@@ -1856,86 +1988,6 @@
       "titulo": "Nubes lenticulares con aspecto de platillo sobre Bursa, vistas desde cinco distritos",
       "url": "https://anlatilaninotesi.com.tr/20261120/bursa-semalarinda-ufoyu-andiran-bulut-sirri-ortaya-cikti-1110481969.html",
       "id": "tr-bursa-lenticulares-20261120"
-    },
-    {
-      "agua": false,
-      "clase": "prensa",
-      "creado": "2026-11-21T01:15:00Z",
-      "descarte": [],
-      "descarteRevisado": false,
-      "enlaces": [
-        [
-          "Halo solar sobre Pretoria y Johannesburgo tres días antes, identificado por el Servicio Meteorológico de Sudáfrica (entrada previa del feed)",
-          "https://www.xtrafrica.com/news/south-africa-sun-halo-november-16-2026-explained"
-        ]
-      ],
-      "estado": "explicado como halo solar de 22° por EarthSky, citado por el medio; sin pronunciamiento de un servicio meteorológico de Zimbabue ni de Namibia",
-      "fechaEvento": "2026-11-19",
-      "fechaPub": "2026-11-20T00:00:00Z",
-      "fuente": "Briefly (Sudáfrica) · fotografías de ZBC News Online y de The Namibian · EarthSky",
-      "lat": -20.15,
-      "lon": 28.58,
-      "lugar": "Bulawayo, Zimbabue, y zonas de Namibia",
-      "por": "tarea",
-      "rareza": "natural",
-      "resumen": "El jueves 19 de noviembre, hacia el mediodía, habitantes de Bulawayo (Zimbabue) y de varias zonas de Namibia fotografiaron un anillo luminoso alrededor del Sol, con tonos de arcoíris y el borde interior rojizo. El portal sudafricano Briefly recoge imágenes publicadas en Facebook por ZBC News Online, que muestra el anillo entre las ramas de un árbol, y por el diario The Namibian; el registro es solo fotográfico y la nota no atribuye las fotos a personas concretas ni da una hora exacta ni una localidad namibia precisa. La identificación es la misma que en el episodio sudafricano de días antes: un halo solar de 22 grados, producido por la refracción de la luz en cristales de hielo hexagonales de nubes cirros a gran altitud, explicación que el medio atribuye a EarthSky y no a un servicio meteorológico nacional. El texto añade que los meteorólogos suelen asociar estos halos a la llegada de frentes de lluvia, sin citar a ninguno por su nombre, y recoge comentarios de usuarios de redes que los vinculaban con granizo. La página no indica hora de publicación, solo que los medios documentaron el fenómeno el 19 de noviembre. Las coordenadas corresponden a Bulawayo de manera aproximada.",
-      "titulo": "El halo solar reaparece sobre Bulawayo y Namibia, tres días después del de Gauteng",
-      "url": "https://briefly.co.za/people/259642-s-causing-hailstorm-sas-neighbours-namibia-zimbabwe-hit-by-rare-solar-sun-halo/",
-      "id": "zw-bulawayo-halo-20261119"
-    },
-    {
-      "agua": false,
-      "clase": "prensa",
-      "creado": "2026-11-20T00:53:43Z",
-      "descarte": [],
-      "descarteRevisado": true,
-      "enlaces": [
-        [
-          "TASS: dos drones vistos por la torre y cierre entre las 19:00 y las 23:00 locales",
-          "https://tass.com/society/2222125"
-        ],
-        [
-          "UA.NEWS, reescritura de RMF24: controladores vieron drones no identificados cerca de la pista",
-          "https://ua.news/en/world/aeroport-genuyi-timchasovo-zakrili-cherez-droni-bilia-zlitnoyi-smugi-rmf24"
-        ]
-      ],
-      "estado": "sin identificar; los drones desaparecieron del radar y, según TASS, la policía y la ENAC investigan su origen; sin registro audiovisual publicado",
-      "fechaEvento": "2026-11-19",
-      "fechaPub": "2026-11-19T22:57:25Z",
-      "fuente": "Liguria Notizie · TASS (citando Il Messaggero)",
-      "lat": 44.413,
-      "lon": 8.8375,
-      "lugar": "Aeropuerto Cristóbal Colón, Génova, Liguria, Italia",
-      "por": "tarea",
-      "resumen": "La torre de control del aeropuerto Cristóbal Colón de Génova reportó la noche del jueves 19 de noviembre la presencia de drones no identificados junto a la pista, al este y al oeste, y se emitió una interdicción del espacio aéreo que detuvo arribos y despegues. El vuelo AZ1392 de ITA Airways a Roma Fiumicino ya estaba en la pista: fue detenido y sus pasajeros desembarcados, y partió después de que la ENAV autorizara reabrir el espacio aéreo tras los controles de seguridad. Liguria Notizie sitúa la alarma hacia las 20:00 y la interdicción hasta las 22:00, con reapertura unas dos horas después; TASS, citando Il Messaggero, habla de dos drones vistos por la torre y de un cierre entre las 19:00 y las 23:00 locales, y añade que los aparatos desaparecieron del radar y que la policía y la autoridad de aviación civil (ENAC) investigan su origen. Intervino la policía de fronteras y se notificó a la autoridad judicial de Génova; no se ha publicado ningún video ni fotografía de los objetos y la prensa local lo describe como el primer cierre de este tipo en Italia. Las coordenadas corresponden al aeropuerto de Génova de manera aproximada.",
-      "titulo": "Dos drones no identificados obligan a cerrar el aeropuerto de Génova, Italia",
-      "url": "https://www.ligurianotizie.it/guerra-ibrida-a-genova-allarme-droni-aeroporto-chiuso-2-ore-prima-volta-in-italia/2026/11/19/1289022/",
-      "id": "it-genova-drones-20261119"
-    },
-    {
-      "agua": false,
-      "clase": "prensa",
-      "creado": "2026-11-20T12:57:00Z",
-      "descarte": [],
-      "descarteRevisado": false,
-      "enlaces": [
-        [
-          "Dos drones no identificados obligan a cerrar el aeropuerto de Génova esa misma noche (entrada relacionada del feed)",
-          "https://www.ligurianotizie.it/guerra-ibrida-a-genova-allarme-droni-aeroporto-chiuso-2-ore-prima-volta-in-italia/2026/11/19/1289022/"
-        ]
-      ],
-      "estado": "sin verificar; avistamiento de dron no confirmado y sin declaración de las autoridades francesas",
-      "fechaEvento": "2026-11-19",
-      "fechaPub": "2026-11-19T20:12:00Z",
-      "fuente": "AIRLIVE · publicación de Flightradar24",
-      "lat": 49.0097,
-      "lon": 2.5479,
-      "lugar": "Aeropuerto Charles de Gaulle, Roissy, Isla de Francia, Francia",
-      "por": "tarea",
-      "resumen": "La noche del jueves 19 de noviembre, el aeropuerto de París-Charles de Gaulle suspendió temporalmente sus operaciones por reportes de un posible avistamiento de dron cerca del campo de vuelo. Los controladores pusieron en espera a varios aviones que llegaban y, según el medio especializado AIRLIVE, algunos dieron vueltas sobre la zona unos quince minutos antes de que se autorizaran de nuevo las aproximaciones a las pistas norte y sur; la nota indica que las operaciones normales se reanudaron a las 20:15 hora local. El caso es débil en evidencia: el avistamiento no está confirmado, no se precisa cuántos aparatos había ni cómo se detectaron, no hay video ni fotografía del objeto —la imagen de la nota es de archivo— y la única fuente citada es una publicación de Flightradar24 que habla de una pausa breve «posiblemente por un avistamiento de dron». AIRLIVE añade que las autoridades aeroportuarias no habían dado más detalles sobre la naturaleza del avistamiento ni sobre una posible investigación policial, y no recoge declaraciones de la DGAC, la policía ni la gendarmería. El episodio coincide con el cierre de dos horas del aeropuerto de Génova por drones no identificados esa misma noche, a unos 700 kilómetros, pero ninguna fuente vincula los dos casos. Las coordenadas corresponden al aeropuerto Charles de Gaulle.",
-      "titulo": "Un posible dron interrumpe las operaciones del aeropuerto Charles de Gaulle, en París",
-      "url": "https://airlive.net/incident/2026/11/19/possible-drone-in-the-vicinity-of-charles-de-gaulle-airport-disrupted-flight-operations/",
-      "id": "fr-cdg-dron-20261119"
     },
     {
       "agua": false,
