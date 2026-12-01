@@ -151,6 +151,21 @@ def _ingesta(seco: bool, salida: str | None) -> int:
                     previa["enlaces"].append([f"{campos['titulo']} ({c['fuente']})", c["url"]])
                 print(f"  ≈ mismo hecho que «{previa['titulo'][:70]}»")
                 continue
+            # segunda red: pregunta de sí o no contra lo del mismo país y fechas cercanas
+            borrador = {**campos, "fechaPub": c["fechaPub"]}
+            previa = None
+            for o in feed_mod.parecidos(borrador, campos["pais"], nuevas + previos):
+                try:
+                    if criba.mismo_hecho(borrador, o):
+                        previa = o
+                        break
+                except Exception as e:
+                    print(f"  · comparación fallida ({e.__class__.__name__})")
+            if previa:
+                if any(previa is x for x in nuevas):
+                    previa["enlaces"].append([f"{campos['titulo']} ({c['fuente']})", c["url"]])
+                print(f"  ≈ mismo hecho que «{previa['titulo'][:70]}» (comparación directa)")
+                continue
             coord = geo.ubicar(campos["lugar"], campos["pais"], cache, alternativa=campos["lugarTexto"])
             d = descarte.revisar(cal, campos["fechaEvento"], None,
                                  coord[0] if coord else None, coord[1] if coord else None,

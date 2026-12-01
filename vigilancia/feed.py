@@ -39,6 +39,30 @@ def recientes(items: list[dict], ahora: datetime, dias: int = 14, maximo: int = 
     return sorted(r, key=lambda it: it["fechaPub"], reverse=True)[:maximo]
 
 
+def _dia(it: dict):
+    f = str(it.get("fechaEvento") or it.get("fechaPub") or "")[:10]
+    try:
+        return datetime.fromisoformat(f).date()
+    except ValueError:
+        return None
+
+
+def parecidos(nueva: dict, pais: str, otros: list[dict], dias: int = 3, maximo: int = 6) -> list[dict]:
+    """Entradas que podrían contar el mismo hecho que `nueva`: mismo país (o sin lugar) y fechas a
+    `dias` o menos. Solo a estas se les hace la pregunta de sí o no al modelo. Función pura."""
+    d0, p = _dia(nueva), sin_tildes(pais).lower()
+    out = []
+    for o in otros:
+        d1 = _dia(o)
+        if d0 is None or d1 is None or abs((d0 - d1).days) > dias:
+            continue
+        lugar = sin_tildes(o.get("lugar", "")).lower()
+        if p and lugar and lugar not in ("no declarado", "varios paises") and p not in lugar:
+            continue
+        out.append(o)
+    return out[:maximo]
+
+
 def slug(texto: str, fecha: str) -> str:
     s = re.sub(r"[^a-z0-9]+", "-", sin_tildes(texto).lower()).strip("-")
     return "auto-" + "-".join(s.split("-")[:6]) + "-" + fecha[:10].replace("-", "")

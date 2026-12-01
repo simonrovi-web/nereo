@@ -255,3 +255,25 @@ def test_ubicar_no_pinta_paises_y_usa_la_alternativa_y_la_cache(monkeypatch):
     assert s.consultas == ["Trelew, Chubut, Argentina", "Trelew, Chubut"]
     geo.ubicar("Trelew, Chubut, Argentina", "Argentina", cache, alternativa="Trelew, Chubut", sesion=s)
     assert len(s.consultas) == 2                     # la segunda vez sale de la caché
+
+
+# ───────────────────────────────────────────────────────── comparación directa
+def test_parecidos_filtra_por_pais_y_fecha_cercana():
+    nueva = {"titulo": "Bólido en Extremadura", "fechaEvento": "2026-11-29", "fechaPub": "2026-11-30T00:00:00Z"}
+    otros = [
+        {"titulo": "Bólido en Córdoba", "lugar": "Córdoba, Badajoz, España", "fechaEvento": "2026-11-30"},
+        {"titulo": "Luces en Texas", "lugar": "Texas, Estados Unidos", "fechaEvento": "2026-11-29"},
+        {"titulo": "Bólido viejo", "lugar": "Murcia, España", "fechaEvento": "2026-11-10"},
+        {"titulo": "Sin fecha de evento", "lugar": "No declarado", "fechaPub": "2026-11-28T10:00:00Z"},
+    ]
+    assert [o["titulo"] for o in feed.parecidos(nueva, "España", otros)] == ["Bólido en Córdoba", "Sin fecha de evento"]
+    assert feed.parecidos({"titulo": "x", "fechaEvento": "", "fechaPub": ""}, "España", otros) == []
+
+
+def test_mismo_hecho_lee_la_respuesta_del_modelo():
+    class S:
+        def post(self, url, json, timeout):
+            assert json["format"]["required"] == ["mismo"] and "Noticia B" in json["messages"][1]["content"]
+            return type("R", (), {"raise_for_status": lambda s: None,
+                                  "json": lambda s: {"message": {"content": '{"mismo": true}'}}})()
+    assert criba.mismo_hecho({"titulo": "a"}, {"titulo": "b"}, sesion=S()) is True

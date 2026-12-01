@@ -146,6 +146,33 @@ def preguntar(cand: dict, art: dict, registrados: list[str] | None = None, sesio
     return json.loads(r.json()["message"]["content"])
 
 
+MISMO = """Compara dos noticias sobre fenómenos aéreos o submarinos. Responde si cuentan el MISMO hecho:
+el mismo avistamiento o bólido, el mismo video, o la misma publicación de documentos oficiales,
+aunque las escriban medios distintos, con otras palabras o con detalles diferentes.
+No es el mismo hecho si son avistamientos distintos que solo se parecen. Responde solo con el JSON pedido."""
+
+
+def _ficha(x: dict) -> str:
+    return (f"Título: {x.get('titulo', '')}\nLugar: {x.get('lugar', '')}\n"
+            f"Fecha: {x.get('fechaEvento') or str(x.get('fechaPub', ''))[:10]}\nResumen: {x.get('resumen', '')}")
+
+
+def mismo_hecho(a: dict, b: dict, sesion=None) -> bool:
+    """Pregunta de sí o no: para un modelo pequeño es mucho más fiable que elegir de una lista."""
+    import requests
+    s = sesion or requests
+    cuerpo = {
+        "model": CFG.ollama_modelo,
+        "messages": [{"role": "system", "content": MISMO},
+                     {"role": "user", "content": f"Noticia A\n{_ficha(a)}\n\nNoticia B\n{_ficha(b)}"}],
+        "format": {"type": "object", "properties": {"mismo": {"type": "boolean"}}, "required": ["mismo"]},
+        "stream": False, "options": {"temperature": 0, "num_ctx": 4096, "seed": 42},
+    }
+    r = s.post(f"{CFG.ollama_url}/api/chat", json=cuerpo, timeout=CFG.ollama_timeout)
+    r.raise_for_status()
+    return bool(json.loads(r.json()["message"]["content"]).get("mismo"))
+
+
 def disponible(sesion=None) -> bool:
     import requests
     s = sesion or requests
