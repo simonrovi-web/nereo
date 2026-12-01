@@ -40,6 +40,7 @@ Reglas de redacción:
 - clase: "oficial" si la fuente es un organismo del Estado o un documento oficial; "redes" si el material circula en redes sin respaldo de un medio que lo haya contrastado; si no, "prensa".
 - estado: frase corta, por ejemplo "sin verificar", "explicado como bólido", "en discusión", "material oficial publicado".
 - agua: true si el objeto está sobre el mar o un lago, entra o sale del agua, o se vio desde una embarcación.
+- duplicaDe: si el artículo cuenta el mismo hecho que uno de los "casos ya registrados" (el mismo avistamiento, el mismo bólido, el mismo documento o la misma publicación oficial, aunque lo cuente otro medio o con otras palabras), el número de ese caso; si no, -1.
 - rareza: "mar" (fenómeno marino natural), "montaje" (video falso o hecho con IA), "cielo" (fenómeno atmosférico u óptico raro), "natural" (otro fenómeno natural) o "" si no aplica.
 Responde exclusivamente con el JSON pedido."""
 
@@ -58,9 +59,10 @@ ESQUEMA = {
         "estado": {"type": "string"},
         "agua": {"type": "boolean"},
         "rareza": {"type": "string", "enum": list(RAREZAS)},
+        "duplicaDe": {"type": "integer"},
     },
     "required": ["pertinente", "motivo", "titulo", "resumen", "fechaEvento", "lugar", "pais",
-                 "lugarTexto", "clase", "estado", "agua", "rareza"],
+                 "lugarTexto", "clase", "estado", "agua", "rareza", "duplicaDe"],
 }
 
 
@@ -123,11 +125,15 @@ def articulo(url: str, sesion=None) -> dict | None:
 
 
 # ─────────────────────────────────────────────────────────── modelo
-def preguntar(cand: dict, art: dict, sesion=None) -> dict:
-    """Llama a Ollama con salida estructurada. Lanza excepción si no responde."""
+def preguntar(cand: dict, art: dict, registrados: list[str] | None = None, sesion=None) -> dict:
+    """Llama a Ollama con salida estructurada. Lanza excepción si no responde.
+
+    `registrados` son los títulos de los casos recientes del feed y de los ya
+    aceptados en esta ejecución: el modelo indica en duplicaDe si es el mismo hecho."""
     import requests
     s = sesion or requests
-    entrada = (f"Medio: {cand['fuente']}\nPublicado: {cand['fechaPub']}\nTítulo: {cand['titulo']}\n"
+    lista = "\n".join(f"{i}. {t}" for i, t in enumerate(registrados or [])) or "(ninguno)"
+    entrada = (f"Casos ya registrados:\n{lista}\n\nArtículo nuevo\nMedio: {cand['fuente']}\nPublicado: {cand['fechaPub']}\nTítulo: {cand['titulo']}\n"
                f"URL: {cand['url']}\n\nTexto del artículo:\n{art['texto'][:7000]}")
     cuerpo = {
         "model": CFG.ollama_modelo,
@@ -155,7 +161,7 @@ def _norm(s: str) -> str:
     return sin_tildes(s or "").lower()
 
 
-def validar(r: dict, cand: dict, texto: str) -> tuple[dict | None, str]:
+def validar(r: dict, cand: dict, texto: str, n_registrados: int = 0) -> tuple[dict | None, str]:
     """Devuelve (campos limpios, "") o (None, motivo del rechazo). Función pura."""
     if not isinstance(r, dict):
         return None, "respuesta no es un objeto"
@@ -191,8 +197,16 @@ def validar(r: dict, cand: dict, texto: str) -> tuple[dict | None, str]:
     if not partes or not any(x in nt for x in partes):
         lugar, lugar_texto = "", ""
 
+    try:
+        dup = int(r.get("duplicaDe", -1))
+    except (TypeError, ValueError):
+        dup = -1
+    if not 0 <= dup < n_registrados:
+        dup = -1
+
     clase = r.get("clase") if r.get("clase") in CLASES else "prensa"
     rareza = r.get("rareza") if r.get("rareza") in RAREZAS else ""
     estado = re.sub(r"\s+", " ", str(r.get("estado", ""))).strip()[:200] or "sin verificar"
     return {"titulo": titulo, "resumen": resumen, "fechaEvento": fev, "lugar": lugar, "pais": pais, "lugarTexto": lugar_texto,
-            "clase": clase, "estado": estado, "agua": bool(r.get("agua")), "rareza": rareza}, ""
+            "clase": clase, "estado": estado, "agua": bool(r.get("agua")), "rareza": rareza,
+            "duplicaDe": dup}, ""

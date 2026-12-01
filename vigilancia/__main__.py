@@ -122,6 +122,9 @@ def _ingesta(seco: bool, salida: str | None) -> int:
         cache = geo._cache()
         ahora = datetime.now(timezone.utc)
         revisados = 0
+        # Lo que el modelo ve como "ya registrado": lo reciente del feed y lo aceptado en esta
+        # ejecución. Así reconoce el mismo hecho aunque otro medio lo cuente con otras palabras.
+        previos = feed_mod.recientes(items, ahora)
         for c in cands:
             if revisados >= CFG.max_candidatos:
                 break
@@ -130,21 +133,29 @@ def _ingesta(seco: bool, salida: str | None) -> int:
                 print(f"  · sin texto legible  {c['url']}")
                 continue
             revisados += 1
+            registrados = [f"{p['titulo']} ({p.get('lugar', '')}, {p.get('fechaEvento') or p['fechaPub'][:10]})"
+                           for p in previos + nuevas]
             try:
-                r = criba.preguntar(c, art)
+                r = criba.preguntar(c, art, registrados)
             except Exception as e:
                 print(f"  · el modelo falló ({e.__class__.__name__})  {c['url']}")
                 continue
-            campos, motivo = criba.validar(r, c, art["texto"])
+            campos, motivo = criba.validar(r, c, art["texto"], len(registrados))
             if not campos:
                 print(f"  ✗ {motivo}  · {c['titulo'][:80]}")
                 continue
-            coord = geo.ubicar(campos["lugarTexto"], cache) if campos["lugarTexto"] else None
+            i = campos["duplicaDe"]
+            if i >= 0:
+                previa = (previos + nuevas)[i]
+                if i >= len(previos):         # aceptado en esta misma ejecución: va como enlace
+                    previa["enlaces"].append([f"{campos['titulo']} ({c['fuente']})", c["url"]])
+                print(f"  ≈ mismo hecho que «{previa['titulo'][:70]}»")
+                continue
+            coord = geo.ubicar(campos["lugar"], campos["pais"], cache, alternativa=campos["lugarTexto"])
             d = descarte.revisar(cal, campos["fechaEvento"], None,
                                  coord[0] if coord else None, coord[1] if coord else None,
                                  campos["rareza"] or None)
             n = feed_mod.entrada(c, campos, coord, d, ahora)
-            # la misma historia contada por otro medio en esta misma ejecución va como enlace
             previa = next((p for p in nuevas if feed_mod.es_duplicado(n, [p])), None)
             if previa:
                 previa["enlaces"].append([f"{n['titulo']} ({n['fuente']})", n["url"]])

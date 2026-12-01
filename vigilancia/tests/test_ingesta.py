@@ -107,7 +107,7 @@ RESP = {"pertinente": True, "motivo": "avistamiento concreto",
         "resumen": "Varios vecinos de Valparaíso grabaron la noche del 29 de noviembre tres luces que avanzaban en línea. "
                    "La DGAC dijo no tener registros de tráfico en la zona a esa hora.",
         "fechaEvento": "2026-11-29", "lugar": "Valparaíso, Chile", "pais": "Chile", "lugarTexto": "Valparaíso, Chile",
-        "clase": "prensa", "estado": "sin verificar", "agua": False, "rareza": ""}
+        "clase": "prensa", "estado": "sin verificar", "agua": False, "rareza": "", "duplicaDe": -1}
 
 
 def test_extraer_toma_solo_los_parrafos_del_articulo():
@@ -192,3 +192,66 @@ def test_la_poda_saca_primero_las_automaticas_antiguas(monkeypatch):
              _item(3, "2026-03-01T00:00:00Z")]
     f, _ = feed.fusionar({"items": items}, [_item(4, "2026-04-01T00:00:00Z", por="auto")])
     assert [i["id"] for i in f["items"]] == ["x4", "x3", "x1"]
+
+
+# ───────────────────────────────────────────────────────── duplicados por el modelo
+def test_validar_respeta_duplicaDe_solo_dentro_del_rango():
+    texto = criba.extraer(HTML)["texto"]
+    assert criba.validar({**RESP, "duplicaDe": 2}, CAND, texto, 5)[0]["duplicaDe"] == 2
+    assert criba.validar({**RESP, "duplicaDe": 7}, CAND, texto, 5)[0]["duplicaDe"] == -1
+    assert criba.validar({**RESP, "duplicaDe": "x"}, CAND, texto, 5)[0]["duplicaDe"] == -1
+    assert criba.validar(RESP, CAND, texto)[0]["duplicaDe"] == -1
+
+
+def test_preguntar_le_muestra_al_modelo_los_casos_registrados():
+    enviado = {}
+
+    class S:
+        def post(self, url, json, timeout):
+            enviado.update(json)
+            return type("R", (), {"raise_for_status": lambda s: None,
+                                  "json": lambda s: {"message": {"content": '{"pertinente": false}'}}})()
+    criba.preguntar(CAND, {"texto": "algo"}, ["Bólido sobre Ñuble (Chile, 2026-11-13)"], sesion=S())
+    u = enviado["messages"][1]["content"]
+    assert "0. Bólido sobre Ñuble (Chile, 2026-11-13)" in u and "duplicaDe" in enviado["format"]["required"]
+
+
+def test_recientes_toma_solo_lo_de_las_ultimas_dos_semanas():
+    items = [_item(1, "2026-11-01T00:00:00Z"), _item(2, "2026-11-25T00:00:00Z"), _item(3, "2026-11-30T00:00:00Z")]
+    r = feed.recientes(items, datetime(2026, 12, 1, tzinfo=timezone.utc))
+    assert [i["id"] for i in r] == ["x3", "x2"]
+
+
+# ───────────────────────────────────────────────────────── geocodificación
+from vigilancia import geo  # noqa: E402
+
+
+def test_aceptable_rechaza_pais_entero_y_otro_pais():
+    assert not geo.aceptable({"addresstype": "country", "address": {"country": "Estados Unidos"}}, "Estados Unidos")
+    assert not geo.aceptable({"addresstype": "city", "address": {"country": "México"}}, "Estados Unidos")
+    assert geo.aceptable({"addresstype": "city", "address": {"country": "Chile"}}, "Chile")
+    assert geo.aceptable({"addresstype": "state", "address": {"country": "España"}}, "España")
+    assert geo.aceptable({"addresstype": "city", "address": {"country": "Japón"}}, "")
+
+
+class _Nominatim:
+    def __init__(self, respuestas):
+        self.respuestas, self.consultas = respuestas, []
+
+    def get(self, url, params, headers, timeout):
+        self.consultas.append(params["q"])
+        res = self.respuestas.get(params["q"], [])
+        return type("R", (), {"raise_for_status": lambda s: None, "json": lambda s: res})()
+
+
+def test_ubicar_no_pinta_paises_y_usa_la_alternativa_y_la_cache(monkeypatch):
+    monkeypatch.setattr(geo, "_ultima", [-10.0])
+    monkeypatch.setattr(geo.time, "sleep", lambda s: None)
+    trelew = [{"lat": "-43.2489", "lon": "-65.3051", "addresstype": "city", "address": {"country": "Argentina"}}]
+    s = _Nominatim({"Trelew, Chubut": trelew})
+    cache = {}
+    assert geo.ubicar("Estados Unidos", "Estados Unidos", cache, sesion=s) is None and s.consultas == []
+    assert geo.ubicar("Trelew, Chubut, Argentina", "Argentina", cache, alternativa="Trelew, Chubut", sesion=s) == (-43.25, -65.31)
+    assert s.consultas == ["Trelew, Chubut, Argentina", "Trelew, Chubut"]
+    geo.ubicar("Trelew, Chubut, Argentina", "Argentina", cache, alternativa="Trelew, Chubut", sesion=s)
+    assert len(s.consultas) == 2                     # la segunda vez sale de la caché

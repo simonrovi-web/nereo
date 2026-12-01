@@ -91,6 +91,17 @@ jobs:
             fi
           } >> "$GITHUB_STEP_SUMMARY"
 
+      - name: Guardar el lote
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: feed-lote
+          path: |
+            /tmp/nuevos.json
+            /tmp/ingesta.txt
+          if-no-files-found: ignore
+          retention-days: 14
+
       # Si la tarea de Claude o el descarte publicaron mientras tanto, se toma su
       # versión y se vuelve a fusionar el mismo lote sobre ella: nunca se pisa nada.
       - name: Publicar

@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import json
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from difflib import SequenceMatcher
 
 from .config import CFG
@@ -30,6 +30,13 @@ def es_duplicado(cand: dict, items: list[dict], umbral: float = 0.72) -> bool:
         if t and SequenceMatcher(None, t, _titulo_clave(it.get("titulo", ""))).ratio() >= umbral:
             return True
     return False
+
+
+def recientes(items: list[dict], ahora: datetime, dias: int = 14, maximo: int = 40) -> list[dict]:
+    """Las entradas publicadas en los últimos `dias`, de la más nueva a la más vieja."""
+    desde = (ahora - timedelta(days=dias)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    r = [it for it in items if str(it.get("fechaPub", "")) >= desde and it.get("titulo")]
+    return sorted(r, key=lambda it: it["fechaPub"], reverse=True)[:maximo]
 
 
 def slug(texto: str, fecha: str) -> str:
