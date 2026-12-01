@@ -3,6 +3,10 @@
     python -m vigilancia calendarios                 descarga y cachea los calendarios
     python -m vigilancia descarte 2026-11-20 [21:27] revisa una fecha y muestra el resultado
     python -m vigilancia feed                        revisa todo data/recientes.json sin escribirlo
+    python -m vigilancia ingesta [--seco] [--salida nuevos.json]
+                                                     busca casos nuevos, los criba con el modelo
+                                                     abierto y los agrega al feed (--seco: no escribe)
+    python -m vigilancia fusionar nuevos.json        agrega al feed un lote ya cribado
 """
 from __future__ import annotations
 
@@ -11,6 +15,7 @@ import sys
 from datetime import date, datetime, timezone
 
 from . import descarte
+from . import feed as feed_mod
 from .config import CFG
 
 
@@ -76,8 +81,90 @@ def main(argv: list[str]) -> int:
               f"{no_aplica} de rareza a la que no aplica.")
         return 0
 
+    if orden == "ingesta":
+        return _ingesta(seco="--seco" in argv, salida=_opcion(argv, "--salida"))
+
+    if orden == "fusionar":
+        if len(argv) < 3:
+            print("falta el archivo: python -m vigilancia fusionar nuevos.json", file=sys.stderr)
+            return 2
+        nuevas = json.loads(open(argv[2], encoding="utf-8").read())
+        f, k = feed_mod.fusionar(feed_mod.leer(), nuevas)
+        if k:
+            feed_mod.escribir(f)
+        print(f"{k} entradas nuevas fusionadas en data/recientes.json")
+        return 0
+
     print(f"orden desconocida: {orden}", file=sys.stderr)
     return 2
+
+
+def _opcion(argv, nombre):
+    return argv[argv.index(nombre) + 1] if nombre in argv and argv.index(nombre) + 1 < len(argv) else None
+
+
+def _ingesta(seco: bool, salida: str | None) -> int:
+    """Piezas 2, 3 y 5: descubre, criba con el modelo abierto, ubica, descarta y fusiona."""
+    from . import criba, fuentes, geo
+
+    actual = feed_mod.leer()
+    items = actual.get("items", [])
+    cands = [c for c in fuentes.descubrir() if not feed_mod.es_duplicado(c, items)]
+    print(f"Candidatos nuevos tras filtro y duplicados: {len(cands)}")
+    nuevas: list[dict] = []
+
+    if not cands:
+        pass
+    elif not criba.disponible():
+        print(f"Ollama no responde en {CFG.ollama_url}: no se publica nada sin pasar por el modelo.")
+    else:
+        cal = descarte.calendarios()
+        cache = geo._cache()
+        ahora = datetime.now(timezone.utc)
+        revisados = 0
+        for c in cands:
+            if revisados >= CFG.max_candidatos:
+                break
+            art = criba.articulo(c["url"])
+            if not art:
+                print(f"  · sin texto legible  {c['url']}")
+                continue
+            revisados += 1
+            try:
+                r = criba.preguntar(c, art)
+            except Exception as e:
+                print(f"  · el modelo falló ({e.__class__.__name__})  {c['url']}")
+                continue
+            campos, motivo = criba.validar(r, c, art["texto"])
+            if not campos:
+                print(f"  ✗ {motivo}  · {c['titulo'][:80]}")
+                continue
+            coord = geo.ubicar(campos["lugarTexto"], cache) if campos["lugarTexto"] else None
+            d = descarte.revisar(cal, campos["fechaEvento"], None,
+                                 coord[0] if coord else None, coord[1] if coord else None,
+                                 campos["rareza"] or None)
+            n = feed_mod.entrada(c, campos, coord, d, ahora)
+            # la misma historia contada por otro medio en esta misma ejecución va como enlace
+            previa = next((p for p in nuevas if feed_mod.es_duplicado(n, [p])), None)
+            if previa:
+                previa["enlaces"].append([f"{n['titulo']} ({n['fuente']})", n["url"]])
+                print(f"  ≈ mismo caso que «{previa['titulo'][:60]}»")
+                continue
+            nuevas.append(n)
+            print(f"  ✓ {n['titulo']}  · {n['lugar']}" + (f" ({coord[0]}, {coord[1]})" if coord else " (sin coordenada)"))
+        geo.guardar_cache(cache)
+
+    if salida:
+        with open(salida, "w", encoding="utf-8") as fh:
+            json.dump(nuevas, fh, ensure_ascii=False, indent=1)
+    if seco:
+        print(f"\nModo de prueba: {len(nuevas)} entradas listas, data/recientes.json sin tocar.")
+        return 0
+    f, k = feed_mod.fusionar(actual, nuevas)
+    if k:
+        feed_mod.escribir(f)
+    print(f"\n{k} entradas nuevas en data/recientes.json")
+    return 0
 
 
 if __name__ == "__main__":

@@ -3,15 +3,55 @@
 Ingesta y descarte automáticos del feed de casos recientes. El objetivo es que
 el feed siga llenándose sin depender de una sesión de Claude.
 
-Estado: **pieza 1 de 5** construida.
+Estado: **piezas 1, 2, 3 y 5** construidas. El feed ya se llena solo cada 6 horas.
 
 | # | Pieza | Estado |
 |---|---|---|
 | 1 | Descarte determinista contra calendarios reales | hecho |
-| 2 | Ingesta por feeds (AMS, IMO, NUFORC, NOAA, GEIPAN, verificadores, Google News RSS) | pendiente |
-| 3 | Criba y redacción con un modelo abierto | pendiente |
+| 2 | Ingesta por RSS (`fuentes.json`) | hecho |
+| 3 | Criba y redacción con un modelo abierto (Gemma vía Ollama) | hecho |
 | 4 | Detección de oleadas sobre el feed vivo | pendiente |
-| 5 | Poda y commit | pendiente |
+| 5 | Fusión, poda y commit | hecho |
+
+## Feed autónomo (piezas 2, 3 y 5)
+
+El workflow `vigilancia-feed.yml` corre cada 6 horas en GitHub Actions, gratis
+por ser un repositorio público, y no usa ninguna API de pago:
+
+1. **Ingesta** (`fuentes.py`). Lee los RSS de `fuentes.json` y se queda con lo
+   publicado en los últimos 3 días que pasa un filtro de palabras clave y que
+   no está ya en el feed (misma URL, también entre los `enlaces`, o título casi
+   igual).
+2. **Criba y redacción** (`criba.py`). Descarga el artículo original y se lo da
+   a **Gemma** (pesos abiertos) vía **Ollama**, en la CPU del runner. El modelo
+   decide si es un caso concreto y lo redacta en español con salida JSON
+   estructurada. Luego se valida: título y resumen dentro de medida, fecha del
+   evento que no sea posterior a la publicación ni de hace más de un año, y un
+   lugar que aparezca escrito en el artículo. Lo que no cumple se vacía o se
+   descarta, nunca se rellena. Revisa hasta 12 artículos por ejecución.
+3. **Ubicación** (`geo.py`). Coordenadas con Nominatim de OpenStreetMap, una
+   petición por segundo y caché en `data/descarte/geocache.json`.
+4. **Descarte**. La pieza 1, sin cambios.
+5. **Fusión** (`feed.py`). Las entradas llevan `"por": "auto"`; las de la tarea
+   de Claude o hechas a mano no se tocan nunca. El feed se poda a 120 entradas,
+   empezando por las automáticas más antiguas. Si `main` avanzó mientras corría,
+   se vuelve a fusionar el mismo lote sobre la versión publicada.
+
+Si Ollama no responde, no se publica nada: ninguna entrada llega al feed sin
+pasar por el modelo. En una rama que no sea `main`, el workflow corre en modo
+de prueba y muestra en el resumen lo que habría agregado.
+
+Las entradas automáticas son más escuetas que las de la tarea de Claude: no
+cruzan varias fuentes ni buscan la explicación por su cuenta. Se puede tener
+las dos a la vez.
+
+**Sobre las fuentes.** Por defecto se descubre con el RSS de Bing Noticias,
+porque entrega el enlace directo al artículo. Sus condiciones lo limitan a un
+uso personal y no comercial: NEREO solo lo usa para descubrir, no republica sus
+resultados, enlaza siempre al original y escribe su propio resumen. GDELT, que
+son datos abiertos, se probó y limita a una petición cada 5 segundos por IP,
+algo que no se puede garantizar desde runners compartidos. Se puede agregar
+cualquier RSS de un medio u organismo a `fuentes.json`.
 
 ## Qué hace el descarte
 
@@ -66,7 +106,8 @@ pip install -r vigilancia/requirements.txt
 python -m vigilancia calendarios              # descarga y cachea los calendarios
 python -m vigilancia descarte 2026-11-20      # revisa una fecha (hora opcional: 21:27)
 python -m vigilancia feed                     # revisa todo data/recientes.json sin escribirlo
-python -m pytest -q vigilancia/tests          # 51 pruebas, todas sin red
+python -m vigilancia ingesta --seco           # busca casos nuevos con Ollama local, sin escribir
+python -m pytest -q vigilancia/tests          # 66 pruebas, todas sin red
 ```
 
 El workflow `vigilancia-descarte.yml` corre lo mismo a diario y refresca la
