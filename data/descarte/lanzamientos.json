@@ -1,7 +1,20 @@
 {
-  "obtenido": "2026-11-30T17:23:10Z",
+  "obtenido": "2026-12-02T00:16:14Z",
   "fuente": "https://ll.thespacedevs.com/2.3.0/launches/previous/?ordering=-net&limit=100&include_suborbital=false",
   "lanzamientos": [
+    {
+      "id": "8b46d360-6b3b-423f-9036-d5568e485624",
+      "nombre": "Kinetica 1 | Tiangang Group 01",
+      "net": "2026-12-01T01:49:00Z",
+      "proveedor": "CAS Space",
+      "cohete": "Kinetica 1",
+      "sitio": "Haiyang Oriental Spaceport",
+      "pais": "CHN",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8b46d360-6b3b-423f-9036-d5568e485624/",
+      "lat": 21.133333,
+      "lon": 112.683333,
+      "starlink": false
+    },
     {
       "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
       "nombre": "Falcon 9 Block 5 | USSF-380",
@@ -1288,19 +1301,6 @@
       "lat": 34.632,
       "lon": -120.611,
       "starlink": true
-    },
-    {
-      "id": "12b9454b-d48b-4fd5-9c11-17c18f45dafe",
-      "nombre": "Long March 8A | SatNet LEO Group 23",
-      "net": "2026-08-04T08:52:00Z",
-      "proveedor": "China Aerospace Science and Technology Corporation",
-      "cohete": "Long March 8A",
-      "sitio": "Wenchang Space Launch Site, People's Republic of China",
-      "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/12b9454b-d48b-4fd5-9c11-17c18f45dafe/",
-      "lat": 19.597275,
-      "lon": 110.930753,
-      "starlink": false
     }
   ]
 }
