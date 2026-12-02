@@ -1,6 +1,6 @@
 {
  "nota": "Instantánea del feed de NEREO generada por la tarea de vigilancia.",
- "generado": "2026-12-01T18:57:35Z",
+ "generado": "2026-12-02T00:58:00Z",
  "zonas": [
   {
    "n": "Chile central y sur",
@@ -11,6 +11,36 @@
  ],
  "alertas": [],
  "items": [
+  {
+   "agua": true,
+   "clase": "prensa",
+   "creado": "2026-12-02T00:55:00Z",
+   "descarte": [],
+   "descarteRevisado": false,
+   "enlaces": [
+    [
+     "Un robot submarino filma un atolón de coral fósil a 900 metros en la fractura de Romanche (entrada previa del feed, otro hallazgo institucional en un relieve submarino)",
+     "https://www.discoverwildlife.com/animal-facts/marine-animals/romanche-fracture-zone-atlantic-ocean"
+    ],
+    [
+     "Carabelas portuguesas aparecen en la costa de San Diego y Scripps las identifica (entrada previa del feed, caso marino identificado por una institución y documentado solo con fotografías)",
+     "https://www.yahoo.com/news/science/articles/rare-alien-sea-creature-packs-025700545.html"
+    ]
+   ],
+   "estado": "especie identificada como nueva para la ciencia, Yaplagisca bidentata, por el estudio del Journal of Zoological Systematics and Evolutionary Research, que crea también el género Yaplagisca; no hay video, solo fotografías, el ejemplar se recogió en 2014 por un sumergible que la nota no identifica, no se nombra a ningún autor ni institución y los propios autores dan la esponja Poliopogon distortus solo como hospedador «probable»",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-01T19:00:00Z",
+   "fuente": "Nautilus (Jake Currie) · estudio publicado en el Journal of Zoological Systematics and Evolutionary Research, DOI 10.48130/jzser-0026-0011 · fotografías acreditadas a esa revista y, la de cabecera, a Paco Cárdenas y a Gong & Li, 2018",
+   "lat": null,
+   "lon": null,
+   "lugar": "Monte submarino cercano a las islas Yap, Pacífico occidental, Estados Federados de Micronesia (punto no precisado por la fuente)",
+   "por": "tarea",
+   "rareza": "mar",
+   "resumen": "La revista Nautilus publicó el 1 de diciembre a la una de la tarde en hora central de Estados Unidos (19:00 UTC), en una nota firmada por el escritor Jake Currie, la descripción de un gusano marino nuevo para la ciencia, bautizado Yaplagisca bidentata y situado además en un género nuevo, Yaplagisca. El ejemplar mide menos de una pulgada (unos dos centímetros y medio) y lleva una franja de color entre rojizo y marrón anaranjado a lo largo del dorso; se recogió sobre una esponja de vidrio, Poliopogon distortus, en un monte submarino cercano a las islas Yap, en el Pacífico occidental, a más de tres mil pies de profundidad (unos novecientos metros). La descripción se publicó en el Journal of Zoological Systematics and Evolutionary Research, con el identificador DOI 10.48130/jzser-0026-0011. Conviene ser estricto con lo que esta cobertura no establece, porque es casi todo lo operativo: no hay video, solo fotografías —una vista dorsal del gusano, otra de la esponja y una de ambos juntos— acreditadas a la propia revista científica, mientras la imagen de cabecera se atribuye a Paco Cárdenas y a Gong & Li, 2018; el material no es un hallazgo reciente, porque ambos ejemplares los subió un sumergible operado a distancia en 2014, y la nota no nombra la institución, el buque ni el vehículo que los recogió; no se identifica a ningún científico, ya que el texto habla solo de «un equipo de biólogos marinos»; y no se da la posición del monte submarino ni la fecha de la inmersión. La relación entre el gusano y la esponja tampoco queda cerrada: los propios autores, según la nota, no pudieron confirmar la asociación y describen a Poliopogon distortus únicamente como hospedador «probable». Por tratarse de la descripción taxonómica de un ejemplar de archivo, no se cruzó el caso con calendarios de lanzamientos, reentradas ni lluvias de meteoros. No se asignan coordenadas porque la fuente solo sitúa el hallazgo en un monte submarino cercano al archipiélago de Yap, sin dar un punto.",
+   "titulo": "Describen un gusano marino rayado nuevo para la ciencia, agarrado a una esponja de vidrio en un monte submarino de Yap",
+   "url": "https://nautil.us/new-species-of-striped-deep-sea-marine-worm-found-clinging-to-glass-sponge-1287251",
+   "id": "mar-yap-gusano-20261201"
+  },
   {
    "agua": false,
    "clase": "redes",
@@ -49,6 +79,40 @@
    "titulo": "Esferas naranjas en formación de V sobre Rotterdam, filmadas al amanecer y difundidas sin ninguna fuente neerlandesa",
    "url": "https://tocana.jp/2026/12/post_302056_entry.html",
    "id": "nl-rotterdam-formacion-v-20261125"
+  },
+  {
+   "agua": true,
+   "clase": "prensa",
+   "creado": "2026-12-02T00:55:00Z",
+   "descarte": [],
+   "descarteRevisado": false,
+   "enlaces": [
+    [
+     "Video footage challenges long-held «feast or famine» humpback theory (Australian Geographic, 31 ago 2026): estudio distinto de los mismos investigadores de Griffith, publicado en Marine Mammal Science, con 199 observaciones de alimentación y unas 1.417 ballenas entre 2013 y 2024",
+     "https://www.australiangeographic.com.au/nature-wildlife/2026/08/video-footage-challenges-long-held-feast-or-famine-humpback-theory/"
+    ],
+    [
+     "All aboard the remora rollercoaster: camera tags capture wild humpback rides (Universidad Griffith, nov 2025): material previo de cámaras en jorobadas del mismo programa, no consultado en esta ejecución",
+     "https://news.griffith.edu.au/2025/11/05/all-aboard-the-remora-rollercoaster-camera-tags-capture-wild-humpback-rides/"
+    ],
+    [
+     "Un delfín liso del norte «camina» sobre su cola en la bahía de Monterrey (entrada previa del feed, del mismo medio y la misma autora)",
+     "https://www.discoverwildlife.com/animal-facts/marine-animals/dolphin-tail-walking-california"
+    ]
+   ],
+   "estado": "material de un proyecto universitario; las imágenes son del marcaje de 2024 y la nota no cita revista, artículo ni revisión por pares que respalde este trabajo, no publica resultados del análisis de excrementos y no detalla método, profundidades ni duración de las grabaciones",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-01T07:26:23Z",
+   "fuente": "Discover Wildlife / BBC Wildlife Magazine (Melissa Hobson) · proyecto de marcaje dirigido por Olaf Meynecke, Universidad Griffith · tres videos y dos imágenes acreditados a Olaf Meynecke",
+   "lat": null,
+   "lon": null,
+   "lugar": "Costa este de Australia (mención a la Gold Coast, Queensland; puntos de marcaje no precisados por la fuente)",
+   "por": "tarea",
+   "rareza": "mar",
+   "resumen": "La revista Discover Wildlife, de la marca BBC Wildlife, publicó el 1 de diciembre a las 07:26 UTC, en una nota firmada por la periodista de ciencia marina Melissa Hobson, los videos obtenidos por cámaras colocadas sobre diez ballenas jorobadas durante su migración anual por la costa este de Australia. El proyecto lo dirigió Olaf Meynecke, especialista en ballenas de la Universidad Griffith, y las imágenes muestran el océano desde el punto de vista del animal, el comportamiento bajo el agua de «grupos competitivos» (competitive pods) y, en el aspecto más incómodo del material, ballenas fatigadas arrastrando redes y líneas de pesca, además de una madre recién parida enredada en redes antitiburones junto a su cría. Meynecke declaró que fue «realmente asombroso desplegar diez marcas de seguimiento» y presenciar esos grupos competitivos en acción, y sobre los enredos dijo que «es realmente descorazonador ver ballenas fatigadas arrastrando redes y líneas de pesca durante la migración» y que lo ven «año tras año» preguntándose cuándo empezarán a ver menos. El equipo recogió además excrementos de ballena —«un raro premio para los investigadores, sobre todo en la Gold Coast», en palabras del propio Meynecke— que se analizaron para entender cómo fertilizan el océano. Conviene anotar con precisión los límites del material, porque son varios. Las grabaciones no son de ahora: la nota sitúa el marcaje en la temporada de migración de 2024, dos años antes de esta publicación, y no da fechas concretas ni los puntos donde se colocaron las marcas, más allá de la costa este y la mención a la Gold Coast. No se describe el método de fijación, la profundidad alcanzada ni la duración de las grabaciones; no se publican resultados del análisis de los excrementos ni su metodología; no se cita ninguna revista, artículo ni estudio que respalde este trabajo, ni se aclara si ha pasado revisión por pares; no se dice cuántos enredos se observaron ni qué pasó con esos animales, y no se precisa qué implica conductualmente un «grupo competitivo». La única filiación nombrada es la Universidad Griffith y la única voz citada es Meynecke. Los tres videos y las dos imágenes están acreditados a él. Como contexto, los mismos investigadores de Griffith publicaron el 31 de agosto de 2026 en Australian Geographic un estudio distinto, aparecido en Marine Mammal Science, basado en ciencia ciudadana y no en marcas: 199 observaciones de alimentación que representan unas 1.417 ballenas en aguas australianas entre 2013 y 2024, con el 45 % de los episodios verificados en la costa sur de Nueva Gales del Sur. No se asignan coordenadas porque la fuente no precisa dónde se marcaron los animales y la migración abarca toda la costa oriental.",
+   "titulo": "Cámaras pegadas a diez ballenas jorobadas filman por dentro su migración por la costa este de Australia",
+   "url": "https://www.discoverwildlife.com/animal-facts/marine-animals/humpack-whale-migration-camera-australia",
+   "id": "mar-australia-ballenas-camara-20261201"
   },
   {
    "agua": false,
@@ -1961,62 +2025,6 @@
    "titulo": "Un grupo de observadores difunde nuevas luces filmadas en Carmen de Patagones, Argentina",
    "url": "https://www.noticiasnet.com.ar/noticias/2026/11/22/236067-misterio-en-el-cielo-grabaron-nuevas-luces-sin-explicacion-cientifica",
    "id": "ar-patagones-fase-20261122"
-  },
-  {
-   "agua": true,
-   "clase": "prensa",
-   "creado": "2026-11-24T19:40:00Z",
-   "descarte": [],
-   "descarteRevisado": false,
-   "enlaces": [
-    [
-     "'Untouched' Deep Sea Reveals Field of Washing Machines and Household Appliances During US Exploration (IBTimes UK, 23 nov)",
-     "https://www.ibtimes.co.uk/noaa-shipping-container-appliances-gulf-mexico-1834135"
-    ],
-    [
-     "El «bosque de lo raro»: esponjas de vidrio alineadas en el Pacífico, otro material de archivo de la NOAA (entrada previa del feed)",
-     "https://www.discoverwildlife.com/animal-facts/marine-animals/forest-of-weird"
-    ]
-   ],
-   "estado": "material institucional de la NOAA; el origen del contenedor no está establecido y el registro de la inmersión no identifica el barco ni la causa de la pérdida",
-   "fechaEvento": "",
-   "fechaPub": "2026-11-22T11:00:00Z",
-   "fuente": "ScienceAlert (Jess Cockerill) vía Yahoo News · IBTimes UK (Isaiah Rosvel Diaz) · NOAA Ocean Exploration",
-   "lat": null,
-   "lon": null,
-   "lugar": "Golfo de México, Estados Unidos (punto no precisado por la fuente)",
-   "por": "tarea",
-   "rareza": "mar",
-   "resumen": "Un reportaje de ScienceAlert difundido el 22 de noviembre, y recogido al día siguiente por IBTimes UK, volvió a poner en circulación las imágenes de un fondo marino cubierto de electrodomésticos oxidados —lavadoras, secadoras, lavavajillas, congeladores y refrigeradores— junto a un contenedor de carga rojo de 40 pies, aplastado y con una esquina rasgada, a más de 1.500 metros de profundidad en el golfo de México. El material lo grabó el vehículo operado a distancia Deep Discoverer durante una inmersión del buque Okeanos Explorer de la NOAA, en una expedición de 2017 dirigida por la bióloga marina Diva Amon con el equipo del equinodermólogo Charles Messing; el equipo bajó siguiendo una señal de sonar que parecía un naufragio y encontró esto. Según el registro oficial de la inmersión, el contenedor lleva el identificador ITLU733016, transportaba carga de marcas como RCA y GE, y un adhesivo apunta al GE Appliance Park de Louisville, Kentucky; la hipótesis de la NOAA es que cayó de un barco con mal tiempo, posiblemente camino de reciclaje. Corales, hidroides y coral de bambú crecen ya sobre la carga y un pez se refugia bajo el contenedor. El registro de la inmersión no identifica el barco ni confirma la causa de la pérdida ni cuándo entró el contenedor al agua; un espectador identificó números de serie de lavadoras con fecha de fabricación más antigua de febrero de 1993, dato que el propio artículo advierte que no establece la fecha del hundimiento. Por tratarse de material de archivo no se registra fecha de evento, y no se asignan coordenadas porque ninguna de las fuentes precisa el punto de la inmersión dentro del golfo.",
-   "titulo": "Un campo de lavadoras y refrigeradores a 1.500 metros en el golfo de México, grabado por la NOAA",
-   "url": "https://www.yahoo.com/news/science/articles/deep-sea-scientists-hunting-shipwreck-110000548.html",
-   "id": "mar-noaa-contenedor-golfo-20261122"
-  },
-  {
-   "agua": true,
-   "clase": "prensa",
-   "creado": "2026-11-24T18:57:32Z",
-   "descarte": [],
-   "descarteRevisado": false,
-   "enlaces": [
-    [
-     "Rare alien-like sea creature that packs painful sting spotted on SoCal coast (California Post vía Yahoo News)",
-     "https://www.yahoo.com/news/science/articles/rare-alien-sea-creature-packs-025700545.html"
-    ]
-   ],
-   "estado": "especie identificada por la Scripps Institution of Oceanography: sifonóforo Physalia, la carabela portuguesa",
-   "fechaEvento": "",
-   "fechaPub": "2026-11-21T02:57:00Z",
-   "fuente": "California Post / New York Post (publicado también en Yahoo News)",
-   "lat": 32.8328,
-   "lon": -117.2713,
-   "lugar": "Cabrillo National Monument, Del Mar y La Jolla, San Diego, California, Estados Unidos",
-   "por": "tarea",
-   "rareza": "mar",
-   "resumen": "Naturalistas reportaron la aparición de carabelas portuguesas, el sifonóforo Physalia, en las charcas de marea del Cabrillo National Monument y en las playas de Del Mar y La Jolla, en San Diego, California. La Scripps Institution of Oceanography de la Universidad de California en San Diego confirmó la identificación, y Linsey Sala, responsable de su colección de invertebrados pelágicos, explicó de qué animal se trata: un pariente cercano de las medusas cuya picadura es dolorosa. El registro disponible son fotografías difundidas por el propio instituto, no video, y la nota no precisa la fecha de los hallazgos. Las coordenadas son aproximadas, del sector de La Jolla.",
-   "titulo": "Carabelas portuguesas aparecen en la costa de San Diego y Scripps las identifica",
-   "url": "https://www.yahoo.com/news/science/articles/rare-alien-sea-creature-packs-025700545.html",
-   "id": "us-san-diego-carabela-20261120"
   },
   {
    "agua": false,
