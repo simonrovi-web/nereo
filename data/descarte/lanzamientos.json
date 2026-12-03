@@ -1,7 +1,33 @@
 {
-  "obtenido": "2026-12-02T00:16:14Z",
+  "obtenido": "2026-12-03T05:32:17Z",
   "fuente": "https://ll.thespacedevs.com/2.3.0/launches/previous/?ordering=-net&limit=100&include_suborbital=false",
   "lanzamientos": [
+    {
+      "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
+      "nombre": "Soyuz 2.1b | 16 x Rassvet-3",
+      "net": "2026-12-02T21:00:00Z",
+      "proveedor": "Russian Federal Space Agency (ROSCOSMOS)",
+      "cohete": "Soyuz 2.1b",
+      "sitio": "Plesetsk Cosmodrome, Russian Federation",
+      "pais": "RUS",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/",
+      "lat": 62.925556,
+      "lon": 40.577778,
+      "starlink": false
+    },
+    {
+      "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
+      "nombre": "Kuaizhou 11 | DEAR-6 & DEAR-11",
+      "net": "2026-12-02T11:56:00Z",
+      "proveedor": "ExPace",
+      "cohete": "Kuaizhou 11",
+      "sitio": "Jiuquan Satellite Launch Center, People's Republic of China",
+      "pais": "CHN",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/",
+      "lat": 40.969117,
+      "lon": 100.343333,
+      "starlink": false
+    },
     {
       "id": "8b46d360-6b3b-423f-9036-d5568e485624",
       "nombre": "Kinetica 1 | Tiangang Group 01",
@@ -1275,32 +1301,6 @@
       "lat": 28.56194122,
       "lon": -80.57735736,
       "starlink": false
-    },
-    {
-      "id": "d46cab82-dcf5-4d70-b698-d7bead7f638c",
-      "nombre": "Smart Dragon 3 | OSE HS-01 & 02",
-      "net": "2026-08-05T02:38:00Z",
-      "proveedor": "China Rocket Co. Ltd.",
-      "cohete": "Smart Dragon 3",
-      "sitio": "Haiyang Oriental Spaceport",
-      "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/d46cab82-dcf5-4d70-b698-d7bead7f638c/",
-      "lat": 36.631333,
-      "lon": 121.198361,
-      "starlink": false
-    },
-    {
-      "id": "0448d030-5175-4c1f-bd0b-4f3f87072921",
-      "nombre": "Falcon 9 Block 5 | Starlink Group 17-53",
-      "net": "2026-08-04T17:05:03Z",
-      "proveedor": "SpaceX",
-      "cohete": "Falcon 9 Block 5",
-      "sitio": "Vandenberg SFB, CA, USA",
-      "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0448d030-5175-4c1f-bd0b-4f3f87072921/",
-      "lat": 34.632,
-      "lon": -120.611,
-      "starlink": true
     }
   ]
 }
