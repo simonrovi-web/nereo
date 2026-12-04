@@ -54,5 +54,22 @@ class Config:
 
     agente: str = _env("AGENTE", "NEREO-vigilancia/1.0 (+https://github.com/simonrovi-web/nereo)")
 
+    # ── ingesta autónoma del feed (piezas 2, 3 y 5) ──
+    feed: Path = RAIZ / "data" / "recientes.json"
+    fuentes: Path = Path(__file__).resolve().parent / "fuentes.json"
+    dias_ingesta: float = _env("DIAS_INGESTA", 3.0)          # solo noticias publicadas en estos días
+    max_candidatos: int = _env("MAX_CANDIDATOS", 12)         # cuántas pasan por el modelo en cada ejecución
+    max_items: int = _env("MAX_ITEMS", 120)                  # tope del feed; se podan las más antiguas
+    http_timeout: int = _env("HTTP_TIMEOUT", 25)
+
+    # modelo abierto local (Ollama). El mismo que usa la capa de IA.
+    ollama_url: str = _env("OLLAMA_URL", "http://127.0.0.1:11434")
+    ollama_modelo: str = _env("OLLAMA_MODELO", "gemma4:e4b")
+    ollama_timeout: int = _env("OLLAMA_TIMEOUT", 600)
+
+    # geocodificación con Nominatim (OpenStreetMap): una petición por segundo y caché obligatoria
+    nominatim: str = _env("NOMINATIM", "https://nominatim.openstreetmap.org/search")
+    geocache: Path = RAIZ / "data" / "descarte" / "geocache.json"
+
 
 CFG = Config()
