@@ -1,7 +1,20 @@
 {
-  "obtenido": "2026-12-04T06:18:25Z",
+  "obtenido": "2026-12-05T14:40:26Z",
   "fuente": "https://ll.thespacedevs.com/2.3.0/launches/previous/?ordering=-net&limit=100&include_suborbital=false",
   "lanzamientos": [
+    {
+      "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
+      "nombre": "Falcon 9 Block 5 | CHORUS",
+      "net": "2026-12-04T12:55:00Z",
+      "proveedor": "SpaceX",
+      "cohete": "Falcon 9 Block 5",
+      "sitio": "Cape Canaveral SFS, FL, USA",
+      "pais": "USA",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/",
+      "lat": 28.56194122,
+      "lon": -80.57735736,
+      "starlink": false
+    },
     {
       "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
       "nombre": "Soyuz 2.1b | 16 x Rassvet-3",
@@ -1287,19 +1300,6 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/8b7e748c-6ed5-4681-a898-827b4a23b8d7/",
       "lat": -39.262833,
       "lon": 177.864469,
-      "starlink": false
-    },
-    {
-      "id": "56a85c82-ea71-449b-828c-b583f6f4a18b",
-      "nombre": "Falcon 9 Block 5 | BlueBird 11-13 (Block 2 #6-8)",
-      "net": "2026-08-05T07:49:00Z",
-      "proveedor": "SpaceX",
-      "cohete": "Falcon 9 Block 5",
-      "sitio": "Cape Canaveral SFS, FL, USA",
-      "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/56a85c82-ea71-449b-828c-b583f6f4a18b/",
-      "lat": 28.56194122,
-      "lon": -80.57735736,
       "starlink": false
     }
   ]
