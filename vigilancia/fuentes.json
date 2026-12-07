@@ -1,0 +1,15 @@
+{
+  "nota": "Fuentes de la ingesta automática. Cada una es un RSS o Atom; los de Bing Noticias se usan solo para descubrir artículos: el feed enlaza siempre al original y el resumen lo escribe el modelo a partir del artículo. Se pueden agregar RSS de medios o de organismos con el mismo formato.",
+  "filtro": "\\b(ovnis?|ufos?|uaps?|fanis?|aaro|geipan|cefaa|objetos? (volador(es)?|voladores|submarinos?|sumergidos?|a[eé]reos?) no identificados?|fen[oó]menos? an[oó]malos?|unidentified (flying|aerial|anomalous|submerged|underwater)|anomalous phenomen|luz(es)? (extrañas?|misteriosas?|en el cielo)|strange lights?|mysterious lights?|b[oó]lido|bola de fuego|fireball|avistamientos?|avistamentos?|sighting)\\b",
+  "fuentes": [
+    {"nombre": "Bing Noticias · ovni (es)", "url": "https://www.bing.com/news/search?q=ovni+avistamiento&format=rss&setlang=es&qft=interval%3d%228%22"},
+    {"nombre": "Bing Noticias · ovnis (es)", "url": "https://www.bing.com/news/search?q=ovnis&format=rss&setlang=es&qft=interval%3d%228%22"},
+    {"nombre": "Bing Noticias · luces en el cielo (es)", "url": "https://www.bing.com/news/search?q=%22luces+en+el+cielo%22&format=rss&setlang=es&qft=interval%3d%228%22"},
+    {"nombre": "Bing Noticias · objeto submarino (es)", "url": "https://www.bing.com/news/search?q=objeto+submarino+no+identificado&format=rss&setlang=es&qft=interval%3d%228%22"},
+    {"nombre": "Bing Noticias · bólido (es)", "url": "https://www.bing.com/news/search?q=b%C3%B3lido+cielo&format=rss&setlang=es&qft=interval%3d%228%22"},
+    {"nombre": "Bing Noticias · UFO sighting (en)", "url": "https://www.bing.com/news/search?q=UFO+sighting&format=rss&setlang=en&qft=interval%3d%228%22"},
+    {"nombre": "Bing Noticias · UAP (en)", "url": "https://www.bing.com/news/search?q=UAP+unidentified+anomalous+phenomena&format=rss&setlang=en&qft=interval%3d%228%22"},
+    {"nombre": "Bing Noticias · USO (en)", "url": "https://www.bing.com/news/search?q=unidentified+submerged+object&format=rss&setlang=en&qft=interval%3d%228%22"},
+    {"nombre": "Bing Noticias · ovni (pt)", "url": "https://www.bing.com/news/search?q=avistamento+ovni&format=rss&setlang=pt-br&qft=interval%3d%228%22"}
+  ]
+}
