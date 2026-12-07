@@ -1,61 +1,55 @@
 {
-  "obtenido": "2026-11-27T15:32:17Z",
-  "url": "https://www.amsmeteors.org/2026/11/meteor-activity-outlook-for-november-21-27-2026/",
+  "obtenido": "2026-12-07T17:29:13Z",
+  "url": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-5-11-2026/",
   "via": "url construida",
   "lluvias": [
     {
-      "nombre": "Andromedids (AND)",
-      "maximo": "Nov 07",
-      "velocidad": "15",
-      "clase": "IV"
-    },
-    {
-      "nombre": "Southern Taurids (STA)",
-      "maximo": "Nov 04",
-      "velocidad": "25",
-      "clase": "II"
-    },
-    {
-      "nombre": "omicron Eridanids (OER)",
-      "maximo": "Nov 05",
-      "velocidad": "27",
-      "clase": "IV"
+      "nombre": "December phi Cassiopeiids (DPC)",
+      "maximo": "Dec 04",
+      "velocidad": "17",
+      "clase": "III"
     },
     {
       "nombre": "Northern Taurids (NTA)",
       "maximo": "Nov 09",
-      "velocidad": "26",
+      "velocidad": "24",
       "clase": "II"
     },
     {
       "nombre": "Southern chi Orionids (ORS)",
       "maximo": "Nov 28",
-      "velocidad": "28",
+      "velocidad": "26",
       "clase": "IV"
     },
     {
       "nombre": "November Orionids (NOO)",
       "maximo": "Nov 28",
-      "velocidad": "44",
+      "velocidad": "41",
       "clase": "II"
     },
     {
       "nombre": "Monocerotids (MON)",
       "maximo": "Dec 10",
-      "velocidad": "45",
+      "velocidad": "42",
       "clase": "II"
+    },
+    {
+      "nombre": "Geminids (GEM)",
+      "maximo": "Dec 14",
+      "velocidad": "33",
+      "clase": "I"
     },
     {
       "nombre": "sigma Hydrids (HYD)",
       "maximo": "Dec 07",
-      "velocidad": "60",
-      "clase": "III"
+      "velocidad": "59",
+      "clase": "II"
     },
     {
-      "nombre": "alpha Monocerotids (AMO)",
-      "maximo": "Nov 22",
+      "nombre": "eta Hydrids (EHY)",
+      "maximo": "Dec 08",
       "velocidad": "62",
-      "clase": "III"
+      "clase": "IV"
     },
     {
       "nombre": "Puppid-Velids (PUP)",
@@ -64,10 +58,34 @@
       "clase": "II"
     },
     {
-      "nombre": "Leonids (LEO)",
-      "maximo": "Nov 18",
-      "velocidad": "70",
-      "clase": "I"
+      "nombre": "Comae Berenicids (COM)",
+      "maximo": "Dec 19",
+      "velocidad": "63",
+      "clase": "II"
+    },
+    {
+      "nombre": "psi Ursa Majorids (PSU)",
+      "maximo": "Dec 04",
+      "velocidad": "61",
+      "clase": "IV"
+    },
+    {
+      "nombre": "December kappa Draconids (DKD)",
+      "maximo": "Dec 03",
+      "velocidad": "43",
+      "clase": "IV"
+    },
+    {
+      "nombre": "December chi Virginids (XVI)",
+      "maximo": "Dec 15",
+      "velocidad": "68",
+      "clase": "IV"
+    },
+    {
+      "nombre": "December sigma Virginids (DSV)",
+      "maximo": "Dec 23",
+      "velocidad": "66",
+      "clase": "IV"
     }
   ]
 }
