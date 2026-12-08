@@ -1,5 +1,5 @@
 {
-  "obtenido": "2026-12-07T17:29:13Z",
+  "obtenido": "2026-12-08T17:07:31Z",
   "fuente": "https://ll.thespacedevs.com/2.3.0/launches/previous/?ordering=-net&limit=100&include_suborbital=false",
   "lanzamientos": [
     {
@@ -50,8 +50,8 @@
       "sitio": "Plesetsk Cosmodrome, Russian Federation",
       "pais": "RUS",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/",
-      "lat": 62.925556,
-      "lon": 40.577778,
+      "lat": 62.92883,
+      "lon": 40.457098,
       "starlink": false
     },
     {
