@@ -1,7 +1,20 @@
 {
-  "obtenido": "2026-12-09T19:22:42Z",
+  "obtenido": "2026-12-10T21:17:36Z",
   "fuente": "https://ll.thespacedevs.com/2.3.0/launches/previous/?ordering=-net&limit=100&include_suborbital=false",
   "lanzamientos": [
+    {
+      "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
+      "nombre": "Long March 4B | Yaogan 56-22 to 27",
+      "net": "2026-12-09T23:27:00Z",
+      "proveedor": "China Aerospace Science and Technology Corporation",
+      "cohete": "Long March 4B",
+      "sitio": "Jiuquan Satellite Launch Center, People's Republic of China",
+      "pais": "CHN",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/269aaac7-1875-4fd8-88df-dadfdea16c50/",
+      "lat": 40.960482,
+      "lon": 100.298059,
+      "starlink": false
+    },
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
       "nombre": "Falcon 9 Block 5 | OneWeb 21",
@@ -44,7 +57,7 @@
     {
       "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
       "nombre": "Soyuz 2.1b | 16 x Rassvet-3",
-      "net": "2026-12-03T03:30:00Z",
+      "net": "2026-12-03T03:22:00Z",
       "proveedor": "Russian Federal Space Agency (ROSCOSMOS)",
       "cohete": "Soyuz 2.1b",
       "sitio": "Plesetsk Cosmodrome, Russian Federation",
@@ -355,7 +368,7 @@
     },
     {
       "id": "c476fea7-7814-4adb-91d1-98918bc2cc57",
-      "nombre": "Soyuz 2.1b/Fregat | Glonass-K1? (Kosmos 2621?)",
+      "nombre": "Soyuz 2.1b/Fregat | Glonass-K1 No. 21 (Kosmos 2621?)",
       "net": "2026-11-07T13:22:00Z",
       "proveedor": "Russian Space Forces",
       "cohete": "Soyuz 2.1b Fregat-M",
@@ -1287,19 +1300,6 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/b89ab080-66c3-4831-85a9-38d85da71d30/",
       "lat": 30.400938,
       "lon": 130.97564,
-      "starlink": false
-    },
-    {
-      "id": "cff704ab-8098-4f65-899e-50adaf908e59",
-      "nombre": "Long March 7A | ChinaSat 4B",
-      "net": "2026-08-10T12:02:00Z",
-      "proveedor": "China Aerospace Science and Technology Corporation",
-      "cohete": "Long March 7A",
-      "sitio": "Wenchang Space Launch Site, People's Republic of China",
-      "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/cff704ab-8098-4f65-899e-50adaf908e59/",
-      "lat": 19.618452,
-      "lon": 110.955356,
       "starlink": false
     }
   ]
