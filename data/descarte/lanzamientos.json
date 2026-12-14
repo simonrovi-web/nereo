@@ -1,7 +1,46 @@
 {
-  "obtenido": "2026-12-13T20:17:54Z",
+  "obtenido": "2026-12-14T23:18:29Z",
   "fuente": "https://ll.thespacedevs.com/2.3.0/launches/previous/?ordering=-net&limit=100&include_suborbital=false",
   "lanzamientos": [
+    {
+      "id": "548df42c-ae26-4cc9-921a-f0042941911a",
+      "nombre": "Electron | Insight In Shining Armor (BlackSky Gen-3 6)",
+      "net": "2026-12-14T12:34:00Z",
+      "proveedor": "Rocket Lab",
+      "cohete": "Electron",
+      "sitio": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "pais": "NZL",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/",
+      "lat": -39.262833,
+      "lon": 177.864469,
+      "starlink": false
+    },
+    {
+      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
+      "nombre": "Long March 12 | SatNet LEO Group 31",
+      "net": "2026-12-14T07:25:00Z",
+      "proveedor": "China Aerospace Science and Technology Corporation",
+      "cohete": "Long March 12",
+      "sitio": "Wenchang Space Launch Site, People's Republic of China",
+      "pais": "CHN",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/",
+      "lat": 19.59755,
+      "lon": 110.936481,
+      "starlink": false
+    },
+    {
+      "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
+      "nombre": "Falcon 9 Block 5 | USSF-321",
+      "net": "2026-12-14T02:10:58Z",
+      "proveedor": "SpaceX",
+      "cohete": "Falcon 9 Block 5",
+      "sitio": "Vandenberg SFB, CA, USA",
+      "pais": "USA",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/",
+      "lat": 34.632,
+      "lon": -120.611,
+      "starlink": false
+    },
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
       "nombre": "Falcon 9 Block 5 | NROL-53",
@@ -1261,45 +1300,6 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/cb6f4df1-c045-423b-904c-e63bf1ee5168/",
       "lat": 38.863128,
       "lon": 111.589567,
-      "starlink": false
-    },
-    {
-      "id": "b0e7d1cc-24dd-4da4-bb60-b15b6791d08e",
-      "nombre": "Long March 12 | SatNet LEO Group 24",
-      "net": "2026-08-16T04:10:00Z",
-      "proveedor": "China Aerospace Science and Technology Corporation",
-      "cohete": "Long March 12",
-      "sitio": "Wenchang Space Launch Site, People's Republic of China",
-      "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b0e7d1cc-24dd-4da4-bb60-b15b6791d08e/",
-      "lat": 19.59755,
-      "lon": 110.936481,
-      "starlink": false
-    },
-    {
-      "id": "55b79515-ddbf-4198-8a59-29a12ed21330",
-      "nombre": "Falcon 9 Block 5 | USSF-366",
-      "net": "2026-08-16T01:50:45Z",
-      "proveedor": "SpaceX",
-      "cohete": "Falcon 9 Block 5",
-      "sitio": "Vandenberg SFB, CA, USA",
-      "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/55b79515-ddbf-4198-8a59-29a12ed21330/",
-      "lat": 34.632,
-      "lon": -120.611,
-      "starlink": false
-    },
-    {
-      "id": "be8b4b0d-1989-48a5-a96d-e8e4d59ed8b3",
-      "nombre": "Falcon 9 Block 5 | Globalstar 2-R Mission 1 (x 8)",
-      "net": "2026-08-16T01:12:14Z",
-      "proveedor": "SpaceX",
-      "cohete": "Falcon 9 Block 5",
-      "sitio": "Cape Canaveral SFS, FL, USA",
-      "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/be8b4b0d-1989-48a5-a96d-e8e4d59ed8b3/",
-      "lat": 28.56194122,
-      "lon": -80.57735736,
       "starlink": false
     }
   ]
