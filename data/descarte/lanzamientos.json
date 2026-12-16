@@ -1,7 +1,20 @@
 {
-  "obtenido": "2026-12-16T01:29:53Z",
+  "obtenido": "2026-12-16T16:17:32Z",
   "fuente": "https://ll.thespacedevs.com/2.3.0/launches/previous/?ordering=-net&limit=100&include_suborbital=false",
   "lanzamientos": [
+    {
+      "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
+      "nombre": "Kinetica 1 | 2 satellites",
+      "net": "2026-12-16T03:21:00Z",
+      "proveedor": "CAS Space",
+      "cohete": "Kinetica 1",
+      "sitio": "Haiyang Oriental Spaceport",
+      "pais": "CHN",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/",
+      "lat": 35.15,
+      "lon": 120.766667,
+      "starlink": false
+    },
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
       "nombre": "Electron | Insight In Shining Armor (BlackSky Gen-3 6)",
@@ -1287,19 +1300,6 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/ef02e2cf-e617-4b38-a526-951ac9204b0a/",
       "lat": 40.92017,
       "lon": 100.25129,
-      "starlink": false
-    },
-    {
-      "id": "cb6f4df1-c045-423b-904c-e63bf1ee5168",
-      "nombre": "Long March 2C | Satellite for Earth Observation (SEO)",
-      "net": "2026-08-17T03:02:00Z",
-      "proveedor": "China Aerospace Science and Technology Corporation",
-      "cohete": "Long March 2C",
-      "sitio": "Taiyuan Satellite Launch Center, People's Republic of China",
-      "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/cb6f4df1-c045-423b-904c-e63bf1ee5168/",
-      "lat": 38.863128,
-      "lon": 111.589567,
       "starlink": false
     }
   ]
