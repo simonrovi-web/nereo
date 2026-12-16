@@ -1,48 +1,36 @@
 {
-  "obtenido": "2026-12-11T22:21:02Z",
-  "url": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-5-11-2026/",
+  "obtenido": "2026-12-16T01:29:54Z",
+  "url": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/",
   "via": "url construida",
   "lluvias": [
     {
-      "nombre": "December phi Cassiopeiids (DPC)",
-      "maximo": "Dec 04",
-      "velocidad": "17",
-      "clase": "III"
-    },
-    {
-      "nombre": "Northern Taurids (NTA)",
-      "maximo": "Nov 09",
-      "velocidad": "24",
-      "clase": "II"
-    },
-    {
       "nombre": "Southern chi Orionids (ORS)",
       "maximo": "Nov 28",
-      "velocidad": "26",
+      "velocidad": "25",
       "clase": "IV"
     },
     {
-      "nombre": "November Orionids (NOO)",
-      "maximo": "Nov 28",
-      "velocidad": "41",
+      "nombre": "Anthelion (ANT)",
+      "maximo": "-",
+      "velocidad": "30",
       "clase": "II"
     },
     {
       "nombre": "Monocerotids (MON)",
       "maximo": "Dec 10",
-      "velocidad": "42",
+      "velocidad": "41",
       "clase": "II"
     },
     {
       "nombre": "Geminids (GEM)",
       "maximo": "Dec 14",
-      "velocidad": "33",
+      "velocidad": "34",
       "clase": "I"
     },
     {
       "nombre": "sigma Hydrids (HYD)",
       "maximo": "Dec 07",
-      "velocidad": "59",
+      "velocidad": "58",
       "clase": "II"
     },
     {
@@ -64,27 +52,27 @@
       "clase": "II"
     },
     {
-      "nombre": "psi Ursa Majorids (PSU)",
-      "maximo": "Dec 04",
-      "velocidad": "61",
-      "clase": "IV"
-    },
-    {
-      "nombre": "December kappa Draconids (DKD)",
-      "maximo": "Dec 03",
-      "velocidad": "43",
-      "clase": "IV"
-    },
-    {
       "nombre": "December chi Virginids (XVI)",
       "maximo": "Dec 15",
       "velocidad": "68",
       "clase": "IV"
     },
     {
+      "nombre": "Ursids (URS)",
+      "maximo": "Dec 22",
+      "velocidad": "36",
+      "clase": "I"
+    },
+    {
       "nombre": "December sigma Virginids (DSV)",
       "maximo": "Dec 23",
       "velocidad": "66",
+      "clase": "IV"
+    },
+    {
+      "nombre": "December alpha Bootids (DAB)",
+      "maximo": "Dec 14",
+      "velocidad": "69",
       "clase": "IV"
     }
   ]
