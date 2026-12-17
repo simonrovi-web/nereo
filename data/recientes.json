@@ -1,6 +1,6 @@
 {
   "nota": "Instantánea del feed de NEREO generada por la tarea de vigilancia.",
-  "generado": "2026-12-17T12:56:45Z",
+  "generado": "2026-12-17T18:50:29Z",
   "zonas": [
     {
       "n": "Chile central y sur",
@@ -11,6 +11,39 @@
   ],
   "alertas": [],
   "items": [
+    {
+      "agua": false,
+      "clase": "prensa",
+      "creado": "2026-12-17T18:49:30Z",
+      "descarte": [],
+      "descarteRevisado": true,
+      "enlaces": [
+        [
+          "Southwest pilots spot \"rather large object\" in landing lights while approaching Chicago Midway Airport (CBS News Chicago)",
+          "https://www.cbsnews.com/chicago/news/southwest-rather-large-object-approaching-chicago-midway-airport/"
+        ],
+        [
+          "Southwest 737 Pilots Glimpse 'Rather Large' Mystery Object In Landing Lights Near Chicago (Simple Flying)",
+          "https://simpleflying.com/southwest-airlines-boeing-737-pilots-mystery-object-landing-lights-chicago/"
+        ],
+        [
+          "Southwest 737 Crew Reports Passing 'Rather Large' Unidentified Object on Approach to Chicago Midway",
+          "https://avi-go.com/news/articles/cd33c789e58bfb52516ebde1bb5e1eff"
+        ]
+      ],
+      "estado": "sin verificar; sin respuesta de Southwest ni de la FAA",
+      "fechaEvento": "2026-12-16",
+      "fechaPub": "2026-12-17T17:31:00Z",
+      "fuente": "CBS News Chicago",
+      "lat": 41.7868,
+      "lon": -87.7522,
+      "lugar": "Aproximación al Aeropuerto Internacional Midway, Chicago, Illinois, Estados Unidos (punto de la trayectoria no precisado por la fuente)",
+      "por": "tarea",
+      "resumen": "El miércoles 16 de diciembre de 2026, poco antes de las 19:00 hora local, la tripulación del vuelo 247 de Southwest, llegado desde Atlanta, avisó por radio al control de tráfico aéreo: «We just passed something. I don't believe we hit it», y agregó que «era bastante grande y lo vimos muy rápido con las luces de aterrizaje». Uno de los pilotos dijo no tener idea de qué era. El avión aterrizó sin novedad, sin heridos ni daños reportados. CBS News Chicago publicó el audio de la radio del control de tráfico aéreo junto con un video de 21 segundos; la nota no menciona ningún dron ni globo, y ni Southwest ni la FAA han respondido.",
+      "titulo": "Los pilotos de un Boeing 737 de Southwest dicen haber pasado junto a un objeto «bastante grande» al aproximarse a Chicago Midway",
+      "url": "https://www.cbsnews.com/chicago/news/southwest-rather-large-object-approaching-chicago-midway-airport/",
+      "id": "us-midway-wn247-20261216"
+    },
     {
       "agua": false,
       "clase": "prensa",
@@ -37,14 +70,14 @@
       "fechaEvento": "2026-12-16",
       "fechaPub": "2026-12-17T11:13:00Z",
       "fuente": "Fontanka.ru",
-      "id": "ru-ekaterimburgo-bolido-20261216",
       "lat": 56.8389,
       "lon": 60.6057,
       "lugar": "Ekaterimburgo, óblast de Sverdlovsk, Rusia (visto también desde el pueblo de Kashino)",
       "por": "tarea",
       "resumen": "La tarde del 16 de diciembre, hacia las 18:15 hora local, un objeto luminoso que descendía rápidamente cruzó el cielo de Ekaterimburgo y también se vio desde el pueblo de Kashino. Vecinos lo filmaron y enviaron sus videos al portal E1.RU, que publicó Fontanka: una testigo resumió que «pasó en un segundo». Vladilen Sanakoev, ingeniero del observatorio docente de la Universidad Federal de los Urales, lo describió como un bólido, es decir un meteoro especialmente brillante, y calculó que el cuerpo original tendría entre el tamaño de una naranja y el de un balón de fútbol, con un posible fragmento final del tamaño de una nuez. Las coordenadas corresponden al centro de Ekaterimburgo y son aproximadas: la fuente no precisa el punto del cielo ni la trayectoria.",
       "titulo": "Un bólido cruza el cielo de Ekaterimburgo y queda grabado por vecinos de los Urales",
-      "url": "https://www.fontanka.ru/2026/12/17/76839670/"
+      "url": "https://www.fontanka.ru/2026/12/17/76839670/",
+      "id": "ru-ekaterimburgo-bolido-20261216"
     },
     {
       "agua": false,
@@ -72,14 +105,49 @@
       "fechaEvento": "2026-12-16",
       "fechaPub": "2026-12-17T00:00:00Z",
       "fuente": "Nishinomiya Nishitsu Shinpo (nishi2.jp)",
-      "id": "jp-nishinomiya-circo-20261216",
       "lat": 34.7373,
       "lon": 135.3414,
       "lugar": "Nishinomiya, prefectura de Hyogo, Japón (origen situado en la carpa del circo Sakura, en Tsumon Iidacho)",
       "por": "tarea",
       "resumen": "Dos haces de luz que se movían en círculos sobre el cielo de Nishinomiya las noches del 15 y el 16 de diciembre fueron filmados por varios lectores del medio local Nishitsu Shinpo y desataron especulaciones. El diario reunió los avistamientos de distintos barrios, los situó en un mapa y comprobó que todas las direcciones apuntaban a la carpa del circo Sakura, en Tsumon Iidacho, cuya función inaugural es el 19 de diciembre. Una vecina de Fukatsu-cho declaró que la luz salía del predio del circo y una publicación del propio circo de 2023 mostraba dos haces idénticos saliendo de la carpa. El medio aclara que no obtuvo confirmación directa del circo. Las coordenadas corresponden al centro de la ciudad y son aproximadas.",
       "titulo": "Las luces misteriosas sobre Nishinomiya resultaron ser los focos de un circo",
-      "url": "https://nishi2.jp/350434/"
+      "url": "https://nishi2.jp/350434/",
+      "id": "jp-nishinomiya-circo-20261216"
+    },
+    {
+      "agua": false,
+      "clase": "prensa",
+      "creado": "2026-12-17T18:49:30Z",
+      "descarte": [
+        {
+          "detalle": "Las Gemínidas seguían activas tras su máximo del 14 de diciembre, con unos 25 meteoros por hora en el hemisferio norte, y las Úrsidas estaban activas desde el 13 de diciembre, según el pronóstico semanal de la American Meteor Society para el 12 al 18 de diciembre de 2026.",
+          "fuente": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/",
+          "tipo": "meteoros"
+        }
+      ],
+      "descarteRevisado": true,
+      "enlaces": [
+        [
+          "Bolide nel cielo di Roma, squarcio di luce accanto a San Pietro (Virgilio InItalia)",
+          "https://initalia.virgilio.it/bolide-avvistato-nel-cielo-di-roma-squarcio-di-luce-a-san-pietro-137564"
+        ],
+        [
+          "Meteor Activity Outlook for December 12-18, 2026 (American Meteor Society)",
+          "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/"
+        ]
+      ],
+      "estado": "sin verificar; la fuente lo describe como bólido y no cita ningún análisis de la red PRISMA ni del INAF sobre este caso",
+      "fechaEvento": "2026-12-16",
+      "fechaPub": "2026-12-17T00:00:00Z",
+      "fuente": "Virgilio InItalia",
+      "lat": 41.9028,
+      "lon": 12.4964,
+      "lugar": "Roma, Lacio, Italia (estela reportada también en otras zonas del Lacio y del centro de Italia)",
+      "por": "tarea",
+      "resumen": "La tarde del 16 de diciembre de 2026, hacia las 17:36, una estela luminosa cruzó el cielo de Roma y quedó registrada por una webcam orientada a la cúpula de la Basílica de San Pedro. El video fue difundido en Facebook por la página Meteo Lazio. El medio aclara que la cercanía del objeto a la cúpula es un efecto de perspectiva de la cámara y que no pasó necesariamente sobre San Pedro; también hubo reportes desde otras zonas del Lacio y del centro de Italia. Las coordenadas corresponden al centro de Roma y son aproximadas: la fuente no precisa ni la trayectoria ni la ubicación de la cámara.",
+      "titulo": "Una webcam apuntada a San Pedro graba el bólido que cruzó el cielo de Roma",
+      "url": "https://initalia.virgilio.it/bolide-avvistato-nel-cielo-di-roma-squarcio-di-luce-a-san-pietro-137564",
+      "id": "it-roma-bolido-20261216"
     },
     {
       "agua": false,
@@ -121,14 +189,14 @@
       "fechaEvento": "2026-12-15",
       "fechaPub": "2026-12-16T17:29:00Z",
       "fuente": "International Business Times UK (River Geoff Jalalon) · audio y reconstrucción en 3D difundidos por Flightdrama en X · datos de localidad atribuidos al portal Above The Norm · hipótesis de un colaborador de Metabunk con la herramienta Sitrec",
-      "id": "us-oklahoma-dl500-20261215",
       "lat": 35.412,
       "lon": -99.4043,
       "lugar": "Cerca de Elk City, oeste de Oklahoma, Estados Unidos (punto no precisado por la fuente)",
       "por": "tarea",
       "resumen": "Según International Business Times UK, en una nota firmada por River Geoff Jalalon y publicada el 16 de diciembre a las 17:29 GMT, con actualización a las 22:37 UTC del mismo día, la tripulación del vuelo DL500 de Delta Air Lines, de Atlanta a Los Ángeles, reportó varias luces no identificadas por encima de su altitud mientras sobrevolaba el oeste de Oklahoma. El episodio se sitúa el 15 de diciembre de 2026 según registros de seguimiento de vuelos, y la localidad —cerca de Elk City— la aporta el portal Above The Norm, no una autoridad; la nota no da la hora. La transcripción que circula, tomada de los subtítulos del video, recoge que un piloto dice ver «multiple contacts on our nose, well above our altitude, that appear to be flying in circles» y pregunta qué pueden ser, que un interlocutor no identificado responde «Mystery to us, too. They are moving way too fast» y que un tripulante añade que «their rate of speed is way faster than any airplane»; la propia nota advierte que no están claramente identificados los hablantes y que no se incluyen las respuestas del control. Conviene ser estricto con el registro audiovisual, porque es el punto débil: lo difundido por la cuenta Flightdrama en X el 16 de diciembre no son imágenes de las luces sino una reconstrucción animada en tres dimensiones de la trayectoria del avión con el audio superpuesto, y una nota de la comunidad en esa misma publicación lo aclara; FlightDeck sostiene que el audio lo captó su propio receptor y que no está generado artificialmente, pero el medio presenta la grabación como no verificada de forma independiente. La única explicación convencional recogida es una hipótesis de internet: un colaborador del foro Metabunk, con la herramienta Sitrec, planteó que la aeronave volaba hacia destellos de satélites Starlink; el artículo recuerda que la AARO ha atribuido antes algunos reportes a ese tipo de reflejos, pero no ha identificado las luces del DL500. No hay declaración de la autoridad de aviación civil ni de Delta. Quedan sin establecer la hora y el punto exactos, la identidad de las luces y las circunstancias del intercambio. Las coordenadas corresponden a Elk City de manera aproximada, porque la fuente solo sitúa el hecho en sus cercanías.",
       "titulo": "Los pilotos del vuelo DL500 de Delta reportan luces no identificadas sobre el oeste de Oklahoma y circula el audio del control aéreo",
-      "url": "https://ibtimes.co.uk/delta-pilots-unexplained-lights-over-oklahoma-1839228"
+      "url": "https://ibtimes.co.uk/delta-pilots-unexplained-lights-over-oklahoma-1839228",
+      "id": "us-oklahoma-dl500-20261215"
     },
     {
       "agua": false,
@@ -154,14 +222,14 @@
       "fechaEvento": "",
       "fechaPub": "2026-12-16T14:05:00Z",
       "fuente": "Newsweek (Emma Marsden), reproducido por Yahoo News · correo DOW incluido en la novena entrega de archivos UAP del Department of War (PURSUE)",
-      "id": "pursue-09-minot-email-20261216",
       "lat": null,
       "lon": null,
       "lugar": "Estados Unidos (zona de la base aérea de Minot, Dakota del Norte, cerca de la frontera con Canadá)",
       "por": "tarea",
       "resumen": "Newsweek publicó el 16 de diciembre a las 14:05 UTC, en una nota firmada por Emma Marsden y reproducida por Yahoo News, el contenido de un documento incluido en la novena entrega de archivos sobre fenómenos anómalos no identificados del Departamento de Guerra de Estados Unidos. Se trata de un correo electrónico fechado el 28 de marzo de 2006, enviado por Robert Biby a Kurt F. Schmid, funcionario que trabajaba con la Oficina de Política Nacional de Control de Drogas de la Casa Blanca, en el que Biby cuenta que un amigo suyo, empleado federal jubilado, vio a mediados de los años sesenta cómo se recuperaba el cuerpo de un extraterrestre de un «platillo volante» derribado cerca de la frontera con Canadá y de la base aérea de Minot, y que el cuerpo fue trasladado a la base. Biby describe el relato de su amigo como de primera mano y expresa plena certeza. Conviene ser explícito con lo que esto es y lo que no: el documento es auténtico y oficial en tanto está publicado dentro del sistema PURSUE, pero su contenido es un testimonio de segunda mano sobre un hecho de hace sesenta años, el testigo no se identifica y la propia nota señala que las afirmaciones no están verificadas. No hay registro audiovisual alguno: las imágenes del artículo son de archivo, un cartel de los Archivos Nacionales y una fotografía de 2016 de una instalación de alerta de misiles cerca de Minot, y el texto enlaza documentos del Proyecto Blue Book sin presentarlos como parte de este documento. La nota tampoco da la fecha de la novena entrega, que según la cobertura ya registrada en este feed fue el 11 de diciembre, ni indica el número de identificación del documento dentro del archivo, ni si el Departamento de Guerra acompaña el correo de alguna evaluación. No se asignan coordenadas porque el relato es indeterminado y solo menciona la zona de la base de Minot y la frontera canadiense. Por tratarse de documentación de archivo sin fecha de evento establecida, no se cruzó con calendarios de lanzamientos, reentradas ni lluvias de meteoros.",
       "titulo": "Un correo de 2006 a un funcionario de la Casa Blanca, en la novena entrega de archivos UAP, relata de oídas la recuperación de un cuerpo cerca de la base de Minot",
-      "url": "https://yahoo.com/news/us/articles/ufo-files-reveal-white-house-140517355.html"
+      "url": "https://yahoo.com/news/us/articles/ufo-files-reveal-white-house-140517355.html",
+      "id": "pursue-09-minot-email-20261216"
     },
     {
       "agua": false,
@@ -198,14 +266,14 @@
       "fechaEvento": "2026-12-10",
       "fechaPub": "2026-12-16T13:08:00Z",
       "fuente": "AIRE de Santa Fe (Florencia Rosa) · video de las propias cámaras del medio · Jorge Coghlan, fundador y director del Centro de Observadores del Espacio (CODE)",
-      "id": "ar-santafe-code-20261210",
       "lat": -31.6333,
       "lon": -60.7,
       "lugar": "Ciudad de Santa Fe, provincia de Santa Fe, Argentina (zona del Puente Colgante y la Costanera Este)",
       "por": "tarea",
       "resumen": "Las cámaras del medio santafesino AIRE registraron el 10 de diciembre, a las 7:24 de la mañana, un objeto oscuro que cruzó a gran velocidad el cielo de la ciudad de Santa Fe, en la zona del Puente Colgante y la Costanera Este, dejando aparentemente una estela oscura. El propio medio publicó el caso el 16 de diciembre a las 10:08, en una nota firmada por Florencia Rosa, y reconoce que las imágenes no tienen nitidez suficiente para confirmar qué era; no se identifica a ninguna persona como autora del registro, porque las cámaras son del medio. La valoración principal es la de Jorge Coghlan, fundador y director del Centro de Observadores del Espacio (CODE) de Santa Fe, y es expresamente cautelosa: sostiene que no se puede llegar a una conclusión exacta porque el video es borroso y no hay otros testimonios, y explica que los lentes y sensores de las cámaras, las bajas tasas de cuadros por segundo y la compresión pueden generar desenfoque y estelas falsas, y que la falta de puntos de referencia distorsiona el tamaño, la distancia y la velocidad aparentes. Entre las alternativas convencionales enumera insectos, aves, murciélagos, estelas de aeronaves, drones, globos, satélites, reentradas de basura espacial, meteoros y reflejos de luces urbanas sobre la laguna Setúbal, sin confirmar ninguna, y subraya que «ovni» significa no identificado y no extraterrestre. El caso queda por tanto sin explicación establecida. Quedan sin precisar la duración del clip, la cámara concreta que lo registró, la dirección del desplazamiento, el tamaño aparente y si existen otros registros del mismo momento; tampoco hay pronunciamiento de la ANAC, de la Fuerza Aérea Argentina ni del aeropuerto de Sauce Viejo. Las coordenadas corresponden al centro de la ciudad de Santa Fe de manera aproximada, porque la fuente sitúa el hecho en un sector de la costanera sin dar un punto.",
       "titulo": "Un objeto oscuro cruza a gran velocidad el cielo de Santa Fe y el CODE dice que el video no permite identificarlo",
-      "url": "https://www.airedesantafe.com.ar/santa-fe/el-misterioso-objeto-que-cruzo-el-cielo-santa-fe-que-explico-un-especialista-del-code-el-video-aire-n680329"
+      "url": "https://www.airedesantafe.com.ar/santa-fe/el-misterioso-objeto-que-cruzo-el-cielo-santa-fe-que-explico-un-especialista-del-code-el-video-aire-n680329",
+      "id": "ar-santafe-code-20261210"
     },
     {
       "agua": false,
@@ -251,14 +319,14 @@
       "fechaEvento": "2026-12-15",
       "fechaPub": "2026-12-16T12:00:00Z",
       "fuente": "Aerotime (Clément Charpentreau), con datos del Ministerio de Defensa de Rumanía (MApN) y declaraciones del ministro Ștefan-Radu Oprea · Universul (Alison Mutler) · Romania Insider (iulian ernst) · agencia AA vía Nefes Gazetesi",
-      "id": "ro-globos-f16-20261215",
       "lat": 44.05,
       "lon": 23.05,
       "lugar": "Cujmir, condado de Mehedinți, Rumanía (trayectoria desde la frontera con Ucrania; alertas en más de una docena de condados)",
       "por": "tarea",
       "resumen": "Un caza F-16 rumano derribó con un misil un globo en la noche del martes 15 de diciembre, a las 22:10 hora local, cerca de la aldea de Cujmir, en el condado de Mehedinți, después de que el objeto cruzara casi todo el país desde la frontera con Ucrania. Lo publicó Aerotime el 16 de diciembre a las 12:00 UTC, en una nota firmada por Clément Charpentreau, con datos atribuidos al Ministerio de Defensa de Rumanía (MApN): los pilotos tenían autorización para disparar pero esperaron hasta poder hacerlo sin riesgo para la población, lo que solo ocurrió cuando el globo se acercaba a la frontera búlgara. Hubo un segundo objeto, que nunca llegó a cumplir las condiciones de seguridad para ser atacado y desapareció del radar al este de Caracal, en el condado de Olt, a la 01:52 del 16 de diciembre. Según esa misma cobertura se enviaron mensajes RO-Alert a vecinos de nueve condados a lo largo de la trayectoria, entre las 19:44 y las 21:52, y el ministro de Defensa, Ștefan-Radu Oprea, afirmó que la población nunca estuvo en peligro y que la televisión pública TVR identificó ambos objetos como globos meteorológicos. La agencia rumana Universul, en una nota firmada por Alison Mutler publicada el 16 de diciembre a las 13:15 UTC, coincide en el derribo cerca de Cujmir y en la desaparición del segundo objeto sobre Caracal tras cruzar cinco condados, y añade la secuencia: el primer objeto entró por el noroeste cerca de la frontera ucraniana, despegaron dos F-16 rumanos y se alertó a vecinos de siete condados; después apareció un segundo objeto similar en el condado de Mureș y se enviaron dos F-16 turcos que cumplen misiones de vigilancia aérea de la OTAN en Rumanía; en las cinco horas siguientes las alertas se extendieron a más de una docena de condados, se activaron dos parejas más de cazas y un estruendo sónico hizo vibrar ventanas en Ploiești. La versión de la agencia turca AA, recogida por Nefes Gazetesi el 16 de diciembre a las 15:33 hora de Turquía, atribuye los estruendos a cazas F-16 que rompieron la barrera del sonido al despegar de la base de Fetești y sitúa la detección del primer objeto en la región de Maramureș y la del segundo en Suceava. Conviene anotar las contradicciones entre coberturas, porque son relevantes: Universul sitúa el segundo objeto en Mureș y la agencia turca en Suceava; Romania Insider, en una nota de iulian ernst del 16 de diciembre, sitúa los dos objetos en Maramureș y Suceava y no menciona ningún derribo; y la propia nota turca afirma que el primer objeto salió del espacio aéreo rumano tras un tiempo, lo que no concuerda con el derribo que describen las otras dos fuentes. Quedan además sin establecer el origen y el operador de los globos, el tipo y el tamaño de los aparatos, la hora exacta de entrada, el punto de caída de los restos del globo derribado y si se recuperó algo. No hay registro audiovisual de los objetos: las imágenes de las cuatro coberturas son fotografías de archivo de cazas F-16 y, en el caso de Aerotime, un mapa con las rutas aproximadas de ambos globos. Las coordenadas son aproximadas y corresponden a la zona de Cujmir, en el condado de Mehedinți, porque ninguna fuente da un punto exacto y la trayectoria abarcó buena parte del país.",
       "titulo": "Dos globos cruzan Rumanía desde Ucrania, un F-16 derriba uno con misil y despegan también cazas turcos",
-      "url": "https://www.aerotime.aero/articles/romanian-f-16-shoots-down-weather-balloon"
+      "url": "https://www.aerotime.aero/articles/romanian-f-16-shoots-down-weather-balloon",
+      "id": "ro-globos-f16-20261215"
     },
     {
       "agua": false,
@@ -276,7 +344,6 @@
       "fechaEvento": "",
       "fechaPub": "2026-12-16T09:11:00Z",
       "fuente": "AFP (vía Yahoo News)",
-      "id": "montaje-nushki-ia-20261216",
       "lat": null,
       "lon": null,
       "lugar": "No declarado (atribuido falsamente a Nushki, Baluchistán, Pakistán)",
@@ -284,7 +351,8 @@
       "rareza": "montaje",
       "resumen": "Un clip de catorce segundos y baja resolución circuló desde el 9 de diciembre en Facebook, X e Instagram presentado como las secuelas de un ataque afgano contra una instalación de inteligencia pakistaní en Nushki, Baluchistán. AFP comprobó que no corresponde al conflicto actual: una versión en alta resolución había sido publicada en Instagram el 1 de enero, atribuida a un ataque con cohetes contra el cuartel de Bannu. La verificación señala incoherencias visuales, como un hombre con un vendaje en la cabeza durante el ataque, una bandera distorsionada y uniformes que no coinciden con los de soldados pakistaníes, y varios detectores de manipulación dieron probabilidad alta de generación con inteligencia artificial. La organización iVerify Pakistan también lo desmintió.",
       "titulo": "AFP desmiente el video del supuesto ataque afgano a una instalación del ISI en Pakistán: está hecho con IA",
-      "url": "https://www.yahoo.com/news/world/articles/manipulated-footage-falsely-linked-deadly-091109630.html"
+      "url": "https://www.yahoo.com/news/world/articles/manipulated-footage-falsely-linked-deadly-091109630.html",
+      "id": "montaje-nushki-ia-20261216"
     },
     {
       "agua": true,
@@ -314,7 +382,6 @@
       "fechaEvento": "",
       "fechaPub": "2026-12-16T00:00:00Z",
       "fuente": "Oceanographic Magazine (Eva Cahill) · Departamento de Medio Ambiente y Recursos Naturales de Filipinas (DENR) y su Oficina de Gestión de la Biodiversidad · declaraciones del secretario Juan Miguel Cuna y de la gobernadora Trina Firmalo-Fabic · BFAR y Guardia Costera de Filipinas · reporte de un pescador recogido por el Philippine Daily Inquirer",
-      "id": "mar-romblon-tortugas-20261216",
       "lat": 12.5778,
       "lon": 122.2695,
       "lugar": "Provincia de Romblon, Filipinas (sobre todo la isla de Sibuyan; 71 casos en Magdiwang y 48 en torno a Romblon capital)",
@@ -322,7 +389,8 @@
       "rareza": "mar",
       "resumen": "La revista Oceanographic publicó el 16 de diciembre, en una nota firmada por Eva Cahill, que al menos 159 tortugas marinas han aparecido muertas en la provincia filipina de Romblon, en el centro del país, desde que se reportaron los primeros cadáveres el 27 de noviembre. El recuento pasó de 85 el 13 de diciembre a casi el doble en los días siguientes según cifras provinciales, con registros en diez municipios: 71 solo en Magdiwang, en la isla de Sibuyan, donde se concentra la mayoría, y 48 en torno a la capital provincial, Romblon. Son sobre todo tortugas verdes, con ejemplares de carey —especie en peligro crítico según la UICN— y reportes aún no verificados de tortugas golfinas. Las necropsias no han cerrado el caso y ese es el dato central: de doce ejemplares examinados, diez estaban demasiado descompuestos para un análisis fiable, y los veterinarios describieron signos compatibles con ahogamiento o con trastornos gastrointestinales sin llegar a una conclusión; los dos ejemplares más frescos, revisados por la Oficina de Gestión de la Biodiversidad del Departamento de Medio Ambiente y Recursos Naturales, no presentaban heridas externas pero contenían un material gelatinoso que las autoridades intentan identificar. Se analizan tejidos en busca de metales pesados, biotoxinas marinas y daño tisular, con resultados previstos en una o dos semanas. El secretario de Medio Ambiente, Juan Miguel Cuna, declaró en una conferencia que «la ciencia debe guiar nuestras conclusiones y la evidencia debe guiar nuestras acciones», y la gobernadora de Romblon, Trina Firmalo-Fabic, dijo que «en este momento no tenemos una respuesta establecida científicamente»; un grupo de trabajo interinstitucional que incluye a la oficina de pesca BFAR y a la Guardia Costera reforzó los patrullajes con embarcaciones y drones, y el diputado Chel Diokno presentó una resolución para que la Cámara investigue. Entre las líneas de investigación abiertas, ninguna confirmada ni descartada, están el enredo en redes de pesca, la pesca con explosivos, una enfermedad, floraciones de algas nocivas y la contaminación; un pescador local reportó al Philippine Daily Inquirer redes extensas cerca de la isla de Burias a finales de noviembre. Conviene anotar el límite del registro: la nota no menciona video y sus fotografías, acreditadas a Gregory Piper y Olga Ga, no se presentan con claridad como imágenes de los cadáveres de Romblon. Las coordenadas corresponden al centro de la provincia de Romblon de manera aproximada, porque los hallazgos se reparten por diez municipios y la fuente no nombra playas concretas. Por tratarse de un caso de fauna marina en investigación institucional, no se cruzó con calendarios de lanzamientos, reentradas ni lluvias de meteoros.",
       "titulo": "Al menos 159 tortugas marinas aparecen muertas en las costas de Romblon, en Filipinas, y las necropsias no dan una causa",
-      "url": "https://oceanographicmagazine.com/news/scientists-mystified-as-nearly-160-sea-turtles-wash-up-dead-in-philippines/"
+      "url": "https://oceanographicmagazine.com/news/scientists-mystified-as-nearly-160-sea-turtles-wash-up-dead-in-philippines/",
+      "id": "mar-romblon-tortugas-20261216"
     },
     {
       "agua": false,
@@ -350,7 +418,6 @@
       "fechaEvento": "",
       "fechaPub": "2026-12-16T00:00:00Z",
       "fuente": "Orbital Wire",
-      "id": "natural-sprite-iss-20261216",
       "lat": null,
       "lon": null,
       "lugar": "Órbita terrestre, a bordo de la Estación Espacial Internacional (región sobrevolada no precisada por la fuente)",
@@ -358,7 +425,8 @@
       "rareza": "natural",
       "resumen": "El astronauta de la NASA Luke Delaney fotografió desde la Estación Espacial Internacional un sprite rojo, una descarga eléctrica que se forma en la mesosfera muy por encima de las nubes de tormenta, y en el mismo encuadre quedó la estela de un meteoro de las Gemínidas. Las imágenes, difundidas por su compañero Anil Menon, se tomaron con lentes de 200 y 400 milímetros. Son fotografías, no video, y la fuente no precisa sobre qué región de la Tierra se tomaron.",
       "titulo": "Un astronauta de la NASA capta un sprite rojo y un meteoro de las Gemínidas en la misma imagen",
-      "url": "https://orbital-wire.com/astronomy-astrophysics/nasa-astronaut-red-sprite-geminid-meteor-iss/"
+      "url": "https://orbital-wire.com/astronomy-astrophysics/nasa-astronaut-red-sprite-geminid-meteor-iss/",
+      "id": "natural-sprite-iss-20261216"
     },
     {
       "agua": false,
@@ -400,14 +468,14 @@
       "fechaEvento": "2026-12-14",
       "fechaPub": "2026-12-15T18:31:00Z",
       "fuente": "Togetter (recopilación de publicaciones de X, sin firma editorial) · registro de la cuenta @simao3 con cámaras ATOMCam2 · comentarios de los usuarios Ryo K, TTOSAKA, Tempos Lamorant, FUKUBLOG y Sonic Blue",
-      "id": "jp-hokkaido-geminidas-20261214",
       "lat": 42.8167,
       "lon": 143.4667,
       "lugar": "Estacionamiento Harunire, Toyokoro, Hokkaido, Japón (cámara orientada al este, hacia Urahoro)",
       "por": "tarea",
       "resumen": "Una cuenta japonesa dedicada a la astronomía de aficionado, @simao3, difundió un registro obtenido a las 22:15:55 de la hora de Japón del 14 de diciembre de 2026 desde el estacionamiento Harunire, en la localidad de Toyokoro, en Hokkaido, mientras grababa las Gemínidas con una cámara ATOMCam2 y una segunda cámara apuntando al este, hacia la zona de Urahoro; el recopilatorio de Togetter que reúne la discusión se publicó el 16 de diciembre a las 03:31 de la hora de Japón. Según las propias publicaciones, un objeto de aspecto de bólido entra por la parte inferior derecha del encuadre, se separa en dos, un fragmento queda brevemente quieto en el aire mientras el otro cae casi en vertical parpadeando en rojo, y el cuerpo principal sigue emitiendo luz. El autor sincronizó el código de tiempo con un reloj GPS y advierte que el reloj de la ATOMCam2 iba desajustado. El caso es muy débil en verificación institucional: no hay pronunciamiento de ningún observatorio, de la Agencia Meteorológica de Japón ni de la agencia espacial, y todo el análisis disponible son comentarios de usuarios cuyas credenciales la propia página no acredita. Entre esas lecturas conviene anotar las que se contradicen: Ryo K sostiene que al principio parece un bólido pero que la trayectoria no encaja con las Gemínidas y que el movimiento posterior no corresponde ni a una estela de meteoro ni a un destello de satélite; TTOSAKA propone el reflejo de las luces de un automóvil en un semáforo y pide un análisis espectral; Tempos Lamorant plantea la fragmentación en reentrada de un satélite o de una etapa superior de cohete, con piezas ligeras que de lejos parecerían flotar; FUKUBLOG descarta un artefacto óptico de la lente porque la luz desaparece detrás del borde de un tejado; y Sonic Blue duda de que un resto pueda detenerse realmente en la atmósfera. Quedan sin establecer la duración del registro, el número de fragmentos, el rumbo y la altura, y cualquier medición. Las coordenadas corresponden a Toyokoro de manera aproximada, porque la fuente nombra un estacionamiento pero no publica una posición.",
       "titulo": "Una cámara de detección de meteoros en Hokkaido registra un objeto que se fragmenta y parece quedar suspendido en la noche de las Gemínidas",
-      "url": "https://togetter.com/li/2784407"
+      "url": "https://togetter.com/li/2784407",
+      "id": "jp-hokkaido-geminidas-20261214"
     },
     {
       "agua": false,
@@ -458,14 +526,14 @@
       "fechaEvento": "2026-12-08",
       "fechaPub": "2026-12-15T07:00:00Z",
       "fuente": "TOCANA (編集部, sin firma personal), Japón · video de Kevin Rojas difundido por la cuenta «Qué Poca Madre» en X · interpretación del divulgador Scott Waring",
-      "id": "mx-toluca-esferas-20261208",
       "lat": 19.3371,
       "lon": -99.566,
       "lugar": "Serrillo Vista Hermosa, junto al Aeropuerto Internacional de Toluca, Estado de México, México",
       "por": "tarea",
       "resumen": "El portal japonés de fenómenos extraños TOCANA publicó el 15 de diciembre a las 16:00 de la hora de Japón, en una nota firmada solo por su redacción, un video de aproximadamente un minuto y cuarenta segundos grabado el 8 de diciembre de 2026 hacia las 11:30 de la mañana en la zona de Serrillo Vista Hermosa, junto al Aeropuerto Internacional de Toluca, en el Estado de México. Según el texto, el clip empieza con un objeto blanco, luminoso y alargado que se retuerce lentamente en el cielo azul y, cuando la cámara se abre, quedan a la vista al menos quince puntos luminosos redondos similares, algunos aparentemente fijos y otros que se desplazan despacio. El autor es Kevin Rojas, que lo grabó con su teléfono; la cuenta mexicana «Qué Poca Madre» lo difundió en X y un sitio informativo vinculado a TV Azteca también lo cubrió. El propio Rojas introduce la explicación más prudente del caso: dice que podría tratarse simplemente de basura, aunque la forma le pareció extraña, que estaban demasiado lejos para registrarlos con nitidez y que deja el juicio al espectador. Frente a eso, el divulgador Scott Waring afirma que son de origen extraterrestre y que la agrupación en altura es propia de una «flota» que vigilaría el aeropuerto, una interpretación sin respaldo. El propio portal apunta, por su cuenta, que objetos flotantes como bolsas de plástico o globos explicarían el movimiento ondulante, y conviene anotar que es especulación del medio y no un hallazgo oficial. No hay pronunciamiento de ninguna autoridad aeronáutica, del aeropuerto ni de la Fuerza Aérea Mexicana, y quedan sin establecer las coordenadas, la altitud, el encuadre y el zoom, la zona horaria de esas 11:30, el número de testigos, la duración de la observación, el video original completo con sus metadatos y la confirmación del recuento de quince objetos. Las coordenadas corresponden al Aeropuerto Internacional de Toluca de manera aproximada.",
       "titulo": "Al menos quince esferas luminosas filmadas a plena luz del día junto al aeropuerto de Toluca, en México",
-      "url": "https://tocana.jp/2026/12/post_302725_entry.html"
+      "url": "https://tocana.jp/2026/12/post_302725_entry.html",
+      "id": "mx-toluca-esferas-20261208"
     },
     {
       "agua": false,
@@ -491,7 +559,6 @@
       "fechaEvento": "",
       "fechaPub": "2026-12-15T00:00:00Z",
       "fuente": "Fact Crescendo (Usha Manoj), edición en inglés · detectores deploy.com y truthscan",
-      "id": "montaje-semeru-ia-20261215",
       "lat": null,
       "lon": null,
       "lugar": "No declarado (atribuido falsamente a una erupción volcánica en Indonesia; el hecho real de fondo son erupciones del volcán Semeru, Java Oriental)",
@@ -499,7 +566,8 @@
       "rareza": "montaje",
       "resumen": "Fact Crescendo concluyó el 15 de diciembre que es engañoso un video difundido en redes sociales, con una publicación en Facebook y una copia en Vimeo, que se presentaba como el registro de una erupción volcánica masiva en Indonesia, con nubes de ceniza y humo en una escena descrita como dramática y aterradora. La verificación, firmada por Usha Manoj, concluye que el material fue creado con inteligencia artificial y se apoya en señales visuales concretas dentro del propio clip: tras la erupción un automóvil empieza a moverse y pasa por delante de un hombre vestido de azul que esperaba frente a él, algo que la verificadora considera imposible; varias personas cercanas al vehículo desaparecen de pronto; y la cabeza de una persona desaparece. A eso suma dos herramientas de detección, deploy.com y truthscan, que apuntaron a generación con inteligencia artificial, aunque la página no detalla sus resultados exactos. El hecho real de fondo sí existe y apunta a otra cosa: el volcán Semeru, en la provincia de Java Oriental, registró al menos cuatro erupciones el 14 de diciembre de 2026, con ceniza que alcanzó hasta 1,3 kilómetros sobre su cima, y el video no corresponde a ese evento. Conviene anotar los límites del material consultado: la nota no identifica la fuente original del video ni la cuenta que lo difundió primero, no da cifras de visualizaciones, reacciones ni veces compartido más allá de afirmar que se volvió viral, no indica la duración del clip ni cuándo empezó a circular, y no cita a ninguna autoridad volcanológica indonesia sobre el material. No se asignan coordenadas porque el video no documenta ningún hecho real.",
       "titulo": "Desmienten el video viral de una erupción volcánica «masiva» en Indonesia: está hecho con inteligencia artificial",
-      "url": "https://english.factcrescendo.com/2026/12/15/ai-generated-video-goes-viral-as-volcanic-eruption-in-indonesia"
+      "url": "https://english.factcrescendo.com/2026/12/15/ai-generated-video-goes-viral-as-volcanic-eruption-in-indonesia",
+      "id": "montaje-semeru-ia-20261215"
     },
     {
       "agua": true,
@@ -517,7 +585,6 @@
       "fechaEvento": "2026-12-13",
       "fechaPub": "2026-12-15T00:00:00Z",
       "fuente": "NASA Earth Observatory",
-      "id": "natural-magadi-rojo-20261215",
       "lat": -1.911,
       "lon": 36.247,
       "lugar": "Lago Magadi, valle del Gran Rift, sur de Kenia",
@@ -525,7 +592,8 @@
       "rareza": "natural",
       "resumen": "El Observatorio de la Tierra de la NASA publicó dos imágenes satelitales del lago Magadi, en el valle del Rift, al sur de Kenia, donde el agua aparece en grandes manchas rojas junto a segmentos azules, rosas y verde brillante. La primera es del Landsat 8 del 19 de noviembre y la segunda del Landsat 9 del 13 de diciembre, con el lago ya más seco y el lecho de sal a la vista. La NASA explica que la salinidad del agua favorece a microorganismos halófilos que producen pigmentos rosados, naranjas y rojos, y que sus poblaciones pueden llegar a teñir extensiones enormes. Las coordenadas son las que la propia página da para la zona del lago.",
       "titulo": "El lago Magadi, en Kenia, aparece teñido de rojo intenso en imágenes del Landsat",
-      "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/"
+      "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+      "id": "natural-magadi-rojo-20261215"
     },
     {
       "agua": false,
@@ -562,14 +630,14 @@
       "fechaEvento": "",
       "fechaPub": "2026-12-14T20:54:00Z",
       "fuente": "Diário do Pará (Luiz Octávio Lucas y Cintia Magno) · timelapse del piloto Rogério Mercaldi",
-      "id": "br-vuelo-natal-luz-20261214",
       "lat": -7.2306,
       "lon": -35.8811,
       "lugar": "Sobre Campina Grande, Paraíba, Brasil, en un vuelo con destino a Natal, Rio Grande do Norte (punto no precisado por la fuente)",
       "por": "tarea",
       "resumen": "El piloto y creador de contenido Rogério Mercaldi, presentado también como piloto del cantante Bell Marques, difundió un timelapse grabado desde la cabina durante un vuelo nocturno con destino a Natal, en Rio Grande do Norte, mientras sobrevolaba Campina Grande, en Paraíba: en las imágenes, con las luces de ciudades del nordeste abajo y el cielo estrellado, un punto luminoso cruza rápidamente la parte superior del encuadre y desaparece en pocos instantes. El Diário do Pará publicó el caso el 14 de diciembre a las 17:54, con actualización a las 18:20, en una nota firmada por Luiz Octávio Lucas y Cintia Magno, con edición del primero. La nota es escueta y honesta sobre lo que no sabe: plantea como hipótesis un satélite artificial, un meteoro u otro objeto en órbita, y dice expresamente que no hay elementos para descartar otras explicaciones. Ninguna institución se pronunció: no aparecen la autoridad de aviación civil, la Fuerza Aérea Brasileña, BRAMON, ningún observatorio ni ningún astrónomo. Quedan además sin establecer la fecha del vuelo, que la nota no indica; la hora de la grabación; la duración del clip y del fragmento en que aparece el objeto; la altitud y el rumbo de la aeronave; la dirección del desplazamiento del punto luminoso; y las cifras de alcance en redes, que la página no publica. Tampoco se declara que el piloto haya hecho ninguna declaración sobre lo que vio. Las coordenadas corresponden a Campina Grande de manera aproximada, porque la fuente solo sitúa el vuelo sobre esa ciudad y no da un punto.",
       "titulo": "Un piloto filma desde la cabina un punto luminoso que cruza el cielo en un vuelo hacia Natal, en el nordeste de Brasil",
-      "url": "https://diariodopara.com.br/noticias/ovni-piloto-de-bell-marques-flagra-luz-misteriosa-durante-voo-noturno-para-natal-video/"
+      "url": "https://diariodopara.com.br/noticias/ovni-piloto-de-bell-marques-flagra-luz-misteriosa-durante-voo-noturno-para-natal-video/",
+      "id": "br-vuelo-natal-luz-20261214"
     },
     {
       "agua": false,
@@ -597,14 +665,14 @@
       "fechaEvento": "2026-12-13",
       "fechaPub": "2026-12-14T13:21:00Z",
       "fuente": "TVN24 / TVN Meteo",
-      "id": "pl-bolido-skytinel-20261213",
       "lat": null,
       "lon": null,
       "lugar": "Polonia (localidad no precisada por la fuente)",
       "por": "tarea",
       "resumen": "Varias cámaras de la red polaca de bólidos Skytinel registraron una bola de fuego el domingo a las 23:50 hora local, en pleno máximo de las Gemínidas. Según los datos difundidos por TVN Meteo, el objeto apareció a 100,3 kilómetros de altitud, entró con un ángulo de 61,4 grados, recorrió más de 71 kilómetros en 2,2 segundos y se apagó a 37,7 kilómetros, con una velocidad final medida de 9,3 kilómetros por segundo. Skytinel añadió que los datos no indican la caída de ningún meteorito. La nota no precisa en qué localidad o región se tomó la grabación, por lo que la entrada va sin coordenadas.",
       "titulo": "La red de cámaras Skytinel mide un bólido de las Gemínidas sobre el cielo de Polonia",
-      "url": "https://tvn24.pl/tvnmeteo/polska/geminidy-2026-spektakularna-kula-swiatla-na-polskim-niebie-efektowne-nagranie-st9387337"
+      "url": "https://tvn24.pl/tvnmeteo/polska/geminidy-2026-spektakularna-kula-swiatla-na-polskim-niebie-efektowne-nagranie-st9387337",
+      "id": "pl-bolido-skytinel-20261213"
     },
     {
       "agua": false,
@@ -626,7 +694,6 @@
       "fechaEvento": "",
       "fechaPub": "2026-12-14T10:35:00Z",
       "fuente": "Yeni Birlik (gazetebirlik.com), Turquía · imágenes de Hakan Yılmaz, investigador de la Dirección de Prensa, Publicación y Relaciones Públicas de la Universidad Afyon Kocatepe",
-      "id": "natural-afyon-pilar-20261214",
       "lat": 38.7507,
       "lon": 30.5567,
       "lugar": "Afyonkarahisar, Turquía (zonas altas nevadas; punto no precisado por la fuente)",
@@ -634,7 +701,8 @@
       "rareza": "natural",
       "resumen": "Un pilar solar —una columna de luz vertical sobre el sol— quedó registrado en zonas altas cubiertas de nieve de la provincia de Afyonkarahisar, en el oeste de Turquía. Lo publicó el diario local Yeni Birlik el 14 de diciembre a las 13:35 hora de Turquía (10:35 UTC), con video en la propia página. Las imágenes las obtuvo Hakan Yılmaz, investigador de la Dirección de Prensa, Publicación y Relaciones Públicas de la Universidad Afyon Kocatepe. La explicación que ofrece el texto es la habitual para el fenómeno: la luz del sol reflejada por pequeños cristales de hielo suspendidos en el aire frío. Conviene ser estricto con la atribución, porque es el punto débil del caso: esa explicación la da el propio medio y no se cita a ningún meteorólogo, al Servicio Meteorológico de Turquía ni a ningún otro especialista. Quedan sin establecer la fecha y la hora de la observación, que la página no indica en ningún momento, el punto exacto dentro de la provincia, la duración del fenómeno y la del video, y las condiciones de temperatura y humedad que lo habrían producido. Por tratarse de un fenómeno óptico atmosférico identificado como pilar solar, y no de una luz sin identificar, no se cruzó con los calendarios de lanzamientos, reentradas ni lluvias de meteoros. Las coordenadas corresponden a la ciudad de Afyonkarahisar de manera aproximada, porque la fuente solo nombra la provincia y «zonas altas nevadas».",
       "titulo": "Un pilar solar sobre las alturas nevadas de Afyonkarahisar, en Turquía, filmado por un investigador de la universidad local",
-      "url": "https://www.gazetebirlik.com/yerel-haberler/afyonkarahisarda-gunes-sutunu-goruntulendi/1128609"
+      "url": "https://www.gazetebirlik.com/yerel-haberler/afyonkarahisarda-gunes-sutunu-goruntulendi/1128609",
+      "id": "natural-afyon-pilar-20261214"
     },
     {
       "agua": false,
@@ -664,14 +732,14 @@
       "fechaEvento": "",
       "fechaPub": "2026-12-11T20:20:00Z",
       "fuente": "MLQ.ai (redacción; edición de Peter Foy), con el recuento de la entrega 09 del sistema PURSUE del Department of War y la confirmación del portavoz jefe del Pentágono, Sean Parnell",
-      "id": "pursue-release-09-20261211",
       "lat": null,
       "lon": null,
       "lugar": "Estados Unidos (oleada de Washington D. C. de 1952, Atlántico y un sitio de seguridad nacional no identificado)",
       "por": "tarea",
       "resumen": "El Departamento de Guerra de Estados Unidos publicó el 11 de diciembre, a las 15:20 hora del este (20:20 UTC), la novena entrega de archivos desclasificados sobre fenómenos anómalos no identificados dentro del sistema PURSUE, alojada en WAR.GOV/UFO. Según el portal MLQ.ai, que publicó el recuento ese mismo día y lo firma su redacción, son 81 archivos nuevos: 78 documentos en PDF y tres grabaciones de audio, con lo que el archivo total de PURSUE llega a 602 archivos. Por procedencia, 67 corresponden al propio Departamento de Guerra, 12 a la autoridad de aviación civil (FAA) y dos a los Archivos Nacionales. El grueso del lote es histórico y se concentra en la oleada de Washington D. C. de 1952, con 58 registros: 18 expedientes del Proyecto Blue Book, 14 informes de inteligencia aérea, 16 informes de objetos voladores y los tres audios, identificados como DOW-UAP-PR171 a PR173, con la transcripción de la conferencia de prensa del 29 de julio de 1952 del mayor general John Samford. El documento más reciente es un memorando de la oficina AARO de 2026, el «Smoke Object AARO Memorandum for Record» (DOW-UAP-D276), referido a un incidente del 18 de julio de 2005 en un sitio de seguridad nacional que no se identifica. La entrega incluye además ocho reportes de peligro aéreo de la Marina sobre el Atlántico fechados entre 2013 y 2019, doce reportes SkyWatch de la FAA de entre 2015 y 2024, y dos archivos de la Biblioteca Presidencial George W. Bush, de 2004 y 2006. El portavoz jefe del Pentágono, Sean Parnell, confirmó la publicación y señaló que las agencias asociadas preparan el siguiente lote. Conviene anotar los límites de esta cobertura, que son varios: la fuente consultada es un portal agregador y no el comunicado oficial, que no pudo abrirse desde esta ejecución; la nota no indica que el lote incluya videos nuevos, aunque menciona 645 MB de paquetes de video en las descargas masivas del portal, de modo que no queda establecido si hay material audiovisual inédito; no se publica ninguna evaluación ni conclusión del Departamento de Guerra sobre los casos; y el memorando de la AARO se describe sin detallar qué se observó ni qué resolución se le dio. No se asignan coordenadas porque los casos abarcan Washington D. C., el Atlántico y un sitio no identificado.",
       "titulo": "Novena entrega de archivos UAP: 81 documentos, tres audios de 1952 y un memorando de la AARO sobre un caso de humo",
-      "url": "https://mlq.ai/news/pentagon-drops-81-uap-files-in-ninth-pursue-release-including-1952-dc-flap-audio-and-2026-aaro-memo/"
+      "url": "https://mlq.ai/news/pentagon-drops-81-uap-files-in-ninth-pursue-release-including-1952-dc-flap-audio-and-2026-aaro-memo/",
+      "id": "pursue-release-09-20261211"
     },
     {
       "agua": false,
@@ -704,14 +772,14 @@
       "fechaEvento": "2026-12-10",
       "fechaPub": "2026-12-11T10:08:00Z",
       "fuente": "El Imparcial, España (sin firma personal), con la identificación de la Red de Investigación de Bólidos y Meteoritos (SPMN) del Instituto de Ciencias del Espacio del CSIC y su cuenta @RedSpmn",
-      "id": "es-galicia-cohete-20261210",
       "lat": null,
       "lon": null,
       "lugar": "Atlántico frente a Galicia y Portugal, con avistamientos en Pontevedra, Asturias, Castilla y León, Cantabria y Extremadura, España",
       "por": "tarea",
       "resumen": "El fenómeno luminoso que se vio en el noroeste de la península ibérica la noche del jueves 10 de diciembre, hacia las 22:55 hora local (21:55 UTC), no fue un meteorito sino la reentrada de la segunda fase de un cohete chino, según la Red de Investigación de Bólidos y Meteoritos (SPMN), del Instituto de Ciencias del Espacio del CSIC. Lo publicó El Imparcial el 11 de diciembre a las 11:08, con actualización a las 11:22. Según esa cobertura, el objeto empezó a verse sobre el Atlántico frente a Galicia y sobrevoló Portugal, y el rango de observación alcanzó Asturias, Castilla y León, Cantabria y Extremadura, con especial presencia en la provincia de Pontevedra; los servicios de emergencias recibieron llamadas desde O Rosal, Nigrán y O Grove. La atribución institucional es el punto fuerte del caso y el detalle técnico el débil: la nota no identifica qué cohete concreto era ni su misión, no nombra a ningún investigador del CSIC, y no publica altura, velocidad, trayectoria reconstruida ni punto de extinción. El registro audiovisual queda también sin acreditar: la página habla de numerosos testimonios y videos de ciudadanos en redes sociales, pero no indica quién grabó ninguno ni enlaza a un video concreto, la única publicación citada de la SPMN es un mensaje de texto en su cuenta @RedSpmn y la imagen destacada no lleva crédito de autor. No se reporta caída de fragmentos ni daños. No se asignan coordenadas porque el fenómeno se vio en una franja amplia entre el Atlántico, Portugal y el noroeste y centro de España, y la fuente no da la trayectoria.",
       "titulo": "La SPMN del CSIC atribuye el bólido que iluminó el cielo de Galicia a la reentrada de la segunda fase de un cohete chino",
-      "url": "https://www.elimparcial.es/noticia/305362/sociedad/el-bolido-que-ilumino-el-cielo-de-galicia-no-era-un-meteorito-sino-un-cohete-chino.html"
+      "url": "https://www.elimparcial.es/noticia/305362/sociedad/el-bolido-que-ilumino-el-cielo-de-galicia-no-era-un-meteorito-sino-un-cohete-chino.html",
+      "id": "es-galicia-cohete-20261210"
     },
     {
       "agua": true,
@@ -737,7 +805,6 @@
       "fechaEvento": "",
       "fechaPub": "2026-12-11T00:00:00Z",
       "fuente": "EcoMagazine · estudio en Deep Sea Research Part I, vol. 232, art. 104779, con Leah Bergman (JAMSTEC) como investigadora principal · archivo de video del MBARI",
-      "id": "mar-mbari-rapes-20261211",
       "lat": null,
       "lon": null,
       "lugar": "Océanos Atlántico, Pacífico e Índico (único punto nombrado: el cañón de Monterrey, California, Estados Unidos)",
@@ -745,7 +812,8 @@
       "rareza": "mar",
       "resumen": "Un estudio publicado en la revista Deep Sea Research Part I: Oceanographic Research Papers (volumen 232, artículo 104779) reunió 49 observaciones en video de peces rape de aguas profundas procedentes de los océanos Atlántico, Pacífico e Índico, de las cuales 19 confirmadas las aporta el MBARI a partir de un archivo propio de más de 40.000 horas acumulado en casi cuatro décadas. Lo difundió EcoMagazine el 11 de diciembre. La investigadora principal es Leah Bergman, postdoctoranda en el JAMSTEC, la agencia japonesa de ciencia y tecnología marino-terrestre, y la lista de autores incluye además a J. C. Drazen, J. Mao, E. V. Thuesen, T. S. Bachtel, S. Tsuchida, D. O. B. Jones, M. C. Benfield, E. Soto, B. Naranjo-Elizondo, D. J. Lindsay, E. Beattie, J. Rodriguez y T. W. Pietsch; en total participan seis organizaciones. Los videos documentan comportamientos que no se habían descrito así: los ejemplares del género Ceratias suelen orientarse en vertical con la cabeza hacia arriba, mientras los Gigantactis aparecen boca abajo y en horizontal, y se registraron movimientos de remado o «sculling», natación en ráfagas y exhibiciones de sobresalto dirigidas a intimidar depredadores. Entre las especies citadas están el pez diablo estrellado (Ceratias uranoscopus), el pez diablo negro (Melanocetus johnsonii), el soñador de cabeza espinosa (Bertella idomorpha), el soñador espinoso (Oneirodes acanthias) y un juvenil de la familia Linophrynidae; el soñador espinoso aparece a mayor profundidad de la reportada hasta ahora y el pez diablo estrellado, conocido del Pacífico occidental y central, tiene su primer registro en el Pacífico oriental, en el cañón de Monterrey. La mayoría de las observaciones se hizo en la capa de aguas medias y algunas cerca del fondo. Conviene anotar los límites del material consultado: la nota no da cifras concretas de profundidad para ninguna especie, no precisa las fechas de las inmersiones ni los vehículos empleados, no identifica las seis organizaciones participantes más allá del MBARI y el JAMSTEC, y señala que en ninguna de las observaciones se vio a los animales alimentarse. Por tratarse de material institucional de archivo sobre fauna marina, no se cruzó el caso con calendarios de lanzamientos, reentradas ni lluvias de meteoros. No se asignan coordenadas porque las observaciones abarcan tres océanos y la fuente solo nombra como punto concreto el cañón de Monterrey.",
       "titulo": "Casi cuatro décadas de video submarino del MBARI y el JAMSTEC revelan posturas y conductas inéditas de los peces rape abisales",
-      "url": "https://ecomagazine.com/news/research/mbari-video-archive-reveals-new-insights-into-deep-sea-anglerfish-behavior-and-range"
+      "url": "https://ecomagazine.com/news/research/mbari-video-archive-reveals-new-insights-into-deep-sea-anglerfish-behavior-and-range",
+      "id": "mar-mbari-rapes-20261211"
     },
     {
       "agua": true,
@@ -767,7 +835,6 @@
       "fechaEvento": "",
       "fechaPub": "2026-12-01T19:00:00Z",
       "fuente": "Nautilus (Jake Currie) · estudio publicado en el Journal of Zoological Systematics and Evolutionary Research, DOI 10.48130/jzser-0026-0011 · fotografías acreditadas a esa revista y, la de cabecera, a Paco Cárdenas y a Gong & Li, 2018",
-      "id": "mar-yap-gusano-20261201",
       "lat": null,
       "lon": null,
       "lugar": "Monte submarino cercano a las islas Yap, Pacífico occidental, Estados Federados de Micronesia (punto no precisado por la fuente)",
@@ -775,7 +842,8 @@
       "rareza": "mar",
       "resumen": "La revista Nautilus publicó el 1 de diciembre a la una de la tarde en hora central de Estados Unidos (19:00 UTC), en una nota firmada por el escritor Jake Currie, la descripción de un gusano marino nuevo para la ciencia, bautizado Yaplagisca bidentata y situado además en un género nuevo, Yaplagisca. El ejemplar mide menos de una pulgada (unos dos centímetros y medio) y lleva una franja de color entre rojizo y marrón anaranjado a lo largo del dorso; se recogió sobre una esponja de vidrio, Poliopogon distortus, en un monte submarino cercano a las islas Yap, en el Pacífico occidental, a más de tres mil pies de profundidad (unos novecientos metros). La descripción se publicó en el Journal of Zoological Systematics and Evolutionary Research, con el identificador DOI 10.48130/jzser-0026-0011. Conviene ser estricto con lo que esta cobertura no establece, porque es casi todo lo operativo: no hay video, solo fotografías —una vista dorsal del gusano, otra de la esponja y una de ambos juntos— acreditadas a la propia revista científica, mientras la imagen de cabecera se atribuye a Paco Cárdenas y a Gong & Li, 2018; el material no es un hallazgo reciente, porque ambos ejemplares los subió un sumergible operado a distancia en 2014, y la nota no nombra la institución, el buque ni el vehículo que los recogió; no se identifica a ningún científico, ya que el texto habla solo de «un equipo de biólogos marinos»; y no se da la posición del monte submarino ni la fecha de la inmersión. La relación entre el gusano y la esponja tampoco queda cerrada: los propios autores, según la nota, no pudieron confirmar la asociación y describen a Poliopogon distortus únicamente como hospedador «probable». Por tratarse de la descripción taxonómica de un ejemplar de archivo, no se cruzó el caso con calendarios de lanzamientos, reentradas ni lluvias de meteoros. No se asignan coordenadas porque la fuente solo sitúa el hallazgo en un monte submarino cercano al archipiélago de Yap, sin dar un punto.",
       "titulo": "Describen un gusano marino rayado nuevo para la ciencia, agarrado a una esponja de vidrio en un monte submarino de Yap",
-      "url": "https://nautil.us/new-species-of-striped-deep-sea-marine-worm-found-clinging-to-glass-sponge-1287251"
+      "url": "https://nautil.us/new-species-of-striped-deep-sea-marine-worm-found-clinging-to-glass-sponge-1287251",
+      "id": "mar-yap-gusano-20261201"
     },
     {
       "agua": false,
@@ -807,14 +875,14 @@
       "fechaEvento": "2026-11-25",
       "fechaPub": "2026-12-01T13:30:00Z",
       "fuente": "TOCANA (編集部, sin firma personal), Japón · video de un testigo no identificado publicado en un grupo de Facebook de avistamientos · interpretación del divulgador Scott Waring · referencias al agregador UFO Sightings Daily",
-      "id": "nl-rotterdam-formacion-v-20261125",
       "lat": 51.9244,
       "lon": 4.4777,
       "lugar": "Rotterdam, Países Bajos (cámara orientada hacia Gouda; punto no precisado por la fuente)",
       "por": "tarea",
       "resumen": "El portal japonés de fenómenos extraños TOCANA publicó el 1 de diciembre a las 22:30 de la hora de Japón (13:30 UTC), en una nota firmada solo por su redacción, un video de varias esferas de luz naranja dispuestas en forma de V sobre el cielo de Rotterdam, en los Países Bajos. Según el texto, las luces permanecen casi inmóviles durante largo rato, cambian de formación y desaparecen y reaparecen, y en un fragmento una de ellas cruza el cielo; no se aprecian alas ni rastros de propulsión. La grabación se atribuye al 25 de noviembre de 2026, entre las siete y las ocho y media de la mañana aproximadamente, con la cámara apuntando en dirección a Gouda. El caso es muy débil en verificación. El autor del video es un testigo no identificado que lo publicó en un grupo de Facebook dedicado a avistamientos y que, según la nota, ya había compartido fotografías del mismo fenómeno antes; él mismo no ofrece explicación y pide que cada espectador juzgue las imágenes. La única interpretación es la del divulgador Scott Waring, que sostiene que se trata de tecnología extraterrestre y compara el episodio con las Luces de Phoenix de 1997. TOCANA enumera por su cuenta, sin atribuirlas a nadie, las explicaciones convencionales que habría que descartar —linternas aéreas, bengalas, drones o aviones reflejando la luz del amanecer— y reconoce expresamente que no hay reportes de otros testigos ni de ninguna institución pública. Las referencias que cita son el agregador UFO Sightings Daily y «otras fuentes» sin especificar, y no aparece ningún medio neerlandés, ni la autoridad de aviación civil, ni el instituto meteorológico KNMI, ni la policía. Tampoco se da el número de esferas, su color exacto más allá del naranja, la duración del video, el punto de grabación ni el equipo utilizado. Las coordenadas corresponden al centro de Rotterdam de manera aproximada, porque la fuente solo indica la ciudad y una dirección de visión.",
       "titulo": "Esferas naranjas en formación de V sobre Rotterdam, filmadas al amanecer y difundidas sin ninguna fuente neerlandesa",
-      "url": "https://tocana.jp/2026/12/post_302056_entry.html"
+      "url": "https://tocana.jp/2026/12/post_302056_entry.html",
+      "id": "nl-rotterdam-formacion-v-20261125"
     },
     {
       "agua": true,
@@ -840,7 +908,6 @@
       "fechaEvento": "",
       "fechaPub": "2026-12-01T07:26:23Z",
       "fuente": "Discover Wildlife / BBC Wildlife Magazine (Melissa Hobson) · proyecto de marcaje dirigido por Olaf Meynecke, Universidad Griffith · tres videos y dos imágenes acreditados a Olaf Meynecke",
-      "id": "mar-australia-ballenas-camara-20261201",
       "lat": null,
       "lon": null,
       "lugar": "Costa este de Australia (mención a la Gold Coast, Queensland; puntos de marcaje no precisados por la fuente)",
@@ -848,7 +915,8 @@
       "rareza": "mar",
       "resumen": "La revista Discover Wildlife, de la marca BBC Wildlife, publicó el 1 de diciembre a las 07:26 UTC, en una nota firmada por la periodista de ciencia marina Melissa Hobson, los videos obtenidos por cámaras colocadas sobre diez ballenas jorobadas durante su migración anual por la costa este de Australia. El proyecto lo dirigió Olaf Meynecke, especialista en ballenas de la Universidad Griffith, y las imágenes muestran el océano desde el punto de vista del animal, el comportamiento bajo el agua de «grupos competitivos» (competitive pods) y, en el aspecto más incómodo del material, ballenas fatigadas arrastrando redes y líneas de pesca, además de una madre recién parida enredada en redes antitiburones junto a su cría. Meynecke declaró que fue «realmente asombroso desplegar diez marcas de seguimiento» y presenciar esos grupos competitivos en acción, y sobre los enredos dijo que «es realmente descorazonador ver ballenas fatigadas arrastrando redes y líneas de pesca durante la migración» y que lo ven «año tras año» preguntándose cuándo empezarán a ver menos. El equipo recogió además excrementos de ballena —«un raro premio para los investigadores, sobre todo en la Gold Coast», en palabras del propio Meynecke— que se analizaron para entender cómo fertilizan el océano. Conviene anotar con precisión los límites del material, porque son varios. Las grabaciones no son de ahora: la nota sitúa el marcaje en la temporada de migración de 2024, dos años antes de esta publicación, y no da fechas concretas ni los puntos donde se colocaron las marcas, más allá de la costa este y la mención a la Gold Coast. No se describe el método de fijación, la profundidad alcanzada ni la duración de las grabaciones; no se publican resultados del análisis de los excrementos ni su metodología; no se cita ninguna revista, artículo ni estudio que respalde este trabajo, ni se aclara si ha pasado revisión por pares; no se dice cuántos enredos se observaron ni qué pasó con esos animales, y no se precisa qué implica conductualmente un «grupo competitivo». La única filiación nombrada es la Universidad Griffith y la única voz citada es Meynecke. Los tres videos y las dos imágenes están acreditados a él. Como contexto, los mismos investigadores de Griffith publicaron el 31 de agosto de 2026 en Australian Geographic un estudio distinto, aparecido en Marine Mammal Science, basado en ciencia ciudadana y no en marcas: 199 observaciones de alimentación que representan unas 1.417 ballenas en aguas australianas entre 2013 y 2024, con el 45 % de los episodios verificados en la costa sur de Nueva Gales del Sur. No se asignan coordenadas porque la fuente no precisa dónde se marcaron los animales y la migración abarca toda la costa oriental.",
       "titulo": "Cámaras pegadas a diez ballenas jorobadas filman por dentro su migración por la costa este de Australia",
-      "url": "https://www.discoverwildlife.com/animal-facts/marine-animals/humpack-whale-migration-camera-australia"
+      "url": "https://www.discoverwildlife.com/animal-facts/marine-animals/humpack-whale-migration-camera-australia",
+      "id": "mar-australia-ballenas-camara-20261201"
     },
     {
       "agua": false,
@@ -902,14 +970,14 @@
       "fechaEvento": "2026-12-01",
       "fechaPub": "2026-12-01T07:12:00Z",
       "fuente": "Argumenty i Fakty Chitá (Varvara Lebedeva) · red de portales de NGS, edición 116.ru (Alena Smaguina), citando a CHITA.RU · Asianet Newsable (Amrita Ghosh) · Sergey Veselkov, observatorio de la Universidad Reshetnev · Pavel Nikiforov, Sociedad Astronómica Regional de Irkutsk · Andrei Kodin, Sociedad Zabaikalska de Aficionados a la Astronomía · Kirill Akulov, canal «Zona-51», con datos de la Agencia Espacial Polaca (POLSA) · videos de testigos sin autor identificado",
-      "id": "ru-chita-reentrada-20261201",
       "lat": 52.034,
       "lon": 113.4994,
       "lugar": "Chitá y el distrito de Chitá, krai de Zabaikalie, Rusia (visto también en Buriatia)",
       "por": "tarea",
       "resumen": "Vecinos de Chitá, capital del krai de Zabaikalie, en el sureste de Siberia, filmaron en la madrugada del martes 1 de diciembre un objeto muy brillante que cruzaba el cielo con una estela de fuego, muy despacio y desprendiendo fragmentos que se consumían en la atmósfera; después quedó en el aire una franja blanca alargada que se disipó con el amanecer. El portal regional de Argumenty i Fakty publicó el caso el 1 de diciembre a las 16:12 de la hora de Chitá (07:12 UTC, con una actualización a las 21:02), en una nota firmada por Varvara Lebedeva, y la red de portales de NGS lo difundió esa misma mañana a las 06:51 en una pieza de Alena Smaguina que atribuye los avistamientos a residentes de Zabaikalie citando a CHITA.RU. La cobertura internacional la firmó Amrita Ghosh en Asianet Newsable, publicada el 1 de diciembre a las 14:24 de la hora de la India (08:54 UTC), y sitúa el fenómeno hacia las ocho de la mañana en hora local de Chitá, con avistamientos similares en la vecina Buriatia. La explicación que concentra más apoyo es la reentrada de basura espacial y viene de astrónomos, no de un organismo: Sergey Veselkov, jefe del observatorio de la Universidad Reshetnev, dijo a medios rusos que lo más probable es que fuera la etapa final de un cohete chino Zhuque-2E reentrando en la atmósfera, y el aficionado de Chitá Kirill Akulov, del canal «Zona-51», citó datos de la Agencia Espacial Polaca (POLSA) según los cuales un fragmento de ese cohete debía reentrar entre el 30 de noviembre y el 1 de diciembre; Asianet identifica el objeto como ZQ-2E R/B, con el número de catálogo NORAD 69095 y unas cinco toneladas de masa. Conviene anotar que las hipótesis no coinciden entre sí. Andrei Kodin, presidente de la Sociedad Zabaikalska de Aficionados a la Astronomía, habla de forma genérica de un aparato espacial que baja de la órbita. Pavel Nikiforov, presidente de la Sociedad Astronómica Regional de Irkutsk y única voz citada por la red de NGS, apuntó primero a la caída de satélites Starlink lanzados en febrero de 2020 o a la desintegración de una etapa de cohete, después planteó en su canal una etapa de un Long March 2C y también mencionó el Zhuque-2E, aunque con una discrepancia horaria que él mismo señala. La propia nota de Argumenty i Fakty subraya que no hay datos oficiales, y Asianet advierte que la identificación no ha sido confirmada de forma independiente. El registro audiovisual es real pero mal atribuido: hay fotos y video de testigos difundidos en redes, acreditados solo como «фото очевидца» y, en el caso de NGS, remitidos a una cuenta de Instagram (kazantsev_1992) sin identificar al autor; la foto principal de esa cobertura es de Alexander Oshchepkov (NGS.RU) y la imagen de portada de Asianet está marcada expresamente como generada con inteligencia artificial, de modo que no es una captura del hecho. Quedan sin establecer la hora exacta, la duración, la trayectoria, el punto de entrada y cualquier confirmación de Roscosmos o de otro organismo, y ninguna fuente reporta caída de fragmentos ni daños. El mismo artículo de Argumenty i Fakty recoge un segundo episodio distinto, sin relación establecida: el 30 de noviembre, en la localidad de Zasopka, en el distrito de Chitá, astrónomos aficionados grabaron con teléfono móvil, durante cerca de hora y media, luces que aparecían y se apagaban en un pequeño sector del cielo occidental, sin que nadie las haya identificado. Las coordenadas corresponden a la ciudad de Chitá de manera aproximada, porque las fuentes no dan un punto y el fenómeno se vio en una franja amplia.",
       "titulo": "Una bola de fuego que se fragmenta cruza el cielo de Chitá, en Rusia, y la atribuyen a la reentrada de una etapa del cohete chino Zhuque-2E",
-      "url": "https://chita.aif.ru/incidents/ognennyy-sled-v-nebe-chto-proletelo-nad-chitoy-1-dekabrya-i-svyazano-li-s-nlo"
+      "url": "https://chita.aif.ru/incidents/ognennyy-sled-v-nebe-chto-proletelo-nad-chitoy-1-dekabrya-i-svyazano-li-s-nlo",
+      "id": "ru-chita-reentrada-20261201"
     },
     {
       "agua": false,
@@ -946,14 +1014,14 @@
       "fechaEvento": "2026-11-13",
       "fechaPub": "2026-12-01T07:00:00Z",
       "fuente": "TOCANA (編集部, sin firma personal), Japón · video atribuido al usuario de Instagram «@lakeforkguy», subido a YouTube por el canal «The Hidden Underbelly 2.0» · interpretación del divulgador Scott Waring · referencias a Coast to Coast AM, UFO Sightings Daily y Ars Technica",
-      "id": "us-wv-objeto-luces-20261113",
       "lat": null,
       "lon": null,
       "lugar": "Virginia Occidental, Estados Unidos (localidad no precisada por la fuente)",
       "por": "tarea",
       "resumen": "El portal japonés TOCANA publicó el 1 de diciembre a las 16:00 de la hora de Japón (07:00 UTC), en una nota firmada solo por su redacción, un video en el que un objeto grande cruza lentamente el cielo al atardecer mientras varias luces se encienden una tras otra en su estructura. La grabación se atribuye al 13 de noviembre de 2026, hacia las cinco de la tarde, en Virginia Occidental, durante el cierre del tráfico aéreo que paralizó los vuelos en Estados Unidos. El autor, un hombre que en Instagram usa el nombre «@lakeforkguy» y cuyo nombre real no se da, calcula que el objeto medía unos cien metros, «del tamaño de un campo de fútbol americano»; el video lo subió a YouTube el canal «The Hidden Underbelly 2.0» acreditando al testigo, y TOCANA no enlaza la publicación original. El caso es muy débil en verificación. La única valoración es la del divulgador Scott Waring, que considera difícil explicarlo con el tráfico aéreo normal y probable que se trate de una nave extraterrestre; no se cita a ninguna autoridad aeronáutica, a la FAA, a ningún astrónomo ni a ningún analista de imagen. El propio portal enumera los límites del material: aviones despegados antes del cierre podían seguir en el aire, la distancia dificulta estimar el tamaño, las luces podrían pertenecer a varias aeronaves distintas, y Waring admite que la paralización no inmovilizó a todos los aviones y que la medida de cien metros es una estimación del testigo. Como contexto oficial, la nota recoge que el secretario de Transporte, Sean Duffy, atribuyó el cierre del tráfico aéreo a una caída de comunicaciones en los centros de control relacionada con equipos analógicos antiguos. Quedan sin establecer el punto exacto de la grabación, la duración del video, el número de luces, la dirección del desplazamiento y por qué el material se difunde más de dos semanas después. No se asignan coordenadas porque la fuente nombra solo el estado y no una localidad.",
       "titulo": "Un objeto grande con luces que se encienden en secuencia, filmado en Virginia Occidental durante el cierre del tráfico aéreo en Estados Unidos",
-      "url": "https://tocana.jp/2026/12/post_302055_entry.html"
+      "url": "https://tocana.jp/2026/12/post_302055_entry.html",
+      "id": "us-wv-objeto-luces-20261113"
     },
     {
       "agua": false,
@@ -990,7 +1058,6 @@
       "fechaEvento": "2026-11-30",
       "fechaPub": "2026-11-30T16:30:00Z",
       "fuente": "Crónica (Juan Carlos Navarro Hernández), México · TV Azteca (Daniela Arvizu) · videos de las cuentas de X @ente_vacio y @drk_hunny · publicación del Servicio Sismológico Nacional sobre el sismo",
-      "id": "cielo-cdmx-estruendos-20261130",
       "lat": 19.4326,
       "lon": -99.1332,
       "lugar": "Ciudad de México y zonas del Estado de México (puntos no precisados por las fuentes)",
@@ -998,7 +1065,8 @@
       "rareza": "cielo",
       "resumen": "Vecinos de distintos puntos de Ciudad de México y de zonas del Estado de México reportaron estruendos parecidos a explosiones o a cohetes entre la noche del domingo 29 y la madrugada del lunes 30 de noviembre, horas antes del sismo de magnitud 6.8 que activó la alerta sísmica en la capital. El diario Crónica publicó el caso el 30 de noviembre a las 10:30 de la mañana en hora del centro de México (16:30 UTC), en una nota firmada por Juan Carlos Navarro Hernández: describe ruidos que, según algunos testigos, retumbaban con gran intensidad, por encima de los fuegos artificiales habituales, y precisa que en uno de los videos difundidos «se ven destellos de luz lejanos que parecen venir del mismo lugar que los ruidos». TV Azteca publicó ese mismo día a las 11:55 una nota de Daniela Arvizu que recoge dos publicaciones de X con grabaciones de los estruendos de la madrugada, de las cuentas @ente_vacio y @drk_hunny; la primera pregunta si eran cohetes de un palenque y dice que duraron «al menos un par de horas», y la segunda relata haber encontrado al despertar, cerca de las seis de la mañana, mensajes de gente de la capital preguntando por los ruidos y vinculándolos con temblores. El caso es escueto en verificación y ninguna institución se ha pronunciado: no hay declaraciones de la Secretaría de Gestión Integral de Riesgos, de la policía, de Protección Civil ni de ningún especialista, y las únicas hipótesis que recogen los medios son de testigos y usuarios de redes —fuegos artificiales de las peregrinaciones previas al 12 de diciembre y aire frío que amplificaría el sonido—. Los dos medios descartan expresamente que los sismos puedan anticiparse o vayan precedidos de ruidos en el cielo: TV Azteca afirma que no existe evidencia científica de que los ruidos fueran un aviso y que la coincidencia de tiempos «parece» casual, y Crónica distingue el episodio de las llamadas «luces de terremoto», que atribuye a la liberación de cargas eléctricas del subsuelo sin citar una fuente concreta. Del sismo sí hay datos oficiales: según la publicación del Servicio Sismológico Nacional que reproduce TV Azteca, fue de magnitud 6.8 a las 07:36, con epicentro 15 kilómetros al noreste de Arriaga, Chiapas (16,36 N y 93,86 O), y 123 kilómetros de profundidad, un dato que primero se reportó al suroeste de Tonalá y luego se corrigió. Quedan sin establecer la hora exacta y el número de los estruendos, las colonias afectadas, quién grabó los videos, qué se ve en esos destellos y cualquier medición acústica. Las coordenadas corresponden al centro de Ciudad de México de manera aproximada, porque las fuentes no precisan puntos.",
       "titulo": "Estruendos y destellos lejanos en el cielo de Ciudad de México en la madrugada previa al sismo de magnitud 6.8",
-      "url": "https://www.cronica.com.mx/metropoli/2026/11/30/las-explosiones-antes-del-sismo-en-cdmx-varias-personas-escucharon-ruidos-previo-al-sismo-de-68/"
+      "url": "https://www.cronica.com.mx/metropoli/2026/11/30/las-explosiones-antes-del-sismo-en-cdmx-varias-personas-escucharon-ruidos-previo-al-sismo-de-68/",
+      "id": "cielo-cdmx-estruendos-20261130"
     },
     {
       "agua": true,
@@ -1040,7 +1108,6 @@
       "fechaEvento": "2026-11-29",
       "fechaPub": "2026-11-29T13:20:00Z",
       "fuente": "Politis (politis.com.cy, firma «ΠΟΛΙΤΗΣ NEWS», sin periodista nombrado) y su edición en inglés · video de la página de Facebook «Καιρόφιλοι Κύπρου», con crédito «κωνσταντινος αντωνιαδης / ΚΑΙΡΟΦΙΛΟΙ ΚΥΠΡΟΥ /FB» · boletín del Departamento de Meteorología de Chipre, citado para el contexto general · Cyprus Inform, nota declaradamente asistida por IA · portavoz de Bomberos Andreas Kettis y comunicado de la Policía",
-      "id": "natural-larnaca-tromba-20261129",
       "lat": 34.8751,
       "lon": 33.6249,
       "lugar": "Mar frente a Lárnaca, en dirección a la zona del aeropuerto, Chipre",
@@ -1048,7 +1115,8 @@
       "rareza": "natural",
       "resumen": "Una tromba marina (υδροστρόβιλος) apareció el domingo 29 de noviembre frente a la costa de Lárnaca, en Chipre, mientras lluvias torrenciales y granizo azotaban el sureste de la isla. Lo publicó el diario chipriota Politis el mismo día a las 13:20, en una nota firmada solo por su redacción («ΠΟΛΙΤΗΣ NEWS»), dentro de una cobertura más amplia sobre las inundaciones en el distrito de Famagusta; la versión en inglés del mismo medio se publicó a las 14:24. El dato concreto que da la nota es escueto y conviene citarlo tal cual: «Το φαινόμενο καταγράφηκε σε βίντεο που δημοσιεύθηκε γύρω στις 13:20 το μεσημέρι της Κυριακής, προς την περιοχή του αεροδρομίου Λάρνακας», es decir, el fenómeno quedó registrado en un video publicado hacia las 13:20 del mediodía del domingo, en dirección a la zona del aeropuerto de Lárnaca. El registro audiovisual es real pero su cadena de atribución es débil: el video proviene de una publicación en la página de Facebook «Καιρόφιλοι Κύπρου» (Kairófiloi Kýprou, «amantes del tiempo de Chipre»), el crédito que publica Politis es «κωνσταντινος αντωνιαδης / ΚΑΙΡΟΦΙΛΟΙ ΚΥΠΡΟΥ /FB», y el video incrustado en esa sección enlaza a un perfil personal distinto que el artículo no nombra como autor, de modo que no queda establecido quién grabó las imágenes. Ninguno de los medios consultados describe lo que se ve en el video: solo la nota del portal Cyprus Inform, publicada el 29 de noviembre a las 14:14, habla de «a funnel-shaped column extending from thick clouds toward the sea surface» (una columna en forma de embudo que se extiende desde nubes densas hacia la superficie del mar), y ese portal declara expresamente que su texto está elaborado con ayuda de inteligencia artificial a partir de fuentes públicas y que su imagen de portada es una ilustración generada con IA, no una fotografía del hecho. La identificación del fenómeno como tromba marina es de los propios medios chipriotas: el Departamento de Meteorología de Chipre (Τμήμα Μετεωρολογίας) aparece citado solo para el contexto general —los fenómenos del domingo se deben a una baja presión al sureste de la isla, y el sistema «ARGOS», con centro en Creta, se desplaza al sureste y empezará a afectar a Chipre el lunes— sin que ningún meteorólogo con nombre se pronuncie sobre esta tromba, sin clasificarla como tornádica o de buen tiempo y sin aviso oficial con nivel de color en la nota. El contexto meteorológico sí está documentado y es fuerte: el portavoz de Bomberos Andreas Kettis dijo en X que habían sido llamados a 17 incidentes en el distrito de Famagusta, la Defensa Civil fue alertada y los grupos de voluntarios SupportCY y Blue Heart aportaron vehículos y bombas de achique; la Policía informó a las 13:15 de acumulación de agua y poca visibilidad sobre todo en Sotira, Paralimni y Deryneia; y desde las 10:45 se registraban fenómenos intensos en la zona de Agios Nikolaos (Paralimni), con reportes vecinales de granizo que la propia nota no verifica. Quedan sin establecer la hora de formación y la duración de la tromba, su tamaño, la distancia a la costa, si tocó tierra o la superficie del mar, si causó daños, y cualquier medición o confirmación institucional. Las versiones del caso en Cyprus Times y ANT1 no pudieron abrirse desde esta ejecución. Por tratarse de un fenómeno meteorológico identificado como tromba, y no de una luz sin identificar, no se cruzó con los calendarios de lanzamientos, reentradas ni lluvias de meteoros. Las coordenadas corresponden al aeropuerto de Lárnaca de manera aproximada, porque la fuente solo indica una dirección y no un punto.",
       "titulo": "Una tromba marina frente a Lárnaca, en Chipre, queda grabada en video en plena tormenta",
-      "url": "https://www.politis.com.cy/politis-news/koinonia/1076319/katarraktwdeis-vrokhes-stin-eparkhia-ammokhwstoy-dromoi-metatrapikan-se-potamia-i-pirosvestiki-antapokrinetai-se-plimmyres-ydrostrovilos-sti-thalassa-tis-larnakas-vinteo"
+      "url": "https://www.politis.com.cy/politis-news/koinonia/1076319/katarraktwdeis-vrokhes-stin-eparkhia-ammokhwstoy-dromoi-metatrapikan-se-potamia-i-pirosvestiki-antapokrinetai-se-plimmyres-ydrostrovilos-sti-thalassa-tis-larnakas-vinteo",
+      "id": "natural-larnaca-tromba-20261129"
     },
     {
       "agua": false,
@@ -1070,7 +1138,6 @@
       "fechaEvento": "",
       "fechaPub": "2026-11-28T18:33:00Z",
       "fuente": "Verificador de La República (Ricardo Colos), Perú · signatario de la IFCN · reporte de daños del INDECI citado por el medio",
-      "id": "montaje-lima-colombia-edificio-20261128",
       "lat": null,
       "lon": null,
       "lugar": "No declarado (atribuido falsamente a Lima, Perú; las imágenes corresponden al terremoto de Colombia de agosto de 2026)",
@@ -1078,7 +1145,8 @@
       "rareza": "montaje",
       "resumen": "El Verificador de La República, la unidad de verificación de datos del diario peruano, concluyó el 28 de noviembre que es falso un video difundido en Facebook que mostraba el colapso de la fachada de un edificio de varios pisos y que se presentaba como registro del sismo reciente sentido en Lima, con afirmaciones de víctimas mortales en la capital. La publicación con mayor alcance acumulaba más de 139.000 visualizaciones, 2.000 reacciones, 289 comentarios y más de 300 veces compartido. Como en el caso desmentido el día anterior por el mismo equipo, aquí no hay inteligencia artificial: son imágenes reales sacadas de contexto. La verificación, firmada por Ricardo Colos, se apoya en una búsqueda inversa que localizó el mismo video en publicaciones de agosto de 2026 relacionadas con el terremoto de Colombia, con la misma secuencia de colapso; el equipo añade que ese material ya había circulado antes atribuido falsamente a un sismo en Ayacucho y que entonces también lo desmintió. Sobre las víctimas, la nota remite a reportes oficiales y a un reporte de daños del INDECI, según los cuales la única muerte confirmada fue la de un conductor alcanzado por rocas en Huánuco. Conviene anotar los límites del material consultado: la nota atribuye el video al sismo del 20 de noviembre pero no da magnitud, hora ni epicentro, no precisa el día, el lugar ni la magnitud del terremoto colombiano —solo el mes y el año—, no identifica la cuenta que difundió el video ni su primera aparición, no ubica el edificio de las imágenes, no enlaza las publicaciones ni su propia verificación anterior sobre Ayacucho, no detalla la herramienta de búsqueda inversa ni los fotogramas comparados, y no cita a ningún experto ni a autoridades colombianas. La página indica fecha de publicación del 28 de noviembre y una actualización a las 13:33 sin señalar zona horaria; la hora registrada aquí es esa actualización convertida desde la hora de Perú.",
       "titulo": "Desmienten el video del derrumbe de un edificio en el sismo de Lima: las imágenes son del terremoto de Colombia de agosto",
-      "url": "https://larepublica.pe/verificador/2026/11/28/es-falso-que-el-video-muestre-el-colapso-de-un-edificio-durante-el-reciente-sismo-en-lima-las-imagenes-son-de-un-terremoto-en-colombia-1021748"
+      "url": "https://larepublica.pe/verificador/2026/11/28/es-falso-que-el-video-muestre-el-colapso-de-un-edificio-durante-el-reciente-sismo-en-lima-las-imagenes-son-de-un-terremoto-en-colombia-1021748",
+      "id": "montaje-lima-colombia-edificio-20261128"
     },
     {
       "agua": false,
@@ -1123,14 +1191,14 @@
       "fechaEvento": "2026-11-13",
       "fechaPub": "2026-11-28T14:34:00Z",
       "fuente": "DroneXL (Haye Kesteloo) · reportaje original del Financial Times, que el portal declara no haber leído y conoce por Reuters (vía CNBC), The Guardian, Jerusalem Post e Iran International · Fuerza Aérea de Estados Unidos en Europa (USAFE) y Ministerio de Defensa británico, sin portavoces nombrados",
-      "id": "uk-lakenheath-drones-20261113",
       "lat": 52.4093,
       "lon": 0.561,
       "lugar": "Base aérea de RAF Lakenheath, Suffolk, Inglaterra, Reino Unido",
       "por": "tarea",
       "resumen": "El portal especializado DroneXL publicó el 28 de noviembre, a las 09:34 hora del este (14:34 UTC), en una nota firmada por su director Haye Kesteloo, que fuerzas estadounidenses repelieron unos seis drones en torno a la base aérea de RAF Lakenheath, en el condado inglés de Suffolk, la mayor base de cazas de la Fuerza Aérea de Estados Unidos en Europa. El episodio ocurrió el 13 de noviembre y el dato nuevo lo publicó ese día el Financial Times, citando a «personas familiarizadas con el asunto»: se usó tecnología antidrones para alejarlos («drive off»), no se habla de inhibición, captura ni derribo, y ni el personal británico ni el estadounidense recuperó ningún aparato, de modo que oficiales de ambos países no pueden descartar que llevaran armas o equipo de espionaje. Esas mismas fuentes del FT apuntan a un posible vínculo con Irán. Conviene ser estricto con la cadena de atribución, porque es el punto débil del caso: el artículo del Financial Times es de pago y DroneXL reconoce no haberlo leído, de modo que todo lo que sabe del original le llega por Reuters (vía CNBC), The Guardian, Jerusalem Post e Iran International, y el propio portal señala que ninguna de esas coberturas cita a un funcionario estadounidense o británico que atribuya Lakenheath a Irán con su nombre. Lo que hay de oficial es escueto y anónimo: un portavoz no identificado de la USAFE dijo a The Guardian que por seguridad operativa no se discutirán las medidas de protección de ninguna ubicación y habló de un «enfoque proactivo, integrado y por capas»; el Ministerio de Defensa británico declaró a Reuters que su policía y la de Suffolk trabajaron con las fuerzas de seguridad de la Fuerza Aérea estadounidense y que «la situación se resolvió rápidamente». En su momento la Fuerza Aérea indicó que sus Security Forces respondieron a «sospecha de actividad no autorizada de drones» y que no hubo afectación a personal, aeronaves ni infraestructura, y el personal de la base recibió instrucción de refugiarse esa tarde. Quedan sin establecer varios datos sustanciales: la hora oficial del incidente —la nota recoge que las horas reportadas nunca coincidieron, con un cierre hacia las 16:30 GMT según la BBC y una alarma hacia las 18:30 locales según The Aviationist—, el número confirmado de aparatos más allá de ese «unos seis» de fuentes anónimas, qué sensores los detectaron, qué sistemas antidrones se emplearon, la identidad de los operadores y cualquier atribución oficial a Irán, que el propio país ha rechazado en casos anteriores. No hay registro audiovisual del episodio: las imágenes de la nota son de archivo, un F-35A despegando de Lakenheath en septiembre y un ejercicio antidrones de 2025. DroneXL añade por su cuenta un elemento que no está verificado y que conviene anotar como lo que es: el 19 de noviembre el piloto de traslado Sam Rutherford sostuvo que los «drones» de la zona habían sido su formación de tres avionetas Cirrus SR20 cruzando Norfolk a unos 1.800 metros, y el portal plantea que ambas cosas podrían haber coexistido. Como contexto, la nota recuerda que en octubre la Fuerza Aérea retiró sus bombarderos B-1B de RAF Fairford ante una posible amenaza de drones iraní, según el New York Times, y que el 27 de octubre la policía antiterrorista británica imputó a dos hombres por ese caso. Las coordenadas corresponden a la base de RAF Lakenheath.",
       "titulo": "Estados Unidos dice haber repelido unos seis drones sobre la base aérea de Lakenheath, en Inglaterra, sin recuperar ninguno",
-      "url": "https://dronexl.co/2026/11/28/lakenheath-six-drones-repelled-not-recovered-ft/"
+      "url": "https://dronexl.co/2026/11/28/lakenheath-six-drones-repelled-not-recovered-ft/",
+      "id": "uk-lakenheath-drones-20261113"
     },
     {
       "agua": true,
@@ -1156,7 +1224,6 @@
       "fechaEvento": "",
       "fechaPub": "2026-11-28T05:59:00Z",
       "fuente": "Gulf News, Emiratos Árabes Unidos (Lekshmy Pavithran, editora online adjunta, para la nota del fenómeno; Tricia Gajitos, reportera, para el perfil del autor) · explicación atribuida por el medio a ABC News · video de Jaseel Peralasseri, «Jaseel Azeez», difundido en Instagram",
-      "id": "natural-ajman-espejismo-20261128",
       "lat": 25.41,
       "lon": 55.44,
       "lugar": "Frente a la costa de Ajman, Emiratos Árabes Unidos (grabado desde la playa de Ajman; punto no precisado por la fuente)",
@@ -1164,7 +1231,8 @@
       "rareza": "natural",
       "resumen": "Un video viral muestra un gran buque de carga que parece suspendido sobre el mar frente a la costa de Ajman, en los Emiratos Árabes Unidos, con una franja de agua más oscura bajo el casco que da la impresión de un hueco entre el barco y la superficie. Gulf News publicó dos notas sobre el caso el 28 de noviembre: una sobre el fenómeno, firmada por la editora online adjunta Lekshmy Pavithran, con marca de última actualización a las 05:59, y otra sobre el autor del material, firmada por la reportera Tricia Gajitos, actualizada a las 13:27; ninguna declara la zona horaria de esas horas ni da fecha de publicación original, de modo que la hora registrada aquí es la de esa primera actualización tal como la muestra la página. La explicación que ofrece el medio es un espejismo superior (superior mirage): diferencias de temperatura entre capas de aire curvan la luz al atravesarlas y hacen que los objetos lejanos se vean más altos de lo que están, a veces como si flotaran sobre el horizonte. Conviene ser explícito con la atribución, porque es el punto débil del caso: Gulf News atribuye esa explicación a ABC News y no cita a ningún meteorólogo, astrónomo ni institución, no menciona la Fata Morgana ni la inversión térmica por su nombre, no aparece nada del Centro Nacional de Meteorología de los Emiratos y el propio medio afirma que no hay confirmación ni declaración oficial de las autoridades emiratíes sobre el video. La segunda nota identifica al autor: Jaseel Peralasseri, conocido como Jaseel Azeez, fotógrafo y creativo freelance de 29 años, natural de Kozhikode (Kerala, India) y residente en Dubái desde hace un año, que grabó con su teléfono móvil durante una parada de apenas quince minutos en la playa de Ajman tras un trabajo, lo compartió primero en una historia de Instagram y vio el material superar el millón de visualizaciones en unas cuatro horas, los veinte millones y un millón de «me gusta» en menos de veinte horas y los 31 millones al momento de redactarse la nota. Quedan varios datos sin establecer: la fecha y la hora de la grabación, el punto exacto de la playa, la duración del video, el modelo del teléfono y si hubo edición, el nombre del buque y la distancia a la que estaba, y cualquier medición de temperatura o de inversión que respalde la explicación; la nota del fenómeno no identifica a quien grabó el material ni da cifras de alcance, y recoge que los propios usuarios se dividieron, con parte de ellos diciendo que seguían viendo el barco apoyado sobre el agua. Las coordenadas corresponden a la playa de Ajman de manera aproximada, porque las fuentes no precisan un punto.",
       "titulo": "Un buque de carga parece flotar sobre el mar frente a Ajman y lo explican como un espejismo superior",
-      "url": "https://gulfnews.com/uae/ajman/uae-cargo-ship-appears-to-float-above-sea-off-ajman-in-viral-mirage-video-1.500763779"
+      "url": "https://gulfnews.com/uae/ajman/uae-cargo-ship-appears-to-float-above-sea-off-ajman-in-viral-mirage-video-1.500763779",
+      "id": "natural-ajman-espejismo-20261128"
     },
     {
       "agua": false,
@@ -1200,14 +1268,14 @@
       "fechaEvento": "2026-11-27",
       "fechaPub": "2026-11-28T03:47:00Z",
       "fuente": "APA (Azerbaiyán), con la información atribuida a la agencia alemana DPA, sin firma personal · control de tráfico aéreo alemán",
-      "id": "de-colonia-bonn-dron-20261127",
       "lat": 50.8659,
       "lon": 7.1427,
       "lugar": "Aeropuerto de Colonia-Bonn, Renania del Norte-Westfalia, Alemania",
       "por": "tarea",
       "resumen": "El control aéreo alemán suspendió todos los despegues y aterrizajes en el aeropuerto de Colonia-Bonn después de detectar un vehículo aéreo no tripulado sobre las instalaciones «poco antes de las diez de la noche, hora local, del 27 de noviembre», y dio el «todo despejado» hacia las 00:30 del 28, de modo que la interrupción duró unas dos horas y media. Lo publicó la agencia azerbaiyana APA el 28 de noviembre a las 07:47 en hora local (03:47 UTC), con la información atribuida a la agencia alemana DPA y sin firma personal. El caso es escueto en datos y la propia nota lo reconoce: «No information has yet been released regarding the circumstances of the incident or the ownership of the drone», es decir, el aparato no fue identificado y no se ha informado de su procedencia ni de su propietario. Quedan sin establecer varios puntos sustanciales: quién detectó el dron y con qué medio, el minuto exacto de la detección, el número de aparatos, cuántos vuelos se vieron afectados, desviados o cancelados, y si hubo derribo o intervención policial; el único organismo citado es el control de tráfico aéreo alemán, que «investigated the incident», sin que aparezcan declaraciones de la policía federal (Bundespolizei) ni del propio aeropuerto. No hay video ni fotografía del objeto: la única imagen de la nota es genérica. La versión del mismo despacho en la agencia emiratí WAM no pudo abrirse desde esta ejecución, de modo que no fue posible contrastar datos entre coberturas. El descarte con calendarios de lanzamientos, reentradas y lluvias de meteoros no pudo completarse porque esas fuentes estuvieron inaccesibles en esta ejecución; en todo caso no aplican a un aparato que el propio control aéreo clasifica como dron detectado sobre un aeropuerto. Las coordenadas corresponden al aeropuerto de Colonia-Bonn.",
       "titulo": "Un dron no identificado cierra dos horas y media el aeropuerto de Colonia-Bonn, en Alemania",
-      "url": "https://en.apa.az/europe/drone-sighting-temporarily-halts-flights-at-germanys-cologne-bonn-airport-539038"
+      "url": "https://en.apa.az/europe/drone-sighting-temporarily-halts-flights-at-germanys-cologne-bonn-airport-539038",
+      "id": "de-colonia-bonn-dron-20261127"
     },
     {
       "agua": false,
@@ -1244,7 +1312,6 @@
       "fechaEvento": "2026-11-27",
       "fechaPub": "2026-11-28T01:13:53Z",
       "fuente": "KBTX (Rusty Surette), Texas · videos aportados por espectadores (Kellyh N., Andre R., Lachelle R., Karsyn K. y Krystla O.)",
-      "id": "cielo-bryan-paracaidistas-20261127",
       "lat": 30.628,
       "lon": -96.334,
       "lugar": "Bryan-College Station, Texas, Estados Unidos (descenso al estadio Kyle Field)",
@@ -1252,7 +1319,8 @@
       "rareza": "cielo",
       "resumen": "Varios vecinos del área de Bryan-College Station, en Texas, enviaron a la cadena KBTX videos de lo que describieron como bolas de fuego en el cielo nocturno del viernes 27 de noviembre: según el texto, «objetos brillantes que se desplazaban por el cielo nocturno y parecían dividirse en tres piezas luminosas». La nota, firmada por el reportero Rusty Surette y publicada el 27 de noviembre a las 19:13 hora central (01:13 UTC del 28), afirma que el episodio «estaba todo planeado» y que se trataba de tres paracaidistas con bengalas que descendieron al estadio Kyle Field como parte del programa del Lone Star Showdown, el partido entre Texas A&M y Texas. Conviene ser estricto con la atribución, porque es el punto débil del caso: el medio no cita a ninguna persona, club de paracaidismo, universidad ni autoridad que respalde esa explicación, de modo que la afirmación aparece sin fuente nombrada; lo único verificable que publica es que el propio reportero, en su cuenta de X, escribió que estaban escuchando las radios de emergencia y «nada indica una emergencia aérea ni nada similar». El registro audiovisual es real y múltiple: los videos los aportaron espectadores, acreditados solo por nombre de pila e inicial —«Kellyh N., Andre R., Lachelle R., Karsyn K. y Krystla O.»—, y la cadena publicó además un video propio. Quedan sin establecer la hora exacta del hecho, el nombre del grupo de paracaidistas, la confirmación independiente del salto y si las imágenes enviadas por los vecinos corresponden al mismo momento; la nota sitúa el hecho en «viernes por la noche» mientras la publicación de X que reproduce habla de «esta noche» y lleva fecha del 28. Las coordenadas corresponden al área de College Station de manera aproximada, porque la fuente no da un punto más preciso que la ciudad y el estadio.",
       "titulo": "Las tres bolas de fuego que inquietaron a Bryan-College Station, en Texas, eran paracaidistas con bengalas entrando al estadio",
-      "url": "https://www.kbtx.com/2026/11/28/fireball-seen-skies-over-bryan-college-station/"
+      "url": "https://www.kbtx.com/2026/11/28/fireball-seen-skies-over-bryan-college-station/",
+      "id": "cielo-bryan-paracaidistas-20261127"
     },
     {
       "agua": false,
@@ -1270,7 +1338,6 @@
       "fechaEvento": "",
       "fechaPub": "2026-11-27T20:01:00Z",
       "fuente": "Verificador de La República (Ricardo Colos), Perú · signatario de la IFCN",
-      "id": "montaje-peru-colombia-sismo-20261127",
       "lat": null,
       "lon": null,
       "lugar": "No declarado (atribuido falsamente a Perú; las imágenes corresponden al terremoto de Colombia de agosto de 2026)",
@@ -1278,7 +1345,8 @@
       "rareza": "montaje",
       "resumen": "El Verificador de La República, la unidad de verificación de datos del diario peruano, concluyó el 27 de noviembre que es falso un video que circulaba en redes sociales presentado como el registro de los efectos de los sismos recientes en Perú. El material es un montaje de varios fragmentos con derrumbes y daños en estructuras, y la publicación con mayor alcance, en Facebook, acumulaba más de 103.000 visualizaciones, 2.200 reacciones y más de 270 veces compartido. La diferencia con otros casos recientes de este feed es que aquí no hay inteligencia artificial: son imágenes reales sacadas de contexto. La verificación, firmada por Ricardo Colos, se apoya en una búsqueda inversa de cada fragmento. En el primero, grabado de día cuando el sismo peruano que la publicación invocaba fue de noche, aparece al fondo el cartel de «Tuluámotos S. A.», una red colombiana de concesionarios de motocicletas con sede en el Valle del Cauca, y la búsqueda inversa localizó el mismo video publicado en agosto, después del terremoto de Colombia. El segundo fragmento, una calle con daños, y el tercero, un edificio de tres pisos, aparecen en notas y publicaciones previas atribuidas a ese mismo sismo colombiano; el tercero ya se había usado antes para situarlo en Ayacucho y el propio equipo lo había desmentido. El argumento cronológico es el que cierra el caso: los registros son de agosto de 2026 y no pueden corresponder al sismo peruano del 20 de noviembre que la publicación les atribuía. Conviene anotar los límites del material consultado: la nota no identifica la cuenta que difundió el video, no da su duración ni dice cuándo empezó a circular en Perú, no precisa el día, el lugar exacto ni la magnitud del terremoto colombiano —solo el mes y el año— y no cita al Instituto Geofísico del Perú ni a ninguna otra fuente oficial sobre el sismo peruano. La página indica fecha de publicación del 27 de noviembre sin hora y una actualización a las 15:01; la hora registrada aquí es esa actualización convertida desde la hora de Perú.",
       "titulo": "Desmienten el video de los sismos en Perú: las imágenes son del terremoto de Colombia de agosto",
-      "url": "https://larepublica.pe/verificador/2026/11/27/es-falso-que-este-video-muestre-los-efectos-de-los-recientes-sismos-en-peru-las-imagenes-corresponden-al-terremoto-en-colombia-1634229"
+      "url": "https://larepublica.pe/verificador/2026/11/27/es-falso-que-este-video-muestre-los-efectos-de-los-recientes-sismos-en-peru-las-imagenes-corresponden-al-terremoto-en-colombia-1634229",
+      "id": "montaje-peru-colombia-sismo-20261127"
     },
     {
       "agua": false,
@@ -1319,14 +1387,14 @@
       "fechaEvento": "2024-12-16",
       "fechaPub": "2026-11-27T16:36:00Z",
       "fuente": "DroneXL (Haye Kesteloo) · informes de la Air Force Office of Special Investigations (AFOSI) publicados por el FBI en la entrega 1708151-000 y obtenidos por The Black Vault mediante la ley de libertad de información",
-      "id": "us-wright-patterson-fbi-20261127",
       "lat": 39.8261,
       "lon": -84.0484,
       "lugar": "Base aérea de Wright-Patterson, Dayton, Ohio, Estados Unidos",
       "por": "tarea",
       "resumen": "El portal especializado DroneXL publicó el 27 de noviembre, a las 11:36 hora del este (16:36 UTC), en una nota firmada por su director Haye Kesteloo, el contenido de siete páginas de informes de la Oficina de Investigaciones Especiales de la Fuerza Aérea de Estados Unidos (AFOSI) sobre tres noches de incursiones de drones en la base aérea de Wright-Patterson, en Ohio, entre el 11 y el 17 de diciembre de 2024. El archivero The Black Vault obtuvo los documentos por la ley de libertad de información y el FBI los publicó el 13 de noviembre con el número de entrega 1708151-000; todos llevan fecha de transmisión del 8 de septiembre de 2025 y los informes del 11 y del 16 de diciembre están etiquetados como dirigidos por el FBI, cuya carta de portada aclara que las tachaduras las hizo la AFOSI. Según The Black Vault, la AFOSI respondió primero que no tenía registros y, tras una apelación de julio de 2025, en enero de 2026 indicó que se habían enviado al FBI. El detalle operativo es concreto: la noche del 13 de diciembre un guardia describió un solo aparato de 30 a 60 centímetros, con cuerpo gris oscuro en forma de trébol y cuatro hélices protegidas, que hizo un bucle vertical «as if the sUAS was “performing tricks”», y después una formación de cuatro drones en diamante, separados unos treinta centímetros, a altura de farola, que apagaron sus luces al recibir el haz de la linterna del guardia, viraron juntos a la derecha, subieron a unos sesenta metros y se alejaron hacia la autopista 4 en unos siete segundos; durante ambos avistamientos las radios del guardia y de su compañero transmitían de forma amortiguada y distorsionada, y volvieron a funcionar cuando los aparatos se fueron. El control de tráfico aéreo de la base cerró el espacio aéreo a las 22:30 de ese día. La noche del 16 de diciembre, la más activa, hubo reportes entre las 21:38 y las 00:11 de patrullas de la base, un civil, un bombero y agentes de la AFOSI: patrullas que vieron entre cuatro y seis aparatos sobre el Museo Nacional de la Fuerza Aérea, la AFOSI que cifró en al menos seis los que merodeaban sobre la base, y un bombero con cámara térmica que contó cuatro, uno de ellos cerca del Centro Nacional de Inteligencia Aérea y Espacial. El valor del documento está tanto en lo que registra como en lo que no resuelve. Los tres casos figuran cerrados sin operador identificado, y la nota no dice quién decidió el cierre, en qué fecha ni con qué criterio. Las siete páginas no contienen ninguna prueba de las radios ni análisis de radiofrecuencia que explique los fallos. Los tamaños son incoherentes entre noches: un objeto de metro y medio por metro ochenta el 11 de diciembre frente a otro de treinta a sesenta centímetros dos días después. Un avistamiento reportado hacia las 22:08 del 13 de diciembre se descartó tras las entrevistas, porque los investigadores concluyeron que el guardia se había equivocado y no había visto nada. El único registro audiovisual que mencionan es un video de dieciséis segundos que las patrullas entregaron a los investigadores del supuesto aparato del 16 de diciembre, y en él se ven luces de punta de ala rojas y verdes y un destello rojo de baliza, es decir, las de una aeronave; a las 23:34 las patrullas reportaron además un avión en aproximación baja a unos 150 metros sobre la pista. La nota no dice que ese video se haya publicado y no incluye ninguna imagen de los aparatos. Hay también relatos en conflicto que el archivo no concilia: la policía de Metro Parks de Dayton reportó un dron rumbo a la base a las 23:10 y después afirmó que ninguna de sus patrullas vio uno, y las policías de Fairborn y Riverside, el control de tráfico aéreo y la gestión del aeródromo dicen no haber visto nada. The Black Vault sostiene que registros de la autoridad de aviación civil mostraron entre siete y diecisiete blancos de radar la noche del 16, un dato que los informes no mencionan y que esta cobertura no verifica. La búsqueda del piloto llegó a revisar vehículos aparcados fuera de la base con imágenes de cámaras Flock Safety y a entrevistar al propietario registrado de uno, que dijo prestarlo y tener solo un dron de aficionado de quince a veinte centímetros; el archivo no vincula a esa persona ni a ninguna otra con los avistamientos. No se nombra a ninguno de los guardias ni agentes.",
       "titulo": "Los informes del FBI y la AFOSI sobre los drones de Wright-Patterson se cierran sin identificar a ningún operador",
-      "url": "https://dronexl.co/2026/11/27/fbi-files-wright-patterson-drone-incursions-cases-closed-no-operator/"
+      "url": "https://dronexl.co/2026/11/27/fbi-files-wright-patterson-drone-incursions-cases-closed-no-operator/",
+      "id": "us-wright-patterson-fbi-20261127"
     },
     {
       "agua": false,
@@ -1348,7 +1416,6 @@
       "fechaEvento": "",
       "fechaPub": "2026-11-27T16:19:00Z",
       "fuente": "TuNota (Belmaris Sierra), Honduras, portal de Digital Media TVC · análisis de la plataforma What the Fact, generado con IA según su propia página, que a su vez cita a Newschecker, Mashable Middle East y Serambinews",
-      "id": "montaje-burj-khalifa-20261127",
       "lat": null,
       "lon": null,
       "lugar": "No declarado (atribuido falsamente a Dubái, Emiratos Árabes Unidos)",
@@ -1356,7 +1423,8 @@
       "rareza": "montaje",
       "resumen": "El portal hondureño TuNota publicó el 27 de noviembre, a las 10:19 de la mañana en hora local, una nota firmada por Belmaris Sierra sobre un video viral en el que la torre Burj Khalifa de Dubái se inclina y se desploma tras un supuesto terremoto. La conclusión que recoge es que el clip está creado con inteligencia artificial y que el edificio sigue en pie. Conviene ser explícito con la cadena de atribución, porque es el punto débil del caso: TuNota no hace verificación propia, sino que cita un análisis de la plataforma What the Fact del mismo 27 de noviembre, cuyo veredicto la propia página declara generado con inteligencia artificial a partir de fragmentos de otros desmentidos que reconoce no haber leído completos. Las pruebas que llegan por esa vía son el detector Hive v3, con una puntuación de 0,997 de probabilidad de contenido generado con IA, y la coincidencia con los desmentidos de Newschecker (India), Mashable Middle East y Serambinews, tres coberturas que no pudieron abrirse desde esta ejecución. Las señales visuales que se citan son concretas: el edificio cae como una estructura rígida, sin deformación ni daños progresivos, los vehículos y las construcciones del entorno permanecen intactos y la silueta que se derrumba no corresponde al perfil escalonado real de la torre; se menciona además una transmisión en directo de YouTube del 26 de noviembre con el edificio iluminado y en pie, que la propia What the Fact dice no haber verificado de forma independiente. El video lleva una marca de agua «@SYFR.WAV» y la publicación original, en X, pedía a la inteligencia artificial de la plataforma que verificara las imágenes. Quedan varios datos sin establecer y una contradicción: TuNota dice primero que el video circula en redes «como Facebook» y después que la publicación original apareció en X; no da el nombre de la cuenta, ni visualizaciones, reacciones o veces compartido, ni la duración del clip, ni cuándo empezó a circular, ni quién lo creó. Sobre el sismo, la nota afirma que no hay registros de un terremoto significativo en la zona de Dubái en los últimos días de noviembre de 2026, pero no nombra la fuente de ese dato y no cita a ningún centro sismológico ni autoridad de los Emiratos. No se asignan coordenadas porque el video no documenta ningún hecho real.",
       "titulo": "Circula un video del derrumbe del Burj Khalifa tras un supuesto sismo en Dubái y lo señalan como hecho con IA",
-      "url": "https://www.tunota.com/entretenimiento/que-paso-hoy-en-el-burj-khalifa-de-dubai-hubo-un-terremoto-circula-video-2026-11-27"
+      "url": "https://www.tunota.com/entretenimiento/que-paso-hoy-en-el-burj-khalifa-de-dubai-hubo-un-terremoto-circula-video-2026-11-27",
+      "id": "montaje-burj-khalifa-20261127"
     },
     {
       "agua": false,
@@ -1382,7 +1450,6 @@
       "fechaEvento": "",
       "fechaPub": "2026-11-27T14:22:36Z",
       "fuente": "Wisevoter (sin firma), que declara apoyarse en información reportada por The Express Tribune de Pakistán · detectores Uncov AI y Deploy Detect",
-      "id": "montaje-china-examen-ia-20261127",
       "lat": null,
       "lon": null,
       "lugar": "No declarado (atribuido genéricamente a China, sin localidad ni centro educativo)",
@@ -1390,7 +1457,8 @@
       "rareza": "montaje",
       "resumen": "Un video que circuló desde el jueves 26 de noviembre en cuentas de Facebook, Instagram, X y TikTok, presentado como prueba de que China había instalado techos de cristal para vigilar a los estudiantes y evitar copias en los exámenes, está evaluado como material generado con inteligencia artificial. Lo recoge el portal Wisevoter en una nota sin firma publicada el 27 de noviembre a las 14:22 UTC, que declara apoyarse en información reportada por The Express Tribune de Pakistán; la cobertura original de ese diario no pudo abrirse desde esta ejecución, de modo que la cadena de atribución es de segunda mano y conviene tomarla como tal. Las pruebas que llegan por esa vía son tres: dos detectores, Uncov AI con una puntuación de confianza del 92 % y Deploy Detect con una probabilidad del 84,3 %; una búsqueda inversa que localizó una versión en TikTok con la etiqueta «Contains AI-generated media»; y dos señales visuales concretas, varias sillas del salón de examen que parecen tener solo dos patas y los dedos del vigilante deformados y entrelazados de forma antinatural. La propia nota marca el límite de esa evidencia: «Detection tools provide probability estimates rather than proof of origin, and the original creator remains unidentified», es decir, los detectores dan estimaciones de probabilidad y no prueba del origen, y el autor del video sigue sin identificarse. El alcance se describe solo como «millions of views across major platforms», sin cifras de visualizaciones ni de veces compartido en ninguna plataforma concreta. Entre las cuentas que lo difundieron se mencionan dos vinculadas a Kaff Digital, en Karachi, e Intel Region, en Nigeria, sin más información sobre ellas. Quedan sin establecer la primera publicación, dónde y cuándo se grabó el material, qué verificadores en concreto hicieron el análisis más allá de la mención general al diario paquistaní, y si el video es falso por completo o solo en parte: la nota se limita a decir que evaluaron las imágenes como generadas con IA. El contexto de fondo que añade la página —reconocimiento facial e inhibidores de señal en el examen nacional gaokao desde 2017, y cámaras con inteligencia artificial en una escuela de Hangzhou en 2018— se refiere a hechos previos y no a este video. No se asignan coordenadas porque el material no documenta ningún hecho real.",
       "titulo": "Señalan como hecho con IA el video viral del «techo de cristal» para vigilar exámenes en China",
-      "url": "https://wisevoter.com/world/2026/11/27/viral-china-exam-glass-roof-video-ai-generated"
+      "url": "https://wisevoter.com/world/2026/11/27/viral-china-exam-glass-roof-video-ai-generated",
+      "id": "montaje-china-examen-ia-20261127"
     },
     {
       "agua": false,
@@ -1412,14 +1480,14 @@
       "fechaEvento": "2026-11-01",
       "fechaPub": "2026-11-27T10:15:16Z",
       "fuente": "Mundo Misterioso (mundomisterioso.net, sin firma personal), que cita al agregador UFO Sightings Daily y, de forma genérica, al NUFORC · video incrustado desde YouTube sin autor identificado",
-      "id": "sk-dobsina-ovni-20261127",
       "lat": 48.8208,
       "lon": 20.3661,
       "lugar": "Dobšiná, región de Košice, Eslovaquia (punto no precisado por la fuente)",
       "por": "tarea",
       "resumen": "El portal de divulgación Mundo Misterioso publicó el 27 de noviembre a las 11:15 hora de Europa central (10:15 UTC) un video de 4 minutos y 29 segundos, incrustado desde YouTube, de un objeto luminoso en el cielo de la localidad de Dobšiná, en la región de Košice, Eslovaquia. Según el texto, el hecho ocurrió el 1 de noviembre de 2026, justo después de la puesta del sol y con cielo azul oscuro, y un testigo describió «un triángulo oscuro con tres luces en su parte inferior», blancas y con destellos rojos intermitentes, que se desplazaba de manera irregular y que, «tras alcanzar velocidades extremas, era capaz de detenerse en seco». El caso es muy débil en verificación y conviene tomarlo con reservas. No hay fuente primaria ni cobertura de ningún medio eslovaco: el portal atribuye el relato a «los reportes recogidos por NUFORC» pero no cita ningún número de caso y el único enlace de origen es al agregador UFO Sightings Daily. No se identifica a la testigo —el texto la trata primero en masculino y después en femenino—, no se da el número de testigos, ni la hora, ni quién grabó el video, ni el canal o la fecha de subida en YouTube, y no hay pronunciamiento de ninguna autoridad, aviación civil ni fuerza armada eslovaca. Tampoco se ofrece ninguna explicación convencional: la única interpretación es la del propio redactor, que deduce «tecnología avanzada y silenciosa» del hecho de que el objeto no parezca usar hélices ni motores a reacción, lo que es una inferencia y no un dato. Hay además dos tensiones internas: el relato habla de tres luces mientras el propio texto admite que en el video se ve «una única luz brillante debido a la distancia», y el titular promete «movimientos imposibles» que en el cuerpo solo se sostienen en la descripción del testigo, sin una sola medición de velocidad, altitud, distancia ni rumbo. El portal tampoco explica por qué publica el 27 de noviembre un hecho del 1. El descarte con calendarios no pudo completarse: las fuentes de lanzamientos y reentradas consultadas en esta ejecución no pudieron abrirse, y el boletín de meteoros que sí se leyó cubre del 21 al 27 de noviembre, no el 1; en todo caso, un objeto que se detiene en seco en el aire no corresponde al perfil de un meteoro. Las coordenadas corresponden a Dobšiná de manera aproximada.",
       "titulo": "Circula un video de cuatro minutos y medio de una luz sobre Dobšiná, en Eslovaquia, sin autor ni fuente local",
-      "url": "https://mundomisterioso.net/2026/11/ovni-brillante-eslovaquia-video-uap.html"
+      "url": "https://mundomisterioso.net/2026/11/ovni-brillante-eslovaquia-video-uap.html",
+      "id": "sk-dobsina-ovni-20261127"
     },
     {
       "agua": false,
@@ -1456,14 +1524,14 @@
       "fechaEvento": "2026-11-26",
       "fechaPub": "2026-11-27T09:09:06Z",
       "fuente": "Estrella Digital (Nieves García), España · registro de la Red de Investigación sobre Bólidos y Meteoritos (SPMN-CSIC) · fotografía de Miguel A. García",
-      "id": "es-bolido-spmn-20261126",
       "lat": null,
       "lon": null,
       "lugar": "Sur de España (estaciones de Estepa, Sevilla, y Sanlúcar de Barrameda, Cádiz)",
       "por": "tarea",
       "resumen": "La Red de Investigación sobre Bólidos y Meteoritos (SPMN-CSIC) registró un fenómeno luminoso sobre el sur de España en la madrugada del jueves 26 de noviembre, a las 00:52:10 UTC (01:52:10 en la España peninsular), con la designación SPMN261126B. Lo publicó Estrella Digital el 27 de noviembre a las 10:09 en hora de España (09:09 UTC), en una nota firmada por Nieves García que se apoya en el registro oficial de la red y no en reportería propia. Dos estaciones de Andalucía captaron el bólido, una en Estepa (Sevilla) y otra en Sanlúcar de Barrameda (Cádiz), y la red le atribuye una magnitud absoluta de -8 «con un margen de incertidumbre de una unidad» y vincula su origen con las Púpidas de noviembre, la corriente identificada como NPU. El medio precisa que el rango de observación abarca Andalucía, Castilla-La Mancha, Extremadura, la Región de Murcia y el sur de Portugal, y advierte expresamente que eso «no implica que el objeto sobrevolara necesariamente todos esos territorios ni que existan testimonios confirmados de avistamientos en cada uno de ellos». El caso es sólido en la atribución institucional y escueto en datos de vuelo: no se publican altura inicial, velocidad, punto de extinción, duración ni trayectoria, no se nombra a ningún investigador ni cargo del CSIC, y la nota señala que «la información publicada no confirma la recuperación de ningún meteorito». El registro disponible es una fotografía del bólido tomada desde Sanlúcar de Barrameda y acreditada a Miguel A. García; la nota no menciona video. No se asignan coordenadas porque la fuente no da la trayectoria del objeto y solo sitúa las dos estaciones que lo detectaron.",
       "titulo": "La red del CSIC registra un bólido de magnitud -8 sobre el sur de España y lo asocia a las Púpidas de noviembre",
-      "url": "https://www.estrelladigital.es/sociedad/bolido-csic-cielo-espana-pupidas-noviembre-2026/20261127100906453974.html"
+      "url": "https://www.estrelladigital.es/sociedad/bolido-csic-cielo-espana-pupidas-noviembre-2026/20261127100906453974.html",
+      "id": "es-bolido-spmn-20261126"
     },
     {
       "agua": false,
@@ -1495,7 +1563,6 @@
       "fechaEvento": "2026-11-24",
       "fechaPub": "2026-11-27T08:33:00Z",
       "fuente": "Asianet Newsable (Shweta Kumari), con los datos atribuidos al portal brasileño Mediatiko · alerta roja del INMET · video de cámara de seguridad de autor no identificado",
-      "id": "cielo-ponta-grossa-destello-20261124",
       "lat": -25.0945,
       "lon": -50.1633,
       "lugar": "Ponta Grossa, Paraná, Brasil (punto de la calle no precisado por la fuente)",
@@ -1503,7 +1570,8 @@
       "rareza": "cielo",
       "resumen": "Una grabación de cámara de seguridad que muestra un destello luminoso cruzando una calle en una fracción de segundo circula desde el 24 de noviembre en Brasil y la recogió el 27 de noviembre el portal indio Asianet Newsable, en una nota firmada por Shweta Kumari y publicada a las 14:03 hora de la India. Según ese texto, que atribuye los datos a un reporte del portal brasileño Mediatiko y no a reportería propia, las imágenes se grabaron «alrededor de las 18:34 hora local» del 24 de noviembre en la ciudad de Ponta Grossa, en el estado de Paraná, y vecinos citados por Mediatiko dijeron que el resplandor iluminó brevemente toda la calle justo antes de que empezara a llover. El contexto meteorológico es concreto: el Instituto Nacional de Meteorología de Brasil (INMET) había emitido una alerta de nivel rojo para Ponta Grossa a las 18:22, doce minutos antes del momento en que se habría captado el video, y la prensa local reportó rachas fuertes de viento que derribaron un árbol en la zona central. El caso es muy débil en verificación. No hay pronunciamiento de ninguna autoridad ni de ningún especialista sobre el destello mismo: el medio solo enumera especulaciones —un insecto cerca del lente, un fenómeno atmosférico o eléctrico asociado a la tormenta, un fenómeno celeste inusual o un ovni— y afirma expresamente que no puede verificar de forma independiente la autenticidad del video ni descartar que haya sido alterado digitalmente. Tampoco se identifica a quien grabó el material, al dueño de la cámara ni a la cuenta que lo publicó primero: la publicación incrustada no cargó, el crédito de la imagen es simplemente «X» y los vecinos citados por Mediatiko son anónimos. No se da la duración del clip, la resolución ni el punto exacto de la calle, la nota no etiqueta la zona horaria de esa hora local y la cobertura original de Mediatiko no pudo abrirse desde esta ejecución, igual que la nota del portal OVNI Hoje sobre el mismo caso. El descarte con calendarios no pudo completarse: las fuentes de lanzamientos, reentradas y lluvias de meteoros consultadas no pudieron abrirse en esta ejecución, de modo que el caso no se cruzó con ellas; en todo caso la coincidencia que sí está documentada es la tormenta. Las coordenadas corresponden al centro de Ponta Grossa de manera aproximada.",
       "titulo": "Un destello recorre una calle de Ponta Grossa, en Brasil, doce minutos después de una alerta roja de tormenta",
-      "url": "https://newsable.asianetnews.com/world/mysterious-blinding-light-streak-captured-on-cctv-in-brazil-ufo-the-flash-video-articleshow-28sc3om"
+      "url": "https://newsable.asianetnews.com/world/mysterious-blinding-light-streak-captured-on-cctv-in-brazil-ufo-the-flash-video-articleshow-28sc3om",
+      "id": "cielo-ponta-grossa-destello-20261124"
     },
     {
       "agua": false,
@@ -1531,7 +1599,6 @@
       "fechaEvento": "",
       "fechaPub": "2026-11-27T07:52:00Z",
       "fuente": "Red Uno de Bolivia (Greyss Nery Pinaya Acarapi), con información atribuida a El Heraldo de México · video de cámara de seguridad aportado por un mecánico que pidió reserva de identidad · difusión de Jaime Maussan",
-      "id": "mx-juarez-pterodactilo-20261127",
       "lat": 31.6904,
       "lon": -106.4245,
       "lugar": "Ciudad Juárez, Chihuahua, México (punto no precisado por la fuente)",
@@ -1539,7 +1606,8 @@
       "rareza": "cielo",
       "resumen": "Red Uno de Bolivia publicó el 27 de noviembre, en una nota firmada por Greyss Nery Pinaya Acarapi y con la información atribuida a El Heraldo de México, que el periodista e investigador Jaime Maussan dio a conocer un segundo video del supuesto «pterodáctilo» de Ciudad Juárez. El material es una grabación de circuito cerrado que, según la nota, muestra «el desplazamiento de una criatura alada cruzando el cuadro de derecha a izquierda», a muy baja altura sobre la mancha urbana y con las luces nocturnas de la ciudad al fondo. Quien lo aportó es un mecánico que pidió mantener su identidad bajo reserva: dice haber encontrado las imágenes por casualidad al revisar las cámaras de su taller y reconoce que «las imágenes de circuito cerrado son de baja calidad»; el reloj de la cámara marcaba las 20:45, dos horas antes del video que grabó Isaac Arteaga y que, según el texto, «dio la vuelta al mundo». El caso es muy débil en verificación. La única valoración es la de Maussan, que sostiene que la silueta es «exactamente la misma» que la del registro anterior y que por tanto se trataría del mismo animal, sin que la nota describa el método de esa comparación; los escépticos, a quienes el medio no nombra, apuntan a «un ave nocturna de gran envergadura distorsionada por la baja resolución de las cámaras de seguridad». No se cita a ningún biólogo, astrónomo, autoridad aeronáutica ni policía, no se identifica al mecánico ni su taller, no se da dirección ni punto de grabación, no se explica cómo llegó el material a Maussan y no se indica dónde ni cuándo lo presentó; tampoco se enlaza el video original ni el de Arteaga. Ninguna de las dos grabaciones tiene fecha declarada —solo la hora del reloj de la cámara, sin fecha— por lo que no se registra fecha de evento y no fue posible cruzar el caso con calendarios de lanzamientos, reentradas ni lluvias de meteoros; en esta ejecución, además, las fuentes de esos calendarios no pudieron abrirse. La hora de publicación aparece en la página como 7:52 del 27 de noviembre sin indicar zona horaria. Las coordenadas corresponden a Ciudad Juárez de manera aproximada.",
       "titulo": "Un segundo video de cámara de seguridad del presunto «pterodáctilo» de Ciudad Juárez, difundido por Jaime Maussan",
-      "url": "https://reduno.com.bo/tendencias/jaime-maussan-revela-un-segundo-video-del-presunto-pterodactilo-grabado-en-ciudad-juarez-2026112763746"
+      "url": "https://reduno.com.bo/tendencias/jaime-maussan-revela-un-segundo-video-del-presunto-pterodactilo-grabado-en-ciudad-juarez-2026112763746",
+      "id": "mx-juarez-pterodactilo-20261127"
     },
     {
       "agua": false,
@@ -1593,14 +1661,14 @@
       "fechaEvento": "2026-11-27",
       "fechaPub": "2026-11-27T05:00:00Z",
       "fuente": "Reuters (Jekaterina Golubkova y Janis Laizans; edición de Christopher Cushing y Saad Sayeed), publicado por KFGO y Yahoo News · Euronews en español (Simon Ormiston, con AFP), con el comunicado de las Fuerzas Armadas Nacionales de Letonia (NBS) y datos de la cadena LSM · López-Dóriga (JP, con información de EFE) para la reacción rusa",
-      "id": "lv-ludza-dron-20261127",
       "lat": 56.5447,
       "lon": 27.7186,
       "lugar": "Municipios de Ludza y Balvi, este de Letonia",
       "por": "tarea",
       "resumen": "Las Fuerzas Armadas de Letonia informaron, en un comunicado recogido por Reuters, de que un dron no identificado violó brevemente el espacio aéreo del país en la madrugada del viernes 27 de noviembre. Según el despacho —reportería de Jekaterina Golubkova y Janis Laizans, edición de Christopher Cushing y Saad Sayeed, publicado a las 05:00 UTC— se emitió primero una alerta por violación del espacio aéreo para el municipio de Ludza, en el este del país, que se levantó poco después, y a continuación una alerta de menor amenaza para el municipio de Balvi, al norte de Ludza, que también se revirtió. En respuesta se desplegaron cazas de la OTAN y un dron interceptor. La cobertura de Euronews en español, firmada por Simon Ormiston con material de AFP y publicada el 27 de noviembre a las 13:03 CET, añade los tiempos y varios datos que faltaban en el primer despacho: las Fuerzas Armadas Nacionales (NBS) declararon amenaza aérea en Ludza a las 2:30 de la madrugada en hora local (00:30 GMT), con alerta naranja a los vecinos del municipio, que la NBS describe como amenaza confirmada; la alerta se levantó a las 2:55 y pasó a aviso amarillo para Balvi, que terminó hacia las 3:30 según la cadena LSM citando a las fuerzas armadas. El dron se detectó cerca de la frontera con Rusia, en el municipio de Ludza, y los cazas que respondieron pertenecen a la misión de policía aérea de la OTAN en los Estados bálticos, sin que la nota precise de qué países eran; el dron interceptor letón regresó a su punto de lanzamiento tras el vuelo y no se menciona ningún derribo. La NBS envió unidades adicionales de defensa aérea a la frontera oriental y advirtió de que drones extranjeros podrían volver a entrar; como contexto, Euronews recuerda que este año se derribaron drones sobre Letonia dos veces, por cazas franceses en junio y por aviones aliados sobre Balvi en agosto. Lo que sigue sin establecerse es sustancial: la NBS no indicó de dónde procedía el aparato, no se da su tipo, modelo ni tamaño, no se precisa el punto exacto de entrada ni la distancia a la frontera, no se dice si se perdió el rastro o dónde acabó, no se nombra a ningún portavoz con cargo y no se ha publicado video ni fotografía del dron; las imágenes de las coberturas son de archivo. El despacho de Reuters sitúa el episodio en el contexto de la preocupación por la extensión de la guerra en Ucrania más allá de sus fronteras y añade dos hechos del entorno: ese mismo día la región rusa de Leningrado repelía un ataque con drones, y su gobernador, Alexander Drozdenko, afirmó que se derribaron más de cuarenta aparatos, sin que Reuters establezca relación alguna entre ambos hechos; y Polonia había acusado el martes a Moscú de violar deliberadamente su espacio aéreo. Del lado ruso, López-Dóriga publicó el 27 de noviembre a las 22:28 UTC, con información de EFE y firma «JP», que el Ministerio de Exteriores ruso, por boca de su portavoz María Zajárova, acusó a Letonia de querer provocar una «guerra abierta» por la escalada en el Báltico, sostuvo que los países bálticos ceden espacio aéreo a drones ucranianos y criticó los ejercicios de la OTAN en Letonia; esa nota no aporta ningún dato nuevo sobre el dron ni recoge un pronunciamiento ruso sobre este episodio en concreto. Las coordenadas corresponden al municipio de Ludza de manera aproximada, porque las fuentes no dan un punto concreto y la segunda alerta afectó a Balvi.",
       "titulo": "Un dron no identificado viola el espacio aéreo de Letonia y la OTAN responde con cazas y un dron interceptor",
-      "url": "https://kfgo.com/2026/11/26/drone-briefly-violates-latvian-airspace-latvian-armed-forces-say/"
+      "url": "https://kfgo.com/2026/11/26/drone-briefly-violates-latvian-airspace-latvian-armed-forces-say/",
+      "id": "lv-ludza-dron-20261127"
     },
     {
       "agua": false,
@@ -1622,13 +1690,13 @@
       "fechaEvento": "2026-11-04",
       "fechaPub": "2026-11-27T00:26:33Z",
       "fuente": "Expreso de Tamaulipas (sin firma, con información de El Heraldo de México) · video atribuido a Gabriel Contreras y difundido por Jaime Maussan en X el 24 de noviembre",
-      "id": "mx-monterrey-esfera-20261104",
       "lat": 25.6866,
       "lon": -100.3161,
       "lugar": "Monterrey, Nuevo León, México (punto no precisado por la fuente)",
       "por": "tarea",
       "resumen": "El portal Expreso de Tamaulipas publicó el 26 de noviembre, a las 18:26 hora del centro de México, un video de una esfera de apariencia metálica y color plateado suspendida a plena luz del día sobre el cielo de Monterrey, Nuevo León. Según la nota, la grabación la atribuye a un usuario identificado como Gabriel Contreras y corresponde al 4 de noviembre de 2026; el material lo difundió el periodista y ufólogo Jaime Maussan en su cuenta de X el 24 de noviembre con el texto «¡Un nuevo avistamiento en Monterrey!». El texto describe un objeto de silueta definida, sin hélices, cables ni estructuras visibles, que avanza a ritmo constante y de pronto se detiene en el aire, estático, sin que el viento parezca empujarlo. El caso es muy débil en verificación: la nota no está firmada, declara basarse en información de El Heraldo de México, no da hora del avistamiento ni un punto más preciso que la ciudad, y no aporta tamaño, altitud, distancia, duración, dirección ni datos del equipo con que se grabó; tampoco publica metadatos del archivo original ni un enlace verificable al video. No hay análisis de ningún especialista: el propio portal afirma que ninguna autoridad aeronáutica o meteorológica local emitió reporte oficial sobre objetos no identificados en Monterrey en esa fecha, sin citar la fuente de esa afirmación, y las únicas hipótesis que recoge —efectos ópticos o globos de helio que reflejan la luz solar— son comentarios de usuarios en redes. El descarte con calendarios no pudo completarse: los listados de lanzamientos y de lluvias de meteoros consultados en esta ejecución cubren la segunda mitad de noviembre y no la fecha del avistamiento, el 4 de noviembre, de modo que no se cruzó el caso con lanzamientos, reentradas ni flujos de meteoros de esa fecha; en todo caso, una esfera que se detiene en el aire de día no corresponde al perfil de ninguno de esos fenómenos. Las coordenadas corresponden al centro de Monterrey de manera aproximada.",
-      "titulo": "Una esfera plateada filmada de día sobre Monterrey, difundida por Jaime Maussan"
+      "titulo": "Una esfera plateada filmada de día sobre Monterrey, difundida por Jaime Maussan",
+      "id": "mx-monterrey-esfera-20261104"
     },
     {
       "agua": false,
@@ -1664,14 +1732,14 @@
       "fechaEvento": "2026-11-26",
       "fechaPub": "2026-11-27T00:00:00Z",
       "fuente": "Clima ao Vivo (Thalyta Araújo), Brasil · red de cámaras de monitoreo de Clima ao Vivo",
-      "id": "br-ceara-pernambuco-meteoro-20261126",
       "lat": null,
       "lon": null,
       "lugar": "Juazeiro do Norte, Penaforte y Jaguaruana (Ceará) y Araripina y Floresta (Pernambuco), Brasil",
       "por": "tarea",
       "resumen": "Un meteoro cruzó el cielo del nordeste brasileño en la noche del jueves 26 de noviembre, «às 19h52 (horário de Brasília) 22h52 UTC», y quedó registrado por cinco cámaras de monitoreo de la red del portal meteorológico Clima ao Vivo repartidas entre dos estados: Juazeiro do Norte, Penaforte y Jaguaruana, en Ceará, y Araripina y Floresta, en Pernambuco. La nota, publicada el 27 de noviembre y firmada por Thalyta Araújo, describe que «el brillo llamó la atención al inicio de la noche, en una franja que conectó distintos puntos del interior nordestino» y enlaza el video de sus propias cámaras, sin acreditarlo a una persona. El caso tiene registro audiovisual real y múltiple pero es muy pobre en datos instrumentales: el medio no da magnitud, altura, velocidad, radiante ni trayectoria calculada, no atribuye el fenómeno a ningún flujo de meteoros, no menciona caída de fragmentos y no cita a BRAMON, a ningún observatorio ni a ningún especialista; apunta solo que «los ángulos distintos ayudan a reconstruir el camino aparente del objeto», que es una explicación general y no un cálculo hecho para este evento. La página no publica hora de publicación ni declara zona horaria para ella, de modo que la hora registrada aquí es un marcador de medianoche sobre la fecha que sí consta; hay además una incoherencia menor entre el texto y la URL, que fechan el hecho el 26, y los metadatos de la imagen, que llevan «27-11-26». No se asignan coordenadas porque el fenómeno se vio en una franja amplia entre dos estados y la fuente no precisa la ubicación exacta de cada cámara.",
       "titulo": "Cinco cámaras de monitoreo filman un meteoro sobre Ceará y Pernambuco, en el nordeste de Brasil",
-      "url": "https://www.climaaovivo.com.br/noticias/meteoro-risca-o-ceu-do-ceara-e-de-pernambuco-e-e-registrado-por-cameras-de-monitoramento-veja-o-video-26-11-26"
+      "url": "https://www.climaaovivo.com.br/noticias/meteoro-risca-o-ceu-do-ceara-e-de-pernambuco-e-e-registrado-por-cameras-de-monitoramento-veja-o-video-26-11-26",
+      "id": "br-ceara-pernambuco-meteoro-20261126"
     },
     {
       "agua": false,
@@ -1718,14 +1786,14 @@
       "fechaEvento": "",
       "fechaPub": "2026-11-27T00:00:00Z",
       "fuente": "ENCOUNT (ENCOUNT編集部, sin firma personal) · video de Tooru Seino (清野とおる) publicado en su cuenta de X @seeeeeeeeeeeeno",
-      "id": "jp-hanno-ovni-20261127",
       "lat": 35.8558,
       "lon": 139.3278,
       "lugar": "Hanno, prefectura de Saitama, Japón (punto no precisado por la fuente)",
       "por": "tarea",
       "resumen": "El portal japonés de entretenimiento ENCOUNT publicó el 27 de noviembre, en una nota firmada solo por su redacción (ENCOUNT編集部), que el dibujante de manga Tooru Seino (清野とおる), autor de «Tokio-to Kita-ku Akabane» y marido de la actriz Danmitsu, difundió en su cuenta de X (@seeeeeeeeeeeeno) un video de 36 segundos, grabado con zoom, de un objeto que emitía luz en el cielo nocturno de Hanno, en la prefectura de Saitama. En la publicación del 25 de noviembre, Seino contaba que había pasado el fin de semana en Hanno por trabajo y añadía, según el texto que cita ENCOUNT, que «además, volaba algo que parecía un OVNI, y pensándolo bien, Hanno es lo mejor». La difusión fue considerable: la nota habla de más de 1.930.000 reproducciones y 24.000 «me gusta» —la cifra de 2,4万 del titular corresponde a los «me gusta», no a las visualizaciones—, mientras que las cifras de repost y de comentarios no se publican. En una segunda publicación, acompañada de una imagen fija, el propio Seino describe el movimiento: el objeto apareció por el suroeste (南西方面), se mantuvo unos momentos quieto en el aire y después desapareció hacia el este (東方面). El caso es muy débil en verificación. La única hipótesis es la del propio autor, que dice no esperar tanta reacción, señala que hay una base cercana y supone que podría tratarse de un entrenamiento relacionado o de una broma; no hay pronunciamiento de la Agencia Meteorológica de Japón, de la Fuerza Aérea de Autodefensa, de la autoridad de aviación civil, ni de ningún astrónomo o especialista. ENCOUNT tampoco describe la forma, el color ni el número de objetos —solo los llama «飛行物体», objeto volador, en singular— no publica metadatos del archivo original y no da la hora de la grabación, solo que era de noche. La fecha del hecho no queda establecida: la publicación es del 25 de noviembre y se refiere a un fin de semana anterior, por lo que no se registra fecha de evento. Las explicaciones que recoge la nota son comentarios de usuarios, no de instituciones: varios mencionan la base aérea de Iruma de la Fuerza Aérea de Autodefensa en vuelos nocturnos, aviones militares estadounidenses operando desde Yokota y un avión de transporte despegado de esa base, y uno dice haber pensado en una cometa con luces (電飾カイト). La nota no da hora de publicación, solo la fecha, y la versión del mismo caso en Livedoor y en Yahoo! Japón —atribuida a Nikkan Sports— no pudo abrirse desde esta ejecución, de modo que no fue posible contrastar datos entre coberturas. Las coordenadas corresponden al centro de la ciudad de Hanno de manera aproximada, porque la fuente no precisa barrio ni punto de grabación.",
       "titulo": "Un dibujante de manga filma 36 segundos de un objeto luminoso sobre Hanno, en Saitama, y el video se vuelve viral en Japón",
-      "url": "https://encount.press/archives/1105485/"
+      "url": "https://encount.press/archives/1105485/",
+      "id": "jp-hanno-ovni-20261127"
     },
     {
       "agua": true,
@@ -1747,7 +1815,6 @@
       "fechaEvento": "",
       "fechaPub": "2026-11-26T17:15:00Z",
       "fuente": "California Post / New York Post (Marina Peña), publicado también en Yahoo News · California State Parks, distrito Orange Coast · Departamento de Herpetología del San Diego Natural History Museum",
-      "id": "mar-bolsa-chica-serpiente-20261126",
       "lat": 33.6903,
       "lon": -118.0353,
       "lugar": "Bolsa Chica State Beach, Huntington Beach, condado de Orange, California, Estados Unidos",
@@ -1755,7 +1822,8 @@
       "rareza": "mar",
       "resumen": "Personal del sistema de parques estatales de California encontró el domingo una serpiente marina de vientre amarillo (yellow-bellied sea snake) en Bolsa Chica State Beach, en el condado de Orange, California, según una nota firmada por Marina Peña y publicada el 26 de noviembre con marca de actualización a las 17:15 UTC, cuyo enlace canónico apunta al New York Post en su edición de California. El animal estaba vivo pero con poca energía y, de acuerdo con el relato de California State Parks, no se esperaba que sobreviviera: estos ejemplares suelen llegar a la orilla en mal estado y morir en el día siguiente. Lo recogió el Departamento de Herpetología del San Diego Natural History Museum, donde los investigadores estudian las circunstancias del hallazgo. El distrito Orange Coast de los parques estatales pidió no acercarse al animal, esté vivo o muerto, avisar al personal del parque indicando el punto exacto —incluido el número de la torre de salvavidas más cercana— y reportar los avistamientos en iNaturalist. La nota sitúa el caso en un contexto de aguas más cálidas por el episodio de El Niño en curso, que según los responsables puede traer otras especies inusuales, y precisa que el distrito ha registrado ocho serpientes de este tipo en la costa californiana, siete de ellas coincidiendo con El Niño; esa lectura se atribuye a «funcionarios» y no a un científico con nombre. El registro disponible es fotográfico y no hay video: la imagen de la serpiente está acreditada a California State Parks Orange Coast District y la de la playa a Los Angeles Times vía Getty Images; la nota incluye además un enlace a Instagram que no se consultó. Quedan varios datos sin establecer: la fecha exacta del hallazgo, que la nota sitúa solo en «el domingo», sin precisar el día; el nombre científico de la especie; quién hizo la identificación y con qué criterio; el tamaño del ejemplar; y qué ocurrió finalmente con el animal. La nota original de KTLA sobre el mismo caso no pudo abrirse desde esta ejecución. No se registra fecha de evento porque la fuente no la da.",
       "titulo": "Una serpiente marina de vientre amarillo aparece viva en una playa del sur de California y se la lleva el museo de San Diego",
-      "url": "https://yahoo.com/news/science/articles/highly-venomous-predator-washes-california-171526455.html"
+      "url": "https://yahoo.com/news/science/articles/highly-venomous-predator-washes-california-171526455.html",
+      "id": "mar-bolsa-chica-serpiente-20261126"
     },
     {
       "agua": false,
@@ -1801,13 +1869,13 @@
       "fechaEvento": "2026-11-25",
       "fechaPub": "2026-11-26T12:28:51Z",
       "fuente": "Radio 3 Cadena Patagonia (Ignacio Jara) · El Chubut (Redacción Chubut) · Diario Crónica, Comodoro Rivadavia · Vivo Trelew (Sol Díaz, reescritura de Diario Crónica) · testimonio del vigilador privado «Luis» y fotografías de su hijo",
-      "id": "ar-trelew-luces-20261126",
       "lat": -43.2105,
       "lon": -65.2703,
       "lugar": "Sector noreste de Trelew, en inmediaciones del aeropuerto Almirante Marcos A. Zar y la Base Aeronaval, provincia de Chubut, Argentina",
       "por": "tarea",
       "resumen": "Un vigilador privado identificado solo como Luis observó, entre la noche del miércoles 25 y la madrugada del jueves 26 de noviembre, nueve puntos luminosos que, según su relato, parecían formar parte de una figura triangular sobre el sector noreste de Trelew, en la provincia de Chubut, en dirección al aeropuerto Almirante Marcos A. Zar y la Base Aeronaval. Su esposa fue la primera en verlos, hacia las 23.15 según Radio 3 Cadena Patagonia y «alrededor de las once de la noche» según El Chubut y Diario Crónica, y Luis siguió observándolos hasta cerca de las 3 de la madrugada, cuando la llegada de nubes impidió seguir viéndolos; el objeto estuvo «por lo menos tres horas» en la misma posición. Describió que «era como una nave», que «estaba quieta, no se movía», pero que las luces bajaban y subían de intensidad y se apagaban y volvían a encenderse, y en Radio 3 añadió que «era como que se acercaba, se alejaba o algo así». El caso es débil en verificación y en registro: no hubo identificación oficial de ningún tipo, Luis intentó comunicarse con la Base Aeronaval y nadie lo atendió, y desde el aeropuerto Almirante Zar, en palabras de El Chubut, «no dijeron absolutamente nada, al menos de manera oficial»; ninguna de las cuatro coberturas consultadas cita a la ANAC, a la Fuerza Aérea Argentina, a la policía, a la torre de control ni a ningún astrónomo, y ninguna propone explicación alguna. El material disponible son fotografías tomadas con teléfono por un hijo del testigo, que las coberturas no acreditan ni publican con metadatos; El Chubut y Diario Crónica dicen además que «varios testigos lo filmaron con el celular», pero no publican ningún video y no identifican a esos testigos, de modo que el único relato en el que se apoyan las cuatro notas es el de Luis. Hay varias contradicciones internas que conviene anotar: la entradilla de El Chubut y de Diario Crónica habla de «al menos seis luces» mientras el cuerpo de las cuatro notas dice nueve; el pie de una de las fotos de Crónica afirma que las luces «permanecieron unos minutos en el mismo sitio», frente a las tres horas del texto; y El Chubut dice primero que el vigilador filmó el objeto y después que lo filmó un hijo suyo, mientras Radio 3 atribuye solo fotografías al hijo. Vivo Trelew declara que su nota es una reescritura de Diario Crónica, por lo que las cuatro publicaciones corresponden a un único reporte. Las coordenadas corresponden al aeropuerto Almirante Marcos A. Zar de manera aproximada, porque ninguna fuente da una dirección ni un punto exacto.",
-      "titulo": "Nueve luces en figura triangular, quietas tres horas sobre la zona del aeropuerto de Trelew, en la Patagonia argentina"
+      "titulo": "Nueve luces en figura triangular, quietas tres horas sobre la zona del aeropuerto de Trelew, en la Patagonia argentina",
+      "id": "ar-trelew-luces-20261126"
     },
     {
       "agua": true,
@@ -1829,7 +1897,6 @@
       "fechaEvento": "",
       "fechaPub": "2026-11-26T12:08:29Z",
       "fuente": "Discover Wildlife / BBC Wildlife Magazine (Melissa Hobson) · video acreditado a Evan Brodsky y a la cuenta @monterey_bay_whale_watch · Nancy Black, bióloga marina y dueña de Monterey Bay Whale Watch",
-      "id": "mar-monterey-delfin-20261126",
       "lat": 36.8007,
       "lon": -121.9473,
       "lugar": "Bahía de Monterrey, California, Estados Unidos (punto no precisado por la fuente)",
@@ -1837,7 +1904,8 @@
       "rareza": "mar",
       "resumen": "La revista Discover Wildlife, de la marca BBC Wildlife Magazine, publicó el 26 de noviembre a las 12:08 UTC, en una nota firmada por la periodista de ciencia marina Melissa Hobson, un video en el que un delfín se mantiene erguido fuera del agua y avanza dando saltos, como si usara la cola a modo de pies, en la bahía de Monterrey, California. El comportamiento se conoce como «tail walking» y el texto subraya que rara vez se ve y menos aún se filma. El material está acreditado a Evan Brodsky junto a la cuenta @monterey_bay_whale_watch, y la empresa Monterey Bay Whale Watch lo difundió en Instagram en enero de 2026; la nota no aclara si Brodsky es tripulante, empleado o pasajero. El caso tiene registro audiovisual real pero varias atribuciones flojas. La identificación de la especie, un delfín liso del norte (northern right whale dolphin), aparece en el texto sin que el medio la atribuya a ninguna persona ni institución. La afirmación sobre lo excepcional del comportamiento es de un guía de fauna a bordo al que la nota no nombra. La bióloga marina Nancy Black, dueña de Monterey Bay Whale Watch, sí aparece citada, pero habla de los delfines en general —dice que suelen hacer saltos repetitivos por juego o para comunicarse dentro del grupo— y no califica el episodio de raro ni confirma la especie. Quedan sin establecer la fecha exacta del avistamiento, que el texto sitúa solo en «este año», la hora, el punto concreto de la bahía o el barco, la duración del video y la fecha precisa de la publicación en Instagram. Las coordenadas corresponden al centro de la bahía de Monterrey de manera aproximada, porque la fuente no da un punto.",
       "titulo": "Un delfín liso del norte «camina» sobre su cola en la bahía de Monterrey y lo filman desde un barco de avistamiento",
-      "url": "https://www.discoverwildlife.com/animal-facts/marine-animals/dolphin-tail-walking-california"
+      "url": "https://www.discoverwildlife.com/animal-facts/marine-animals/dolphin-tail-walking-california",
+      "id": "mar-monterey-delfin-20261126"
     },
     {
       "agua": false,
@@ -1863,7 +1931,6 @@
       "fechaEvento": "",
       "fechaPub": "2026-11-26T12:06:00Z",
       "fuente": "Euronews (João Azevedo) · video de Márcio Amaro difundido en Instagram",
-      "id": "natural-rio-cascada-nubes-20261126",
       "lat": -22.9519,
       "lon": -43.2105,
       "lugar": "Cerro del Corcovado, Río de Janeiro, Brasil (grabado desde el barrio de Santa Teresa)",
@@ -1871,7 +1938,8 @@
       "rareza": "natural",
       "resumen": "Un video grabado con teléfono móvil por el cineasta y fotógrafo Márcio Amaro desde el barrio de Santa Teresa muestra una masa de nubes densas que desciende por las laderas del cerro del Corcovado, en Río de Janeiro, hasta dejar visibles solo la cima, el Cristo Redentor y los picos más altos, con el efecto de una cascada. Euronews publicó la nota el 26 de noviembre a las 12:06 UTC, firmada por João Azevedo, y recoge que Amaro escribió que nunca había visto el Corcovado así y que la imagen es real, no generada con inteligencia artificial: esa afirmación de autenticidad es del propio autor y el medio no aporta verificación independiente. La explicación técnica que ofrece el texto es una nube orográfica, formada cuando el viento húmedo del océano empuja el aire contra la ladera, este sube y se condensa cerca de la cima, y la niebla cruza la cumbre y baja siguiendo el relieve, donde se calienta y las gotas se evaporan. El caso es débil en atribución y en fechas: Euronews no cita a ningún meteorólogo, servicio meteorológico ni universidad, de modo que la explicación aparece sin firma, y sitúa el fenómeno solo «el fin de semana», sin fecha ni hora, por lo que no se registra fecha de evento. Hay además una tensión interna en la propia nota, que llama al fenómeno «raro» en la entradilla y en el cuerpo y a continuación afirma que las nubes orográficas son frecuentes en Río y su entorno, sobre todo con el paso de frentes fríos o a primera hora de la mañana. No se reportan alertas meteorológicas, evacuaciones ni daños. Las coordenadas corresponden al cerro del Corcovado.",
       "titulo": "Una cascada de nubes baja por el Corcovado y deja al Cristo Redentor flotando sobre Río de Janeiro",
-      "url": "https://www.euronews.com/2026/11/26/cloud-waterfall-cascades-down-christ-the-redeemer-in-rio-and-its-all-natural"
+      "url": "https://www.euronews.com/2026/11/26/cloud-waterfall-cascades-down-christ-the-redeemer-in-rio-and-its-all-natural",
+      "id": "natural-rio-cascada-nubes-20261126"
     },
     {
       "agua": false,
@@ -1904,14 +1972,14 @@
       "fechaEvento": "2026-11-25",
       "fechaPub": "2026-11-26T05:40:41Z",
       "fuente": "Wisevoter",
-      "id": "us-fort-wayne-meteoro-20261125",
       "lat": 41.0793,
       "lon": -85.1394,
       "lugar": "Centro de Fort Wayne, Indiana, Estados Unidos",
       "por": "tarea",
       "resumen": "Durante la Night of Lights de la víspera de Acción de Gracias, el miércoles 25 de noviembre, un meteoro cruzó el cielo del centro de Fort Wayne mientras los drones del espectáculo estaban iluminados. El secretario municipal John McGauley grabó el video, que la ciudad difundió en Facebook, y según la fuente es el único registro documentado del episodio. No se ha informado del tamaño, el brillo ni el origen del objeto. Un agregador que reúne tres coberturas fecha los reportes el 26 de noviembre; esa misma tarde del 25 se vio un bólido verde sobre Michigan y Ohio, sin que ninguna fuente vincule los dos hechos.",
       "titulo": "Un meteoro aparece sobre el espectáculo de drones de Fort Wayne, en Indiana",
-      "url": "https://wisevoter.com/world/us/in/fort-wayne/2026/11/26/meteor-fort-wayne-night-of-lights-drone-show"
+      "url": "https://wisevoter.com/world/us/in/fort-wayne/2026/11/26/meteor-fort-wayne-night-of-lights-drone-show",
+      "id": "us-fort-wayne-meteoro-20261125"
     },
     {
       "agua": false,
@@ -1972,14 +2040,14 @@
       "fechaEvento": "2026-11-25",
       "fechaPub": "2026-11-26T05:14:27Z",
       "fuente": "RT en Español · Geo.tv (Web Desk, con datos de la American Meteor Society y del meteorólogo jefe de WTOL-TV) · Cleveland 19 / WOIO · Michigan Storm Chasers · CTC News (evaluación inicial de la NASA) · Yahoo News Canada (Corné van Hoepen), con declaraciones de Patrick Hill, científico de misión de la Agencia Espacial Canadiense",
-      "id": "us-michigan-ohio-bolido-20261125",
       "lat": 42.3223,
       "lon": -83.1763,
       "lugar": "Sureste de Michigan, noreste de Ohio y sur de Ontario (destello registrado por satélite cerca de la bahía de Saginaw, Michigan; cámaras en Dearborn y Hudson, Michigan, y video en Norwalk, Ohio)",
       "por": "tarea",
       "resumen": "Hacia las 19:40 del miércoles 25 de noviembre, hora del este, un objeto muy brillante con estela verde cruzó el cielo del sureste de Michigan y el noreste de Ohio. Michigan Storm Chasers difundió la grabación de su cámara meteorológica de Dearborn, con marca de tiempo 19:40:23, y circularon imágenes de otra cámara en Hudson (Michigan) y de una vecina de Norwalk (Ohio). El equipo meteorológico del canal WOIO lo describió como un bólido, y RT en Español recoge que algunos meteorólogos confirmaron que se trató de un meteoro, sin nombrarlos. La dimensión del episodio quedó clara al día siguiente: según la American Meteor Society, citada por Geo.tv en una nota sin firma personal publicada el 26 de noviembre, más de 1.300 personas lo vieron, en diez estados de Estados Unidos y en la provincia canadiense de Ontario, con avistamientos enviados a amsmeteors.org desde lugares tan separados como Fort Wayne y Cleveland. El dato instrumental que aporta esa cobertura es uno solo: el meteorólogo jefe del canal WTOL-TV señaló que el producto de detección de rayos del satélite GOES-19 observó el destello cerca de la bahía de Saginaw, en Michigan, visible a cientos de kilómetros. Geo.tv plantea que el bólido estaría «probablemente asociado» a las Leónidas, pero es una suposición del propio texto, no de una institución, y la nota no da hora ni fecha del fenómeno, no cita a la NASA, no menciona cámaras all-sky y no publica video ni aporta trayectoria, altitud o velocidad. Las coordenadas son las de Dearborn, donde está la cámara: el fenómeno se vio en una franja amplia de diez estados y del sur de Ontario. El 27 de noviembre, a las 03:03 hora del este, el portal canadiense CTC News añadió la reconstrucción de la NASA: en una evaluación inicial la agencia califica el objeto de meteoroide tau Táurido, un fragmento asociado al complejo de las Táuridas, de unos 35 centímetros de diámetro (14 pulgadas) y más de 54 kilos (120 libras), que se hizo visible a unos 108 kilómetros de altura sobre Imlay City, en Michigan, avanzó al sur del oeste a unos 98.000 km/h (61.000 millas por hora) y se desintegró a unos 51 kilómetros sobre Bath, también en Michigan, con un brillo comparable al de la Luna llena. Esa misma cobertura precisa que el fenómeno se reportó desde Barrie, Kingston, London, Springwater, Elmvale, Collingwood, Port Perry y Niagara, en el sur de Ontario, y que quedó registrado por varias cámaras all-sky y por el Geostationary Lightning Mapper del GOES-19; hasta el jueves 26 no se había confirmado la recuperación de ningún meteorito. Conviene anotar los límites de esa nota: no firma a ningún periodista, no cita a ningún científico por su nombre, atribuye los datos de la NASA a un agregador de terceros y no acredita los videos que menciona. Del lado canadiense, CTV Barrie publicó el 26 de noviembre una nota firmada por Jocelyn Martin con una fotografía del meteoro tomada en Mountain Road, en Collingwood, acreditada a Jason Primeau, aunque el cuerpo de ese texto no pudo leerse desde esta ejecución. El 27 de noviembre se sumó la voz de la Agencia Espacial Canadiense, en una nota de Yahoo News Canada firmada por Corné van Hoepen y con marca de actualización a las 14:46 UTC: Patrick Hill, científico de misión de la agencia, atribuyó el episodio a que «estamos en un periodo activo de lluvias de meteoros», apuntando a las Táuridas, y dijo que investigadores del Meteor Physics Group de la Universidad de Western estarían vinculando varios eventos recientes con ese flujo; añadió que la mayor frecuencia de registros se debe sobre todo al uso de cámaras de tablero y de timbre, y que estos fenómenos son «en su mayoría completamente seguros». Esa misma cobertura marca dos límites importantes: la Agencia Espacial Canadiense no había respondido a la petición de comentario sobre el avistamiento concreto del miércoles ni confirmado si lo registró, y la trayectoria y la eventual llegada de fragmentos al suelo siguen sin confirmarse. Del lado de Ontario, la nota sitúa reportes en el condado de Simcoe —Barrie, Springwater, Elmvale y cerca de Collingwood— recopilados por la cuenta WxOntario, que pidió a los vecinos compartir grabaciones de cámaras de tablero y de timbre; la única imagen es una captura de esa cuenta y la nota no cifra los reportes más allá de «decenas». Del lado de Ohio, la cadena WHIO publicó el 27 de noviembre a las 12:44 hora del este una nota firmada por Noelle Horn según la cual mucha gente del Miami Valley, el área de Dayton, vio el bólido «alrededor de las 19:30» de esa noche de miércoles, con llamadas y videos de espectadores que lo describían como una luz «verde» y «amarilla»; varios reportes se enviaron a la American Meteor Society y el fenómeno quedó registrado además en la cámara de tablero de un agente de policía de Fairborn. Esa cobertura no da cifra de reportes, no nombra al agente, no escribe la fecha del 25 de noviembre —solo «Wednesday night»— y no propone ninguna explicación ni la atribuye a nadie, de modo que la correspondencia con este evento es coherente pero no explícita en la propia nota.",
       "titulo": "Un bólido verde cruza el cielo de Michigan y Ohio y queda grabado por cámaras meteorológicas",
-      "url": "https://actualidad-rt.com/viral/639795-impactante-meteoro-ilumina-cielo-verde-asombro"
+      "url": "https://actualidad-rt.com/viral/639795-impactante-meteoro-ilumina-cielo-verde-asombro",
+      "id": "us-michigan-ohio-bolido-20261125"
     },
     {
       "agua": false,
@@ -2029,14 +2097,14 @@
       "fechaEvento": "2026-11-25",
       "fechaPub": "2026-11-26T01:02:00Z",
       "fuente": "Rossiyskaya Gazeta (Yulia Riabinina) · URA.RU (Serguéi Rassojin) · Argumenty i Fakty (Anastasía Afonina, citando a karelinform.ru) · karelia.news · club de astronomía Asterion · canales SHOT y Mash",
-      "id": "ru-karelia-destello-20261126",
       "lat": 61.7849,
       "lon": 34.3469,
       "lugar": "Petrozavodsk, Vilga, Segezha, Kondopoga y Kostomuksha, República de Karelia, Rusia",
       "por": "tarea",
       "resumen": "Un destello azul verdoso muy brillante y silencioso iluminó durante unos dos segundos el cielo de la República de Karelia, en el noroeste de Rusia, y se vio desde Petrozavodsk y la cercana aldea de Vilga y, según URA.RU y karelia.news, también desde Segezha, Kondopoga y Kostomuksha; Argumenty i Fakty, que publicó el 26 de noviembre a las 13:59 UTC una nota firmada por Anastasía Afonina basada en karelinform.ru, añade Medvezhyegorsk y Nadvoitsy a la lista de localidades. La Rossiyskaya Gazeta publicó el caso el 26 de noviembre a las 04:02 hora de Moscú, en una nota firmada por Yulia Riabinina, con imágenes difundidas por el canal SHOT, y recoge que los testigos lo describieron como «un disparo de bláster de La guerra de las galaxias», muy brillante y con un apagado lento. La explicación de bólido no viene de ningún organismo: la Rossiyskaya Gazeta la atribuye a los autores del canal SHOT, y el club de aficionados a la astronomía Asterion, citado por karelia.news y también por Argumenty i Fakty, sostiene que el objeto voló de este a oeste a la altura aproximada de Kondopoga y que por su dirección podría pertenecer a las Táuridas del Norte. La fecha sigue sin quedar establecida y las fuentes se contradicen: la Rossiyskaya Gazeta dice solo «hace unas horas» respecto a su publicación de las 04:02 del 26, URA.RU lo sitúa «en la noche del 25 al 26 de noviembre» y Argumenty i Fakty lo fecha «la tarde del 25 de noviembre»; con esas tres lecturas, el final del 25 es lo más probable y así se registra, pero ninguna fuente da hora exacta. Tampoco se identifica a quien grabó las imágenes, no hay pronunciamiento de ningún observatorio, instituto ni de Roscosmos, y no se publican trayectoria precisa, altura ni tamaño; el color varía entre fuentes, azul verdoso en la Rossiyskaya Gazeta, azul celeste en URA.RU, y Argumenty i Fakty no menciona color alguno. Conviene anotar una confusión de la cobertura rusa: URA.RU y karelia.news mezclan este destello con el bólido verde visto el 25 de noviembre en Michigan, Ohio y Ontario, que es un hecho distinto ya registrado en este feed, sin que ninguna fuente establezca relación entre los dos. Las coordenadas corresponden a Petrozavodsk de manera aproximada.",
       "titulo": "Un destello azul verdoso ilumina el cielo de Karelia, en Rusia, y lo atribuyen a un bólido",
-      "url": "https://rg.ru/2026/11/26/reg-szfo/ochevidcy-sniali-iarkuiu-sine-zelenuiu-vspyshku-v-nebe-nad-kareliej.html"
+      "url": "https://rg.ru/2026/11/26/reg-szfo/ochevidcy-sniali-iarkuiu-sine-zelenuiu-vspyshku-v-nebe-nad-kareliej.html",
+      "id": "ru-karelia-destello-20261126"
     },
     {
       "agua": false,
@@ -2069,14 +2137,14 @@
       "fechaEvento": "2026-11-22",
       "fechaPub": "2026-11-25T17:33:41Z",
       "fuente": "WLOS / cadena Sinclair (Hannah Everman), nota sindicada con enlace canónico en CBS2 Iowa · NASA · American Meteor Society",
-      "id": "us-midwest-bolido-20261122",
       "lat": null,
       "lon": null,
       "lugar": "De Traer a Lockridge, Iowa, Estados Unidos (visto desde Illinois, Iowa, Wisconsin, Minnesota, Nebraska, Kansas, Misuri e Indiana)",
       "por": "tarea",
       "resumen": "La noche del domingo 22 de noviembre, a las 21:50 hora central (03:50 UTC del 23), más de cien testigos vieron un bólido brillante en el Medio Oeste de Estados Unidos. Según el análisis de la NASA con datos de cámaras públicas de la región, citado por la cadena Sinclair, el meteoro se hizo visible a unos 96 kilómetros de altura (60 millas) sobre Traer, en Iowa, avanzó hacia el sureste a unos 135.000 km/h (84.000 millas por hora) y recorrió unos 151 kilómetros (94 millas) de atmósfera antes de desintegrarse a unos 69 kilómetros de altura (43 millas) sobre Lockridge, justo al este de la ciudad de Fairfield; la American Meteor Society aportó datos complementarios. La NASA descarta expresamente que perteneciera a las Leónidas y ninguna fuente menciona un fragmento de asteroide. El caso es sólido en datos y débil en registro: la nota no publica ningún video ni fotografía del bólido —la única imagen es de archivo, un cielo estrellado sobre el lago Míchigan— no da la masa ni el tamaño estimado del objeto, no cita el número exacto de reportes recibidos por la AMS ni nombra a ningún especialista. Hay una discrepancia interna en la cobertura: el cuerpo del texto nombra ocho estados (Illinois, Iowa, Wisconsin, Minnesota, Nebraska, Kansas, Misuri e Indiana) mientras la descripción de la página habla de nueve. No se asignan coordenadas porque la trayectoria abarcó dos localidades de Iowa y los avistamientos se reparten por varios estados. La nota, firmada por Hannah Everman, se publicó el 25 de noviembre a las 17:33 UTC y es una pieza sindicada de la cadena Sinclair, con enlace canónico en cbs2iowa.com.",
       "titulo": "La NASA reconstruye el bólido del Medio Oeste de Estados Unidos: 151 kilómetros de vuelo a 135.000 km/h",
-      "url": "https://wlos.com/news/nation-world/fireball-meteor-seen-midwest-iowa-illinois-wisconsin-minnesota-nebraska-kansas-missouri-indiana-nasa-american-meteor-society-report-sightings-stars-sky-celestial-events"
+      "url": "https://wlos.com/news/nation-world/fireball-meteor-seen-midwest-iowa-illinois-wisconsin-minnesota-nebraska-kansas-missouri-indiana-nasa-american-meteor-society-report-sightings-stars-sky-celestial-events",
+      "id": "us-midwest-bolido-20261122"
     },
     {
       "agua": false,
@@ -2089,14 +2157,14 @@
       "fechaEvento": "",
       "fechaPub": "2026-11-25T17:16:31Z",
       "fuente": "Radio Imagina (Javiera Aguilar), PRISA Media Chile · video de la cuenta de TikTok @gera_arevalo",
-      "id": "cl-san-miguel-luces-20261125",
       "lat": -33.4969,
       "lon": -70.6514,
       "lugar": "Comuna de San Miguel, Santiago, Región Metropolitana, Chile (reportes también en Pudahuel y la Plaza de Armas)",
       "por": "tarea",
       "resumen": "Radio Imagina publicó el 25 de noviembre, a las 14:16 hora de Chile, un video difundido por la cuenta de TikTok @gera_arevalo que muestra luces en el cielo de la comuna de San Miguel, en Santiago. La nota, firmada por Javiera Aguilar, recoge comentarios de usuarios que dicen haber visto el fenómeno también desde Pudahuel —uno relata que «primero uno, luego, de la nada, se multiplicó» y que las observó largo rato hasta que desaparecieron— y desde la Plaza de Armas, en el centro de Santiago, donde una testigo afirma que duraron cerca de cinco minutos. El caso es muy débil en registro y en verificación: el medio no propone ninguna explicación, no cita a la Dirección General de Aeronáutica Civil, a la Fuerza Aérea de Chile, a ningún observatorio ni a ningún astrónomo, y no verifica la autenticidad del material; la imagen de portada es de archivo, de Getty Images, y los avistamientos en otras comunas son comentarios de redes sin contrastar. No se indica el número de objetos, su forma ni su movimiento. Hay además una ambigüedad de fecha que conviene anotar: el propio texto dice que la grabación corresponde «al pasado 19 de julio», sin precisar el año ni la hora, mientras los comentarios se escriben como si el fenómeno fuera reciente; por eso no se registra fecha de evento y no fue posible cruzar el caso con calendarios de lanzamientos, reentradas ni lluvias de meteoros. Las coordenadas corresponden a la comuna de San Miguel de manera aproximada.",
       "titulo": "Luces filmadas sobre San Miguel, en Santiago de Chile, difundidas sin explicación",
-      "url": "https://www.radioimagina.cl/2026/11/graban-ovnis-en-comuna-de-san-miguel-fenomeno-se-vio-en-varios-sectores-de-la-region-metropolitana/"
+      "url": "https://www.radioimagina.cl/2026/11/graban-ovnis-en-comuna-de-san-miguel-fenomeno-se-vio-en-varios-sectores-de-la-region-metropolitana/",
+      "id": "cl-san-miguel-luces-20261125"
     },
     {
       "agua": false,
@@ -2109,66 +2177,14 @@
       "fechaEvento": "2026-11-13",
       "fechaPub": "2026-11-25T09:30:00Z",
       "fuente": "Shazoo",
-      "id": "mx-juarez-tentaculos-20261113",
       "lat": 31.6904,
       "lon": -106.4245,
       "lugar": "Ciudad Juárez, Chihuahua, México (punto de la ciudad no precisado por la fuente)",
       "por": "tarea",
       "resumen": "Un video de unos 40 segundos muestra una silueta oscura y alargada entre las nubes, con la parte superior más clara y largos apéndices ondulantes parecidos a tentáculos. El medio local Norte Digital sitúa la grabación el 13 de noviembre en Ciudad Juárez; la cuenta UAPWixy la publicó en X el 14 y el divulgador Jaime Maussan la difundió el 23 de noviembre atribuyéndola a «portales espaciales». No hay autor establecido, archivo original ni metadatos, y los escépticos apuntan a una cometa, un objeto arrastrado por el viento o un efecto óptico. Ninguna autoridad se ha pronunciado sobre este video y la fuente advierte que no hay nada que lo vincule con el caso de Alaska.",
       "titulo": "Vuelve a circular un objeto oscuro con apéndices ondulantes filmado sobre Ciudad Juárez",
-      "url": "https://shazoo.ru/2026/11/25/194607/v-nebe-nad-meksikanskim-gorodom-sniali-letaiushhego-makaronnogo-monstra-skoree-vsego-eto-vozdusnyi-zmei"
-    },
-    {
-      "agua": false,
-      "clase": "prensa",
-      "creado": "2026-11-26T01:05:00Z",
-      "descarte": [
-        {
-          "detalle": "Según el boletín de actividad de meteoros del 23 al 29 de mayo de 2026 de la IMO, firmado por Robert Lunsford, en esas fechas solo estaban activas la fuente Anthelion (clase II, 30 km/s, cerca de 2 meteoros por hora al sur del ecuador) y las eta Acuáridas (activas del 15 de abril al 27 de mayo, máximo el 6 de mayo, clase I, 66 a 67 km/s, menos de 1 por hora). La actividad era mínima y, en todo caso, un objeto fijo en una fotografía no corresponde al perfil de un meteoro.",
-          "fuente": "https://www.imo.net/meteor-activity-outlook-for-23-29-may-2026/",
-          "tipo": "meteoros"
-        },
-        {
-          "detalle": "El 26 de mayo de 2026 sí hubo un lanzamiento Starlink, el grupo 17-37 con 24 satélites en un Falcon 9 desde la base Vandenberg, en California. La coincidencia de fecha es real, pero el despegue fue desde el Pacífico nororiental y no puede dar un tren de satélites visible sobre Java a la hora que indica el pie de la publicación; ninguna fuente vincula el lanzamiento con esta foto.",
-          "fuente": "https://spaceflightnow.com/2026/05/26/live-coverage-spacex-to-launch-24-starlink-satellites-on-falcon-9-rocket-from-vandenberg-sfb-8/",
-          "tipo": "starlink"
-        }
-      ],
-      "descarteRevisado": true,
-      "enlaces": [],
-      "estado": "sin verificar; la investigadora del Observatorio Bosscha pide cautela y enumera causas posibles sin analizar la imagen, y no hay pronunciamiento de ninguna autoridad aeronáutica indonesia",
-      "fechaEvento": "2026-05-26",
-      "fechaPub": "2026-11-25T08:16:22Z",
-      "fuente": "detikJabar (Whisnu Pradana) · Yatny Yulianty, investigadora del Observatorio Bosscha · foto atribuida a Robby Suherman, difundida por la cuenta de Threads @kabarufo",
-      "id": "id-cimahi-foto-20261125",
-      "lat": -6.8722,
-      "lon": 107.5425,
-      "lugar": "Kota Cimahi, Java Occidental, Indonesia",
-      "por": "tarea",
-      "resumen": "El portal detikJabar publicó el 25 de noviembre, a las 15:16 hora de Yakarta, una nota sobre una fotografía de un objeto en el cielo de la ciudad de Cimahi, en Java Occidental (Indonesia), difundida en Threads por la cuenta @kabarufo. El material es una imagen fija, no un video: el pie de la publicación original dice «UFO di Cimahi, Jawa Barat. Selasa, 26 Mei 2026, Pukul 12:34 malam. Foto oleh Robby Suherman via RedMagic», es decir, la atribuye al martes 26 de mayo de 2026 —fecha que efectivamente cayó en martes— y a un teléfono de la marca RedMagic. El autor cuenta que la foto salió por casualidad, que fotografió el cielo porque estaba despejado y que se dio cuenta del objeto recién ahora, lo que explica el desfase de seis meses entre el hecho y la difusión. Consultada ese mismo 25 de noviembre, la investigadora del Observatorio Bosscha Yatny Yulianty pidió cautela con las publicaciones de ovnis en foto o video y enumeró las posibilidades que habría que descartar primero —fenómeno astronómico, satélite, avión, dron, fenómeno atmosférico, efecto óptico o artefacto de la cámara—, y atribuyó la conclusión rápida de «ovni» a que el público no reconoce muchos fenómenos del cielo y a la influencia de redes sociales y noticias; no analizó la imagen ni descartó ni confirmó ninguna de esas causas. El caso es débil en registro: la nota no describe la forma, el color, el tamaño ni el movimiento del objeto, no publica metadatos del archivo original, no da alcance en redes y no aclara la relación entre la cuenta @kabarufo y el fotógrafo; además hay una contradicción de autoría, porque el pie de la imagen de la propia nota acredita la foto al periodista Whisnu Pradana mientras la publicación original la atribuye a Robby Suherman. La hora «12:34 malam» tampoco queda clara en formato de 24 horas. Otros medios indonesios publicaron el caso el mismo día. Las coordenadas corresponden al centro de la ciudad de Cimahi de manera aproximada, porque la fuente no precisa el barrio.",
-      "titulo": "Una foto de un supuesto ovni sobre Cimahi, en Java Occidental, y la cautela del Observatorio Bosscha",
-      "url": "https://www.detik.com/jabar/berita/d-8769375/heboh-penampakan-ufo-tertangkap-kamera-di-cimahi-begini-penjelasan-ahli"
-    },
-    {
-      "agua": true,
-      "clase": "prensa",
-      "creado": "2026-11-25T12:50:53Z",
-      "descarte": [],
-      "descarteRevisado": false,
-      "enlaces": [],
-      "estado": "desmentido por Thai PBS Verify: material generado con inteligencia artificial; los análisis oficiales de 18 muestras no hallaron metales pesados por encima de los límites",
-      "fechaEvento": "",
-      "fechaPub": "2026-11-25T08:13:00Z",
-      "fuente": "Thai PBS Verify (Nuttapoln Toomma) · Sahaphop Dokkaew, Universidad Kasetsart · Departamento de Pesca de Tailandia",
-      "id": "montaje-prachinburi-pez-20261125",
-      "lat": null,
-      "lon": null,
-      "lugar": "No declarado (atribuido al río Prachin Buri, provincia de Prachin Buri, Tailandia)",
-      "por": "tarea",
-      "rareza": "montaje",
-      "resumen": "Una publicación difundida el 23 de noviembre por la cuenta de TikTok «vip Shop», con más de 88.000 visualizaciones y 1.170 veces compartida, presentaba un pez —una tilapia del Nilo— con la piel roja e hinchada como prueba de que los peces del río Prachin Buri, al este de Bangkok, están contaminados con metales pesados. El equipo Thai PBS Verify, con la verificación firmada por Nuttapoln Toomma y publicada el 25 de noviembre a las 15:13 hora local, concluyó que el material es una fabricación hecha con inteligencia artificial y no un pez real de ese río: la propia publicación llevaba la etiqueta de TikTok «contenido generado con IA» y el análisis con la herramienta SynthID de Google confirmó que la imagen se creó con IA de Google. El profesor asistente Sahaphop Dokkaew, subjefe del Departamento de Acuicultura de la Facultad de Pesca de la Universidad Kasetsart, añadió que las lesiones cutáneas que se ven no se han documentado nunca en ninguna enfermedad de peces. El hecho de fondo que la publicación citaba sí es real y apunta en sentido contrario: entre el 4 y el 7 de noviembre se tomaron 18 muestras de peces —nueve en mercados locales y nueve en hábitats naturales, entre los distritos de Kabin Buri y Ban Sang y en la provincia vecina de Chachoengsao— y, según el informe de la Oficina Provincial de Relaciones Públicas de Prachin Buri con datos del Departamento de Pesca, los niveles de mercurio, cadmio y plomo quedaron muy por debajo de los límites del Ministerio de Salud Pública. Conviene anotar una ambigüedad del material consultado: la propia página alterna entre llamarlo «imagen falsa» y «clip» o video, y el enlace de TikTok que cita apunta a una fotografía, de modo que no queda establecido si el material es un video o una imagen fija; tampoco se indica dónde se habría tomado.",
-      "titulo": "Desmienten el pez de piel roja del río Prachin Buri, en Tailandia: el material está hecho con IA",
-      "url": "https://www.thaipbs.or.th/verify/en/content/18802"
+      "url": "https://shazoo.ru/2026/11/25/194607/v-nebe-nad-meksikanskim-gorodom-sniali-letaiushhego-makaronnogo-monstra-skoree-vsego-eto-vozdusnyi-zmei",
+      "id": "mx-juarez-tentaculos-20261113"
     },
     {
       "agua": false,
@@ -2194,14 +2210,14 @@
       "fechaEvento": "",
       "fechaPub": "2026-11-22T12:34:00Z",
       "fuente": "EarthSky (Paul Scott Anderson) · Department of War (PURSUE)",
-      "id": "pursue-08-radar-20261122",
       "lat": null,
       "lon": null,
       "lugar": "Oeste de Estados Unidos (ubicación no revelada)",
       "por": "tarea",
       "resumen": "EarthSky publicó el 22 de noviembre un repaso detallado de la octava entrega de archivos desclasificados sobre fenómenos anómalos no identificados que el Departamento de Guerra de Estados Unidos difundió el 20 de noviembre en war.gov/UFO: 43 archivos, 40 documentos en PDF y tres videos, sin audio ni imágenes sueltas. El elemento nuevo frente a la cobertura inicial es el análisis de una traza de radar de un caso de 2023 en el oeste del país: un radar civil de vigilancia aérea registró ocho detecciones en 84 segundos, a entre 55.000 y 70.000 pies de altitud (unos 16.760 a 21.300 metros), separadas por 62 kilómetros; si correspondieran a un solo objeto, su velocidad sobre el suelo sería de unos 2.700 km/h, del orden de Mach 2,5 a esa altitud, con un cambio aparente de rumbo de 39 grados en sentido antihorario a los 48 segundos. El propio análisis advierte que un barrido de radar de 12 segundos no basta para establecer que las ocho detecciones provengan del mismo objeto ni que formen una traza continua, y que los datos no permiten una determinación final. Entre los documentos EarthSky destaca además un memorando de 1952 de S. Q. Reber, asistente del director de coordinación de inteligencia, sobre los «platillos volantes» y la guerra psicológica, el informe de Lockheed de 1953 firmado por Kelly Johnson sobre un objeto oscuro y elíptico visto el 16 de diciembre de 1953 cerca de Agoura y Point Mugu, en California, y un informe de BAASS de julio de 2009, de 538 páginas, dentro del programa AAWSAP de la DIA, que proponía una bóveda subterránea en North Las Vegas para material «exótico» y que, según el artículo, nunca se construyó. El texto no nombra a los analistas del radar, cita declaraciones del portavoz Sean Parnell y del secretario de Defensa Pete Hegseth, y no propone ninguna explicación para los casos. Al no publicarse la fecha exacta del episodio de radar de 2023 no fue posible cruzarlo con calendarios de lanzamientos, reentradas o lluvias de meteoros.",
       "titulo": "La octava entrega UAP incluye una traza de radar civil: ocho detecciones en 84 segundos a unos Mach 2,5",
-      "url": "https://earthsky.org/human-world/pentagon-uap-files-part-8-radar-track-analysis/"
+      "url": "https://earthsky.org/human-world/pentagon-uap-files-part-8-radar-track-analysis/",
+      "id": "pursue-08-radar-20261122"
     },
     {
       "agua": false,
@@ -2223,14 +2239,14 @@
       "fechaEvento": "1957-10-28",
       "fechaPub": "2026-11-20T19:59:16Z",
       "fuente": "UnoTV (Georgina Becerril) · Departamento de Guerra de EE. UU. (PURSUE), informe IR-350-57 del agregado aéreo en Lima",
-      "id": "pe-pursue-1957-20261120",
       "lat": null,
       "lon": null,
       "lugar": "Andahuaylas y Talavera (Apurímac) y región de Cajamarca, Perú",
       "por": "tarea",
       "resumen": "Entre los documentos de la octava entrega del programa PURSUE, publicada el 20 de noviembre por el Departamento de Guerra de Estados Unidos, UnoTV localizó el informe de inteligencia aérea IR-350-57, fechado el 14 de noviembre de 1957 y firmado por el capitán Harry W. Deffebach, asistente del agregado aéreo estadounidense en Lima; está redactado en español y se difunde escaneado con la etiqueta «D200». Recoge dos reportes peruanos: el del 28 de octubre de 1957, hacia las 18:05, cuando un inspector de asuntos indígenas en Andahuaylas (Apurímac) describió una esfera luminosa de color verde azulado, de unos 60 centímetros, que emitía chispas y habría caído en el distrito de Talavera —la búsqueda posterior no encontró nada y el documento no confirma que tocara el suelo—, y el del 11 y 12 de noviembre de 1957 en la región de Cajamarca, donde Homer Hungerford, estadounidense empleado de la minera Incandium S.A., reportó un objeto con apariencia de globo visible todo el día y brillante de noche, demasiado alto para identificarlo y observado durante unas dos semanas, también desde Hualgayoc y cerca de la hacienda Porcón. El oficial escribió que desde la llegada del Sputnik I y II se había producido una oleada de avistamientos en Perú, pero el documento no establece ningún vínculo con esos lanzamientos ni propone una explicación. No hay fotografías ni video: lo publicado es documentación histórica, no un avistamiento nuevo, y no se nombra ninguna unidad militar peruana, solo el Ministerio de Trabajo y Asuntos Indígenas de Lima como destinatario del telegrama original.",
       "titulo": "Los archivos PURSUE incluyen dos casos peruanos de 1957: una esfera verde en Apurímac y un objeto fijo en Cajamarca",
-      "url": "https://www.unotv.com/ciencia-y-tecnologia/esfera-verde-luminosa-en-peru-pentagono-revela-reportes-de-ovnis/"
+      "url": "https://www.unotv.com/ciencia-y-tecnologia/esfera-verde-luminosa-en-peru-pentagono-revela-reportes-de-ovnis/",
+      "id": "pe-pursue-1957-20261120"
     },
     {
       "agua": false,
@@ -2256,14 +2272,14 @@
       "fechaEvento": "",
       "fechaPub": "2026-11-20T13:18:00Z",
       "fuente": "Department of War (PURSUE), comunicado reproducido por Mirage News · LiveNOW from FOX (Mark Richardson) · The Independent (Rhian Lubin) vía Yahoo",
-      "id": "pursue-release-08",
       "lat": null,
       "lon": null,
       "lugar": "Oriente Medio y ubicaciones no reveladas (plataformas militares de Estados Unidos)",
       "por": "tarea",
       "resumen": "El Departamento de Guerra de Estados Unidos publicó el viernes 20 de noviembre la octava entrega de archivos desclasificados sobre fenómenos anómalos no identificados (UAP), dentro del sistema PURSUE (Presidential Unsealing and Reporting System for UAP Encounters). El comunicado, firmado por el portavoz Sean Parnell, indica que la colección sigue alojada en WAR.GOV/UFO y que se publicarán más archivos de forma progresiva, sin dar cifras. Según LiveNOW from FOX, la entrega incluye tres videos y unos 40 documentos, en su mayoría de los años cincuenta. Los tres videos fueron remitidos por el Mando Central (CENTCOM) a la oficina AARO: uno de 2020, de 20 segundos, de un sensor infrarrojo a bordo de una plataforma militar estadounidense en Oriente Medio, donde un área de contraste entra por el borde derecho del cuadro y avanza hacia la izquierda; uno de 2023, de 13 segundos, de un sistema electroóptico e infrarrojo; y uno de 2026, de 54 segundos, en el que el sensor hace paneos y cambia el zoom para seguir dos áreas de contraste y pierde el contacto de forma intermitente. Entre los documentos destacan un briefing de la Oficina de Inteligencia Científica de la CIA del 14 de agosto de 1952, que evalúa la investigación de la Fuerza Aérea sobre «platillos voladores» y cifra en unos 1.500 los reportes en Estados Unidos, con cerca del 20 % clasificado como no explicado por el ATIC, y un informe de Lockheed del 20 de enero de 1954 sobre un avistamiento del 16 de diciembre de 1953 cerca de Agoura y Point Mugu, California, firmado por el ingeniero jefe Clarence «Kelly» Johnson, con dibujos de un objeto con llamas azul claro. Un funcionario del Pentágono dijo a The Independent que no hay información adicional sobre el avistamiento de 2020 y que el Departamento no ofrece comentarios ni evaluación sobre los archivos. Hay una discrepancia entre fuentes sobre el video de 2020: The Independent y el resumen de FOX hablan de un buque de la Armada, mientras el cuerpo de la nota de FOX habla de una plataforma militar, de modo que no queda establecido que ocurriera sobre el mar. Ninguna fuente propone una explicación para los tres videos. El sitio oficial war.gov no se pudo abrir desde esta ejecución y los datos provienen de la reproducción del comunicado en Mirage News y de la cobertura de FOX y The Independent.",
       "titulo": "Octava entrega de archivos UAP: tres videos militares, uno de 2026 con dos objetos",
-      "url": "https://www.miragenews.com/war-department-publishes-eighth-uap-files-1781257/"
+      "url": "https://www.miragenews.com/war-department-publishes-eighth-uap-files-1781257/",
+      "id": "pursue-release-08"
     },
     {
       "agua": false,
@@ -2293,14 +2309,14 @@
       "fechaEvento": "",
       "fechaPub": "2026-10-23T18:15:00Z",
       "fuente": "Department of War (PURSUE) · Starlust · Gizmodo/Xataka · Coast to Coast AM",
-      "id": "pursue-release-07",
       "lat": null,
       "lon": null,
       "lugar": "Oeste de Estados Unidos (sitio no revelado)",
       "por": "tarea",
       "resumen": "El Departamento de Guerra publicó el 23 de octubre la séptima entrega de archivos desclasificados del programa PURSUE: 28 registros nuevos que elevan el archivo a 478 documentos en siete entregas. El caso más citado es el expediente FBI-UAP-D043, una entrevista de 2026 con dos agentes federales que describen un objeto triangular negro de unos 2,7 a 4,6 metros de ancho, sin luces de aeronave ni sonido, a unas tres millas de un sitio de seguridad nacional en el oeste de Estados Unidos; según el documento ascendió unos 60 metros, se desplazó de lado y volvió a bajar, y el equipo térmico no detectó firma de calor. La entrega incluye además registros de los años cuarenta y cincuenta, reportes de Skinwalker Ranch y un informe mensual de BAASS de 2009. No contiene video ni fotografías de los avistamientos: lo difundido es documentación, más una representación gráfica del triángulo.",
       "titulo": "Séptima entrega de archivos UAP: triángulo negro ante agentes federales",
-      "url": "https://starlust.org/pentagon-just-released-the-7th-batch-of-declassified-ufo-files-get-the-direct-link-here/"
+      "url": "https://starlust.org/pentagon-just-released-the-7th-batch-of-declassified-ufo-files-get-the-direct-link-here/",
+      "id": "pursue-release-07"
     },
     {
       "agua": false,
@@ -2311,14 +2327,14 @@
       "fechaEvento": "",
       "fechaPub": "2026-08-07T12:00:00Z",
       "fuente": "Newsweek · Department of War",
-      "id": "pursue-fbi-2026",
       "lat": null,
       "lon": null,
       "lugar": "Oeste de Estados Unidos",
       "por": "siembra",
       "resumen": "Quinta entrega de archivos desclasificados del programa PURSUE. Incluye imágenes térmicas con dos zonas de contraste «black-hot» de movimiento lento y registros del FBI sobre un incidente de 2026 en el oeste de Estados Unidos, donde testigos describieron luces rojas que parecían sincronizarse y desplazarse juntas.",
       "titulo": "Nuevo lote PURSUE con video térmico del FBI",
-      "url": "https://www.newsweek.com/new-ufo-files-details-fbi-records-of-2026-sightings-12296595"
+      "url": "https://www.newsweek.com/new-ufo-files-details-fbi-records-of-2026-sightings-12296595",
+      "id": "pursue-fbi-2026"
     }
   ]
 }
