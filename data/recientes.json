@@ -1,6 +1,6 @@
 {
   "nota": "Instantánea del feed de NEREO generada por la tarea de vigilancia.",
-  "generado": "2026-12-17T18:50:29Z",
+  "generado": "2026-12-18T00:54:03Z",
   "zonas": [
     {
       "n": "Chile central y sur",
@@ -43,6 +43,41 @@
       "titulo": "Los pilotos de un Boeing 737 de Southwest dicen haber pasado junto a un objeto «bastante grande» al aproximarse a Chicago Midway",
       "url": "https://www.cbsnews.com/chicago/news/southwest-rather-large-object-approaching-chicago-midway-airport/",
       "id": "us-midway-wn247-20261216"
+    },
+    {
+      "agua": false,
+      "clase": "prensa",
+      "creado": "2026-12-18T00:54:03Z",
+      "descarte": [
+        {
+          "detalle": "Las Gemínidas seguían activas en la madrugada del 16 de diciembre según el pronóstico de actividad de la IMO para el periodo del 12 al 18 de diciembre, con el pico el día 14. No se afirma que el objeto filmado fuera un meteoro: la nota no describe desplazamiento ni estela.",
+          "fuente": "https://www.imo.net/",
+          "tipo": "meteoros"
+        }
+      ],
+      "descarteRevisado": true,
+      "enlaces": [
+        [
+          "International Meteor Organization: pronóstico de actividad de meteoros del 12 al 18 de diciembre de 2026",
+          "https://www.imo.net/"
+        ],
+        [
+          "Un piloto filma desde la cabina un punto luminoso en un vuelo hacia Natal (entrada previa del feed, Brasil)",
+          "https://diariodopara.com.br/noticias/ovni-piloto-de-bell-marques-flagra-luz-misteriosa-durante-voo-noturno-para-natal-video/"
+        ]
+      ],
+      "estado": "sin verificar",
+      "fechaEvento": "2026-12-16",
+      "fechaPub": "2026-12-17T17:30:00Z",
+      "fuente": "Diário Digital (Mato Grosso do Sul), con el video de un vecino y atribución al sitio TL Notícias",
+      "lat": -20.75,
+      "lon": -51.68,
+      "lugar": "Três Lagoas, Mato Grosso do Sul, Brasil (cruce de la Avenida Capitão Olinto Mancini con la Rua Duque de Caxias)",
+      "por": "tarea",
+      "resumen": "El Diário Digital publicó el jueves 17 de diciembre a las 13:30 hora de Brasil (17:30 UTC) el video que un vecino grabó con su teléfono en la madrugada del miércoles 16 en Três Lagoas, Mato Grosso do Sul. El testigo pasaba por el cruce de la Avenida Capitão Olinto Mancini con la Rua Duque de Caxias cuando vio la luz en el cielo, la filmó y envió el material a la prensa local; la fuente original citada es el sitio TL Notícias. El propio medio es cauto: no ofrece ninguna explicación confirmada, recuerda que luces nocturnas como esa pueden deberse a satélites, aviones, drones o fenómenos astronómicos, y aclara que «ovni» solo significa un objeto volador de origen no identificado y no implica una nave extraterrestre. Quedan varios vacíos que conviene anotar: la nota no da la hora exacta del avistamiento, no describe la trayectoria ni si el objeto se desplazaba, no recoge la opinión de astrónomos ni de autoridades aeronáuticas, y no indica cuánto duró la grabación. Las coordenadas anotadas son aproximadas y corresponden al centro de la ciudad, no al cruce citado. Sobre el descarte: las Gemínidas seguían activas en esa fecha según el pronóstico de la IMO para el 12 al 18 de diciembre, y esa es la única coincidencia de calendario que pudo confirmarse con fuente en esta ejecución; los calendarios de lanzamientos y reentradas de mediados de diciembre no pudieron consultarse desde aquí, así que no se afirma ni se descarta ninguna coincidencia con ellos.",
+      "titulo": "Un vecino de Três Lagoas, en Mato Grosso do Sul, filma una luz inmóvil de madrugada y la prensa local difunde el video",
+      "url": "https://www.diariodigital.com.br/geral/luz-misteriosa-no-ceu-intriga-moradores-de-cidade-de-ms",
+      "id": "br-tres-lagoas-luz-20261216"
     },
     {
       "agua": false,
@@ -148,6 +183,36 @@
       "titulo": "Una webcam apuntada a San Pedro graba el bólido que cruzó el cielo de Roma",
       "url": "https://initalia.virgilio.it/bolide-avvistato-nel-cielo-di-roma-squarcio-di-luce-a-san-pietro-137564",
       "id": "it-roma-bolido-20261216"
+    },
+    {
+      "agua": true,
+      "clase": "prensa",
+      "creado": "2026-12-18T00:54:03Z",
+      "descarte": [],
+      "descarteRevisado": false,
+      "enlaces": [
+        [
+          "Comunicado del IFAW sobre el varamiento masivo de calderones en Cape Cod y el operativo de rescate (no consultado en esta ejecución)",
+          "https://www.ifaw.org/press-releases/pilot-whale-stranding-cape-cod-december"
+        ],
+        [
+          "Al menos 159 tortugas marinas aparecen muertas en las costas de Romblon, Filipinas (entrada previa del feed)",
+          "https://oceanographicmagazine.com/news/scientists-mystified-as-nearly-160-sea-turtles-wash-up-dead-in-philippines/"
+        ]
+      ],
+      "estado": "especie identificada por el IFAW como calderón o ballena piloto; las necropsias descartan enfermedad y el varamiento se atribuye a las mareas y los bancos de arena de la bahía",
+      "fechaEvento": "2026-12-05",
+      "fechaPub": "2026-12-16T20:58:00Z",
+      "fuente": "The Vineyard Gazette (Charles Leitner), con datos del equipo de rescate de mamíferos marinos del International Fund for Animal Welfare (IFAW) y declaraciones de su director de programa, Brian Sharp",
+      "lat": 41.74,
+      "lon": -70.17,
+      "lugar": "Playas de Truro y Dennis, Cape Cod, Massachusetts, Estados Unidos (el rescate citado, en Cold Storage Beach, Dennis)",
+      "por": "tarea",
+      "rareza": "mar",
+      "resumen": "The Vineyard Gazette publicó el 16 de diciembre, con actualización a las 20:58 UTC y firma de Charles Leitner, el balance del varamiento masivo de 22 calderones o ballenas piloto en las playas de Truro y Dennis, en Cape Cod, Massachusetts. El rescate en Cold Storage Beach comenzó el 5 de diciembre y se prolongó varios días bajo la dirección del equipo de rescate de mamíferos marinos del International Fund for Animal Welfare (IFAW). Según la organización, solo seis de los 22 animales sobrevivieron. Las necropsias descartaron enfermedad: Brian Sharp, director del programa, atribuye el episodio a que las ballenas entraron en la bahía persiguiendo presas y quedaron atrapadas por las mareas y los bancos de arena, una trampa geográfica conocida en Cape Cod. Las ballenas liberadas se avistaron después al norte de Provincetown y dos hembras adultas con balizas de seguimiento regresaron a su hábitat habitual en la plataforma continental. Sobre el registro: la nota incluye dos fotografías acreditadas al IFAW, una de los animales en la arena y otra de los equipos de rescate, pero no menciona video. Las coordenadas anotadas son aproximadas y corresponden a la zona de Dennis; el varamiento abarcó playas de dos localidades, así que no hay un punto único. Por tratarse de un caso marino, no se cruzó con calendarios de lanzamientos, reentradas ni lluvias de meteoros.",
+      "titulo": "Veintidós calderones varan en las playas de Cape Cod y solo seis sobreviven al rescate del IFAW",
+      "url": "https://vineyardgazette.com/nature-science/2026/12/16/cape-cod-experiences-mass-pilot-whale-stranding/",
+      "id": "mar-cape-cod-calderones-20261216"
     },
     {
       "agua": false,
@@ -476,6 +541,41 @@
       "titulo": "Una cámara de detección de meteoros en Hokkaido registra un objeto que se fragmenta y parece quedar suspendido en la noche de las Gemínidas",
       "url": "https://togetter.com/li/2784407",
       "id": "jp-hokkaido-geminidas-20261214"
+    },
+    {
+      "agua": false,
+      "clase": "prensa",
+      "creado": "2026-12-18T00:54:03Z",
+      "descarte": [
+        {
+          "detalle": "La lluvia de las Gemínidas estaba activa: la IMO sitúa su pico el 14 de diciembre y mantiene pronóstico de actividad del 12 al 18 de diciembre. La propia observación se presenta como un meteoro de ese enjambre, de modo que la coincidencia es la explicación del caso y no una alternativa descartada.",
+          "fuente": "https://www.imo.net/",
+          "tipo": "meteoros"
+        }
+      ],
+      "descarteRevisado": true,
+      "enlaces": [
+        [
+          "International Meteor Organization: noticia del 7 de diciembre sobre las Gemínidas de 2026 y pronóstico de actividad del 12 al 18 de diciembre",
+          "https://www.imo.net/"
+        ],
+        [
+          "La red de cámaras Skytinel mide un bólido de las Gemínidas sobre el cielo de Polonia (entrada previa del feed)",
+          "https://tvn24.pl/tvnmeteo/polska/geminidy-2026-spektakularna-kula-swiatla-na-polskim-niebie-efektowne-nagranie-st9387337"
+        ]
+      ],
+      "estado": "explicado como bólido de las Gemínidas por el International Astronomy Center",
+      "fechaEvento": "2026-12-15",
+      "fechaPub": "2026-12-15T13:41:00Z",
+      "fuente": "Gulf News, con las observaciones del International Astronomy Center (Mohammed Shawkat Odeh, director, y Alaa Shaheen)",
+      "lat": 24.49,
+      "lon": 54.37,
+      "lugar": "Centro de Abu Dabi, Emiratos Árabes Unidos (punto exacto no precisado por la fuente)",
+      "por": "tarea",
+      "resumen": "Gulf News publicó el 15 de diciembre, con última actualización ese día a las 17:41 hora de los Emiratos (13:41 UTC), las imágenes que el International Astronomy Center obtuvo de la lluvia de las Gemínidas desde el centro de Abu Dabi. El observador principal fue el ingeniero Mohammed Shawkat Odeh, director del centro y miembro de la International Meteor Organization, con apoyo del astrónomo e ingeniero Alaa Shaheen. Registraron un bólido muy brillante a las 3:48 de la madrugada del martes 15 de diciembre, hora local, y una segunda imagen a las 4:27; en los mismos cuadros aparecen Venus, Júpiter, Marte, las estrellas Regulus, Arcturus y Spica, además de un avión y un satélite. La técnica es lo singular del caso: usaron una cámara astronómica sensible al infrarrojo con un filtro que bloquea la luz de longitud de onda inferior a 825 nanómetros, con lo que eliminaron buena parte de la contaminación lumínica urbana que normalmente impide este tipo de registro en el centro de una ciudad. Conviene precisar los límites de la cobertura: la fuente publica fotografías y una curva de luz del bólido acreditadas a la cuenta del centro, pero no menciona video; la ubicación se da solo como «centro de Abu Dabi», sin dirección precisa, de modo que las coordenadas anotadas son aproximadas y corresponden a esa zona de la ciudad; y no hay un boletín propio del centro consultado en esta ejecución, solo la nota de prensa. No se trata de un avistamiento anómalo: tanto el centro como la fuente lo identifican como un meteoro de las Gemínidas.",
+      "titulo": "Astrónomos en Abu Dabi captan en infrarrojo un bólido de las Gemínidas pese al resplandor de la ciudad",
+      "url": "https://gulfnews.com/uae/geminid-meteor-shower-how-astronomers-used-infrared-imaging-to-capture-a-dazzling-fireball-over-abu-dhabi-despite-city-lights-1.500784823",
+      "id": "ae-abudabi-bolido-infrarrojo-20261215"
     },
     {
       "agua": false,
@@ -2105,86 +2205,6 @@
       "titulo": "Un destello azul verdoso ilumina el cielo de Karelia, en Rusia, y lo atribuyen a un bólido",
       "url": "https://rg.ru/2026/11/26/reg-szfo/ochevidcy-sniali-iarkuiu-sine-zelenuiu-vspyshku-v-nebe-nad-kareliej.html",
       "id": "ru-karelia-destello-20261126"
-    },
-    {
-      "agua": false,
-      "clase": "prensa",
-      "creado": "2026-11-25T19:05:00Z",
-      "descarte": [
-        {
-          "detalle": "Según el boletín de actividad de meteoros del 21 al 27 de noviembre de 2026, firmado por Robert Lunsford, las alfa Monocerótidas tenían su máximo precisamente el 22 de noviembre (clase III, velocidad de entrada 62 km/s, tasa menor de un meteoro por hora) y las Leónidas seguían activas esa semana (clase I, 70 km/s, unos 2 por hora desde 45°N, máximo el 18 de noviembre). La coincidencia de calendario con las alfa Monocerótidas es real, pero la NASA descarta expresamente las Leónidas y la velocidad medida, unos 37,6 km/s, no corresponde a ninguno de los dos flujos.",
-          "fuente": "https://www.emeteornews.net/2026/11/20/meteor-activity-outlook-for-21-27-november-2026/",
-          "tipo": "meteoros"
-        },
-        {
-          "detalle": "Revisado el listado de lanzamientos de SpaceX de noviembre de 2026: no figura ninguna misión Starlink con día confirmado entre el 19 y el 25 de noviembre, por lo que se descarta un tren de satélites recién lanzado. El único lanzamiento de la ventana con fecha y hora declaradas es USSF-266, el 24 de noviembre a las 16:08 UTC desde Vandenberg, dos días posterior al bólido.",
-          "fuente": "https://spacenexus.us/launches/spacex/2026-11",
-          "tipo": "starlink"
-        }
-      ],
-      "descarteRevisado": true,
-      "enlaces": [
-        [
-          "La NASA sitúa en un fragmento de asteroide el bólido del lago Erie del 20 de noviembre, evento distinto (entrada previa del feed)",
-          "https://cp24.com/local/niagara/2026/11/24/fireball-over-lake-erie-may-have-dropped-meteorites-in-us-western-university-researcher-says"
-        ],
-        [
-          "Boletín de actividad de meteoros del 21 al 27 de noviembre de 2026 (eMetN, Robert Lunsford)",
-          "https://www.emeteornews.net/2026/11/20/meteor-activity-outlook-for-21-27-november-2026/"
-        ]
-      ],
-      "estado": "explicado como meteoro por la NASA, que descarta expresamente las Leónidas; sin masa ni tamaño estimados y sin registro audiovisual publicado",
-      "fechaEvento": "2026-11-22",
-      "fechaPub": "2026-11-25T17:33:41Z",
-      "fuente": "WLOS / cadena Sinclair (Hannah Everman), nota sindicada con enlace canónico en CBS2 Iowa · NASA · American Meteor Society",
-      "lat": null,
-      "lon": null,
-      "lugar": "De Traer a Lockridge, Iowa, Estados Unidos (visto desde Illinois, Iowa, Wisconsin, Minnesota, Nebraska, Kansas, Misuri e Indiana)",
-      "por": "tarea",
-      "resumen": "La noche del domingo 22 de noviembre, a las 21:50 hora central (03:50 UTC del 23), más de cien testigos vieron un bólido brillante en el Medio Oeste de Estados Unidos. Según el análisis de la NASA con datos de cámaras públicas de la región, citado por la cadena Sinclair, el meteoro se hizo visible a unos 96 kilómetros de altura (60 millas) sobre Traer, en Iowa, avanzó hacia el sureste a unos 135.000 km/h (84.000 millas por hora) y recorrió unos 151 kilómetros (94 millas) de atmósfera antes de desintegrarse a unos 69 kilómetros de altura (43 millas) sobre Lockridge, justo al este de la ciudad de Fairfield; la American Meteor Society aportó datos complementarios. La NASA descarta expresamente que perteneciera a las Leónidas y ninguna fuente menciona un fragmento de asteroide. El caso es sólido en datos y débil en registro: la nota no publica ningún video ni fotografía del bólido —la única imagen es de archivo, un cielo estrellado sobre el lago Míchigan— no da la masa ni el tamaño estimado del objeto, no cita el número exacto de reportes recibidos por la AMS ni nombra a ningún especialista. Hay una discrepancia interna en la cobertura: el cuerpo del texto nombra ocho estados (Illinois, Iowa, Wisconsin, Minnesota, Nebraska, Kansas, Misuri e Indiana) mientras la descripción de la página habla de nueve. No se asignan coordenadas porque la trayectoria abarcó dos localidades de Iowa y los avistamientos se reparten por varios estados. La nota, firmada por Hannah Everman, se publicó el 25 de noviembre a las 17:33 UTC y es una pieza sindicada de la cadena Sinclair, con enlace canónico en cbs2iowa.com.",
-      "titulo": "La NASA reconstruye el bólido del Medio Oeste de Estados Unidos: 151 kilómetros de vuelo a 135.000 km/h",
-      "url": "https://wlos.com/news/nation-world/fireball-meteor-seen-midwest-iowa-illinois-wisconsin-minnesota-nebraska-kansas-missouri-indiana-nasa-american-meteor-society-report-sightings-stars-sky-celestial-events",
-      "id": "us-midwest-bolido-20261122"
-    },
-    {
-      "agua": false,
-      "clase": "prensa",
-      "creado": "2026-11-25T19:05:00Z",
-      "descarte": [],
-      "descarteRevisado": false,
-      "enlaces": [],
-      "estado": "sin verificar; el medio no propone explicación y no hay pronunciamiento de ninguna autoridad aeronáutica, observatorio ni especialista",
-      "fechaEvento": "",
-      "fechaPub": "2026-11-25T17:16:31Z",
-      "fuente": "Radio Imagina (Javiera Aguilar), PRISA Media Chile · video de la cuenta de TikTok @gera_arevalo",
-      "lat": -33.4969,
-      "lon": -70.6514,
-      "lugar": "Comuna de San Miguel, Santiago, Región Metropolitana, Chile (reportes también en Pudahuel y la Plaza de Armas)",
-      "por": "tarea",
-      "resumen": "Radio Imagina publicó el 25 de noviembre, a las 14:16 hora de Chile, un video difundido por la cuenta de TikTok @gera_arevalo que muestra luces en el cielo de la comuna de San Miguel, en Santiago. La nota, firmada por Javiera Aguilar, recoge comentarios de usuarios que dicen haber visto el fenómeno también desde Pudahuel —uno relata que «primero uno, luego, de la nada, se multiplicó» y que las observó largo rato hasta que desaparecieron— y desde la Plaza de Armas, en el centro de Santiago, donde una testigo afirma que duraron cerca de cinco minutos. El caso es muy débil en registro y en verificación: el medio no propone ninguna explicación, no cita a la Dirección General de Aeronáutica Civil, a la Fuerza Aérea de Chile, a ningún observatorio ni a ningún astrónomo, y no verifica la autenticidad del material; la imagen de portada es de archivo, de Getty Images, y los avistamientos en otras comunas son comentarios de redes sin contrastar. No se indica el número de objetos, su forma ni su movimiento. Hay además una ambigüedad de fecha que conviene anotar: el propio texto dice que la grabación corresponde «al pasado 19 de julio», sin precisar el año ni la hora, mientras los comentarios se escriben como si el fenómeno fuera reciente; por eso no se registra fecha de evento y no fue posible cruzar el caso con calendarios de lanzamientos, reentradas ni lluvias de meteoros. Las coordenadas corresponden a la comuna de San Miguel de manera aproximada.",
-      "titulo": "Luces filmadas sobre San Miguel, en Santiago de Chile, difundidas sin explicación",
-      "url": "https://www.radioimagina.cl/2026/11/graban-ovnis-en-comuna-de-san-miguel-fenomeno-se-vio-en-varios-sectores-de-la-region-metropolitana/",
-      "id": "cl-san-miguel-luces-20261125"
-    },
-    {
-      "agua": false,
-      "clase": "redes",
-      "creado": "2026-11-26T06:55:20Z",
-      "descarte": [],
-      "descarteRevisado": true,
-      "enlaces": [],
-      "estado": "sin verificar",
-      "fechaEvento": "2026-11-13",
-      "fechaPub": "2026-11-25T09:30:00Z",
-      "fuente": "Shazoo",
-      "lat": 31.6904,
-      "lon": -106.4245,
-      "lugar": "Ciudad Juárez, Chihuahua, México (punto de la ciudad no precisado por la fuente)",
-      "por": "tarea",
-      "resumen": "Un video de unos 40 segundos muestra una silueta oscura y alargada entre las nubes, con la parte superior más clara y largos apéndices ondulantes parecidos a tentáculos. El medio local Norte Digital sitúa la grabación el 13 de noviembre en Ciudad Juárez; la cuenta UAPWixy la publicó en X el 14 y el divulgador Jaime Maussan la difundió el 23 de noviembre atribuyéndola a «portales espaciales». No hay autor establecido, archivo original ni metadatos, y los escépticos apuntan a una cometa, un objeto arrastrado por el viento o un efecto óptico. Ninguna autoridad se ha pronunciado sobre este video y la fuente advierte que no hay nada que lo vincule con el caso de Alaska.",
-      "titulo": "Vuelve a circular un objeto oscuro con apéndices ondulantes filmado sobre Ciudad Juárez",
-      "url": "https://shazoo.ru/2026/11/25/194607/v-nebe-nad-meksikanskim-gorodom-sniali-letaiushhego-makaronnogo-monstra-skoree-vsego-eto-vozdusnyi-zmei",
-      "id": "mx-juarez-tentaculos-20261113"
     },
     {
       "agua": false,
