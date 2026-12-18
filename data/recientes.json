@@ -1,6 +1,6 @@
 {
   "nota": "Instantánea del feed de NEREO generada por la tarea de vigilancia.",
-  "generado": "2026-12-18T00:54:03Z",
+  "generado": "2026-12-18T06:57:17Z",
   "zonas": [
     {
       "n": "Chile central y sur",
@@ -11,6 +11,97 @@
   ],
   "alertas": [],
   "items": [
+    {
+      "agua": false,
+      "clase": "redes",
+      "creado": "2026-12-18T07:00:00Z",
+      "descarte": [
+        {
+          "detalle": "La hipótesis principal del propio medio es una aeronave: primero se discutió el bombardero B-2 Spirit y después el medio propuso un dron furtivo de reconocimiento RQ-170 Sentinel o RQ-180 por la forma del ala. Contra esa lectura, las autoridades militares confirmaron al diario JoongAng Ilbo que ese día no hubo operaciones de vuelo de las Fuerzas de Estados Unidos en Corea en la zona de Daegu, y el USFK dijo que no confirma la operación ni el despliegue de sus medios. No hay por tanto identificación establecida.",
+          "fuente": "https://en.koreadaily.com/rq-170-daegu-sky-stealth-drone/",
+          "tipo": "avion"
+        },
+        {
+          "detalle": "Revisado el calendario de lanzamientos de diciembre de 2026 de Starport: en la ventana del 14 al 18 de diciembre figuran el Falcon 9 con USSF-321 el 14 a las 02:10 UTC y con USSF-491 el 17 a las 06:19 UTC desde Vandenberg, el Long March 12 con SatNet LEO Group 31 el 14 a las 07:25 UTC desde Wenchang, un Electron el 14 a las 12:34 UTC desde Mahia y otro el 16 a las 20:39 UTC desde Wallops, y un Kinetica 1 el 16 a las 03:21 UTC desde Haiyang. No figura ningún lanzamiento Starlink en la ventana —los siguientes son el 20 de diciembre— ni avisos de reentrada. Ninguna fuente vincula estos lanzamientos con el video, y una silueta de ala volante con planta definida no corresponde al perfil de una etapa de cohete ni de un tren de satélites.",
+          "fuente": "https://starport.im/launches/december-2026",
+          "tipo": "lanzamiento"
+        },
+        {
+          "detalle": "Revisado el pronóstico de actividad de meteoros del 12 al 18 de diciembre de 2026 de la American Meteor Society: en esas fechas siguen activas las Gemínidas (1 al 24 de diciembre, máximo el 14, unos 25 por hora en el hemisferio norte y ya en descenso), las Monocerótidas (23 de noviembre al 24 de diciembre), las sigma Hídridas y eta Hídridas (22 de noviembre al 31 de diciembre), las Comae Berenícidas (5 de diciembre al 4 de febrero), las chi Virgínidas de diciembre, las alfa Boótidas de diciembre (11 al 20) y las Úrsidas (13 al 24 de diciembre, máximo el 22, menos de 1 por hora). La coincidencia de calendario es real, pero un objeto con forma de ala definida que cruza el cielo no corresponde al perfil de un meteoro y ninguna fuente lo atribuye a una lluvia.",
+          "fuente": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/",
+          "tipo": "meteoros"
+        }
+      ],
+      "descarteRevisado": true,
+      "enlaces": [
+        [
+          "Los pilotos de un Boeing 737 de Southwest dicen haber pasado junto a un objeto «bastante grande» al aproximarse a Chicago Midway (entrada previa del feed)",
+          "https://www.cbsnews.com/chicago/news/southwest-rather-large-object-approaching-chicago-midway-airport/"
+        ],
+        [
+          "Un dibujante de manga filma 36 segundos de un objeto luminoso sobre Hanno, en Saitama (entrada previa del feed, otro caso asiático difundido desde una comunidad en línea y sin pronunciamiento oficial)",
+          "https://encount.press/archives/1105485/"
+        ],
+        [
+          "Calendario de lanzamientos de diciembre de 2026 de Starport, consultado para el descarte",
+          "https://starport.im/launches/december-2026"
+        ]
+      ],
+      "estado": "sin verificar; el medio lo atribuye por la forma del ala a un dron furtivo de reconocimiento (RQ-170 Sentinel o RQ-180), pero es su propia lectura y no una identificación oficial, y las autoridades militares señalaron que no hubo vuelos de las Fuerzas de EE. UU. en Corea sobre la zona de Daegu ese día",
+      "fechaEvento": "2026-12-17",
+      "fechaPub": "2026-12-18T06:43:00Z",
+      "fuente": "Korea Daily, edición en inglés · video anónimo publicado en la comunidad DogDrip · declaraciones militares y del USFK atribuidas al diario JoongAng Ilbo",
+      "lat": 35.8714,
+      "lon": 128.6014,
+      "lugar": "Daegu, Corea del Sur (punto no precisado por la fuente)",
+      "por": "tarea",
+      "resumen": "La edición en inglés de Korea Daily publicó el 17 de diciembre de 2026, a las 22:43 hora del Pacífico (06:43 UTC del 18), un video de unos diecisiete segundos grabado aparentemente con teléfono móvil en el que un objeto oscuro de silueta de ala volante cruza el cielo de Daegu, en el sureste de Corea del Sur. El material se subió de forma anónima a la comunidad DogDrip y el medio no identifica a su autor; de hecho la propia página no reproduce el video, sino una imagen fija extraída de él con el aparato señalado en un círculo rojo. La discusión en redes apuntó primero al bombardero B-2 Spirit, pero el propio medio sostiene que la forma del ala se parece más a la de un dron furtivo de reconocimiento, el RQ-170 Sentinel o el RQ-180 White Bat, y conviene subrayar que esa es una lectura del medio y no una identificación oficial. Lo que sí hay de institucional apunta en sentido contrario y es lo que mantiene el caso abierto: según el diario JoongAng Ilbo, citado por Korea Daily, las autoridades militares confirmaron que ese día no hubo operaciones de vuelo de las Fuerzas de Estados Unidos en Corea en la zona de Daegu, y el propio USFK declaró que no confirma de forma individual la operación ni el despliegue de sus medios. Quedan sin establecer la hora de la grabación, el punto desde el que se filmó, la altitud y el rumbo del objeto, la dirección del desplazamiento, cualquier análisis de imagen independiente y la identidad del autor del video; tampoco consta pronunciamiento de la Fuerza Aérea de Corea del Sur ni de la autoridad de aviación civil. Las coordenadas corresponden al centro de Daegu de manera aproximada, porque la fuente solo nombra la ciudad.",
+      "titulo": "Un video de diecisiete segundos grabado sobre Daegu, en Corea del Sur, muestra un objeto de ala volante y los militares dicen que no hubo vuelos estadounidenses en la zona ese día",
+      "url": "https://en.koreadaily.com/rq-170-daegu-sky-stealth-drone/",
+      "id": "kr-daegu-ala-volante-20261217"
+    },
+    {
+      "agua": false,
+      "clase": "prensa",
+      "creado": "2026-12-18T07:00:00Z",
+      "descarte": [],
+      "descarteRevisado": false,
+      "enlaces": [
+        [
+          "VIDEOS: Reportan eventual tornado en Puerto Montt (24 Horas, 17 dic): la hora de las 14:20, el sector Mirasol junto a la Ruta 5 Sur y los videos de RedMeteo y de la Red Geocientífica de Chile",
+          "https://24horas.cl/regiones/zona-sur/los-lagos/videos-reportan-eventual-tornado-en-puerto-montt"
+        ],
+        [
+          "Tres lesionados y 81 viviendas afectadas: Senapred actualiza balance tras tornado en Puerto Montt (PAUTA, 17 dic)",
+          "https://www.pauta.cl/actualidad/2026/12/17/tres-lesionados-y-81-viviendas-afectadas-senapred-actualiza-balance-tras-tornado-en-puerto-montt.html"
+        ],
+        [
+          "Tornado deja al menos 37 viviendas con daños y a una persona lesionada en Puerto Montt (Biobío Chile, 17 dic; no consultado en esta ejecución)",
+          "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/17/reportan-presunto-tornado-en-puerto-montt-al-menos-tres-casas-resultaron-afectadas.shtml"
+        ],
+        [
+          "Senapred declara Alerta Roja para la comuna de Puerto Montt por tornado (VLN Radio, 17 dic; no consultado en esta ejecución)",
+          "https://www.vlnradio.cl/noticias/nacional/region-de-los-lagos/2026/12/17/senapred-declara-alerta-roja-para-la-comuna-de-puerto-montt-por-tornado/"
+        ],
+        [
+          "Una tromba marina frente a Lárnaca, en Chipre, queda grabada en video en plena tormenta (entrada previa del feed, otro fenómeno de rotación filmado)",
+          "https://www.politis.com.cy/politis-news/koinonia/1076319/katarraktwdeis-vrokhes-stin-eparkhia-ammokhwstoy-dromoi-metatrapikan-se-potamia-i-pirosvestiki-antapokrinetai-se-plimmyres-ydrostrovilos-sti-thalassa-tis-larnakas-vinteo"
+        ]
+      ],
+      "estado": "confirmado de forma preliminar como tornado EF-0 por la Dirección Meteorológica de Chile, con vientos de 105 a 137 km/h; Senapred declaró alerta roja para la comuna de Puerto Montt",
+      "fechaEvento": "2026-12-17",
+      "fechaPub": "2026-12-17T19:59:00Z",
+      "fuente": "El Contraste (Chile), con la clasificación preliminar de la Dirección Meteorológica de Chile · 24 Horas, con el video de Guillermo Santana (RedMeteo) y material de la Red Geocientífica de Chile · PAUTA y Radio Agricultura, con el balance actualizado del Senapred · Canal ViaX",
+      "lat": -41.4717,
+      "lon": -72.9369,
+      "lugar": "Sectores Mirasol y Puerta Sur, Puerto Montt, región de Los Lagos, Chile",
+      "por": "tarea",
+      "rareza": "natural",
+      "resumen": "Un tornado tocó tierra en Puerto Montt, en la región de Los Lagos, la tarde del jueves 17 de diciembre de 2026, y quedó registrado en video desde varios puntos de la ciudad. El canal 24 Horas publicó ese mismo día que el fenómeno se produjo hacia las 14:20 hora local en el sector Mirasol, junto a la Ruta 5 Sur, y recogió la grabación de Guillermo Santana, integrante de RedMeteo, difundida por la cuenta Red MeteoAficionada, además de material de la Red Geocientífica de Chile y el testimonio de una vecina que dijo que el tornado pasó a unos cien metros de su casa. La identificación institucional llegó horas después y es el punto fuerte del caso: según El Contraste, publicado a las 19:59 UTC, la Dirección Meteorológica de Chile clasificó el episodio de forma preliminar como un tornado EF-0 en la escala de Fuji mejorada, con vientos de entre 105 y 137 kilómetros por hora, y situó la hora en torno a las 14:00 del jueves en los sectores Puerta Sur y Mirasol. El balance de daños creció a lo largo de la tarde: El Contraste y Canal ViaX citaban al Senapred con al menos 37 viviendas afectadas —26 en Puerta Sur y 11 en Mirasol— y una persona lesionada, mientras que la actualización publicada por PAUTA y Radio Agricultura eleva la cifra a 81 viviendas afectadas, dos de ellas completamente destruidas, con cinco de daño mayor y 48 de daño menor en Mirasol y dos de daño mayor y 24 menor en Puerta Sur, y tres personas lesionadas atendidas en el lugar por el SAMU. Senapred declaró alerta roja para la comuna. Las cifras de clientes sin electricidad también difieren entre coberturas, entre unos 250 según el último balance y unos 5.000 a 7.500 hogares por un corte preventivo según las primeras notas, de modo que conviene tomarlas como provisionales. Conviene anotar los límites de lo publicado: la clasificación EF-0 es preliminar y la propia nota de 24 Horas advertía por la tarde que las autoridades aún no confirmaban las características ni la extensión del fenómeno; no se publica una trayectoria, una duración ni un ancho de la tromba, y ninguna de las coberturas consultadas nombra al meteorólogo de la DMC que firma la evaluación. Las coordenadas anotadas corresponden al centro de Puerto Montt y son aproximadas: las fuentes nombran dos sectores de la ciudad y no un punto. Por tratarse de un fenómeno meteorológico identificado por el servicio meteorológico nacional, y no de una luz sin identificar, no se cruzó con los calendarios de lanzamientos, reentradas ni lluvias de meteoros.",
+      "titulo": "La Dirección Meteorológica de Chile confirma un tornado EF-0 en Puerto Montt, filmado por vecinos y por la red de aficionados RedMeteo",
+      "url": "https://elcontraste.cl/nacional/2026/12/17/confirman-tornado-en-puerto-montt-con-vientos-de-hasta-137-km-h-y-decenas-de-viviendas-afectadas/",
+      "id": "cl-puerto-montt-tornado-20261217"
+    },
     {
       "agua": false,
       "clase": "prensa",
@@ -117,6 +208,41 @@
     {
       "agua": false,
       "clase": "prensa",
+      "creado": "2026-12-17T18:49:30Z",
+      "descarte": [
+        {
+          "detalle": "Las Gemínidas seguían activas tras su máximo del 14 de diciembre, con unos 25 meteoros por hora en el hemisferio norte, y las Úrsidas estaban activas desde el 13 de diciembre, según el pronóstico semanal de la American Meteor Society para el 12 al 18 de diciembre de 2026.",
+          "fuente": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/",
+          "tipo": "meteoros"
+        }
+      ],
+      "descarteRevisado": true,
+      "enlaces": [
+        [
+          "Bolide nel cielo di Roma, squarcio di luce accanto a San Pietro (Virgilio InItalia)",
+          "https://initalia.virgilio.it/bolide-avvistato-nel-cielo-di-roma-squarcio-di-luce-a-san-pietro-137564"
+        ],
+        [
+          "Meteor Activity Outlook for December 12-18, 2026 (American Meteor Society)",
+          "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/"
+        ]
+      ],
+      "estado": "sin verificar; la fuente lo describe como bólido y no cita ningún análisis de la red PRISMA ni del INAF sobre este caso",
+      "fechaEvento": "2026-12-16",
+      "fechaPub": "2026-12-17T00:00:00Z",
+      "fuente": "Virgilio InItalia",
+      "lat": 41.9028,
+      "lon": 12.4964,
+      "lugar": "Roma, Lacio, Italia (estela reportada también en otras zonas del Lacio y del centro de Italia)",
+      "por": "tarea",
+      "resumen": "La tarde del 16 de diciembre de 2026, hacia las 17:36, una estela luminosa cruzó el cielo de Roma y quedó registrada por una webcam orientada a la cúpula de la Basílica de San Pedro. El video fue difundido en Facebook por la página Meteo Lazio. El medio aclara que la cercanía del objeto a la cúpula es un efecto de perspectiva de la cámara y que no pasó necesariamente sobre San Pedro; también hubo reportes desde otras zonas del Lacio y del centro de Italia. Las coordenadas corresponden al centro de Roma y son aproximadas: la fuente no precisa ni la trayectoria ni la ubicación de la cámara.",
+      "titulo": "Una webcam apuntada a San Pedro graba el bólido que cruzó el cielo de Roma",
+      "url": "https://initalia.virgilio.it/bolide-avvistato-nel-cielo-di-roma-squarcio-di-luce-a-san-pietro-137564",
+      "id": "it-roma-bolido-20261216"
+    },
+    {
+      "agua": false,
+      "clase": "prensa",
       "creado": "2026-12-17T13:05:00Z",
       "descarte": [
         {
@@ -151,38 +277,36 @@
     },
     {
       "agua": false,
-      "clase": "prensa",
-      "creado": "2026-12-17T18:49:30Z",
-      "descarte": [
-        {
-          "detalle": "Las Gemínidas seguían activas tras su máximo del 14 de diciembre, con unos 25 meteoros por hora en el hemisferio norte, y las Úrsidas estaban activas desde el 13 de diciembre, según el pronóstico semanal de la American Meteor Society para el 12 al 18 de diciembre de 2026.",
-          "fuente": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/",
-          "tipo": "meteoros"
-        }
-      ],
-      "descarteRevisado": true,
+      "clase": "oficial",
+      "creado": "2026-12-18T07:00:00Z",
+      "descarte": [],
+      "descarteRevisado": false,
       "enlaces": [
         [
-          "Bolide nel cielo di Roma, squarcio di luce accanto a San Pietro (Virgilio InItalia)",
-          "https://initalia.virgilio.it/bolide-avvistato-nel-cielo-di-roma-squarcio-di-luce-a-san-pietro-137564"
+          "Novena entrega de archivos UAP: 81 documentos, tres audios de 1952 y un memorando de la AARO sobre un caso de humo (entrada previa del feed, otro archivo oficial)",
+          "https://mlq.ai/news/pentagon-drops-81-uap-files-in-ninth-pursue-release-including-1952-dc-flap-audio-and-2026-aaro-memo/"
         ],
         [
-          "Meteor Activity Outlook for December 12-18, 2026 (American Meteor Society)",
-          "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/"
+          "Alien Watch Opens Searches Across Government UFO Records From 32 Countries (New Space Economy, 17 dic): archivo independiente que indexa, entre otros, 1.583 entradas de la oficina de investigación aeronáutica de Chile",
+          "https://newspaceeconomy.ca/2026/12/17/alien-watch-government-ufo-records-32-countries/"
+        ],
+        [
+          "Un objeto oscuro cruza a gran velocidad el cielo de Santa Fe y el CODE dice que el video no permite identificarlo (entrada previa del feed, caso sudamericano evaluado por especialistas)",
+          "https://www.airedesantafe.com.ar/santa-fe/el-misterioso-objeto-que-cruzo-el-cielo-santa-fe-que-explico-un-especialista-del-code-el-video-aire-n680329"
         ]
       ],
-      "estado": "sin verificar; la fuente lo describe como bólido y no cita ningún análisis de la red PRISMA ni del INAF sobre este caso",
-      "fechaEvento": "2026-12-16",
-      "fechaPub": "2026-12-17T00:00:00Z",
-      "fuente": "Virgilio InItalia",
-      "lat": 41.9028,
-      "lon": 12.4964,
-      "lugar": "Roma, Lacio, Italia (estela reportada también en otras zonas del Lacio y del centro de Italia)",
+      "estado": "material oficial publicado; 121 casos resueltos y 53 cerrados según el recuento de ANOMALÍAS, sin que la cobertura consultada detalle las determinaciones concretas ni nombre a ningún analista de la SEFAA",
+      "fechaEvento": "",
+      "fechaPub": "2026-12-16T23:30:00Z",
+      "fuente": "New Space Economy, en una serie elaborada con el UAP News Center · boletines de la Sección de Estudios de Fenómenos Aéreos Anómalos (SEFAA) de la Dirección General de Aeronáutica Civil de Chile · recuento de la publicación chilena ANOMALÍAS",
+      "lat": null,
+      "lon": null,
+      "lugar": "Chile (expedientes de todo el país; entre los casos citados, Cuesta Barriga, Talca y Rancagua)",
       "por": "tarea",
-      "resumen": "La tarde del 16 de diciembre de 2026, hacia las 17:36, una estela luminosa cruzó el cielo de Roma y quedó registrada por una webcam orientada a la cúpula de la Basílica de San Pedro. El video fue difundido en Facebook por la página Meteo Lazio. El medio aclara que la cercanía del objeto a la cúpula es un efecto de perspectiva de la cámara y que no pasó necesariamente sobre San Pedro; también hubo reportes desde otras zonas del Lacio y del centro de Italia. Las coordenadas corresponden al centro de Roma y son aproximadas: la fuente no precisa ni la trayectoria ni la ubicación de la cámara.",
-      "titulo": "Una webcam apuntada a San Pedro graba el bólido que cruzó el cielo de Roma",
-      "url": "https://initalia.virgilio.it/bolide-avvistato-nel-cielo-di-roma-squarcio-di-luce-a-san-pietro-137564",
-      "id": "it-roma-bolido-20261216"
+      "resumen": "La Sección de Estudios de Fenómenos Aéreos Anómalos (SEFAA), dependiente de la Dirección General de Aeronáutica Civil de Chile, publicó a lo largo de 2026 un total de 174 expedientes de investigación sobre reportes de fenómenos aéreos inusuales, repartidos en doce boletines mensuales que van del 8 de enero al 4 de diciembre. Lo recogió el portal New Space Economy el 16 de diciembre a las 23:30 UTC, dentro de una serie elaborada con el UAP News Center, apoyándose en el recuento que la publicación chilena ANOMALÍAS compiló el 12 de diciembre: 121 casos resueltos y 53 cerrados. Cada expediente documenta el relato del testigo, el material aportado y la determinación de la SEFAA, y varios de los archivos públicos reproducen fotografías o fotogramas sueltos del video empleado en la evaluación; entre los ejemplos citados están una fotografía diurna en Cuesta Barriga (caso 1354), material revisado en Talca (caso 2305) y una grabación de teléfono en Rancagua (caso 2298). Algunos expedientes se refieren a observaciones que se remontan a 2020. Conviene anotar los límites de esta cobertura: la fuente consultada es un portal agregador y no la propia DGAC, no se nombra a ningún funcionario ni analista de la SEFAA, no se detalla qué criterio separa un caso «resuelto» de uno «cerrado» ni cuáles fueron las determinaciones concretas, y no queda establecido si alguno de los expedientes publica video completo y no solo fotogramas. Los boletines están alojados en el sitio de la SEFAA dentro del dominio de la DGAC, con archivo de 2026 y PDF individuales, y ANOMALÍAS los reunió en su propio sitio. No se asignan coordenadas porque los expedientes abarcan todo el país. Por tratarse de documentación institucional de archivo sin una fecha de evento única, no se cruzó con calendarios de lanzamientos, reentradas ni lluvias de meteoros.",
+      "titulo": "La DGAC de Chile publica 174 expedientes de fenómenos aéreos anómalos en los doce boletines mensuales de 2026",
+      "url": "https://newspaceeconomy.ca/2026/12/16/chile-sefaa-174-uap-case-files-2026/",
+      "id": "cl-sefaa-dgac-174-casos-20261216"
     },
     {
       "agua": true,
@@ -806,6 +930,46 @@
     },
     {
       "agua": false,
+      "clase": "prensa",
+      "creado": "2026-12-18T07:00:00Z",
+      "descarte": [
+        {
+          "detalle": "La coincidencia es real y es la explicación del caso: un Falcon 9 despegó de la Base de la Fuerza Espacial de Vandenberg, en California, a las seis de la tarde hora del Pacífico del 10 de diciembre, las cuatro de la madrugada del 11 en Hawái, y la espiral se vio poco antes de las seis de esa misma madrugada. La fuente no publica la designación de la misión.",
+          "fuente": "https://www.hawaiinewsnow.com/2026/12/12/blue-spiral-lights-up-hawaii-sky-heres-what-caused-it/",
+          "tipo": "lanzamiento"
+        }
+      ],
+      "descarteRevisado": true,
+      "enlaces": [
+        [
+          "Is it an alien? Is it AI? No, here's what these real images of an otherworldly sky spiral actually depict (Digital Camera World, 17 dic): los fotógrafos del observatorio, la altura del vaciado y la explicación de O'Meara",
+          "https://www.digitalcameraworld.com/photography/astrophotography/is-it-a-ufo-is-it-ai-no-this-is-what-these-real-photos-of-this-otherworldly-phenomenon-actually-show"
+        ],
+        [
+          "Giant SpaceX Swirl Appears in the Skies Above Hawaii (PetaPixel, 15 dic; no consultado en esta ejecución)",
+          "https://petapixel.com/2026/12/15/giant-spacex-swirl-appears-in-the-skies-above-hawaii/"
+        ],
+        [
+          "La SPMN del CSIC atribuye el bólido que iluminó el cielo de Galicia a la reentrada de la segunda fase de un cohete chino (entrada previa del feed, otro fenómeno luminoso de origen espacial)",
+          "https://www.elimparcial.es/noticia/305362/sociedad/el-bolido-que-ilumino-el-cielo-de-galicia-no-era-un-meteorito-sino-un-cohete-chino.html"
+        ]
+      ],
+      "estado": "explicado por John O'Meara, del observatorio W. M. Keck, como el combustible sobrante vaciado por la etapa superior en rotación de un Falcon 9, congelado en cristales de hielo que dispersan la luz solar",
+      "fechaEvento": "2026-12-11",
+      "fechaPub": "2026-12-12T03:58:00Z",
+      "fuente": "Hawaii News Now, con la explicación de John O'Meara, del observatorio W. M. Keck · Digital Camera World (17 dic), con las fotografías acreditadas a Michael Dayawon, Sarah Anderson y Matt Doloff, del propio observatorio",
+      "lat": 21.3069,
+      "lon": -157.8583,
+      "lugar": "Islas de Oahu y Maui, Hawái, Estados Unidos (puntos no precisados por las fuentes)",
+      "por": "tarea",
+      "rareza": "cielo",
+      "resumen": "Una espiral azul luminosa apareció en el cielo de Hawái en la madrugada del viernes 11 de diciembre de 2026, poco antes de las seis de la mañana hora local, y quedó registrada en fotografías y videos desde Oahu y Maui. Hawaii News Now publicó el caso ese mismo 11 de diciembre a las 17:58 hora de Hawái (03:58 UTC del 12) con la explicación que da nombre al fenómeno: John O'Meara, del observatorio W. M. Keck, atribuyó la espiral a la etapa superior en rotación de un cohete Falcon 9 que vaciaba el combustible sobrante, el cual se congela en cristales de hielo a esa altura y dispersa la luz del Sol. El cohete había despegado de la Base de la Fuerza Espacial de Vandenberg, en California, a las seis de la tarde hora del Pacífico, las cuatro de la madrugada en Hawái. El caso volvió a circular el 17 de diciembre, cuando Digital Camera World publicó a las 12:21 UTC una nota con las imágenes acreditadas a personal del propio observatorio —Michael Dayawon, Sarah Anderson y Matt Doloff, que las tomaron con teléfonos móviles— y con la precisión técnica de que el vaciado ocurrió a unos 150 millas de altura, en la termosfera, y de que el color azul proviene de la luz solar dispersada por el hielo. Conviene anotar las discrepancias y los vacíos: Hawaii News Now presenta a O'Meara como subdirector del observatorio y Digital Camera World como su científico jefe; ninguna de las dos coberturas consultadas identifica a quien grabó los videos ni enlaza un clip concreto, de modo que el registro acreditado son fotografías; y no se da la designación de la misión del Falcon 9 ni la hora exacta de la observación más allá de «poco antes de las seis». No se trata de un avistamiento anómalo: la explicación institucional es la del propio observatorio. Las coordenadas corresponden a Honolulu de manera aproximada, porque las imágenes se tomaron en al menos dos islas y la fuente no da un punto.",
+      "titulo": "Una espiral azul sobre Hawái, fotografiada por personal del observatorio Keck, se explica como el vaciado de combustible de un Falcon 9",
+      "url": "https://www.hawaiinewsnow.com/2026/12/12/blue-spiral-lights-up-hawaii-sky-heres-what-caused-it/",
+      "id": "cielo-hawai-espiral-20261211"
+    },
+    {
+      "agua": false,
       "clase": "oficial",
       "creado": "2026-12-16T22:55:00Z",
       "descarte": [],
@@ -847,12 +1011,12 @@
       "creado": "2026-12-16T22:55:00Z",
       "descarte": [
         {
-          "detalle": "La coincidencia es real y es la explicación central del caso: la SPMN del CSIC atribuye el fenómeno a la reentrada de la segunda fase de un cohete chino, con hora de 22:55 local (21:55 UTC) del 10 de diciembre. La nota no identifica qué cohete ni qué misión, de modo que la reentrada concreta no pudo contrastarse con un aviso específico.",
-          "fuente": "https://www.elimparcial.es/noticia/305362/sociedad/el-bolido-que-ilumino-el-cielo-de-galicia-no-era-un-meteorito-sino-un-cohete-chino.html",
+          "detalle": "La coincidencia es real y es la explicación central del caso: la SPMN del CSIC atribuyó el fenómeno a la reentrada de la segunda fase de un cohete chino, con hora de 22:55 local (21:55 UTC) del 10 de diciembre, sin identificar la misión. La Fuerza Aérea Portuguesa completó después la identificación: con «elevada probabilidad» el CZ-2F R/B, catálogo 101513, etapa del Long March 2F que lanzó la Shenzhou 24 el 25 de noviembre de 2026 desde Jiuquan y que reentró dentro de la ventana prevista unas dos semanas después.",
+          "fuente": "https://www.nit.pt/fora-de-casa/viagens/o-misterioso-rasto-de-luz-que-atravessou-o-ceu-de-portugal-ja-tem-uma-explicacao",
           "tipo": "lanzamiento"
         },
         {
-          "detalle": "Revisado el calendario de lluvias de meteoros de diciembre de 2026 de Star Walk: el 10 de diciembre estaban activas las Gemínidas (4 al 20, máximo el 14), las sigma Hídridas (3 al 20, máximo del 8 al 10), las Monocerótidas de diciembre (1 al 19, máximo hacia el 9), las Púpidas-Vélidas (aproximadamente del 1 al 15) y las Comae Berenícidas (desde el 4). La coincidencia de calendario es real, pero la propia SPMN descarta un origen meteórico y atribuye el fenómeno a basura espacial.",
+          "detalle": "Revisado el calendario de lluvias de meteoros de diciembre de 2026 de Star Walk: el 10 de diciembre estaban activas las Gemínidas (4 al 20, máximo el 14), las sigma Hídridas (3 al 20, máximo del 8 al 10), las Monocerótidas de diciembre (1 al 19, máximo hacia el 9), las Púpidas-Vélidas (aproximadamente del 1 al 15) y las Comae Berenícidas (desde el 4). La coincidencia de calendario es real, y la cobertura gallega de Pontevedra Viva recoge las Gemínidas como hipótesis alternativa que circuló esa noche, pero la propia SPMN descarta un origen meteórico y atribuye el fenómeno a basura espacial.",
           "fuente": "https://starwalk.space/ay/en/ms-dec",
           "tipo": "meteoros"
         }
@@ -866,9 +1030,21 @@
         [
           "Una bola de fuego que se fragmenta cruza el cielo de Chitá, en Rusia, y la atribuyen a la reentrada de una etapa del cohete chino Zhuque-2E (entrada previa del feed, caso comparable de reentrada)",
           "https://chita.aif.ru/incidents/ognennyy-sled-v-nebe-chto-proletelo-nad-chitoy-1-dekabrya-i-svyazano-li-s-nlo"
+        ],
+        [
+          "O misterioso rasto de luz que atravessou o céu de Portugal já tem uma explicação (NiT, Pedro Castro, 11 dic 10:57): la identificación del CZ-2F R/B, catálogo 101513, por la Fuerza Aérea Portuguesa y el origen en el lanzamiento del Shenzhou 24",
+          "https://www.nit.pt/fora-de-casa/viagens/o-misterioso-rasto-de-luz-que-atravessou-o-ceu-de-portugal-ja-tem-uma-explicacao"
+        ],
+        [
+          "Una espectacular bola de fuego ilumina el cielo de las Rías Baixas (Pontevedra Viva, 11 dic 07:34 CET): la fragmentación en trozos incandescentes, el estruendo reportado y los videos de testigos en cinco localidades gallegas",
+          "https://www.pontevedraviva.com/es/general/espectacular-bola-fuego-bolido-cielo-rias-baixas_523578_102.html"
+        ],
+        [
+          "Luz misteriosa cruza o céu de Portugal e assusta moradores na noite de quinta-feira (BRA1, 11 dic): versión brasileña con la misma identificación oficial portuguesa",
+          "https://www.bra1.com.br/tecnologia/id-743101/luz_misteriosa_cruza_o_ceu_de_portugal_e_assusta_moradores_na_noite_de_quinta_feira"
         ]
       ],
-      "estado": "explicado como la reentrada de la segunda fase de un cohete chino por la SPMN del CSIC; la nota no identifica qué cohete era, no nombra a ningún investigador y no publica trayectoria, altura ni velocidad",
+      "estado": "explicado como la reentrada de la segunda fase de un cohete chino por la SPMN del CSIC; la Fuerza Aérea Portuguesa identificó después el objeto, con «elevada probabilidad», como el CZ-2F R/B (catálogo 101513), la etapa del Long March 2F que lanzó la misión Shenzhou 24 el 25 de noviembre desde Jiuquan, y previó que la mayor parte de sus componentes se destruyera sin riesgo significativo de impacto en tierra",
       "fechaEvento": "2026-12-10",
       "fechaPub": "2026-12-11T10:08:00Z",
       "fuente": "El Imparcial, España (sin firma personal), con la identificación de la Red de Investigación de Bólidos y Meteoritos (SPMN) del Instituto de Ciencias del Espacio del CSIC y su cuenta @RedSpmn",
@@ -876,7 +1052,7 @@
       "lon": null,
       "lugar": "Atlántico frente a Galicia y Portugal, con avistamientos en Pontevedra, Asturias, Castilla y León, Cantabria y Extremadura, España",
       "por": "tarea",
-      "resumen": "El fenómeno luminoso que se vio en el noroeste de la península ibérica la noche del jueves 10 de diciembre, hacia las 22:55 hora local (21:55 UTC), no fue un meteorito sino la reentrada de la segunda fase de un cohete chino, según la Red de Investigación de Bólidos y Meteoritos (SPMN), del Instituto de Ciencias del Espacio del CSIC. Lo publicó El Imparcial el 11 de diciembre a las 11:08, con actualización a las 11:22. Según esa cobertura, el objeto empezó a verse sobre el Atlántico frente a Galicia y sobrevoló Portugal, y el rango de observación alcanzó Asturias, Castilla y León, Cantabria y Extremadura, con especial presencia en la provincia de Pontevedra; los servicios de emergencias recibieron llamadas desde O Rosal, Nigrán y O Grove. La atribución institucional es el punto fuerte del caso y el detalle técnico el débil: la nota no identifica qué cohete concreto era ni su misión, no nombra a ningún investigador del CSIC, y no publica altura, velocidad, trayectoria reconstruida ni punto de extinción. El registro audiovisual queda también sin acreditar: la página habla de numerosos testimonios y videos de ciudadanos en redes sociales, pero no indica quién grabó ninguno ni enlaza a un video concreto, la única publicación citada de la SPMN es un mensaje de texto en su cuenta @RedSpmn y la imagen destacada no lleva crédito de autor. No se reporta caída de fragmentos ni daños. No se asignan coordenadas porque el fenómeno se vio en una franja amplia entre el Atlántico, Portugal y el noroeste y centro de España, y la fuente no da la trayectoria.",
+      "resumen": "El fenómeno luminoso que se vio en el noroeste de la península ibérica la noche del jueves 10 de diciembre, hacia las 22:55 hora local (21:55 UTC), no fue un meteorito sino la reentrada de la segunda fase de un cohete chino, según la Red de Investigación de Bólidos y Meteoritos (SPMN), del Instituto de Ciencias del Espacio del CSIC. Lo publicó El Imparcial el 11 de diciembre a las 11:08, con actualización a las 11:22. Según esa cobertura, el objeto empezó a verse sobre el Atlántico frente a Galicia y sobrevoló Portugal, y el rango de observación alcanzó Asturias, Castilla y León, Cantabria y Extremadura, con especial presencia en la provincia de Pontevedra; los servicios de emergencias recibieron llamadas desde O Rosal, Nigrán y O Grove. La atribución institucional es el punto fuerte del caso y el detalle técnico el débil: la nota no identifica qué cohete concreto era ni su misión, no nombra a ningún investigador del CSIC, y no publica altura, velocidad, trayectoria reconstruida ni punto de extinción. El registro audiovisual queda también sin acreditar: la página habla de numerosos testimonios y videos de ciudadanos en redes sociales, pero no indica quién grabó ninguno ni enlaza a un video concreto, la única publicación citada de la SPMN es un mensaje de texto en su cuenta @RedSpmn y la imagen destacada no lleva crédito de autor. No se reporta caída de fragmentos ni daños. No se asignan coordenadas porque el fenómeno se vio en una franja amplia entre el Atlántico, Portugal y el noroeste y centro de España, y la fuente no da la trayectoria. Actualización de la ejecución del 18 de diciembre: el cohete concreto sí quedó identificado, pero por la vía portuguesa y no por la española. La Fuerza Aérea Portuguesa declaró que las luces correspondían, «com elevada probabilidade», al CZ-2F R/B, con número de catálogo 101513, es decir la etapa del Long March 2F que lanzó la misión tripulada Shenzhou 24 el 25 de noviembre de 2026 desde el centro de lanzamiento de Jiuquan, en el norte de China, y que permaneció en órbita unas dos semanas hasta perder altura y reentrar dentro de la ventana prevista; añadió que se esperaba la destrucción de la mayor parte de sus componentes y que no preveía riesgo significativo de impacto en tierra. Lo publicaron NiT el 11 de diciembre a las 10:57, con la precisión de que Protección Civil no tenía reportes de daños ni heridos a las 22:15, y el portal brasileño BRA1 ese mismo día. La cobertura gallega de Pontevedra Viva, publicada el 11 de diciembre a las 07:34 CET, sitúa el fenómeno hacia las 23:00 del jueves, recoge que la SPMN hablaba entonces de la «segunda fase de un satélite chino» a la espera de confirmación oficial, describe una trayectoria rasante y una velocidad «relativamente baja», y añade dos datos que no estaban en la cobertura original: el objeto se fragmentó en varios trozos incandescentes con estelas luminosas y algunos vecinos reportaron un estruendo; esa misma nota cita videos de testigos en Pontevedra, Ponte Caldelas, Vigo, A Guarda y Santiago de Compostela, aunque tampoco acredita a sus autores.",
       "titulo": "La SPMN del CSIC atribuye el bólido que iluminó el cielo de Galicia a la reentrada de la segunda fase de un cohete chino",
       "url": "https://www.elimparcial.es/noticia/305362/sociedad/el-bolido-que-ilumino-el-cielo-de-galicia-no-era-un-meteorito-sino-un-cohete-chino.html",
       "id": "es-galicia-cohete-20261210"
@@ -2006,205 +2182,6 @@
       "titulo": "Un delfín liso del norte «camina» sobre su cola en la bahía de Monterrey y lo filman desde un barco de avistamiento",
       "url": "https://www.discoverwildlife.com/animal-facts/marine-animals/dolphin-tail-walking-california",
       "id": "mar-monterey-delfin-20261126"
-    },
-    {
-      "agua": false,
-      "clase": "prensa",
-      "creado": "2026-11-26T13:05:00Z",
-      "descarte": [],
-      "descarteRevisado": false,
-      "enlaces": [
-        [
-          "Não é Inteligência Artificial: veja a «cascata de nuvens» a descer pelo Cristo Redentor no Rio de Janeiro (versión en portugués de Euronews)",
-          "https://pt.euronews.com/2026/11/26/nao-e-inteligencia-artificial-veja-a-cascata-de-nuvens-a-descer-pelo-cristo-redentor-no-ri"
-        ],
-        [
-          "Cascada de nubes rodea el Cristo Redentor en Río: imagen real, sin IA (versión en español de Euronews)",
-          "https://es.euronews.com/2026/11/26/cascada-de-nubes-rodea-el-cristo-redentor-en-rio-imagen-real-sin-ia"
-        ],
-        [
-          "Nubes con forma de platillo sobre los Altos del Golán, otro fenómeno nuboso del feed identificado por la prensa y no por un servicio meteorológico",
-          "https://segodnya.co.il/subjects/nlo-nad-golanami-v-nebe-zametili-neobychnye-oblaka/"
-        ]
-      ],
-      "estado": "explicado como nube orográfica por la redacción de Euronews, sin pronunciamiento de ningún servicio meteorológico ni meteorólogo con nombre; la autenticidad del video la afirma su propio autor",
-      "fechaEvento": "",
-      "fechaPub": "2026-11-26T12:06:00Z",
-      "fuente": "Euronews (João Azevedo) · video de Márcio Amaro difundido en Instagram",
-      "lat": -22.9519,
-      "lon": -43.2105,
-      "lugar": "Cerro del Corcovado, Río de Janeiro, Brasil (grabado desde el barrio de Santa Teresa)",
-      "por": "tarea",
-      "rareza": "natural",
-      "resumen": "Un video grabado con teléfono móvil por el cineasta y fotógrafo Márcio Amaro desde el barrio de Santa Teresa muestra una masa de nubes densas que desciende por las laderas del cerro del Corcovado, en Río de Janeiro, hasta dejar visibles solo la cima, el Cristo Redentor y los picos más altos, con el efecto de una cascada. Euronews publicó la nota el 26 de noviembre a las 12:06 UTC, firmada por João Azevedo, y recoge que Amaro escribió que nunca había visto el Corcovado así y que la imagen es real, no generada con inteligencia artificial: esa afirmación de autenticidad es del propio autor y el medio no aporta verificación independiente. La explicación técnica que ofrece el texto es una nube orográfica, formada cuando el viento húmedo del océano empuja el aire contra la ladera, este sube y se condensa cerca de la cima, y la niebla cruza la cumbre y baja siguiendo el relieve, donde se calienta y las gotas se evaporan. El caso es débil en atribución y en fechas: Euronews no cita a ningún meteorólogo, servicio meteorológico ni universidad, de modo que la explicación aparece sin firma, y sitúa el fenómeno solo «el fin de semana», sin fecha ni hora, por lo que no se registra fecha de evento. Hay además una tensión interna en la propia nota, que llama al fenómeno «raro» en la entradilla y en el cuerpo y a continuación afirma que las nubes orográficas son frecuentes en Río y su entorno, sobre todo con el paso de frentes fríos o a primera hora de la mañana. No se reportan alertas meteorológicas, evacuaciones ni daños. Las coordenadas corresponden al cerro del Corcovado.",
-      "titulo": "Una cascada de nubes baja por el Corcovado y deja al Cristo Redentor flotando sobre Río de Janeiro",
-      "url": "https://www.euronews.com/2026/11/26/cloud-waterfall-cascades-down-christ-the-redeemer-in-rio-and-its-all-natural",
-      "id": "natural-rio-cascada-nubes-20261126"
-    },
-    {
-      "agua": false,
-      "clase": "prensa",
-      "creado": "2026-11-26T06:55:20Z",
-      "descarte": [
-        {
-          "detalle": "Táuridas del Norte y Leónidas activas en estas fechas, según Cleveland 19",
-          "fuente": "https://www.cleveland19.com/2026/11/26/did-you-see-it-fireball-meteor-spotted-across-northeast-ohio/",
-          "tipo": "meteoros"
-        },
-        {
-          "detalle": "El avistamiento ocurrió durante un espectáculo de drones de la ciudad; la fuente distingue el meteoro de los drones iluminados",
-          "fuente": "https://wisevoter.com/world/us/in/fort-wayne/2026/11/26/meteor-fort-wayne-night-of-lights-drone-show",
-          "tipo": "dron"
-        }
-      ],
-      "descarteRevisado": true,
-      "enlaces": [
-        [
-          "Meteor appears during Indiana holiday celebration (Split Angle)",
-          "https://splitangle.com/story/meteor-appears-during-indiana-holiday-celebration"
-        ],
-        [
-          "Bólido verde sobre Michigan y Ohio la misma noche (RT en Español)",
-          "https://actualidad-rt.com/viral/639795-impactante-meteoro-ilumina-cielo-verde-asombro"
-        ]
-      ],
-      "estado": "sin verificar",
-      "fechaEvento": "2026-11-25",
-      "fechaPub": "2026-11-26T05:40:41Z",
-      "fuente": "Wisevoter",
-      "lat": 41.0793,
-      "lon": -85.1394,
-      "lugar": "Centro de Fort Wayne, Indiana, Estados Unidos",
-      "por": "tarea",
-      "resumen": "Durante la Night of Lights de la víspera de Acción de Gracias, el miércoles 25 de noviembre, un meteoro cruzó el cielo del centro de Fort Wayne mientras los drones del espectáculo estaban iluminados. El secretario municipal John McGauley grabó el video, que la ciudad difundió en Facebook, y según la fuente es el único registro documentado del episodio. No se ha informado del tamaño, el brillo ni el origen del objeto. Un agregador que reúne tres coberturas fecha los reportes el 26 de noviembre; esa misma tarde del 25 se vio un bólido verde sobre Michigan y Ohio, sin que ninguna fuente vincule los dos hechos.",
-      "titulo": "Un meteoro aparece sobre el espectáculo de drones de Fort Wayne, en Indiana",
-      "url": "https://wisevoter.com/world/us/in/fort-wayne/2026/11/26/meteor-fort-wayne-night-of-lights-drone-show",
-      "id": "us-fort-wayne-meteoro-20261125"
-    },
-    {
-      "agua": false,
-      "clase": "prensa",
-      "creado": "2026-11-26T06:55:20Z",
-      "descarte": [
-        {
-          "detalle": "Cleveland 19 indica que hay dos lluvias de meteoros activas en estas fechas: las Táuridas del Norte y las Leónidas",
-          "fuente": "https://www.cleveland19.com/2026/11/26/did-you-see-it-fireball-meteor-spotted-across-northeast-ohio/",
-          "tipo": "meteoros"
-        },
-        {
-          "detalle": "La evaluación inicial de la NASA, recogida por CTC News el 27 de noviembre, califica el objeto de meteoroide tau Táurido, un fragmento de roca asociado al complejo de las Táuridas. El propio texto advierte que el episodio ocurrió después de los máximos principales de las Táuridas y que la clasificación depende de la trayectoria y la órbita medidas, de modo que la coincidencia de calendario es real pero la asignación al flujo no es definitiva. El artículo atribuye los datos de la NASA a un agregador de terceros y no cita a ningún científico con nombre.",
-          "fuente": "https://ctcnews.ca/2026/11/27/green-fireball-meteor-ontario-great-lakes-november-2026/",
-          "tipo": "meteoros"
-        }
-      ],
-      "descarteRevisado": true,
-      "enlaces": [
-        [
-          "Large green fireball meteor flares over Michigan, visible across 10 states and Canada (Geo.tv, 26 nov)",
-          "https://www.geo.tv/latest/692786-large-green-fireball-meteor-flares-over-michigan-visible-across-10-states-and-canada"
-        ],
-        [
-          "Did you see it? Fireball meteor spotted across Northeast Ohio (Cleveland 19)",
-          "https://www.cleveland19.com/2026/11/26/did-you-see-it-fireball-meteor-spotted-across-northeast-ohio/"
-        ],
-        [
-          "Green Fireball Lights Up Ontario And Great Lakes Sky (CTC News, 27 nov 03:03 EST): la evaluación inicial de la NASA, la trayectoria sobre Imlay City y Bath y los más de 1.300 reportes",
-          "https://ctcnews.ca/2026/11/27/green-fireball-meteor-ontario-great-lakes-november-2026/"
-        ],
-        [
-          "«Did anyone else see this?»: la Agencia Espacial Canadiense lo vincula a las Táuridas pero no confirma haber registrado el evento (Yahoo News Canada, Corné van Hoepen, actualizado el 27 nov 14:46 UTC)",
-          "https://ca.news.yahoo.com/did-anyone-else-see-this-green-fireball-lights-up-ontario-sky-as-space-agency-explains-what-caused-the-spectacle-223929503.html"
-        ],
-        [
-          "Meteor fireball with green, yellow lights spotted over Miami Valley (WHIO, Noelle Horn, 27 nov 12:44 EST): los reportes desde el área de Dayton, Ohio, y la cámara de tablero de un agente de Fairborn",
-          "https://www.whio.com/news/local/meteor-fireball-with-green-yellow-lights-spotted-over-miami-valley/6SWAQ5YSDNBRZF5R6XJZGMUAKM/"
-        ],
-        [
-          "Fireball lights up the night sky in Simcoe County (CTV Barrie, Jocelyn Martin, 26 nov): fotografía del meteoro en Mountain Road, Collingwood, acreditada a Jason Primeau",
-          "https://www.ctvnews.ca/barrie/article/simcoe-county-residents-treated-to-meteor-sighting/"
-        ],
-        [
-          "Green Fireball Lights Up Michigan and Ohio Skies at 7:40 PM (Swikblog)",
-          "https://swikblog.com/green-fireball-michigan-ohio-2026/"
-        ],
-        [
-          "Un meteoro aparece sobre el espectáculo de drones de Fort Wayne la misma noche (entrada previa del feed)",
-          "https://wisevoter.com/world/us/in/fort-wayne/2026/11/26/meteor-fort-wayne-night-of-lights-drone-show"
-        ],
-        [
-          "Reportes de un posible meteoro sobre Cincinnati, en el suroeste de Ohio, la misma noche del miércoles 25, con video de cámara de tablero sobre la Interestatal 75; WLWT precisa que los especialistas no lo han confirmado (WLWT, Matthew Dietz, 26 nov 02:16 UTC)",
-          "https://www.wlwt.com/article/cincinnati-possible-meteor-sighting-ohio/74536580"
-        ]
-      ],
-      "estado": "explicado como bólido; NASA, en una evaluación inicial recogida por CTC News, lo atribuye a un meteoroide tau Táurido, fragmento del complejo de las Táuridas, con unos 35 cm de diámetro y más de 54 kg, y reconstruye la trayectoria sobre Michigan; la American Meteor Society cifra en más de 1.300 los reportes y el producto de detección de rayos del satélite GOES-19 registró el destello cerca de la bahía de Saginaw; el 27 de noviembre Patrick Hill, científico de misión de la Agencia Espacial Canadiense, lo vinculó al periodo activo de las Táuridas, aunque la agencia no confirmó haber registrado este evento concreto y la trayectoria sigue sin confirmarse del lado canadiense",
-      "fechaEvento": "2026-11-25",
-      "fechaPub": "2026-11-26T05:14:27Z",
-      "fuente": "RT en Español · Geo.tv (Web Desk, con datos de la American Meteor Society y del meteorólogo jefe de WTOL-TV) · Cleveland 19 / WOIO · Michigan Storm Chasers · CTC News (evaluación inicial de la NASA) · Yahoo News Canada (Corné van Hoepen), con declaraciones de Patrick Hill, científico de misión de la Agencia Espacial Canadiense",
-      "lat": 42.3223,
-      "lon": -83.1763,
-      "lugar": "Sureste de Michigan, noreste de Ohio y sur de Ontario (destello registrado por satélite cerca de la bahía de Saginaw, Michigan; cámaras en Dearborn y Hudson, Michigan, y video en Norwalk, Ohio)",
-      "por": "tarea",
-      "resumen": "Hacia las 19:40 del miércoles 25 de noviembre, hora del este, un objeto muy brillante con estela verde cruzó el cielo del sureste de Michigan y el noreste de Ohio. Michigan Storm Chasers difundió la grabación de su cámara meteorológica de Dearborn, con marca de tiempo 19:40:23, y circularon imágenes de otra cámara en Hudson (Michigan) y de una vecina de Norwalk (Ohio). El equipo meteorológico del canal WOIO lo describió como un bólido, y RT en Español recoge que algunos meteorólogos confirmaron que se trató de un meteoro, sin nombrarlos. La dimensión del episodio quedó clara al día siguiente: según la American Meteor Society, citada por Geo.tv en una nota sin firma personal publicada el 26 de noviembre, más de 1.300 personas lo vieron, en diez estados de Estados Unidos y en la provincia canadiense de Ontario, con avistamientos enviados a amsmeteors.org desde lugares tan separados como Fort Wayne y Cleveland. El dato instrumental que aporta esa cobertura es uno solo: el meteorólogo jefe del canal WTOL-TV señaló que el producto de detección de rayos del satélite GOES-19 observó el destello cerca de la bahía de Saginaw, en Michigan, visible a cientos de kilómetros. Geo.tv plantea que el bólido estaría «probablemente asociado» a las Leónidas, pero es una suposición del propio texto, no de una institución, y la nota no da hora ni fecha del fenómeno, no cita a la NASA, no menciona cámaras all-sky y no publica video ni aporta trayectoria, altitud o velocidad. Las coordenadas son las de Dearborn, donde está la cámara: el fenómeno se vio en una franja amplia de diez estados y del sur de Ontario. El 27 de noviembre, a las 03:03 hora del este, el portal canadiense CTC News añadió la reconstrucción de la NASA: en una evaluación inicial la agencia califica el objeto de meteoroide tau Táurido, un fragmento asociado al complejo de las Táuridas, de unos 35 centímetros de diámetro (14 pulgadas) y más de 54 kilos (120 libras), que se hizo visible a unos 108 kilómetros de altura sobre Imlay City, en Michigan, avanzó al sur del oeste a unos 98.000 km/h (61.000 millas por hora) y se desintegró a unos 51 kilómetros sobre Bath, también en Michigan, con un brillo comparable al de la Luna llena. Esa misma cobertura precisa que el fenómeno se reportó desde Barrie, Kingston, London, Springwater, Elmvale, Collingwood, Port Perry y Niagara, en el sur de Ontario, y que quedó registrado por varias cámaras all-sky y por el Geostationary Lightning Mapper del GOES-19; hasta el jueves 26 no se había confirmado la recuperación de ningún meteorito. Conviene anotar los límites de esa nota: no firma a ningún periodista, no cita a ningún científico por su nombre, atribuye los datos de la NASA a un agregador de terceros y no acredita los videos que menciona. Del lado canadiense, CTV Barrie publicó el 26 de noviembre una nota firmada por Jocelyn Martin con una fotografía del meteoro tomada en Mountain Road, en Collingwood, acreditada a Jason Primeau, aunque el cuerpo de ese texto no pudo leerse desde esta ejecución. El 27 de noviembre se sumó la voz de la Agencia Espacial Canadiense, en una nota de Yahoo News Canada firmada por Corné van Hoepen y con marca de actualización a las 14:46 UTC: Patrick Hill, científico de misión de la agencia, atribuyó el episodio a que «estamos en un periodo activo de lluvias de meteoros», apuntando a las Táuridas, y dijo que investigadores del Meteor Physics Group de la Universidad de Western estarían vinculando varios eventos recientes con ese flujo; añadió que la mayor frecuencia de registros se debe sobre todo al uso de cámaras de tablero y de timbre, y que estos fenómenos son «en su mayoría completamente seguros». Esa misma cobertura marca dos límites importantes: la Agencia Espacial Canadiense no había respondido a la petición de comentario sobre el avistamiento concreto del miércoles ni confirmado si lo registró, y la trayectoria y la eventual llegada de fragmentos al suelo siguen sin confirmarse. Del lado de Ontario, la nota sitúa reportes en el condado de Simcoe —Barrie, Springwater, Elmvale y cerca de Collingwood— recopilados por la cuenta WxOntario, que pidió a los vecinos compartir grabaciones de cámaras de tablero y de timbre; la única imagen es una captura de esa cuenta y la nota no cifra los reportes más allá de «decenas». Del lado de Ohio, la cadena WHIO publicó el 27 de noviembre a las 12:44 hora del este una nota firmada por Noelle Horn según la cual mucha gente del Miami Valley, el área de Dayton, vio el bólido «alrededor de las 19:30» de esa noche de miércoles, con llamadas y videos de espectadores que lo describían como una luz «verde» y «amarilla»; varios reportes se enviaron a la American Meteor Society y el fenómeno quedó registrado además en la cámara de tablero de un agente de policía de Fairborn. Esa cobertura no da cifra de reportes, no nombra al agente, no escribe la fecha del 25 de noviembre —solo «Wednesday night»— y no propone ninguna explicación ni la atribuye a nadie, de modo que la correspondencia con este evento es coherente pero no explícita en la propia nota.",
-      "titulo": "Un bólido verde cruza el cielo de Michigan y Ohio y queda grabado por cámaras meteorológicas",
-      "url": "https://actualidad-rt.com/viral/639795-impactante-meteoro-ilumina-cielo-verde-asombro",
-      "id": "us-michigan-ohio-bolido-20261125"
-    },
-    {
-      "agua": false,
-      "clase": "prensa",
-      "creado": "2026-11-26T13:05:00Z",
-      "descarte": [
-        {
-          "detalle": "El boletín de actividad de meteoros del 21 al 27 de noviembre de 2026, firmado por Robert Lunsford, mantiene activas en esa semana las Táuridas del Norte (máximo el 9 de noviembre, 26 km/s, clase II, unos 2 meteoros por hora al norte) junto con las Leónidas (máximo el 18 de noviembre, 70 km/s, clase I) y las alfa Monocerótidas (máximo el 22 de noviembre, 62 km/s, clase III, menos de 1 por hora). La coincidencia de calendario con las Táuridas del Norte es real y concuerda con la lectura del club Asterion, que por la dirección este-oeste del bólido lo relaciona con ese flujo. El boletín advierte además que la Luna llena del 24 de noviembre reduce los recuentos visibles al menos un 75 %.",
-          "fuente": "https://www.emeteornews.net/2026/11/20/meteor-activity-outlook-for-21-27-november-2026/",
-          "tipo": "meteoros"
-        },
-        {
-          "detalle": "Revisado el parte diario de lanzamientos del 25 de noviembre: no figura ninguna misión Starlink con día confirmado entre el 23 y el 26 de noviembre de 2026, por lo que se descarta un tren de satélites recién lanzado; Starlink solo aparece como cifra de constelación, 9.704 satélites operativos al 25 de noviembre. El listado de lanzamientos Starlink consultado en paralelo tampoco registra ninguno en noviembre de 2026, aunque sus datos están actualizados al 31 de octubre, de modo que esa segunda fuente no es concluyente por sí sola.",
-          "fuente": "https://orbitalradar.com/blog/orbital-briefing-2026-11-25",
-          "tipo": "starlink"
-        },
-        {
-          "detalle": "El mismo parte registra tres lanzamientos exitosos el 24 de noviembre, unas treinta horas antes: USSF-266 en un Falcon 9 Block 5 a las 16:08 UTC, Progress MS-36 en un Soyuz 2.1b a las 10:17 UTC y la misión LE-04 de Amazon Leo en un Ariane 64 Block 2 a las 11:14 UTC. El siguiente, un Long March 2D chino, estaba programado para el 26 de noviembre a las 09:35 UTC, horas después del destello. Ninguna fuente vincula estos lanzamientos con el fenómeno y un destello silencioso de unos dos segundos no corresponde al perfil de un tren de satélites ni de una reentrada prolongada; el parte no menciona reentradas previstas ni registradas en esas fechas.",
-          "fuente": "https://orbitalradar.com/blog/orbital-briefing-2026-11-25",
-          "tipo": "lanzamiento"
-        }
-      ],
-      "descarteRevisado": true,
-      "enlaces": [
-        [
-          "Над Россией пролетел метеор с голубым свечением. Видео (URA.RU)",
-          "https://ura.news/news/1053147576"
-        ],
-        [
-          "Яркой вспышке в небе над Карелией нашли объяснение (Argumenty i Fakty, Anastasía Afonina, 26 nov 13:59 UTC)",
-          "https://aif.ru/incidents/yarkoy-vspyshke-v-nebe-nad-kareliey-nashli-obyasnenie-novosti-rf-26-noyabrya"
-        ],
-        [
-          "Появились новые кадры сгорания метеора над Карелией (karelia.news, con la lectura del club Asterion)",
-          "https://karelia.news/news/10261386/poyavilis-novye-kadry-sgoraniya-meteora-nad-kareliey/"
-        ],
-        [
-          "Bright blue-green flash lights up sky over Karelia (News Minimalist, que cita a gazeta.ru)",
-          "https://www.newsminimalist.com/articles/bright-blue-green-flash-lights-up-sky-over-karelia-48ea3af8"
-        ],
-        [
-          "Un bólido verde cruza el cielo de Michigan y Ohio el 25 de noviembre, evento distinto con el que la prensa rusa lo confunde (entrada previa del feed)",
-          "https://actualidad-rt.com/viral/639795-impactante-meteoro-ilumina-cielo-verde-asombro"
-        ]
-      ],
-      "estado": "sin verificar; atribuido a un bólido por el canal SHOT y por el club de aficionados Asterion, que lo relaciona con las Táuridas del Norte, sin pronunciamiento de ningún observatorio ni organismo oficial",
-      "fechaEvento": "2026-11-25",
-      "fechaPub": "2026-11-26T01:02:00Z",
-      "fuente": "Rossiyskaya Gazeta (Yulia Riabinina) · URA.RU (Serguéi Rassojin) · Argumenty i Fakty (Anastasía Afonina, citando a karelinform.ru) · karelia.news · club de astronomía Asterion · canales SHOT y Mash",
-      "lat": 61.7849,
-      "lon": 34.3469,
-      "lugar": "Petrozavodsk, Vilga, Segezha, Kondopoga y Kostomuksha, República de Karelia, Rusia",
-      "por": "tarea",
-      "resumen": "Un destello azul verdoso muy brillante y silencioso iluminó durante unos dos segundos el cielo de la República de Karelia, en el noroeste de Rusia, y se vio desde Petrozavodsk y la cercana aldea de Vilga y, según URA.RU y karelia.news, también desde Segezha, Kondopoga y Kostomuksha; Argumenty i Fakty, que publicó el 26 de noviembre a las 13:59 UTC una nota firmada por Anastasía Afonina basada en karelinform.ru, añade Medvezhyegorsk y Nadvoitsy a la lista de localidades. La Rossiyskaya Gazeta publicó el caso el 26 de noviembre a las 04:02 hora de Moscú, en una nota firmada por Yulia Riabinina, con imágenes difundidas por el canal SHOT, y recoge que los testigos lo describieron como «un disparo de bláster de La guerra de las galaxias», muy brillante y con un apagado lento. La explicación de bólido no viene de ningún organismo: la Rossiyskaya Gazeta la atribuye a los autores del canal SHOT, y el club de aficionados a la astronomía Asterion, citado por karelia.news y también por Argumenty i Fakty, sostiene que el objeto voló de este a oeste a la altura aproximada de Kondopoga y que por su dirección podría pertenecer a las Táuridas del Norte. La fecha sigue sin quedar establecida y las fuentes se contradicen: la Rossiyskaya Gazeta dice solo «hace unas horas» respecto a su publicación de las 04:02 del 26, URA.RU lo sitúa «en la noche del 25 al 26 de noviembre» y Argumenty i Fakty lo fecha «la tarde del 25 de noviembre»; con esas tres lecturas, el final del 25 es lo más probable y así se registra, pero ninguna fuente da hora exacta. Tampoco se identifica a quien grabó las imágenes, no hay pronunciamiento de ningún observatorio, instituto ni de Roscosmos, y no se publican trayectoria precisa, altura ni tamaño; el color varía entre fuentes, azul verdoso en la Rossiyskaya Gazeta, azul celeste en URA.RU, y Argumenty i Fakty no menciona color alguno. Conviene anotar una confusión de la cobertura rusa: URA.RU y karelia.news mezclan este destello con el bólido verde visto el 25 de noviembre en Michigan, Ohio y Ontario, que es un hecho distinto ya registrado en este feed, sin que ninguna fuente establezca relación entre los dos. Las coordenadas corresponden a Petrozavodsk de manera aproximada.",
-      "titulo": "Un destello azul verdoso ilumina el cielo de Karelia, en Rusia, y lo atribuyen a un bólido",
-      "url": "https://rg.ru/2026/11/26/reg-szfo/ochevidcy-sniali-iarkuiu-sine-zelenuiu-vspyshku-v-nebe-nad-kareliej.html",
-      "id": "ru-karelia-destello-20261126"
     },
     {
       "agua": false,
