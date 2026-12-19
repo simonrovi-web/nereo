@@ -1,6 +1,6 @@
 {
   "nota": "Instantánea del feed de NEREO generada por la tarea de vigilancia.",
-  "generado": "2026-12-18T18:50:45Z",
+  "generado": "2026-12-19T01:05:00Z",
   "zonas": [
     {
       "n": "Chile central y sur",
@@ -76,6 +76,68 @@
       "titulo": "Un objeto con cola de fuego cruza el cielo del norte de Yakutia y un instituto de la Academia de Ciencias lo identifica como la tercera etapa de un cohete chino",
       "url": "https://ysia.ru/nad-severom-yakutii-proleteli-oblomki-kitajskoj-rakety/",
       "id": "ru-anabar-reentrada-20261218"
+    },
+    {
+      "agua": true,
+      "clase": "prensa",
+      "creado": "2026-12-19T01:10:00Z",
+      "descarte": [
+        {
+          "detalle": "Ninguna fuente identifica los objetos. El único elemento de contexto documentado apunta a aparatos no tripulados en la región: la nota de Yahoo News recoge que el 9 de diciembre se encontraron en Moldavia restos de un dron ruso que la policía consideró probablemente un Geran. No es una identificación de este caso y ninguna autoridad rumana atribuye estos dos blancos a un dron.",
+          "fuente": "https://www.yahoo.com/news/world/articles/romania-reports-violation-airspace-two-165100710.html",
+          "tipo": "dron"
+        },
+        {
+          "detalle": "Revisado el pronóstico de actividad de meteoros del 12 al 18 de diciembre de 2026 de la American Meteor Society: el 18 de diciembre seguían activas las Gemínidas (1 al 24 de diciembre, máximo el 14, unas 25 por hora a 45° norte), las Monocerótidas (23 de noviembre al 24 de diciembre), las sigma y eta Hídridas (22 de noviembre al 31 de diciembre), las Comae Berenícidas (5 de diciembre al 4 de febrero, máximo el 19), las chi Virgínidas de diciembre (26 de noviembre al 30 de diciembre), las alfa Boótidas de diciembre (11 al 20) y las Úrsidas (13 al 24, máximo el 22), además de unos once esporádicos por hora antes del amanecer. La coincidencia de calendario es real, pero blancos seguidos por radar en dos episodios separados casi dos horas, que motivan el despegue de cazas y avisos a la población, no corresponden al perfil de un meteoro y ninguna fuente lo atribuye a una lluvia.",
+          "fuente": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/",
+          "tipo": "meteoros"
+        },
+        {
+          "detalle": "Revisada la base de datos de lanzamientos de Orbital Radar para el 13 al 19 de diciembre de 2026: figuran cinco lanzamientos, el Falcon 9 con USSF-321 el 14 y con USSF-491 el 17 desde Vandenberg, un Chang Zheng 12 con WHDW 31 el 14 desde el puerto espacial comercial de Hainan, un Electron de Rocket Lab el 14 desde Nueva Zelanda y un Lijian-1 con ZYD-03/Taijing-6 el 16 desde el área de lanzamiento del mar Amarillo. La página no publica horas UTC ni recoge avisos de reentrada, y ninguna fuente vincula estos lanzamientos con el caso.",
+          "fuente": "https://orbitalradar.com/launch-database/year/2026",
+          "tipo": "lanzamiento"
+        },
+        {
+          "detalle": "La misma base de datos no registra ningún lanzamiento Starlink entre el 13 y el 19 de diciembre de 2026, de modo que se descarta un tren de satélites recién lanzado en las 72 horas previas.",
+          "fuente": "https://orbitalradar.com/launch-database/year/2026",
+          "tipo": "starlink"
+        }
+      ],
+      "descarteRevisado": true,
+      "enlaces": [
+        [
+          "Romania Scrambles F-16s After Two Airspace Violations (The Romania Journal, 18 dic 14:35 UTC): las horas 13:14 y 15:02, los F-16 turcos y rumanos de la base de Fetești y el RO-Alert de las 15:26",
+          "https://www.romaniajournal.ro/society-people/romania-scrambles-f-16s-after-two-airspace-violations/"
+        ],
+        [
+          "Romania reports violation of airspace by two objects (Yahoo News, 18 dic 16:51 UTC): el comunicado del Ministerio de Defensa en X vía European Pravda y el contexto del dron ruso hallado en Moldavia el 9 de diciembre",
+          "https://www.yahoo.com/news/world/articles/romania-reports-violation-airspace-two-165100710.html"
+        ],
+        [
+          "Dos globos cruzan Rumanía desde Ucrania, un F-16 derriba uno con misil y despegan también cazas turcos (entrada previa del feed, episodio distinto del 15 de diciembre)",
+          "https://www.aerotime.aero/articles/romanian-f-16-shoots-down-weather-balloon"
+        ],
+        [
+          "Meteor Activity Outlook for December 12-18, 2026 (American Meteor Society), consultado para el descarte",
+          "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/"
+        ],
+        [
+          "Base de datos de lanzamientos de Orbital Radar para 2026, consultada para el descarte",
+          "https://orbitalradar.com/launch-database/year/2026"
+        ]
+      ],
+      "estado": "sin identificar; el Ministerio de Defensa rumano no declara qué eran los dos objetos, no consta interceptación ni derribo, no se recuperó nada y no se publicó imagen ni video",
+      "fechaEvento": "2026-12-18",
+      "fechaPub": "2026-12-18T14:35:00Z",
+      "fuente": "The Romania Journal · Yahoo News, con el comunicado del Ministerio de Defensa de Rumanía en X recogido por European Pravda (eurointegration.com.ua)",
+      "lat": 45.1667,
+      "lon": 28.8,
+      "lugar": "Este del condado de Tulcea y espacio aéreo sobre el mar Negro, Rumanía (detección al este de la isla de las Serpientes, Ucrania)",
+      "por": "tarea",
+      "resumen": "El Ministerio de Defensa de Rumanía informó el viernes 18 de diciembre de 2026 de dos nuevas entradas de objetos no identificados en su espacio aéreo sobre el mar Negro, en una jornada en la que ya había hecho despegar cazas por otro objeto aéreo. Según The Romania Journal, publicado ese día a las 14:35 UTC, a las 13:14 dos «blancos aéreos» detectados al este de la isla de las Serpientes entraron en el espacio aéreo nacional, en el límite exterior de las aguas territoriales, y desaparecieron del radar poco después; despegaron entonces dos F-16 de la Fuerza Aérea turca en misión de policía aérea desde la base 86 de Fetești. Hacia las 15:02 el radar detectó dos nuevos contactos a unos 90 kilómetros de la isla de las Serpientes y despegaron dos F-16 rumanos de la misma base. El Centro Nacional de Mando Militar pidió al Inspectorado General para Situaciones de Emergencia activar los avisos a la población y a las 15:26 se envió un mensaje RO-Alert al este del condado de Tulcea. Conviene anotar lo que no quedó establecido, que es lo esencial: ninguna de las dos coberturas consultadas dice qué eran los objetos, si fueron identificados, interceptados o derribados, y ninguna publica imagen o video; la información procede de un comunicado del Ministerio de Defensa en X recogido por European Pravda y reproducido por Yahoo News el 18 de diciembre a las 16:51 UTC. Tampoco se declara la zona horaria de las horas citadas, presumiblemente locales. Como contexto documentado, esa misma cobertura recuerda que el 9 de diciembre se hallaron en Moldavia restos de un dron ruso que la policía consideró probablemente un Geran; y este feed ya registra el episodio del 15 de diciembre en que un F-16 rumano derribó con misil un globo llegado desde Ucrania, un caso distinto y sin relación establecida con este. Las coordenadas corresponden a la ciudad de Tulcea de manera aproximada, porque las fuentes nombran el condado y la zona marítima al este de la isla de las Serpientes y no dan un punto.",
+      "titulo": "Dos objetos aéreos entran en el espacio aéreo de Rumanía desde el mar Negro y despegan cazas rumanos y turcos sin llegar a identificarlos",
+      "url": "https://www.romaniajournal.ro/society-people/romania-scrambles-f-16s-after-two-airspace-violations/",
+      "id": "ro-tulcea-objetos-20261218"
     },
     {
       "agua": false,
@@ -505,6 +567,97 @@
       "titulo": "Un bólido cruza el cielo de Ekaterimburgo y queda grabado por vecinos de los Urales",
       "url": "https://www.fontanka.ru/2026/12/17/76839670/",
       "id": "ru-ekaterimburgo-bolido-20261216"
+    },
+    {
+      "agua": true,
+      "clase": "prensa",
+      "creado": "2026-12-19T01:10:00Z",
+      "descarte": [],
+      "descarteRevisado": false,
+      "enlaces": [
+        [
+          "«What on Earth Is This?» on Jeju's Seashore… A Bizarre Creature Discovered for the First Time in Korea (EDAILY, 17 dic): el anuncio del instituto, la identificación por morfología y genética y la hembra con huevos",
+          "https://en.edaily.co.kr/news/eda202612175207/"
+        ],
+        [
+          "Un pez erizo tropical aparece muerto en una playa del estado de Washington, muy al norte de su área de distribución (entrada previa del feed, otro caso de especie cálida fuera de su rango habitual)",
+          "https://www.yahoo.com/news/science/articles/tropical-porcupinefish-found-dead-ocean-003255147.html"
+        ],
+        [
+          "Una serpiente marina de vientre amarillo aparece viva en una playa del sur de California y se la lleva el museo de San Diego (entrada previa del feed)",
+          "https://yahoo.com/news/science/articles/highly-venomous-predator-washes-california-171526455.html"
+        ]
+      ],
+      "estado": "especie identificada por el Instituto Nacional de Recursos Biológicos como Hippa truncatifrons, primer registro del cangrejo topo tropical en Corea del Sur, confirmado por morfología y análisis genético; no se publicó video y el equipo investigador no está identificado",
+      "fechaEvento": "",
+      "fechaPub": "2026-12-17T10:04:00Z",
+      "fuente": "EDAILY, edición en inglés · anuncio del Instituto Nacional de Recursos Biológicos (NIBR), Ministerio de Clima, Energía y Medio Ambiente de Corea del Sur · declaración de su director, Yoo Ho",
+      "lat": 33.2545,
+      "lon": 126.3758,
+      "lugar": "Costa de Andeok-myeon, Seogwipo, isla de Jeju, Corea del Sur",
+      "por": "tarea",
+      "rareza": "mar",
+      "resumen": "El Instituto Nacional de Recursos Biológicos de Corea del Sur, dependiente del Ministerio de Clima, Energía y Medio Ambiente, anunció el hallazgo de un cangrejo topo tropical en la costa de Andeok-myeon, en la ciudad de Seogwipo, en la isla de Jeju, el primer registro de esta especie de crustáceo en el país. Lo publicó la edición en inglés del diario económico EDAILY el 17 de diciembre de 2026. El animal, identificado provisionalmente como Hippa truncatifrons, carece de pinzas y tiene las patas anchas y aplanadas para enterrarse en la arena de la zona de rompiente; el equipo investigador confirmó su identidad por morfología y análisis genético. El interés del caso es de distribución: la especie vive en costas tropicales y subtropicales y está confirmada también en Japón y Taiwán, y entre los ejemplares apareció una hembra con huevos, lo que abre la posibilidad de que llegue a reproducirse y establecerse en aguas coreanas, aunque la propia nota señala que hacen falta más estudios y que no queda establecido si el cambio climático explica su llegada. Yoo Ho, director del instituto, es la única voz citada y se refiere en general al aumento de especies tropicales y subtropicales que aparecen en Corea. Conviene anotar los límites de la cobertura: no hay video, solo dos fotografías acreditadas al instituto, una de una hembra mostrando las patas y otra del cangrejo; el equipo investigador no está identificado; el hallazgo no es reciente, porque la nota lo sitúa en julio pasado sin dar día; y no se publica el punto concreto de la costa. La página muestra la hora de publicación 10:04 sin declarar la zona horaria y aquí se registra esa hora tal cual. Las coordenadas corresponden a Andeok-myeon de manera aproximada. Por tratarse de un caso de fauna marina, no se cruzó con calendarios de lanzamientos, reentradas ni lluvias de meteoros.",
+      "titulo": "Hallan en una playa de Jeju un cangrejo topo tropical, primer registro de la especie en Corea del Sur",
+      "url": "https://en.edaily.co.kr/news/eda202612175207/",
+      "id": "mar-jeju-cangrejo-topo-20261217"
+    },
+    {
+      "agua": false,
+      "clase": "prensa",
+      "creado": "2026-12-19T01:10:00Z",
+      "descarte": [
+        {
+          "detalle": "La coincidencia es real y es la explicación del caso. Según el pronóstico de actividad del 12 al 18 de diciembre de 2026 de la American Meteor Society, el 15 de diciembre las Gemínidas (1 al 24 de diciembre) venían de su máximo del día 14 con unas 25 por hora a 45° norte, y estaban además activas las Monocerótidas (23 de noviembre al 24 de diciembre), las sigma y eta Hídridas, las Comae Berenícidas, las alfa Boótidas de diciembre (máximo el 14), las Úrsidas (desde el 13) y las chi Virgínidas de diciembre, que alcanzaban su máximo ese mismo 15 con una por hora.",
+          "fuente": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/",
+          "tipo": "meteoros"
+        },
+        {
+          "detalle": "Revisada la base de datos de lanzamientos de Orbital Radar para el 13 al 19 de diciembre de 2026: el 14 de diciembre, la víspera del registro, hubo tres lanzamientos —el Falcon 9 con USSF-321 desde Vandenberg, un Chang Zheng 12 con WHDW 31 desde el puerto espacial comercial de Hainan y un Electron de Rocket Lab desde Nueva Zelanda—, y después el Lijian-1 del 16 y el Falcon 9 con USSF-491 del 17. La página no publica horas UTC ni avisos de reentrada, ninguna fuente vincula esos lanzamientos con el registro y el fenómeno está atribuido a un meteoro por un astrónomo.",
+          "fuente": "https://orbitalradar.com/launch-database/year/2026",
+          "tipo": "lanzamiento"
+        },
+        {
+          "detalle": "La misma base de datos no registra ningún lanzamiento Starlink entre el 13 y el 19 de diciembre de 2026, de modo que se descarta un tren de satélites recién lanzado en las 72 horas previas.",
+          "fuente": "https://orbitalradar.com/launch-database/year/2026",
+          "tipo": "starlink"
+        }
+      ],
+      "descarteRevisado": true,
+      "enlaces": [
+        [
+          "千葉の夜空がエメラルドグリーンに！ 巨大流れ星、カメラがとらえた (Asahi Shimbun vía Yahoo! Japan; la página no pudo abrirse desde esta ejecución por restricciones del sitio)",
+          "https://news.yahoo.co.jp/articles/045b4ce12e8660c6678d4617d7ccfebd3ad4df58"
+        ],
+        [
+          "Emerald Fireball Over Chiba Blazes Across Japan During Geminids (Asia Daily, 18 dic 01:32 UTC): la masa de un kilogramo, los 35 km/s, la magnitud -10 y la atribución de la cámara al club de astronomía del Asahi Shimbun",
+          "https://asiadaily.org/news/23175/"
+        ],
+        [
+          "Una cámara de detección de meteoros en Hokkaido registra un objeto que se fragmenta y parece quedar suspendido en la noche de las Gemínidas (entrada previa del feed, la misma lluvia y la noche anterior)",
+          "https://togetter.com/li/2784407"
+        ],
+        [
+          "Astrónomos en Abu Dabi captan en infrarrojo un bólido de las Gemínidas pese al resplandor de la ciudad (entrada previa del feed, la misma madrugada del 15 de diciembre)",
+          "https://gulfnews.com/uae/geminid-meteor-shower-how-astronomers-used-infrared-imaging-to-capture-a-dazzling-fireball-over-abu-dhabi-despite-city-lights-1.500784823"
+        ],
+        [
+          "Meteor Activity Outlook for December 12-18, 2026 (American Meteor Society), consultado para el descarte",
+          "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/"
+        ]
+      ],
+      "estado": "explicado como un gran bólido en los días del máximo de las Gemínidas; Shinsuke Abe, de la Universidad de Nihon, estima según la versión de Asia Daily un cuerpo de alrededor de un kilogramo a unos 35 km/s y considera improbable que ningún fragmento llegara al suelo; la traducción de Beloud da en cambio un tamaño de «aproximadamente un kilómetro», cifra implausible que no se da por buena",
+      "fechaEvento": "2026-12-15",
+      "fechaPub": "2026-12-17T08:16:00Z",
+      "fuente": "Asahi Shimbun, republicado por Beloud · Asia Daily, nota que declara estar «escrita con IA» · declaraciones de Shinsuke Abe, profesor asociado de la Universidad de Nihon",
+      "lat": 35.7219,
+      "lon": 139.9311,
+      "lugar": "Ichikawa y Funabashi, prefectura de Chiba, Japón (registro desde Yamatsuri, prefectura de Fukushima; visto en todo Kanto)",
+      "por": "tarea",
+      "resumen": "Un bólido muy brillante cruzó el cielo del área de Kanto, en Japón, poco después de las 2:54 de la madrugada del 15 de diciembre de 2026, en los días del máximo de las Gemínidas. Según la nota del Asahi Shimbun republicada por el agregador Beloud, el objeto entró en la atmósfera sobre la ciudad de Ichikawa, en la prefectura de Chiba, se extinguió sobre Funabashi y fue registrado por una cámara situada en Yamatsuri, en la prefectura de Fukushima, que lo muestra estallando repetidamente mientras cae y tiñendo el cielo de azul verdoso. El especialista citado es Shinsuke Abe, profesor asociado de la Universidad de Nihon. Conviene marcar con cuidado los datos técnicos, porque las dos versiones consultadas no concuerdan: la traducción de Beloud atribuye al cuerpo un tamaño «de aproximadamente un kilómetro», una cifra implausible para un bólido de este tipo que parece un error de conversión, mientras el portal Asia Daily —que publicó el 18 de diciembre a las 01:32 UTC y declara expresamente que su texto está «escrito con IA»— habla de una roca de alrededor de un kilogramo entrando a unos 35 kilómetros por segundo, con un brillo estimado de magnitud -10, comparable al de una media luna, y considera improbable que algún fragmento llegara al suelo. No consta búsqueda ni recuperación de meteoritos. Asia Daily añade que el fenómeno se vio a través de claros entre nubes en Miyagi y Tokio y que en Nagano el cielo nublado se iluminó casi como de día, y recoge que el Observatorio Astronómico Nacional de Japón había previsto el máximo de las Gemínidas para las once de la noche del 14 de diciembre, con unos sesenta meteoros por hora entre medianoche y las dos de la madrugada en cielos oscuros cerca de Tokio; ese pronóstico se refiere a la lluvia y no a este bólido en particular. Tampoco se identifica a quien opera la cámara de Yamatsuri más allá de la atribución al club de astronomía del propio Asahi Shimbun que hace Asia Daily, ni se publica trayectoria, altura ni duración. Sobre la hora de publicación: la página de Beloud muestra 17.12.2026, 08:16 sin declarar la zona horaria y aquí se registra esa hora tal cual. Las coordenadas corresponden a Ichikawa de manera aproximada.",
+      "titulo": "Un gran bólido tiñe de verde esmeralda el cielo de Chiba en la noche de las Gemínidas y queda grabado por una cámara en Fukushima",
+      "url": "https://www.beloud.com/news/152860537",
+      "id": "jp-chiba-bolido-20261215"
     },
     {
       "agua": true,
@@ -2095,126 +2248,6 @@
       "titulo": "Circula un video de cuatro minutos y medio de una luz sobre Dobšiná, en Eslovaquia, sin autor ni fuente local",
       "url": "https://mundomisterioso.net/2026/11/ovni-brillante-eslovaquia-video-uap.html",
       "id": "sk-dobsina-ovni-20261127"
-    },
-    {
-      "agua": false,
-      "clase": "prensa",
-      "creado": "2026-11-29T00:56:00Z",
-      "descarte": [
-        {
-          "detalle": "El propio objeto está registrado como bólido por una red científica: la SPMN-CSIC lo catalogó como SPMN261126B, con magnitud absoluta -8 ± 1, captado por dos estaciones en Estepa (Sevilla) y Sanlúcar de Barrameda (Cádiz). No hay por tanto objeto sin identificar: lo que falta son los datos de trayectoria.",
-          "fuente": "https://www.estrelladigital.es/sociedad/bolido-csic-cielo-espana-pupidas-noviembre-2026/20261127100906453974.html",
-          "tipo": "bolido"
-        },
-        {
-          "detalle": "Revisado el calendario de lluvias de meteoros 2026/2027 de la American Meteor Society: el 26 de noviembre de 2026 figuran activas las Táuridas del Norte (actividad del 20 de octubre al 10 de diciembre de 2026, máximo la noche del 11 al 12 de noviembre) y las Leónidas (6 al 30 de noviembre de 2026, máximo la noche del 16 al 17), y las Gemínidas aún no empiezan (4 al 17 de diciembre). Esa página no da tasa horaria ni velocidad para ninguna de las tres y no incluye las Púpidas de noviembre, la corriente a la que la propia red del CSIC vincula este bólido, de modo que la coincidencia de calendario es real pero esa asignación concreta no pudo contrastarse con el calendario consultado.",
-          "fuente": "https://amsmeteors.org/calendar/",
-          "tipo": "meteoros"
-        }
-      ],
-      "descarteRevisado": true,
-      "enlaces": [
-        [
-          "Calendario de lluvias de meteoros 2026/2027 de la American Meteor Society, consultado para el descarte",
-          "https://amsmeteors.org/calendar/"
-        ],
-        [
-          "Un bólido con estruendo cruza el cielo de Paraíba y la asociación de astronomía prevé posible caída de meteoritos (entrada previa del feed)",
-          "https://olhardigital.com.br/2026/11/20/ciencia-e-espaco/clarao-no-ceu-e-estrondo-intrigam-moradores-em-cidades-da-paraiba"
-        ],
-        [
-          "Cinco cámaras de monitoreo filman un meteoro sobre Ceará y Pernambuco la misma noche del 26 de noviembre, evento distinto y sin relación establecida (entrada de esta misma ejecución)",
-          "https://www.climaaovivo.com.br/noticias/meteoro-risca-o-ceu-do-ceara-e-de-pernambuco-e-e-registrado-por-cameras-de-monitoramento-veja-o-video-26-11-26"
-        ]
-      ],
-      "estado": "explicado como bólido por la Red de Investigación sobre Bólidos y Meteoritos del CSIC, que lo registra como SPMN261126B, le asigna magnitud absoluta -8 ± 1 y vincula su origen con las Púpidas de noviembre (NPU); la nota precisa que la información publicada no confirma la recuperación de ningún meteorito",
-      "fechaEvento": "2026-11-26",
-      "fechaPub": "2026-11-27T09:09:06Z",
-      "fuente": "Estrella Digital (Nieves García), España · registro de la Red de Investigación sobre Bólidos y Meteoritos (SPMN-CSIC) · fotografía de Miguel A. García",
-      "lat": null,
-      "lon": null,
-      "lugar": "Sur de España (estaciones de Estepa, Sevilla, y Sanlúcar de Barrameda, Cádiz)",
-      "por": "tarea",
-      "resumen": "La Red de Investigación sobre Bólidos y Meteoritos (SPMN-CSIC) registró un fenómeno luminoso sobre el sur de España en la madrugada del jueves 26 de noviembre, a las 00:52:10 UTC (01:52:10 en la España peninsular), con la designación SPMN261126B. Lo publicó Estrella Digital el 27 de noviembre a las 10:09 en hora de España (09:09 UTC), en una nota firmada por Nieves García que se apoya en el registro oficial de la red y no en reportería propia. Dos estaciones de Andalucía captaron el bólido, una en Estepa (Sevilla) y otra en Sanlúcar de Barrameda (Cádiz), y la red le atribuye una magnitud absoluta de -8 «con un margen de incertidumbre de una unidad» y vincula su origen con las Púpidas de noviembre, la corriente identificada como NPU. El medio precisa que el rango de observación abarca Andalucía, Castilla-La Mancha, Extremadura, la Región de Murcia y el sur de Portugal, y advierte expresamente que eso «no implica que el objeto sobrevolara necesariamente todos esos territorios ni que existan testimonios confirmados de avistamientos en cada uno de ellos». El caso es sólido en la atribución institucional y escueto en datos de vuelo: no se publican altura inicial, velocidad, punto de extinción, duración ni trayectoria, no se nombra a ningún investigador ni cargo del CSIC, y la nota señala que «la información publicada no confirma la recuperación de ningún meteorito». El registro disponible es una fotografía del bólido tomada desde Sanlúcar de Barrameda y acreditada a Miguel A. García; la nota no menciona video. No se asignan coordenadas porque la fuente no da la trayectoria del objeto y solo sitúa las dos estaciones que lo detectaron.",
-      "titulo": "La red del CSIC registra un bólido de magnitud -8 sobre el sur de España y lo asocia a las Púpidas de noviembre",
-      "url": "https://www.estrelladigital.es/sociedad/bolido-csic-cielo-espana-pupidas-noviembre-2026/20261127100906453974.html",
-      "id": "es-bolido-spmn-20261126"
-    },
-    {
-      "agua": false,
-      "clase": "prensa",
-      "creado": "2026-11-27T13:05:00Z",
-      "descarte": [
-        {
-          "detalle": "El INMET había emitido una alerta meteorológica de nivel rojo para Ponta Grossa a las 18:22, doce minutos antes de la hora que la fuente da para la grabación, y la prensa local reportó rachas fuertes que derribaron un árbol en la zona central; los vecinos citados dicen que el destello precedió al inicio de la lluvia. El propio medio recoge además la sospecha de un insecto cerca del lente. Ninguna autoridad ha identificado el fenómeno.",
-          "fuente": "https://newsable.asianetnews.com/world/mysterious-blinding-light-streak-captured-on-cctv-in-brazil-ufo-the-flash-video-articleshow-28sc3om",
-          "tipo": "otro"
-        }
-      ],
-      "descarteRevisado": false,
-      "enlaces": [
-        [
-          "Versión en maratí de la misma nota (Asianet)",
-          "https://marathi.asianetnews.com/world/viral-cctv-video-shows-mysterious-blinding-light-streak-in-brazil-resembling-the-flash/articleshow-5kf02vl"
-        ],
-        [
-          "Flash misterioso em Ponta Grossa (PR) repercute nas redes sociais (OVNI Hoje; no se pudo abrir desde esta ejecución)",
-          "https://www.ovnihoje.com/2026/11/27/flash-misterioso-em-ponta-grossa-pr-repercute-nas-redes-sociais"
-        ],
-        [
-          "Una luz inmóvil sobre Itaboraí, Río de Janeiro, queda sin identificar para el Observatório Vega (entrada previa del feed)",
-          "https://www.cnnbrasil.com.br/ciencia/luz-misteriosa-aparece-imovel-no-ceu-do-rio-de-janeiro-desaparece-atras-das-nuvens-apos-deixar-rastro-e-intriga-observatorio-veja-video/"
-        ]
-      ],
-      "estado": "sin verificar; el propio medio declara que no puede verificar la autenticidad del video ni descartar manipulación, y no hay explicación confirmada ni pronunciamiento de ninguna autoridad sobre el destello",
-      "fechaEvento": "2026-11-24",
-      "fechaPub": "2026-11-27T08:33:00Z",
-      "fuente": "Asianet Newsable (Shweta Kumari), con los datos atribuidos al portal brasileño Mediatiko · alerta roja del INMET · video de cámara de seguridad de autor no identificado",
-      "lat": -25.0945,
-      "lon": -50.1633,
-      "lugar": "Ponta Grossa, Paraná, Brasil (punto de la calle no precisado por la fuente)",
-      "por": "tarea",
-      "rareza": "cielo",
-      "resumen": "Una grabación de cámara de seguridad que muestra un destello luminoso cruzando una calle en una fracción de segundo circula desde el 24 de noviembre en Brasil y la recogió el 27 de noviembre el portal indio Asianet Newsable, en una nota firmada por Shweta Kumari y publicada a las 14:03 hora de la India. Según ese texto, que atribuye los datos a un reporte del portal brasileño Mediatiko y no a reportería propia, las imágenes se grabaron «alrededor de las 18:34 hora local» del 24 de noviembre en la ciudad de Ponta Grossa, en el estado de Paraná, y vecinos citados por Mediatiko dijeron que el resplandor iluminó brevemente toda la calle justo antes de que empezara a llover. El contexto meteorológico es concreto: el Instituto Nacional de Meteorología de Brasil (INMET) había emitido una alerta de nivel rojo para Ponta Grossa a las 18:22, doce minutos antes del momento en que se habría captado el video, y la prensa local reportó rachas fuertes de viento que derribaron un árbol en la zona central. El caso es muy débil en verificación. No hay pronunciamiento de ninguna autoridad ni de ningún especialista sobre el destello mismo: el medio solo enumera especulaciones —un insecto cerca del lente, un fenómeno atmosférico o eléctrico asociado a la tormenta, un fenómeno celeste inusual o un ovni— y afirma expresamente que no puede verificar de forma independiente la autenticidad del video ni descartar que haya sido alterado digitalmente. Tampoco se identifica a quien grabó el material, al dueño de la cámara ni a la cuenta que lo publicó primero: la publicación incrustada no cargó, el crédito de la imagen es simplemente «X» y los vecinos citados por Mediatiko son anónimos. No se da la duración del clip, la resolución ni el punto exacto de la calle, la nota no etiqueta la zona horaria de esa hora local y la cobertura original de Mediatiko no pudo abrirse desde esta ejecución, igual que la nota del portal OVNI Hoje sobre el mismo caso. El descarte con calendarios no pudo completarse: las fuentes de lanzamientos, reentradas y lluvias de meteoros consultadas no pudieron abrirse en esta ejecución, de modo que el caso no se cruzó con ellas; en todo caso la coincidencia que sí está documentada es la tormenta. Las coordenadas corresponden al centro de Ponta Grossa de manera aproximada.",
-      "titulo": "Un destello recorre una calle de Ponta Grossa, en Brasil, doce minutos después de una alerta roja de tormenta",
-      "url": "https://newsable.asianetnews.com/world/mysterious-blinding-light-streak-captured-on-cctv-in-brazil-ufo-the-flash-video-articleshow-28sc3om",
-      "id": "cielo-ponta-grossa-destello-20261124"
-    },
-    {
-      "agua": false,
-      "clase": "prensa",
-      "creado": "2026-11-27T13:05:00Z",
-      "descarte": [
-        {
-          "detalle": "La propia nota recoge que los escépticos atribuyen el registro a un ave nocturna de gran envergadura distorsionada por la baja resolución de las cámaras de seguridad, y el dueño de la cámara reconoce que las imágenes son de baja calidad. No es una identificación: nadie con nombre ni institución la respalda.",
-          "fuente": "https://reduno.com.bo/tendencias/jaime-maussan-revela-un-segundo-video-del-presunto-pterodactilo-grabado-en-ciudad-juarez-2026112763746",
-          "tipo": "otro"
-        }
-      ],
-      "descarteRevisado": false,
-      "enlaces": [
-        [
-          "Vuelve a circular un objeto oscuro con apéndices ondulantes filmado sobre Ciudad Juárez, caso distinto del mismo entorno (entrada previa del feed)",
-          "https://shazoo.ru/2026/11/25/194607/v-nebe-nad-meksikanskim-gorodom-sniali-letaiushhego-makaronnogo-monstra-skoree-vsego-eto-vozdusnyi-zmei"
-        ],
-        [
-          "Esfera gris filmada sobre Atlixco, Puebla, otro material difundido por Maussan (entrada previa del feed)",
-          "https://periodicorealidades.com/index.php/2026/11/20/jaime-maussan-difunde-video-de-un-presunto-ovni-captado-en-atlixco-puebla/"
-        ]
-      ],
-      "estado": "sin verificar; la única valoración es la de Jaime Maussan, que afirma que la silueta coincide con el video anterior, mientras los escépticos citados sin nombre apuntan a un ave nocturna de gran envergadura; sin pronunciamiento de autoridades ni análisis independiente",
-      "fechaEvento": "",
-      "fechaPub": "2026-11-27T07:52:00Z",
-      "fuente": "Red Uno de Bolivia (Greyss Nery Pinaya Acarapi), con información atribuida a El Heraldo de México · video de cámara de seguridad aportado por un mecánico que pidió reserva de identidad · difusión de Jaime Maussan",
-      "lat": 31.6904,
-      "lon": -106.4245,
-      "lugar": "Ciudad Juárez, Chihuahua, México (punto no precisado por la fuente)",
-      "por": "tarea",
-      "rareza": "cielo",
-      "resumen": "Red Uno de Bolivia publicó el 27 de noviembre, en una nota firmada por Greyss Nery Pinaya Acarapi y con la información atribuida a El Heraldo de México, que el periodista e investigador Jaime Maussan dio a conocer un segundo video del supuesto «pterodáctilo» de Ciudad Juárez. El material es una grabación de circuito cerrado que, según la nota, muestra «el desplazamiento de una criatura alada cruzando el cuadro de derecha a izquierda», a muy baja altura sobre la mancha urbana y con las luces nocturnas de la ciudad al fondo. Quien lo aportó es un mecánico que pidió mantener su identidad bajo reserva: dice haber encontrado las imágenes por casualidad al revisar las cámaras de su taller y reconoce que «las imágenes de circuito cerrado son de baja calidad»; el reloj de la cámara marcaba las 20:45, dos horas antes del video que grabó Isaac Arteaga y que, según el texto, «dio la vuelta al mundo». El caso es muy débil en verificación. La única valoración es la de Maussan, que sostiene que la silueta es «exactamente la misma» que la del registro anterior y que por tanto se trataría del mismo animal, sin que la nota describa el método de esa comparación; los escépticos, a quienes el medio no nombra, apuntan a «un ave nocturna de gran envergadura distorsionada por la baja resolución de las cámaras de seguridad». No se cita a ningún biólogo, astrónomo, autoridad aeronáutica ni policía, no se identifica al mecánico ni su taller, no se da dirección ni punto de grabación, no se explica cómo llegó el material a Maussan y no se indica dónde ni cuándo lo presentó; tampoco se enlaza el video original ni el de Arteaga. Ninguna de las dos grabaciones tiene fecha declarada —solo la hora del reloj de la cámara, sin fecha— por lo que no se registra fecha de evento y no fue posible cruzar el caso con calendarios de lanzamientos, reentradas ni lluvias de meteoros; en esta ejecución, además, las fuentes de esos calendarios no pudieron abrirse. La hora de publicación aparece en la página como 7:52 del 27 de noviembre sin indicar zona horaria. Las coordenadas corresponden a Ciudad Juárez de manera aproximada.",
-      "titulo": "Un segundo video de cámara de seguridad del presunto «pterodáctilo» de Ciudad Juárez, difundido por Jaime Maussan",
-      "url": "https://reduno.com.bo/tendencias/jaime-maussan-revela-un-segundo-video-del-presunto-pterodactilo-grabado-en-ciudad-juarez-2026112763746",
-      "id": "mx-juarez-pterodactilo-20261127"
     },
     {
       "agua": false,
