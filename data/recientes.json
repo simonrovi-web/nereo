@@ -1,6 +1,6 @@
 {
   "nota": "Instantánea del feed de NEREO generada por la tarea de vigilancia.",
-  "generado": "2026-12-19T01:05:00Z",
+  "generado": "2026-12-19T06:53:48Z",
   "zonas": [
     {
       "n": "Chile central y sur",
@@ -297,6 +297,49 @@
       "titulo": "Un video de diecisiete segundos grabado sobre Daegu, en Corea del Sur, muestra un objeto de ala volante y los militares dicen que no hubo vuelos estadounidenses en la zona ese día",
       "url": "https://en.koreadaily.com/rq-170-daegu-sky-stealth-drone/",
       "id": "kr-daegu-ala-volante-20261217"
+    },
+    {
+      "agua": false,
+      "clase": "prensa",
+      "creado": "2026-12-19T06:55:00Z",
+      "descarte": [
+        {
+          "detalle": "La única explicación alternativa documentada es aeronáutica y la recoge la propia fuente: colaboradores de la plataforma Metabunk analizaron datos públicos de seguimiento de vuelos y hallaron que parte de los avistamientos de aquellas noches coincide con aviones que sobrevolaban la isla a altitud, de modo que los testigos podrían haber confundido aeronaves con drones. No es una identificación oficial y ninguna autoridad la ha asumido. Conviene marcar el alcance de este descarte: los calendarios de lanzamientos, reentradas y lluvias de meteoros para el 30 y el 31 de octubre de 2026 no pudieron consultarse en esta ejecución, y en todo caso no corresponden al perfil de un cierre de aeropuerto por avistamiento de drones a baja altura.",
+          "fuente": "https://www.dronewatch.eu/jersey-drone-scare-prompted-urgent-military-airlift-foia-document-reveals/",
+          "tipo": "avion"
+        }
+      ],
+      "descarteRevisado": true,
+      "enlaces": [
+        [
+          "Jersey drone sightings prompted RAF airlift, FOIA document reveals (Dronewatch Europe, 18 dic): el documento MACA, el A400M, los agentes del Ministerio del Interior, el equipo C-UAS y la negativa de las autoridades de Jersey a dar detalles",
+          "https://www.dronewatch.eu/jersey-drone-scare-prompted-urgent-military-airlift-foia-document-reveals/"
+        ],
+        [
+          "Estados Unidos dice haber repelido unos seis drones sobre la base aérea de Lakenheath, en Inglaterra, sin recuperar ninguno (entrada previa del feed, otro caso británico sin aparato recuperado ni imágenes)",
+          "https://dronexl.co/2026/11/28/lakenheath-six-drones-repelled-not-recovered-ft/"
+        ],
+        [
+          "Un dron no identificado cierra dos horas y media el aeropuerto de Colonia-Bonn, en Alemania (entrada previa del feed, cierre de aeropuerto por avistamiento sin identificación)",
+          "https://en.apa.az/europe/drone-sighting-temporarily-halts-flights-at-germanys-cologne-bonn-airport-539038"
+        ],
+        [
+          "Los informes del FBI y la AFOSI sobre los drones de Wright-Patterson se cierran sin identificar a ningún operador (entrada previa del feed, otro expediente oficial obtenido por acceso a la información)",
+          "https://dronexl.co/2026/11/27/fbi-files-wright-patterson-drone-incursions-cases-closed-no-operator/"
+        ]
+      ],
+      "estado": "sin identificar; no se publicó ninguna prueba concluyente de la presencia de drones —ni fotografía, ni video, ni datos de sensores—, las autoridades de Jersey se negaron a dar detalles alegando seguridad nacional y colaboradores de Metabunk sostienen que parte de los avistamientos coincide con aviones que sobrevolaban la isla a altitud",
+      "fechaEvento": "2026-10-30",
+      "fechaPub": "2026-12-18T00:00:00Z",
+      "fuente": "Dronewatch Europe (dronewatch.eu) · documento MACA del Ministerio de Defensa del Reino Unido, parcialmente censurado, obtenido por acceso a la información y difundido en X por el analista de drones Ian Hudson · análisis de datos de vuelo de colaboradores de la plataforma Metabunk",
+      "lat": 49.2079,
+      "lon": -2.1955,
+      "lugar": "Aeropuerto de Jersey, bailía de Jersey, Islas del Canal (dependencia de la Corona británica)",
+      "por": "tarea",
+      "resumen": "El portal especializado Dronewatch Europe publicó el 18 de diciembre de 2026 el contenido de un documento del Ministerio de Defensa del Reino Unido, parcialmente censurado y obtenido mediante una solicitud de acceso a la información, sobre la respuesta militar a los avistamientos de drones que interrumpieron el tráfico aéreo en el aeropuerto de Jersey las noches del 30 y el 31 de octubre de 2026. El documento es una petición de asistencia militar a las autoridades civiles (Military Aid to the Civil Authorities, MACA) para que un avión de transporte A400M de la Real Fuerza Aérea llevara a la isla a agentes de policía del Ministerio del Interior británico junto con equipos de contramedidas antidrones (C-UAS); según el texto, la solicitud se cursó porque no quedaban vuelos programados ese día y para evitar un retraso de veinticuatro horas, y las autoridades consideraron que existía un riesgo creíble para la vida. El dato que corrige la versión que circulaba es cuál fue el apoyo prestado: se había dado por hecho que la RAF había desplegado en Jersey su sistema antidrones ORCUS, como en episodios anteriores en Europa, y el documento muestra que lo aportado fue transporte aéreo para la policía y su equipo, sin que se precise de qué equipo se trataba —una cuenta en X especuló con inhibidores, algo que el documento no confirma— ni cuánto costó la operación. Conviene anotar con precisión lo que no quedó establecido, que es lo esencial del caso. No hay registro audiovisual ni instrumental: Dronewatch señala que no se ha publicado ninguna prueba concluyente de la presencia de drones, ni fotografías, ni videos, ni datos de sensores, y la única ilustración de la nota es genérica. Las autoridades de Jersey se negaron a dar al propio portal más información sobre los incidentes y sobre la respuesta antidrones, alegando consideraciones de seguridad nacional, y la nota no recoge declaraciones públicas de la policía ni del gobierno insular. Tampoco se publican las horas de los cierres, el número total de vuelos desviados, retrasados o cancelados, el número de aparatos avistados, ni identificación alguna de operadores. El documento lo obtuvo y difundió en X el analista de drones Ian Hudson. Las coordenadas corresponden al aeropuerto de Jersey de manera aproximada, porque la fuente nombra el aeropuerto y no un punto de los avistamientos.",
+      "titulo": "Un documento del Ministerio de Defensa británico revela que la RAF trasladó a Jersey policías y equipos antidrones durante los cierres del aeropuerto en octubre",
+      "url": "https://www.dronewatch.eu/jersey-drone-scare-prompted-urgent-military-airlift-foia-document-reveals/",
+      "id": "uk-jersey-drones-foia-20261218"
     },
     {
       "agua": false,
@@ -662,6 +705,44 @@
     {
       "agua": true,
       "clase": "prensa",
+      "creado": "2026-12-19T06:55:00Z",
+      "descarte": [],
+      "descarteRevisado": false,
+      "enlaces": [
+        [
+          "Tromba marina aparece frente a Tumbes y queda registrada en video (Infobae Perú): el reporte del Senamhi de las 6:45 p. m., la advertencia a pescadores y los daños en techos citados a Tumbes En Línea",
+          "https://www.infobae.com/peru/2026/12/17/tromba-marina-aparece-frente-a-tumbes-y-queda-registrada-en-video-fenomeno-sorprendio-a-pobladores-de-la-cruz/"
+        ],
+        [
+          "Tromba marina en Tumbes: inusual fenómeno sorprende frente a La Cruz en medio de las lluvias en el norte (El Comercio; no consultado en esta ejecución)",
+          "https://elcomercio.pe/lima/tromba-marina-en-tumbes-inusual-fenomeno-sorprende-frente-a-la-cruz-en-medio-de-las-lluvias-en-el-norte-ultimas-noticia/"
+        ],
+        [
+          "Una tromba marina frente a Lárnaca, en Chipre, queda grabada en video en plena tormenta (entrada previa del feed, el mismo fenómeno sin confirmación de un servicio meteorológico)",
+          "https://www.politis.com.cy/politis-news/koinonia/1076319/katarraktwdeis-vrokhes-stin-eparkhia-ammokhwstoy-dromoi-metatrapikan-se-potamia-i-pirosvestiki-antapokrinetai-se-plimmyres-ydrostrovilos-sti-thalassa-tis-larnakas-vinteo"
+        ],
+        [
+          "La Dirección Meteorológica de Chile confirma un tornado EF-0 en Puerto Montt, filmado por vecinos y por la red de aficionados RedMeteo (entrada previa del feed, otro fenómeno de rotación confirmado por el servicio meteorológico nacional)",
+          "https://elcontraste.cl/nacional/2026/12/17/confirman-tornado-en-puerto-montt-con-vientos-de-hasta-137-km-h-y-decenas-de-viviendas-afectadas/"
+        ]
+      ],
+      "estado": "confirmada por el Senamhi como tromba marina, reportada a las 18:45 hora local frente a La Cruz, con advertencia a pescadores y embarcaciones; no hay balance oficial de daños ni de heridos, no se identifica al autor de las imágenes y no se publican tamaño, duración ni distancia a la costa",
+      "fechaEvento": "2026-12-16",
+      "fechaPub": "2026-12-17T03:01:00Z",
+      "fuente": "Infobae Perú · reporte del Servicio Nacional de Meteorología e Hidrología del Perú (Senamhi) en sus redes sociales · imágenes atribuidas por la nota a «X / Senamhi», sin autor identificado · reporte de daños en techos de Tumbes En Línea citado por el medio",
+      "lat": -3.5697,
+      "lon": -80.5869,
+      "lugar": "Litoral del distrito de La Cruz, región de Tumbes, Perú",
+      "por": "tarea",
+      "rareza": "natural",
+      "resumen": "Una tromba marina se formó frente al litoral del distrito de La Cruz, en la región de Tumbes, en el extremo norte de Perú, la tarde del miércoles 16 de diciembre de 2026, y quedó registrada en video desde tierra en medio de las lluvias que afectaban la zona. La confirmación es institucional y es el punto fuerte del caso: el Servicio Nacional de Meteorología e Hidrología del Perú (Senamhi) publicó en sus redes «¡Tromba marina frente a La Cruz, Tumbes! Reportada a las 6:45 p. m. Pescadores y embarcaciones deben mantenerse alejados», de modo que hay hora oficial del reporte y una advertencia a la navegación. Lo recogió Infobae Perú en una nota publicada el 16 de diciembre a las 22:01 en hora del este de Estados Unidos, es decir el 17 a las 03:01 UTC; la entrada se incorpora en esta ejecución del 19 de diciembre, al no haberse registrado antes. Conviene anotar los límites de la cobertura. El registro audiovisual es real pero no está acreditado: la nota dice que las imágenes fueron captadas «desde una vía terrestre» y las atribuye a «X / Senamhi», menciona además «registros audiovisuales difundidos por usuarios» y en ningún momento identifica a quien grabó. No se publican la duración del fenómeno, su tamaño, la distancia a la costa, si tocó tierra ni ninguna medición. Sobre daños, el medio cita a Tumbes En Línea, que reportó afectaciones en techos de viviendas por las ráfagas, pero advierte que no hay balance oficial de afectaciones ni de heridos. Ninguna otra institución se pronunció y la fuente no da una ubicación más precisa que el frente costero del distrito. Las coordenadas corresponden a La Cruz de manera aproximada. Por tratarse de un fenómeno meteorológico confirmado por el servicio meteorológico nacional, y no de una luz sin identificar, no se cruzó con los calendarios de lanzamientos, reentradas ni lluvias de meteoros.",
+      "titulo": "El Senamhi confirma una tromba marina frente a La Cruz, en Tumbes, filmada desde la costa del norte de Perú",
+      "url": "https://www.infobae.com/peru/2026/12/17/tromba-marina-aparece-frente-a-tumbes-y-queda-registrada-en-video-fenomeno-sorprendio-a-pobladores-de-la-cruz/",
+      "id": "natural-tumbes-tromba-20261216"
+    },
+    {
+      "agua": true,
+      "clase": "prensa",
       "creado": "2026-12-18T13:10:00Z",
       "descarte": [],
       "descarteRevisado": false,
@@ -688,41 +769,6 @@
       "titulo": "Un pez erizo tropical aparece muerto en una playa del estado de Washington, muy al norte de su área de distribución",
       "url": "https://www.yahoo.com/news/science/articles/tropical-porcupinefish-found-dead-ocean-003255147.html",
       "id": "mar-ocean-shores-pez-erizo-20261217"
-    },
-    {
-      "agua": false,
-      "clase": "prensa",
-      "creado": "2026-12-17T18:49:30Z",
-      "descarte": [
-        {
-          "detalle": "Las Gemínidas seguían activas tras su máximo del 14 de diciembre, con unos 25 meteoros por hora en el hemisferio norte, y las Úrsidas estaban activas desde el 13 de diciembre, según el pronóstico semanal de la American Meteor Society para el 12 al 18 de diciembre de 2026.",
-          "fuente": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/",
-          "tipo": "meteoros"
-        }
-      ],
-      "descarteRevisado": true,
-      "enlaces": [
-        [
-          "Bolide nel cielo di Roma, squarcio di luce accanto a San Pietro (Virgilio InItalia)",
-          "https://initalia.virgilio.it/bolide-avvistato-nel-cielo-di-roma-squarcio-di-luce-a-san-pietro-137564"
-        ],
-        [
-          "Meteor Activity Outlook for December 12-18, 2026 (American Meteor Society)",
-          "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/"
-        ]
-      ],
-      "estado": "sin verificar; la fuente lo describe como bólido y no cita ningún análisis de la red PRISMA ni del INAF sobre este caso",
-      "fechaEvento": "2026-12-16",
-      "fechaPub": "2026-12-17T00:00:00Z",
-      "fuente": "Virgilio InItalia",
-      "lat": 41.9028,
-      "lon": 12.4964,
-      "lugar": "Roma, Lacio, Italia (estela reportada también en otras zonas del Lacio y del centro de Italia)",
-      "por": "tarea",
-      "resumen": "La tarde del 16 de diciembre de 2026, hacia las 17:36, una estela luminosa cruzó el cielo de Roma y quedó registrada por una webcam orientada a la cúpula de la Basílica de San Pedro. El video fue difundido en Facebook por la página Meteo Lazio. El medio aclara que la cercanía del objeto a la cúpula es un efecto de perspectiva de la cámara y que no pasó necesariamente sobre San Pedro; también hubo reportes desde otras zonas del Lacio y del centro de Italia. Las coordenadas corresponden al centro de Roma y son aproximadas: la fuente no precisa ni la trayectoria ni la ubicación de la cámara.",
-      "titulo": "Una webcam apuntada a San Pedro graba el bólido que cruzó el cielo de Roma",
-      "url": "https://initalia.virgilio.it/bolide-avvistato-nel-cielo-di-roma-squarcio-di-luce-a-san-pietro-137564",
-      "id": "it-roma-bolido-20261216"
     },
     {
       "agua": false,
@@ -758,6 +804,41 @@
       "titulo": "Las luces misteriosas sobre Nishinomiya resultaron ser los focos de un circo",
       "url": "https://nishi2.jp/350434/",
       "id": "jp-nishinomiya-circo-20261216"
+    },
+    {
+      "agua": false,
+      "clase": "prensa",
+      "creado": "2026-12-17T18:49:30Z",
+      "descarte": [
+        {
+          "detalle": "Las Gemínidas seguían activas tras su máximo del 14 de diciembre, con unos 25 meteoros por hora en el hemisferio norte, y las Úrsidas estaban activas desde el 13 de diciembre, según el pronóstico semanal de la American Meteor Society para el 12 al 18 de diciembre de 2026.",
+          "fuente": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/",
+          "tipo": "meteoros"
+        }
+      ],
+      "descarteRevisado": true,
+      "enlaces": [
+        [
+          "Bolide nel cielo di Roma, squarcio di luce accanto a San Pietro (Virgilio InItalia)",
+          "https://initalia.virgilio.it/bolide-avvistato-nel-cielo-di-roma-squarcio-di-luce-a-san-pietro-137564"
+        ],
+        [
+          "Meteor Activity Outlook for December 12-18, 2026 (American Meteor Society)",
+          "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/"
+        ]
+      ],
+      "estado": "sin verificar; la fuente lo describe como bólido y no cita ningún análisis de la red PRISMA ni del INAF sobre este caso",
+      "fechaEvento": "2026-12-16",
+      "fechaPub": "2026-12-17T00:00:00Z",
+      "fuente": "Virgilio InItalia",
+      "lat": 41.9028,
+      "lon": 12.4964,
+      "lugar": "Roma, Lacio, Italia (estela reportada también en otras zonas del Lacio y del centro de Italia)",
+      "por": "tarea",
+      "resumen": "La tarde del 16 de diciembre de 2026, hacia las 17:36, una estela luminosa cruzó el cielo de Roma y quedó registrada por una webcam orientada a la cúpula de la Basílica de San Pedro. El video fue difundido en Facebook por la página Meteo Lazio. El medio aclara que la cercanía del objeto a la cúpula es un efecto de perspectiva de la cámara y que no pasó necesariamente sobre San Pedro; también hubo reportes desde otras zonas del Lacio y del centro de Italia. Las coordenadas corresponden al centro de Roma y son aproximadas: la fuente no precisa ni la trayectoria ni la ubicación de la cámara.",
+      "titulo": "Una webcam apuntada a San Pedro graba el bólido que cruzó el cielo de Roma",
+      "url": "https://initalia.virgilio.it/bolide-avvistato-nel-cielo-di-roma-squarcio-di-luce-a-san-pietro-137564",
+      "id": "it-roma-bolido-20261216"
     },
     {
       "agua": false,
@@ -2185,69 +2266,6 @@
       "titulo": "Circula un video del derrumbe del Burj Khalifa tras un supuesto sismo en Dubái y lo señalan como hecho con IA",
       "url": "https://www.tunota.com/entretenimiento/que-paso-hoy-en-el-burj-khalifa-de-dubai-hubo-un-terremoto-circula-video-2026-11-27",
       "id": "montaje-burj-khalifa-20261127"
-    },
-    {
-      "agua": false,
-      "clase": "prensa",
-      "creado": "2026-11-28T07:20:00Z",
-      "descarte": [],
-      "descarteRevisado": false,
-      "enlaces": [
-        [
-          "Fact check: Viral video of China's glass-roof examination surveillance system is AI-generated (The Express Tribune, cobertura original citada por Wisevoter; no pudo abrirse en esta ejecución)",
-          "https://tribune.com.pk/story/2642652/fact-check-viral-video-of-chinas-glass-roof-examination-surveillance-system-is-ai-generated"
-        ],
-        [
-          "Desmienten el pez de piel roja del río Prachin Buri, en Tailandia: el material está hecho con IA (entrada previa del feed)",
-          "https://www.thaipbs.or.th/verify/en/content/18802"
-        ],
-        [
-          "Circula un video del derrumbe del Burj Khalifa tras un supuesto sismo en Dubái y lo señalan como hecho con IA (entrada previa del feed)",
-          "https://www.tunota.com/entretenimiento/que-paso-hoy-en-el-burj-khalifa-de-dubai-hubo-un-terremoto-circula-video-2026-11-27"
-        ]
-      ],
-      "estado": "evaluado como video generado con inteligencia artificial por los verificadores que cita Wisevoter atribuyéndolo a The Express Tribune, con detectores que dan 92 % y 84,3 % de probabilidad y una versión en TikTok etiquetada como contenido generado con IA; la propia nota advierte que esas herramientas dan estimaciones de probabilidad y no prueba de origen, y el autor del video sigue sin identificarse",
-      "fechaEvento": "",
-      "fechaPub": "2026-11-27T14:22:36Z",
-      "fuente": "Wisevoter (sin firma), que declara apoyarse en información reportada por The Express Tribune de Pakistán · detectores Uncov AI y Deploy Detect",
-      "lat": null,
-      "lon": null,
-      "lugar": "No declarado (atribuido genéricamente a China, sin localidad ni centro educativo)",
-      "por": "tarea",
-      "rareza": "montaje",
-      "resumen": "Un video que circuló desde el jueves 26 de noviembre en cuentas de Facebook, Instagram, X y TikTok, presentado como prueba de que China había instalado techos de cristal para vigilar a los estudiantes y evitar copias en los exámenes, está evaluado como material generado con inteligencia artificial. Lo recoge el portal Wisevoter en una nota sin firma publicada el 27 de noviembre a las 14:22 UTC, que declara apoyarse en información reportada por The Express Tribune de Pakistán; la cobertura original de ese diario no pudo abrirse desde esta ejecución, de modo que la cadena de atribución es de segunda mano y conviene tomarla como tal. Las pruebas que llegan por esa vía son tres: dos detectores, Uncov AI con una puntuación de confianza del 92 % y Deploy Detect con una probabilidad del 84,3 %; una búsqueda inversa que localizó una versión en TikTok con la etiqueta «Contains AI-generated media»; y dos señales visuales concretas, varias sillas del salón de examen que parecen tener solo dos patas y los dedos del vigilante deformados y entrelazados de forma antinatural. La propia nota marca el límite de esa evidencia: «Detection tools provide probability estimates rather than proof of origin, and the original creator remains unidentified», es decir, los detectores dan estimaciones de probabilidad y no prueba del origen, y el autor del video sigue sin identificarse. El alcance se describe solo como «millions of views across major platforms», sin cifras de visualizaciones ni de veces compartido en ninguna plataforma concreta. Entre las cuentas que lo difundieron se mencionan dos vinculadas a Kaff Digital, en Karachi, e Intel Region, en Nigeria, sin más información sobre ellas. Quedan sin establecer la primera publicación, dónde y cuándo se grabó el material, qué verificadores en concreto hicieron el análisis más allá de la mención general al diario paquistaní, y si el video es falso por completo o solo en parte: la nota se limita a decir que evaluaron las imágenes como generadas con IA. El contexto de fondo que añade la página —reconocimiento facial e inhibidores de señal en el examen nacional gaokao desde 2017, y cámaras con inteligencia artificial en una escuela de Hangzhou en 2018— se refiere a hechos previos y no a este video. No se asignan coordenadas porque el material no documenta ningún hecho real.",
-      "titulo": "Señalan como hecho con IA el video viral del «techo de cristal» para vigilar exámenes en China",
-      "url": "https://wisevoter.com/world/2026/11/27/viral-china-exam-glass-roof-video-ai-generated",
-      "id": "montaje-china-examen-ia-20261127"
-    },
-    {
-      "agua": false,
-      "clase": "redes",
-      "creado": "2026-11-27T19:10:00Z",
-      "descarte": [],
-      "descarteRevisado": false,
-      "enlaces": [
-        [
-          "Reporte del agregador UFO Sightings Daily citado como fuente por el portal (no consultado en esta ejecución)",
-          "https://www.ufosightingsdaily.com/2026/11/glowing-ufo-over-slovakia-4-minutes-of.html"
-        ],
-        [
-          "Snopes revisa la oleada de videos de «ovni medusa»: cometas, globos y clips hechos con IA (entrada previa del feed)",
-          "https://www.yahoo.com/news/science/articles/jellyfish-ufo-sightings-invaded-internet-205100016.html"
-        ]
-      ],
-      "estado": "sin verificar; sin fuente primaria ni cobertura de medios eslovacos, sin explicación convencional y sin pronunciamiento de ninguna autoridad; la única interpretación es la del propio portal",
-      "fechaEvento": "2026-11-01",
-      "fechaPub": "2026-11-27T10:15:16Z",
-      "fuente": "Mundo Misterioso (mundomisterioso.net, sin firma personal), que cita al agregador UFO Sightings Daily y, de forma genérica, al NUFORC · video incrustado desde YouTube sin autor identificado",
-      "lat": 48.8208,
-      "lon": 20.3661,
-      "lugar": "Dobšiná, región de Košice, Eslovaquia (punto no precisado por la fuente)",
-      "por": "tarea",
-      "resumen": "El portal de divulgación Mundo Misterioso publicó el 27 de noviembre a las 11:15 hora de Europa central (10:15 UTC) un video de 4 minutos y 29 segundos, incrustado desde YouTube, de un objeto luminoso en el cielo de la localidad de Dobšiná, en la región de Košice, Eslovaquia. Según el texto, el hecho ocurrió el 1 de noviembre de 2026, justo después de la puesta del sol y con cielo azul oscuro, y un testigo describió «un triángulo oscuro con tres luces en su parte inferior», blancas y con destellos rojos intermitentes, que se desplazaba de manera irregular y que, «tras alcanzar velocidades extremas, era capaz de detenerse en seco». El caso es muy débil en verificación y conviene tomarlo con reservas. No hay fuente primaria ni cobertura de ningún medio eslovaco: el portal atribuye el relato a «los reportes recogidos por NUFORC» pero no cita ningún número de caso y el único enlace de origen es al agregador UFO Sightings Daily. No se identifica a la testigo —el texto la trata primero en masculino y después en femenino—, no se da el número de testigos, ni la hora, ni quién grabó el video, ni el canal o la fecha de subida en YouTube, y no hay pronunciamiento de ninguna autoridad, aviación civil ni fuerza armada eslovaca. Tampoco se ofrece ninguna explicación convencional: la única interpretación es la del propio redactor, que deduce «tecnología avanzada y silenciosa» del hecho de que el objeto no parezca usar hélices ni motores a reacción, lo que es una inferencia y no un dato. Hay además dos tensiones internas: el relato habla de tres luces mientras el propio texto admite que en el video se ve «una única luz brillante debido a la distancia», y el titular promete «movimientos imposibles» que en el cuerpo solo se sostienen en la descripción del testigo, sin una sola medición de velocidad, altitud, distancia ni rumbo. El portal tampoco explica por qué publica el 27 de noviembre un hecho del 1. El descarte con calendarios no pudo completarse: las fuentes de lanzamientos y reentradas consultadas en esta ejecución no pudieron abrirse, y el boletín de meteoros que sí se leyó cubre del 21 al 27 de noviembre, no el 1; en todo caso, un objeto que se detiene en seco en el aire no corresponde al perfil de un meteoro. Las coordenadas corresponden a Dobšiná de manera aproximada.",
-      "titulo": "Circula un video de cuatro minutos y medio de una luz sobre Dobšiná, en Eslovaquia, sin autor ni fuente local",
-      "url": "https://mundomisterioso.net/2026/11/ovni-brillante-eslovaquia-video-uap.html",
-      "id": "sk-dobsina-ovni-20261127"
     },
     {
       "agua": false,
