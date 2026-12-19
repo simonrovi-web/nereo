@@ -1,7 +1,20 @@
 {
-  "obtenido": "2026-12-18T11:34:58Z",
+  "obtenido": "2026-12-19T10:58:32Z",
   "fuente": "https://ll.thespacedevs.com/2.3.0/launches/previous/?ordering=-net&limit=100&include_suborbital=false",
   "lanzamientos": [
+    {
+      "id": "71b49ac5-941f-4804-9943-e9346877914a",
+      "nombre": "Long March 6A | Yaogan 50-05",
+      "net": "2026-12-18T17:12:00Z",
+      "proveedor": "China Aerospace Science and Technology Corporation",
+      "cohete": "Long March 6A",
+      "sitio": "Taiyuan Satellite Launch Center, People's Republic of China",
+      "pais": "CHN",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/",
+      "lat": 38.8583,
+      "lon": 111.5802,
+      "starlink": false
+    },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
       "nombre": "Falcon 9 Block 5 | USSF-491",
@@ -1288,19 +1301,6 @@
       "lat": -39.262833,
       "lon": 177.864469,
       "starlink": false
-    },
-    {
-      "id": "f6958a77-37bb-4559-a108-40ba0ff9e34a",
-      "nombre": "Falcon 9 Block 5 | Starlink Group 17-50",
-      "net": "2026-08-19T04:01:07Z",
-      "proveedor": "SpaceX",
-      "cohete": "Falcon 9 Block 5",
-      "sitio": "Vandenberg SFB, CA, USA",
-      "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/f6958a77-37bb-4559-a108-40ba0ff9e34a/",
-      "lat": 34.632,
-      "lon": -120.611,
-      "starlink": true
     }
   ]
 }
