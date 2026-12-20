@@ -1,7 +1,20 @@
 {
-  "obtenido": "2026-12-19T10:58:32Z",
+  "obtenido": "2026-12-20T11:05:45Z",
   "fuente": "https://ll.thespacedevs.com/2.3.0/launches/previous/?ordering=-net&limit=100&include_suborbital=false",
   "lanzamientos": [
+    {
+      "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
+      "nombre": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+      "net": "2026-12-19T11:18:00Z",
+      "proveedor": "SpaceX",
+      "cohete": "Falcon 9 Block 5",
+      "sitio": "Cape Canaveral SFS, FL, USA",
+      "pais": "USA",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/",
+      "lat": 28.56194122,
+      "lon": -80.57735736,
+      "starlink": false
+    },
     {
       "id": "71b49ac5-941f-4804-9943-e9346877914a",
       "nombre": "Long March 6A | Yaogan 50-05",
@@ -1288,19 +1301,6 @@
       "lat": 28.56194122,
       "lon": -80.57735736,
       "starlink": true
-    },
-    {
-      "id": "57280454-470e-4c5d-8de1-1bbd0ea41b49",
-      "nombre": "Electron | The Lightning God Defends (iQPS Launch 8)",
-      "net": "2026-08-20T13:04:45Z",
-      "proveedor": "Rocket Lab",
-      "cohete": "Electron",
-      "sitio": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "pais": "NZL",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/57280454-470e-4c5d-8de1-1bbd0ea41b49/",
-      "lat": -39.262833,
-      "lon": 177.864469,
-      "starlink": false
     }
   ]
 }
