@@ -1,7 +1,20 @@
 {
-  "obtenido": "2026-12-20T11:05:45Z",
+  "obtenido": "2026-12-21T13:29:08Z",
   "fuente": "https://ll.thespacedevs.com/2.3.0/launches/previous/?ordering=-net&limit=100&include_suborbital=false",
   "lanzamientos": [
+    {
+      "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
+      "nombre": "Long March 8A | SatNet LEO Group 32",
+      "net": "2026-12-21T00:46:00Z",
+      "proveedor": "China Aerospace Science and Technology Corporation",
+      "cohete": "Long March 8A",
+      "sitio": "Wenchang Space Launch Site, People's Republic of China",
+      "pais": "CHN",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b6d8c3ba-e676-4366-b3fe-5769486a91ce/",
+      "lat": 19.597275,
+      "lon": 110.930753,
+      "starlink": false
+    },
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
       "nombre": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
@@ -1287,19 +1300,6 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/6208f972-18ec-490f-bbe5-6f5c6cfcd48c/",
       "lat": 34.632,
       "lon": -120.611,
-      "starlink": true
-    },
-    {
-      "id": "bbdc4d47-1de3-428e-9fe1-bbf45d9b1e04",
-      "nombre": "Falcon 9 Block 5 | Starlink Group 10-39",
-      "net": "2026-08-21T15:14:22Z",
-      "proveedor": "SpaceX",
-      "cohete": "Falcon 9 Block 5",
-      "sitio": "Cape Canaveral SFS, FL, USA",
-      "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/bbdc4d47-1de3-428e-9fe1-bbf45d9b1e04/",
-      "lat": 28.56194122,
-      "lon": -80.57735736,
       "starlink": true
     }
   ]

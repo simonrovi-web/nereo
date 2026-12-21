@@ -1,14 +1,8 @@
 {
-  "obtenido": "2026-12-18T11:34:59Z",
-  "url": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/",
+  "obtenido": "2026-12-21T13:29:08Z",
+  "url": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-19-25-2026/",
   "via": "url construida",
   "lluvias": [
-    {
-      "nombre": "Southern chi Orionids (ORS)",
-      "maximo": "Nov 28",
-      "velocidad": "25",
-      "clase": "IV"
-    },
     {
       "nombre": "Anthelion (ANT)",
       "maximo": "-",
@@ -18,8 +12,14 @@
     {
       "nombre": "Monocerotids (MON)",
       "maximo": "Dec 10",
-      "velocidad": "41",
+      "velocidad": "39",
       "clase": "II"
+    },
+    {
+      "nombre": "alpha Hydrids (AHY)",
+      "maximo": "Jan 04",
+      "velocidad": "45",
+      "clase": "IV"
     },
     {
       "nombre": "Geminids (GEM)",
@@ -34,16 +34,16 @@
       "clase": "II"
     },
     {
-      "nombre": "eta Hydrids (EHY)",
-      "maximo": "Dec 08",
-      "velocidad": "62",
+      "nombre": "kappa Velids (KVE)",
+      "maximo": "Dec 26",
+      "velocidad": "42",
       "clase": "IV"
     },
     {
-      "nombre": "Puppid-Velids (PUP)",
+      "nombre": "eta Hydrids (EHY)",
       "maximo": "Dec 08",
-      "velocidad": "42",
-      "clase": "II"
+      "velocidad": "61",
+      "clase": "IV"
     },
     {
       "nombre": "Comae Berenicids (COM)",
@@ -58,16 +58,16 @@
       "clase": "IV"
     },
     {
-      "nombre": "Ursids (URS)",
-      "maximo": "Dec 22",
-      "velocidad": "36",
-      "clase": "I"
-    },
-    {
       "nombre": "December sigma Virginids (DSV)",
       "maximo": "Dec 23",
       "velocidad": "66",
       "clase": "IV"
+    },
+    {
+      "nombre": "Ursids (URS)",
+      "maximo": "Dec 22",
+      "velocidad": "34",
+      "clase": "I"
     },
     {
       "nombre": "December alpha Bootids (DAB)",
