@@ -1,7 +1,20 @@
 {
-  "obtenido": "2026-12-24T12:45:35Z",
+  "obtenido": "2026-12-25T12:34:04Z",
   "fuente": "https://ll.thespacedevs.com/2.3.0/launches/previous/?ordering=-net&limit=100&include_suborbital=false",
   "lanzamientos": [
+    {
+      "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
+      "nombre": "Long March 2C | Yaogan 51-01 to 03",
+      "net": "2026-12-24T14:27:00Z",
+      "proveedor": "China Aerospace Science and Technology Corporation",
+      "cohete": "Long March 2C",
+      "sitio": "Xichang Satellite Launch Center, People's Republic of China",
+      "pais": "CHN",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
+      "lat": 28.247059,
+      "lon": 102.029008,
+      "starlink": false
+    },
     {
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
       "nombre": "Electron | LOX'd & Loaded (LOXSAT 1)",
@@ -49,7 +62,7 @@
       "cohete": "Long March 8A",
       "sitio": "Wenchang Space Launch Site, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b6d8c3ba-e676-4366-b3fe-5769486a91ce/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b6d8c3ba-e676-4366-b3fe-5769486a91ce/",
       "lat": 19.597275,
       "lon": 110.930753,
       "starlink": false
@@ -127,7 +140,7 @@
       "cohete": "Long March 12",
       "sitio": "Wenchang Space Launch Site, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/",
       "lat": 19.59755,
       "lon": 110.936481,
       "starlink": false
@@ -439,7 +452,7 @@
       "cohete": "Long March 8A",
       "sitio": "Wenchang Space Launch Site, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2975167-7c6f-4403-99e1-b40df17c8140/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2975167-7c6f-4403-99e1-b40df17c8140/",
       "lat": 19.597275,
       "lon": 110.930753,
       "starlink": false
@@ -543,7 +556,7 @@
       "cohete": "Long March 12",
       "sitio": "Wenchang Space Launch Site, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2423132-f965-423f-8b03-6891b775dc54/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2423132-f965-423f-8b03-6891b775dc54/",
       "lat": 19.59755,
       "lon": 110.936481,
       "starlink": false
@@ -608,7 +621,7 @@
       "cohete": "Kinetica 2",
       "sitio": "Jiuquan Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/f3f201cd-0ff9-4ff7-9aaa-1d22c399c75a/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/f3f201cd-0ff9-4ff7-9aaa-1d22c399c75a/",
       "lat": 40.81748,
       "lon": 100.21939,
       "starlink": false
@@ -673,7 +686,7 @@
       "cohete": "Long March 8A",
       "sitio": "Wenchang Space Launch Site, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/6b95bcc8-1f88-4539-84fe-f63630138766/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/6b95bcc8-1f88-4539-84fe-f63630138766/",
       "lat": 19.597275,
       "lon": 110.930753,
       "starlink": false
@@ -842,7 +855,7 @@
       "cohete": "Long March 12",
       "sitio": "Wenchang Space Launch Site, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a1bb0984-19d4-4b47-9bba-706d225573e2/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a1bb0984-19d4-4b47-9bba-706d225573e2/",
       "lat": 19.59755,
       "lon": 110.936481,
       "starlink": false
@@ -959,7 +972,7 @@
       "cohete": "Long March 8A",
       "sitio": "Wenchang Space Launch Site, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/63063b9d-ade9-4448-8717-6f910aa81188/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/63063b9d-ade9-4448-8717-6f910aa81188/",
       "lat": 19.597275,
       "lon": 110.930753,
       "starlink": false
@@ -1063,7 +1076,7 @@
       "cohete": "Long March 12",
       "sitio": "Wenchang Space Launch Site, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/898f7df0-b6ce-4a5c-80b4-67e81842124e/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/898f7df0-b6ce-4a5c-80b4-67e81842124e/",
       "lat": 19.59755,
       "lon": 110.936481,
       "starlink": false
@@ -1089,7 +1102,7 @@
       "cohete": "Gravity-1",
       "sitio": "Haiyang Oriental Spaceport",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/767f7827-53d8-4621-803b-f456a1e6b512/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/767f7827-53d8-4621-803b-f456a1e6b512/",
       "lat": 31.2,
       "lon": 123.7,
       "starlink": false
@@ -1102,7 +1115,7 @@
       "cohete": "Zhuque-2E Block 2",
       "sitio": "Jiuquan Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/de446468-057f-4c9d-a6a1-af99c93b541e/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/de446468-057f-4c9d-a6a1-af99c93b541e/",
       "lat": 40.91491,
       "lon": 100.245488,
       "starlink": false
@@ -1287,19 +1300,6 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/95653d52-bb77-4860-a815-dd7141778d17/",
       "lat": 34.632,
       "lon": -120.611,
-      "starlink": true
-    },
-    {
-      "id": "ad501ebd-a357-4305-90c1-c46c6feb2ecf",
-      "nombre": "Falcon 9 Block 5 | Starlink Group 10-49",
-      "net": "2026-08-25T09:33:38Z",
-      "proveedor": "SpaceX",
-      "cohete": "Falcon 9 Block 5",
-      "sitio": "Cape Canaveral SFS, FL, USA",
-      "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/ad501ebd-a357-4305-90c1-c46c6feb2ecf/",
-      "lat": 28.56194122,
-      "lon": -80.57735736,
       "starlink": true
     }
   ]
