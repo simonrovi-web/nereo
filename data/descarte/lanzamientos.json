@@ -1,10 +1,36 @@
 {
-  "obtenido": "2026-12-26T11:54:53Z",
+  "obtenido": "2026-12-27T12:01:47Z",
   "fuente": "https://ll.thespacedevs.com/2.3.0/launches/previous/?ordering=-net&limit=100&include_suborbital=false",
   "lanzamientos": [
     {
+      "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
+      "nombre": "Smart Dragon 3 | Geely Constellation Group 07",
+      "net": "2026-12-27T00:51:00Z",
+      "proveedor": "China Rocket Co. Ltd.",
+      "cohete": "Smart Dragon 3",
+      "sitio": "Haiyang Oriental Spaceport",
+      "pais": "CHN",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json",
+      "lat": 36.631333,
+      "lon": 121.198361,
+      "starlink": false
+    },
+    {
+      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+      "nombre": "Falcon 9 Block 5 | Starlink Group 15-21",
+      "net": "2026-12-26T22:28:02Z",
+      "proveedor": "SpaceX",
+      "cohete": "Falcon 9 Block 5",
+      "sitio": "Vandenberg SFB, CA, USA",
+      "pais": "USA",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
+      "lat": 34.632,
+      "lon": -120.611,
+      "starlink": true
+    },
+    {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
-      "nombre": "Long March 4B | Unknown Payload",
+      "nombre": "Long March 4B | Yaogan 56-04 to 09",
       "net": "2026-12-26T11:40:00Z",
       "proveedor": "China Aerospace Science and Technology Corporation",
       "cohete": "Long March 4B",
@@ -17,8 +43,8 @@
     },
     {
       "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-      "nombre": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-      "net": "2026-12-26T05:30:00Z",
+      "nombre": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
+      "net": "2026-12-26T03:30:00Z",
       "proveedor": "Russian Space Forces",
       "cohete": "Soyuz 2.1b Fregat",
       "sitio": "Plesetsk Cosmodrome, Russian Federation",
@@ -199,7 +225,7 @@
     },
     {
       "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
-      "nombre": "Angara 1.2 | Kosmos (Unknown Payload)",
+      "nombre": "Angara 1.2 | Kosmos 2622-2625?",
       "net": "2026-12-11T10:50:00Z",
       "proveedor": "Russian Space Forces",
       "cohete": "Angara 1.2",
@@ -231,7 +257,7 @@
       "cohete": "Long March 4B",
       "sitio": "Jiuquan Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/269aaac7-1875-4fd8-88df-dadfdea16c50/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/269aaac7-1875-4fd8-88df-dadfdea16c50/?format=json",
       "lat": 40.960482,
       "lon": 100.298059,
       "starlink": false
@@ -283,7 +309,7 @@
       "cohete": "Soyuz 2.1b",
       "sitio": "Plesetsk Cosmodrome, Russian Federation",
       "pais": "RUS",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/?format=json",
       "lat": 62.92883,
       "lon": 40.457098,
       "starlink": false
@@ -296,7 +322,7 @@
       "cohete": "Kuaizhou 11",
       "sitio": "Jiuquan Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/?format=json",
       "lat": 40.969117,
       "lon": 100.343333,
       "starlink": false
@@ -309,7 +335,7 @@
       "cohete": "Kinetica 1",
       "sitio": "Haiyang Oriental Spaceport",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8b46d360-6b3b-423f-9036-d5568e485624/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8b46d360-6b3b-423f-9036-d5568e485624/?format=json",
       "lat": 21.133333,
       "lon": 112.683333,
       "starlink": false
@@ -348,7 +374,7 @@
       "cohete": "Long March 6C",
       "sitio": "Taiyuan Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/13270554-4bdb-42ae-916f-1bb54492204f/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/13270554-4bdb-42ae-916f-1bb54492204f/?format=json",
       "lat": 38.86913,
       "lon": 111.57956,
       "starlink": false
@@ -361,7 +387,7 @@
       "cohete": "Long March 6A",
       "sitio": "Taiyuan Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a6421db3-7c8a-4cf7-a659-cec195140f7f/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a6421db3-7c8a-4cf7-a659-cec195140f7f/?format=json",
       "lat": 38.8583,
       "lon": 111.5802,
       "starlink": false
@@ -374,7 +400,7 @@
       "cohete": "Electron",
       "sitio": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "pais": "NZL",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/2093e4fc-ac8c-4296-a1b5-deececee6a72/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/2093e4fc-ac8c-4296-a1b5-deececee6a72/?format=json",
       "lat": -39.262833,
       "lon": 177.864469,
       "starlink": false
@@ -387,7 +413,7 @@
       "cohete": "Long March 2D",
       "sitio": "Xichang Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b00f0e9a-48d6-4f26-9cb5-7d19169ff7c4/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b00f0e9a-48d6-4f26-9cb5-7d19169ff7c4/?format=json",
       "lat": 28.247059,
       "lon": 102.029008,
       "starlink": false
@@ -400,7 +426,7 @@
       "cohete": "Long March 2F/G",
       "sitio": "Jiuquan Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c9605b67-8a53-4239-a8ae-577fe3b79799/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c9605b67-8a53-4239-a8ae-577fe3b79799/?format=json",
       "lat": 40.957893,
       "lon": 100.290944,
       "starlink": false
@@ -426,7 +452,7 @@
       "cohete": "Ariane 64 Block 2",
       "sitio": "Guiana Space Centre, French Guiana",
       "pais": "GUF",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/7bdc412b-c965-4517-a131-f57a01189803/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/7bdc412b-c965-4517-a131-f57a01189803/?format=json",
       "lat": 5.256319,
       "lon": -52.786838,
       "starlink": false
@@ -439,7 +465,7 @@
       "cohete": "Soyuz 2.1b",
       "sitio": "Baikonur Cosmodrome, Republic of Kazakhstan",
       "pais": "KAZ",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8dd5de11-831b-445f-86f0-bffefe0550d9/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8dd5de11-831b-445f-86f0-bffefe0550d9/?format=json",
       "lat": 45.996034,
       "lon": 63.564003,
       "starlink": false
@@ -478,7 +504,7 @@
       "cohete": "Long March 8A",
       "sitio": "Wenchang Space Launch Site, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2975167-7c6f-4403-99e1-b40df17c8140/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2975167-7c6f-4403-99e1-b40df17c8140/?format=json",
       "lat": 19.597275,
       "lon": 110.930753,
       "starlink": false
@@ -491,7 +517,7 @@
       "cohete": "Long March 2D",
       "sitio": "Taiyuan Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e0a11eb1-0bda-4872-b36b-140247fd5c60/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e0a11eb1-0bda-4872-b36b-140247fd5c60/?format=json",
       "lat": 38.863128,
       "lon": 111.589567,
       "starlink": false
@@ -504,7 +530,7 @@
       "cohete": "Vulcan VC6L",
       "sitio": "Cape Canaveral SFS, FL, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/ef9850ad-1096-425b-9d27-f7bbd186e61a/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ef9850ad-1096-425b-9d27-f7bbd186e61a/?format=json",
       "lat": 28.58341025,
       "lon": -80.58303644,
       "starlink": false
@@ -517,7 +543,7 @@
       "cohete": "Electron",
       "sitio": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "pais": "NZL",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/db3500ac-965b-4ad8-b417-cb8d8d005586/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/db3500ac-965b-4ad8-b417-cb8d8d005586/?format=json",
       "lat": -39.262833,
       "lon": 177.864469,
       "starlink": false
@@ -530,7 +556,7 @@
       "cohete": "Soyuz 2.1b Fregat-M",
       "sitio": "Vostochny Cosmodrome, Siberia, Russian Federation",
       "pais": "RUS",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/bff2fc91-eddd-4dfc-af26-ac0674cfab4d/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/bff2fc91-eddd-4dfc-af26-ac0674cfab4d/?format=json",
       "lat": 51.884395,
       "lon": 128.333932,
       "starlink": false
@@ -569,7 +595,7 @@
       "cohete": "Long March 2D",
       "sitio": "Jiuquan Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/d66590ab-b273-47ff-b85a-608b62851b4b/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/d66590ab-b273-47ff-b85a-608b62851b4b/?format=json",
       "lat": 40.960482,
       "lon": 100.298059,
       "starlink": false
@@ -582,7 +608,7 @@
       "cohete": "Long March 12",
       "sitio": "Wenchang Space Launch Site, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2423132-f965-423f-8b03-6891b775dc54/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2423132-f965-423f-8b03-6891b775dc54/?format=json",
       "lat": 19.59755,
       "lon": 110.936481,
       "starlink": false
@@ -595,7 +621,7 @@
       "cohete": "Soyuz 2.1b Fregat-M",
       "sitio": "Plesetsk Cosmodrome, Russian Federation",
       "pais": "RUS",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c476fea7-7814-4adb-91d1-98918bc2cc57/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c476fea7-7814-4adb-91d1-98918bc2cc57/?format=json",
       "lat": 62.9273,
       "lon": 40.45,
       "starlink": false
@@ -621,7 +647,7 @@
       "cohete": "Ceres-2",
       "sitio": "Jiuquan Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e91d1da2-819b-4523-95bf-39ac7daa871d/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e91d1da2-819b-4523-95bf-39ac7daa871d/?format=json",
       "lat": 40.969117,
       "lon": 100.343333,
       "starlink": false
@@ -634,7 +660,7 @@
       "cohete": "Long March 2C",
       "sitio": "Xichang Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/711de6bc-f755-475b-a12f-ec5240da3a11/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/711de6bc-f755-475b-a12f-ec5240da3a11/?format=json",
       "lat": 28.247059,
       "lon": 102.029008,
       "starlink": false
@@ -647,7 +673,7 @@
       "cohete": "Kinetica 2",
       "sitio": "Jiuquan Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/f3f201cd-0ff9-4ff7-9aaa-1d22c399c75a/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/f3f201cd-0ff9-4ff7-9aaa-1d22c399c75a/?format=json",
       "lat": 40.81748,
       "lon": 100.21939,
       "starlink": false
@@ -660,7 +686,7 @@
       "cohete": "Electron",
       "sitio": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "pais": "NZL",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/426bd2a5-02dd-4fbd-9f4d-2b8439c3a1ff/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/426bd2a5-02dd-4fbd-9f4d-2b8439c3a1ff/?format=json",
       "lat": -39.262833,
       "lon": 177.864469,
       "starlink": false
@@ -673,7 +699,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Vandenberg SFB, CA, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/57ce0a39-d035-4f16-a418-bd6108f78199/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/57ce0a39-d035-4f16-a418-bd6108f78199/?format=json",
       "lat": 34.632,
       "lon": -120.611,
       "starlink": true
@@ -686,7 +712,7 @@
       "cohete": "GSLV Mk. II",
       "sitio": "Satish Dhawan Space Centre, India",
       "pais": "IND",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/20d5676e-111b-40e3-8923-b218c3665ca2/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/20d5676e-111b-40e3-8923-b218c3665ca2/?format=json",
       "lat": 13.7199,
       "lon": 80.2304,
       "starlink": false
@@ -699,7 +725,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Vandenberg SFB, CA, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e2886a96-5ce9-4f45-872f-4e25a00be837/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e2886a96-5ce9-4f45-872f-4e25a00be837/?format=json",
       "lat": 34.632,
       "lon": -120.611,
       "starlink": true
@@ -712,7 +738,7 @@
       "cohete": "Long March 8A",
       "sitio": "Wenchang Space Launch Site, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/6b95bcc8-1f88-4539-84fe-f63630138766/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/6b95bcc8-1f88-4539-84fe-f63630138766/?format=json",
       "lat": 19.597275,
       "lon": 110.930753,
       "starlink": false
@@ -725,7 +751,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Vandenberg SFB, CA, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/f6af629d-39b5-4f86-bc0c-f8776444a858/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/f6af629d-39b5-4f86-bc0c-f8776444a858/?format=json",
       "lat": 34.632,
       "lon": -120.611,
       "starlink": true
@@ -738,7 +764,7 @@
       "cohete": "Long March 4B",
       "sitio": "Jiuquan Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/3621085f-deae-4f89-bd54-c0f96ee44421/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3621085f-deae-4f89-bd54-c0f96ee44421/?format=json",
       "lat": 40.960482,
       "lon": 100.298059,
       "starlink": false
@@ -751,7 +777,7 @@
       "cohete": "Long March 6A",
       "sitio": "Taiyuan Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/9648124f-8568-46d2-86d7-4b4d6f12187f/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/9648124f-8568-46d2-86d7-4b4d6f12187f/?format=json",
       "lat": 38.8583,
       "lon": 111.5802,
       "starlink": false
@@ -764,7 +790,7 @@
       "cohete": "Electron",
       "sitio": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "pais": "NZL",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/7766f3bb-674c-4c71-b986-963bd633fcfe/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/7766f3bb-674c-4c71-b986-963bd633fcfe/?format=json",
       "lat": -39.262833,
       "lon": 177.864469,
       "starlink": false
@@ -777,7 +803,7 @@
       "cohete": "Ceres-1S",
       "sitio": "Haiyang Oriental Spaceport",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c6f8b6b0-6bae-460a-99bb-c12a3d29effd/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c6f8b6b0-6bae-460a-99bb-c12a3d29effd/?format=json",
       "lat": 35.391667,
       "lon": 119.598667,
       "starlink": false
@@ -790,7 +816,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Cape Canaveral SFS, FL, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/3b430f81-0ff1-4d85-8a1a-cef0de326198/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3b430f81-0ff1-4d85-8a1a-cef0de326198/?format=json",
       "lat": 28.56194122,
       "lon": -80.57735736,
       "starlink": false
@@ -803,7 +829,7 @@
       "cohete": "H3-24",
       "sitio": "Tanegashima Space Center, Japan",
       "pais": "JPN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/69ebbcd2-b257-4070-9ef9-21e7d1f8a883/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/69ebbcd2-b257-4070-9ef9-21e7d1f8a883/?format=json",
       "lat": 30.400938,
       "lon": 130.97564,
       "starlink": false
@@ -816,7 +842,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Vandenberg SFB, CA, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/df88cfbf-f504-4e11-8370-e33dd6280b5b/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/df88cfbf-f504-4e11-8370-e33dd6280b5b/?format=json",
       "lat": 34.632,
       "lon": -120.611,
       "starlink": false
@@ -829,7 +855,7 @@
       "cohete": "Zhuque-2E Block 2",
       "sitio": "Jiuquan Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/dfcabb3c-078b-4f5b-a47c-0161f248cee9/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/dfcabb3c-078b-4f5b-a47c-0161f248cee9/?format=json",
       "lat": 40.91491,
       "lon": 100.245488,
       "starlink": false
@@ -842,7 +868,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Cape Canaveral SFS, FL, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/bf2c3027-a314-403e-a416-2bfd5d165ad1/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/bf2c3027-a314-403e-a416-2bfd5d165ad1/?format=json",
       "lat": 28.56194122,
       "lon": -80.57735736,
       "starlink": false
@@ -855,7 +881,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Vandenberg SFB, CA, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/97c6f5e1-299e-4652-b72d-9618ac047076/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/97c6f5e1-299e-4652-b72d-9618ac047076/?format=json",
       "lat": 34.632,
       "lon": -120.611,
       "starlink": true
@@ -868,7 +894,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Vandenberg SFB, CA, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/da43dc2c-00af-4cc1-8ef1-90a60b2eb9e5/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/da43dc2c-00af-4cc1-8ef1-90a60b2eb9e5/?format=json",
       "lat": 34.632,
       "lon": -120.611,
       "starlink": false
@@ -881,7 +907,7 @@
       "cohete": "Long March 12",
       "sitio": "Wenchang Space Launch Site, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a1bb0984-19d4-4b47-9bba-706d225573e2/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a1bb0984-19d4-4b47-9bba-706d225573e2/?format=json",
       "lat": 19.59755,
       "lon": 110.936481,
       "starlink": false
@@ -894,7 +920,7 @@
       "cohete": "KSLV-2 Nuri",
       "sitio": "Naro Space Center, South Korea",
       "pais": "KOR",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e0741415-6c63-4236-9736-24a6c04485bc/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e0741415-6c63-4236-9736-24a6c04485bc/?format=json",
       "lat": 34.431867,
       "lon": 127.535069,
       "starlink": false
@@ -907,7 +933,7 @@
       "cohete": "Falcon Heavy",
       "sitio": "Kennedy Space Center, FL, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/4651fd8a-43de-4166-bf8f-c168b3bd1d2c/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/4651fd8a-43de-4166-bf8f-c168b3bd1d2c/?format=json",
       "lat": 28.60822681,
       "lon": -80.60428186,
       "starlink": false
@@ -920,7 +946,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Vandenberg SFB, CA, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/67213393-7983-4c06-8b44-b8c785a5ed79/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/67213393-7983-4c06-8b44-b8c785a5ed79/?format=json",
       "lat": 34.632,
       "lon": -120.611,
       "starlink": false
@@ -972,7 +998,7 @@
       "cohete": "Electron",
       "sitio": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "pais": "NZL",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/9e24bef7-c44b-4fdc-ba52-68545ce9457e/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/9e24bef7-c44b-4fdc-ba52-68545ce9457e/?format=json",
       "lat": -39.262833,
       "lon": 177.864469,
       "starlink": false
@@ -985,7 +1011,7 @@
       "cohete": "Long March 6A",
       "sitio": "Taiyuan Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/aed67837-b567-43e0-8071-c3ccc24aa496/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/aed67837-b567-43e0-8071-c3ccc24aa496/?format=json",
       "lat": 38.8583,
       "lon": 111.5802,
       "starlink": false
@@ -998,7 +1024,7 @@
       "cohete": "Long March 8A",
       "sitio": "Wenchang Space Launch Site, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/63063b9d-ade9-4448-8717-6f910aa81188/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/63063b9d-ade9-4448-8717-6f910aa81188/?format=json",
       "lat": 19.597275,
       "lon": 110.930753,
       "starlink": false
@@ -1011,7 +1037,7 @@
       "cohete": "Kinetica 1",
       "sitio": "Jiuquan Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5af31461-bce5-4cfb-a0ee-b527cf285d90/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5af31461-bce5-4cfb-a0ee-b527cf285d90/?format=json",
       "lat": 40.8182,
       "lon": 100.22514,
       "starlink": false
@@ -1037,7 +1063,7 @@
       "cohete": "Long March 2D",
       "sitio": "Taiyuan Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a527b585-f01f-4ecc-9230-711dcef72ef1/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a527b585-f01f-4ecc-9230-711dcef72ef1/?format=json",
       "lat": 38.863128,
       "lon": 111.589567,
       "starlink": false
@@ -1050,7 +1076,7 @@
       "cohete": "Electron",
       "sitio": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "pais": "NZL",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/f4c720ce-0cfd-43e6-b8dd-00273073bc01/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/f4c720ce-0cfd-43e6-b8dd-00273073bc01/?format=json",
       "lat": -39.262833,
       "lon": 177.864469,
       "starlink": false
@@ -1063,7 +1089,7 @@
       "cohete": "Soyuz 2.1b Fregat-M",
       "sitio": "Plesetsk Cosmodrome, Russian Federation",
       "pais": "RUS",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/ab3c1e6c-03fe-48a7-b6ce-30c79569bdfb/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ab3c1e6c-03fe-48a7-b6ce-30c79569bdfb/?format=json",
       "lat": 62.9273,
       "lon": 40.45,
       "starlink": false
@@ -1076,7 +1102,7 @@
       "cohete": "Kuaizhou 11",
       "sitio": "Jiuquan Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/71aa4d56-0ce9-4c7d-a808-cc22f2ac5a84/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/71aa4d56-0ce9-4c7d-a808-cc22f2ac5a84/?format=json",
       "lat": 40.969117,
       "lon": 100.343333,
       "starlink": false
@@ -1089,7 +1115,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Vandenberg SFB, CA, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/17c71937-dd80-406f-bb47-0c9ee9a24276/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/17c71937-dd80-406f-bb47-0c9ee9a24276/?format=json",
       "lat": 34.632,
       "lon": -120.611,
       "starlink": false
@@ -1102,7 +1128,7 @@
       "cohete": "Long March 12",
       "sitio": "Wenchang Space Launch Site, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/898f7df0-b6ce-4a5c-80b4-67e81842124e/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/898f7df0-b6ce-4a5c-80b4-67e81842124e/?format=json",
       "lat": 19.59755,
       "lon": 110.936481,
       "starlink": false
@@ -1115,7 +1141,7 @@
       "cohete": "Soyuz 2.1b",
       "sitio": "Baikonur Cosmodrome, Republic of Kazakhstan",
       "pais": "KAZ",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/d793ba47-faf5-4bab-a386-39a9ccc49c90/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/d793ba47-faf5-4bab-a386-39a9ccc49c90/?format=json",
       "lat": 45.996034,
       "lon": 63.564003,
       "starlink": false
@@ -1128,7 +1154,7 @@
       "cohete": "Gravity-1",
       "sitio": "Haiyang Oriental Spaceport",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/767f7827-53d8-4621-803b-f456a1e6b512/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/767f7827-53d8-4621-803b-f456a1e6b512/?format=json",
       "lat": 31.2,
       "lon": 123.7,
       "starlink": false
@@ -1141,7 +1167,7 @@
       "cohete": "Zhuque-2E Block 2",
       "sitio": "Jiuquan Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/de446468-057f-4c9d-a6a1-af99c93b541e/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/de446468-057f-4c9d-a6a1-af99c93b541e/?format=json",
       "lat": 40.91491,
       "lon": 100.245488,
       "starlink": false
@@ -1167,7 +1193,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Cape Canaveral SFS, FL, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/ad358a4d-c541-409b-9366-9c2f2da4aeb9/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ad358a4d-c541-409b-9366-9c2f2da4aeb9/?format=json",
       "lat": 28.56194122,
       "lon": -80.57735736,
       "starlink": false
@@ -1180,7 +1206,7 @@
       "cohete": "Electron",
       "sitio": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "pais": "NZL",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b81156da-c0b8-46c8-aebd-8af8d2be83cd/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b81156da-c0b8-46c8-aebd-8af8d2be83cd/?format=json",
       "lat": -39.262833,
       "lon": 177.864469,
       "starlink": false
@@ -1193,7 +1219,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Vandenberg SFB, CA, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/3e0456da-14b1-4ac3-b59e-35fefb1d1530/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3e0456da-14b1-4ac3-b59e-35fefb1d1530/?format=json",
       "lat": 34.632,
       "lon": -120.611,
       "starlink": false
@@ -1206,7 +1232,7 @@
       "cohete": "Long March 4B",
       "sitio": "Jiuquan Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/95eb9265-bdbe-43ad-b08c-6be7eb4e58f4/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/95eb9265-bdbe-43ad-b08c-6be7eb4e58f4/?format=json",
       "lat": 40.960482,
       "lon": 100.298059,
       "starlink": false
@@ -1219,7 +1245,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Vandenberg SFB, CA, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/153ef8ef-b12b-43f4-a4bf-05b225c0cd37/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/153ef8ef-b12b-43f4-a4bf-05b225c0cd37/?format=json",
       "lat": 34.632,
       "lon": -120.611,
       "starlink": true
@@ -1232,7 +1258,7 @@
       "cohete": "Spectrum",
       "sitio": "Andøya Spaceport",
       "pais": "NOR",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/1b23eb18-e06e-4058-9b42-e95ca0980511/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/1b23eb18-e06e-4058-9b42-e95ca0980511/?format=json",
       "lat": 69.1084,
       "lon": 15.5895,
       "starlink": false
@@ -1245,7 +1271,7 @@
       "cohete": "GSLV Mk. II",
       "sitio": "Satish Dhawan Space Centre, India",
       "pais": "IND",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/17d0ec68-f466-4916-9dc5-16123eda6484/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/17d0ec68-f466-4916-9dc5-16123eda6484/?format=json",
       "lat": 13.7199,
       "lon": 80.2304,
       "starlink": false
@@ -1275,32 +1301,6 @@
       "lat": 34.632,
       "lon": -120.611,
       "starlink": true
-    },
-    {
-      "id": "a927b2f9-f9a5-4196-9abb-2e275e4a6b96",
-      "nombre": "Pallas-1 | Demo Flight",
-      "net": "2026-09-01T02:00:00Z",
-      "proveedor": "Galactic Energy",
-      "cohete": "Pallas-1",
-      "sitio": "Jiuquan Satellite Launch Center, People's Republic of China",
-      "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a927b2f9-f9a5-4196-9abb-2e275e4a6b96/",
-      "lat": 40.775962,
-      "lon": 100.107214,
-      "starlink": false
-    },
-    {
-      "id": "521f3a1c-f977-4306-9b7f-495858719adf",
-      "nombre": "Falcon Heavy | Nancy Grace Roman Space Telescope",
-      "net": "2026-08-30T11:26:04Z",
-      "proveedor": "SpaceX",
-      "cohete": "Falcon Heavy",
-      "sitio": "Kennedy Space Center, FL, USA",
-      "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/521f3a1c-f977-4306-9b7f-495858719adf/",
-      "lat": 28.60822681,
-      "lon": -80.60428186,
-      "starlink": false
     }
   ]
 }
