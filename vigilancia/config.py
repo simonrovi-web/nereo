@@ -66,6 +66,7 @@ class Config:
 
     dias_noticia: int = _env("DIAS_NOTICIA", 3)          # solo notas publicadas en los últimos N días
     max_candidatos: int = _env("MAX_CANDIDATOS", 15)     # notas que pasan al modelo por ejecución (CPU lento)
+    minutos_modelo: int = _env("MINUTOS_MODELO", 45)     # presupuesto de tiempo del modelo por ejecución
     max_feed: int = _env("MAX_FEED", 60)                 # entradas que conserva data/recientes.json
     dias_bandeja: int = _env("DIAS_BANDEJA", 14)         # un candidato sin revisar caduca a los N días
     dias_vistos: int = _env("DIAS_VISTOS", 45)           # memoria de notas ya procesadas

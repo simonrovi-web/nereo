@@ -205,6 +205,31 @@ def test_autopublicable_exige_modelo_y_video():
     assert not bandeja.autopublicable({**it, "rareza": "montaje", "estado": "sin verificar"}, "video")[0]
 
 
+def test_duplicado_detecta_la_misma_noticia_con_otro_titular():
+    otros = [{"id": "a", "titulo": "Pentágono publica nuevos archivos de fenómenos anómalos no identificados",
+              "lugar": "Estados Unidos", "fechaPub": "2026-12-27T00:00:00Z"}]
+    it = {"id": "b", "titulo": "El Pentágono publica archivos de fenómenos anómalos", "lugar": "Estados Unidos"}
+    assert bandeja.duplicado(it, otros, AHORA)
+    assert not bandeja.duplicado({"id": "c", "titulo": "Bólido sobre Arica filmado por vecinos", "lugar": "Arica, Chile"},
+                                 otros, AHORA)
+
+
+def test_duplicado_va_a_la_bandeja(tmp_path, monkeypatch):
+    fp = tmp_path / "recientes.json"
+    r, bp, fp = _buscar(tmp_path, monkeypatch, _red(resumen=LARGO), auto=True)
+    assert len(r["publicadas"]) == 1                      # la segunda nota del mismo caso no se repite
+
+
+def test_sin_tiempo_no_marca_como_visto(tmp_path, monkeypatch):
+    from dataclasses import replace
+    from vigilancia.config import CFG
+    monkeypatch.setattr(bandeja, "CFG", replace(CFG, minutos_modelo=-1))
+    r, bp, _ = _buscar(tmp_path, monkeypatch, _red())
+    b = json.loads(bp.read_text())
+    assert r["sin_tiempo"] == r["al_modelo"] > 0 and r["agregadas"] == []
+    assert len(b["vistos"]) == r["nuevas"] - r["al_modelo"]   # lo no revisado vuelve a entrar
+
+
 def test_interpretar_comentario():
     o = bandeja.interpretar_comentario("Gracias\n/aprobar `caso-uno-20261227` caso-dos-20261227\n/descartar todo\n/retirar x-y-z")
     assert o == [("aprobar", ["caso-uno-20261227", "caso-dos-20261227"]), ("descartar", ["todo"]),

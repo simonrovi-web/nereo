@@ -15,6 +15,7 @@ from __future__ import annotations
 import json
 import logging
 import re
+import time
 import unicodedata
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -90,6 +91,36 @@ def autopublicable(it: dict, texto: str) -> tuple[bool, str]:
     return True, ""
 
 
+_VACIAS = set("""de la el los las un una unos unas y o en del al por para con sin sobre que se su sus
+lo como mas más es son fue tras ante entre desde hasta según segun ee uu""".split())
+
+
+def _palabras(t: str) -> set[str]:
+    t = unicodedata.normalize("NFKD", (t or "").lower())
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    return {w for w in re.findall(r"[a-z0-9]{3,}", t) if w not in _VACIAS}
+
+
+def duplicado(it: dict, otros: list[dict], ahora: datetime, dias: int = 10) -> str:
+    """Título de una entrada reciente que cuenta lo mismo (mismas palabras clave), o ''.
+
+    Varios medios replican la misma noticia con titulares distintos; dos
+    entradas cuyo título y lugar comparten al menos el 45 % de las palabras
+    significativas se tratan como el mismo caso.
+    """
+    lim = (ahora - timedelta(days=dias)).strftime(ISO)
+    a = _palabras(f"{it.get('titulo', '')} {it.get('lugar', '')}")
+    if len(a) < 3:
+        return ""
+    for o in otros:
+        if o.get("id") == it.get("id") or str(o.get("fechaPub", "")) < lim:
+            continue
+        b = _palabras(f"{o.get('titulo', '')} {o.get('lugar', '')}")
+        if b and len(a & b) / len(a | b) >= 0.45:
+            return o.get("titulo", "")
+    return ""
+
+
 def _publicar(feed: dict, nuevos: list[dict], ahora: datetime):
     ids = {i["id"] for i in nuevos}
     feed["items"] = [x for x in feed["items"] if x.get("id") not in ids] + nuevos
@@ -139,9 +170,18 @@ def buscar(sesion=None, usar_modelo: bool | None = None, ahora: datetime | None 
     autopublicar = CFG.autopublicar if autopublicar is None else autopublicar
     agregadas, publicadas, rechazadas = [], [], 0
     hoy = ahora.strftime("%Y-%m-%d")
-    for n in nuevas:                                    # todo lo visto se recuerda, pase o no
-        bandeja["vistos"][n["clave"]] = hoy
+    # Se recuerda lo que no pasó la criba previa y lo que el modelo revisó. Lo
+    # que quedó fuera por tope o por tiempo no se marca: entra en la próxima.
+    ids_elegidas = {n["clave"] for n in elegidas}
+    for n in nuevas:
+        if n["clave"] not in ids_elegidas and criba.puntaje(n) < 2:
+            bandeja["vistos"][n["clave"]] = hoy
+    inicio, pendientes_tiempo = time.monotonic(), 0
     for n in elegidas:
+        if time.monotonic() - inicio > CFG.minutos_modelo * 60:
+            pendientes_tiempo += 1                      # se acabó el presupuesto: queda para la próxima
+            continue
+        bandeja["vistos"][n["clave"]] = hoy
         texto = ingesta.leer_articulo(n, sesion)
         red = criba.redactar(n, texto, usar_modelo)
         if not red.get("pertinente") or not red.get("titulo"):
@@ -154,6 +194,9 @@ def buscar(sesion=None, usar_modelo: bool | None = None, ahora: datetime | None 
         if any(x["id"] == it["id"] for x in bandeja["pendientes"] + feed["items"] + publicadas):
             continue
         ok, motivo = autopublicable(it, texto) if autopublicar else (False, "publicación automática apagada")
+        gemelo = duplicado(it, feed["items"] + publicadas + bandeja["pendientes"], ahora)
+        if ok and gemelo:
+            ok, motivo = False, f"posible duplicado de «{gemelo}»"
         if ok and len(publicadas) < CFG.max_auto:
             it["aprobado"] = "automático"
             it["estado"] = it["estado"] + " · redacción automática"
@@ -185,7 +228,7 @@ def buscar(sesion=None, usar_modelo: bool | None = None, ahora: datetime | None 
         pass
     return {"notas": len(notas), "nuevas": len(nuevas), "al_modelo": len(elegidas), "agregadas": agregadas,
             "publicadas": [{"id": i["id"], "titulo": i["titulo"], "url": i["url"]} for i in publicadas],
-            "rechazadas": rechazadas, "caducadas": caducadas, "errores": errores,
+            "rechazadas": rechazadas, "sin_tiempo": pendientes_tiempo, "caducadas": caducadas, "errores": errores,
             "motor": "ollama" if usar_modelo else "plantilla"}
 
 
