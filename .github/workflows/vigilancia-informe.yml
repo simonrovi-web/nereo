@@ -1,0 +1,63 @@
+name: NEREO · informe semanal
+
+# Arma el informe semanal del feed a partir de data/recientes.json y lo publica
+# como issue con la etiqueta «informe»; GitHub lo envía por correo al dueño del
+# repositorio. Las cifras y la escaleta las calcula Python; el modelo abierto
+# (Ollama + gemma4:e4b) solo redacta el párrafo DESTACADO, con sus cifras
+# comprobadas contra los datos. Gratis de punta a punta.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "57 10 * * 1"         # lunes 07:57 en Chile continental en verano
+
+permissions:
+  contents: read
+  issues: write
+
+env:
+  OLLAMA_MODELS: ${{ github.workspace }}/.ollama-modelos
+  NEREO_OLLAMA_MODELO: gemma4:e4b
+  NEREO_OLLAMA_TIMEOUT: "900"
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  informe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Dependencias
+        run: pip install -r vigilancia/requirements.txt
+
+      - name: Caché del modelo
+        uses: actions/cache@v4
+        with:
+          path: .ollama-modelos
+          key: ollama-${{ env.NEREO_OLLAMA_MODELO }}-v1
+
+      - name: Ollama
+        continue-on-error: true
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          sudo systemctl stop ollama 2>/dev/null || true
+          mkdir -p "$OLLAMA_MODELS"
+          nohup ollama serve > /tmp/ollama.log 2>&1 &
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:11434/api/tags >/dev/null && break; sleep 2; done
+          ollama pull "$NEREO_OLLAMA_MODELO"
+
+      - name: Informe
+        run: python -m vigilancia informe /tmp/informe
+
+      - name: Publicar como issue
+        run: |
+          printf '\n\ncc @%s\n' "${{ github.repository_owner }}" >> /tmp/informe/cuerpo.md
+          for n in $(gh api "repos/$GITHUB_REPOSITORY/issues?labels=informe&state=open&per_page=20" --jq '.[].number'); do
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/$n" -f state=closed > /dev/null
+          done
+          gh api "repos/$GITHUB_REPOSITORY/issues" -f title="$(cat /tmp/informe/titulo.txt)" \
+            -F body=@/tmp/informe/cuerpo.md -f 'labels[]=informe' --jq .html_url | tee -a "$GITHUB_STEP_SUMMARY"

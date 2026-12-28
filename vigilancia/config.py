@@ -54,5 +54,29 @@ class Config:
 
     agente: str = _env("AGENTE", "NEREO-vigilancia/1.0 (+https://github.com/simonrovi-web/nereo)")
 
+    # ── búsqueda con IA gratuita (piezas 2 a 5) ──────────────────────────
+    recientes: Path = RAIZ / "data" / "recientes.json"   # feed que lee el visor publicado
+    bandeja: Path = RAIZ / "data" / "bandeja.json"       # candidatos esperando revisión humana
+    geocache: Path = RAIZ / "data" / "descarte" / "geocache.json"
+
+    # Modelo abierto servido por Ollama: el mismo que ya usa el módulo ia/.
+    ollama_url: str = _env("OLLAMA_URL", "http://127.0.0.1:11434")
+    ollama_modelo: str = _env("OLLAMA_MODELO", "gemma4:e4b")
+    ollama_timeout: int = _env("OLLAMA_TIMEOUT", 600)
+
+    dias_noticia: int = _env("DIAS_NOTICIA", 3)          # solo notas publicadas en los últimos N días
+    max_candidatos: int = _env("MAX_CANDIDATOS", 15)     # notas que pasan al modelo por ejecución (CPU lento)
+    max_feed: int = _env("MAX_FEED", 60)                 # entradas que conserva data/recientes.json
+    dias_bandeja: int = _env("DIAS_BANDEJA", 14)         # un candidato sin revisar caduca a los N días
+    dias_vistos: int = _env("DIAS_VISTOS", 45)           # memoria de notas ya procesadas
+    http_timeout: int = _env("HTTP_TIMEOUT", 25)
+
+    nominatim: str = _env("NOMINATIM", "https://nominatim.openstreetmap.org/search")
+
+    # oleadas: al menos N registros a menos de X km entre sí en H horas
+    oleada_min: int = _env("OLEADA_MIN", 3)
+    oleada_km: float = _env("OLEADA_KM", 300.0)
+    oleada_horas: float = _env("OLEADA_HORAS", 48.0)
+
 
 CFG = Config()
