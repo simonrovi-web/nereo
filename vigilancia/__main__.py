@@ -3,11 +3,17 @@
     python -m vigilancia calendarios                 descarga y cachea los calendarios
     python -m vigilancia descarte 2026-11-20 [21:27] revisa una fecha y muestra el resultado
     python -m vigilancia feed                        revisa todo data/recientes.json sin escribirlo
+    python -m vigilancia buscar                      busca notas nuevas y deja candidatos en la bandeja
+    python -m vigilancia bandeja-md                  imprime la bandeja en Markdown (cuerpo del issue)
+    python -m vigilancia ordenes                     aplica /aprobar, /descartar y /retirar de $NEREO_COMENTARIO
+    python -m vigilancia informe DIR                 escribe DIR/titulo.txt y DIR/cuerpo.md del informe semanal
 """
 from __future__ import annotations
 
 import json
+import os
 import sys
+from pathlib import Path
 from datetime import date, datetime, timezone
 
 from . import descarte
@@ -74,6 +80,54 @@ def main(argv: list[str]) -> int:
         print(f"\n{con} casos revisados con {coincidencias} coincidencias · "
               f"{sin_fecha} sin fecha de evento · "
               f"{no_aplica} de rareza a la que no aplica.")
+        return 0
+
+    if orden == "buscar":
+        from . import bandeja
+        r = bandeja.buscar()
+        print(f"Motor: {r['motor']} · notas {r['notas']} · nuevas {r['nuevas']} · al modelo {r['al_modelo']} · "
+              f"publicadas {len(r['publicadas'])} · a la bandeja {len(r['agregadas'])} · no pertinentes {r['rechazadas']} · caducadas {len(r['caducadas'])}")
+        for i in r["publicadas"]:
+            print("  publicada:", i["id"])
+        for i in r["agregadas"]:
+            print("  a revisión:", i)
+        for e in r["errores"][:20]:
+            print("  fuente con error:", e)
+        Path(os.environ.get("NEREO_SALIDA", "/tmp/nereo-buscar.json")).write_text(json.dumps(r, ensure_ascii=False))
+        return 0
+
+    if orden == "bandeja-md":
+        from . import bandeja
+        print(bandeja.markdown_bandeja(bandeja.leer_bandeja()))
+        return 0
+
+    if orden == "ordenes":
+        from . import bandeja
+        lineas = []
+        for o, ids in bandeja.interpretar_comentario(os.environ.get("NEREO_COMENTARIO", "")):
+            if not ids:
+                lineas.append(f"`/{o}` sin identificadores: no se hizo nada.")
+                continue
+            r = bandeja.decidir(o, ids)
+            hecho = {"aprobar": "publicados en el visor", "descartar": "quitados de la bandeja",
+                     "retirar": "retirados del visor"}[o]
+            lineas.append(f"**/{o}** · {len(r['aplicados'])} {hecho}"
+                          + (": " + ", ".join(f"`{i}`" for i in r["aplicados"]) if r["aplicados"] else "")
+                          + (f" · no encontrados: {', '.join(f'`{i}`' for i in r['desconocidos'])}"
+                             if r["desconocidos"] else "")
+                          + f" · quedan {r['quedan']} pendientes.")
+        print("\n".join(lineas) or "No encontré órdenes /aprobar ni /descartar en el comentario.")
+        return 0
+
+    if orden == "informe":
+        from . import bandeja, criba, informe
+        dest = Path(argv[2] if len(argv) > 2 else "/tmp/nereo-informe")
+        dest.mkdir(parents=True, exist_ok=True)
+        titulo, cuerpo = informe.armar(bandeja.leer_feed(), usar_modelo=criba.ollama_disponible(),
+                                       pendientes=len(bandeja.leer_bandeja()["pendientes"]))
+        (dest / "titulo.txt").write_text(titulo, encoding="utf-8")
+        (dest / "cuerpo.md").write_text(cuerpo, encoding="utf-8")
+        print(titulo)
         return 0
 
     print(f"orden desconocida: {orden}", file=sys.stderr)

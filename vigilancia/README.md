@@ -3,15 +3,53 @@
 Ingesta y descarte automáticos del feed de casos recientes. El objetivo es que
 el feed siga llenándose sin depender de una sesión de Claude.
 
-Estado: **pieza 1 de 5** construida.
+Estado: **las cinco piezas** construidas, todas gratuitas: GitHub Actions en un
+repo público, un modelo abierto servido por Ollama y fuentes que no piden clave.
 
-| # | Pieza | Estado |
-|---|---|---|
-| 1 | Descarte determinista contra calendarios reales | hecho |
-| 2 | Ingesta por feeds (AMS, IMO, NUFORC, NOAA, GEIPAN, verificadores, Google News RSS) | pendiente |
-| 3 | Criba y redacción con un modelo abierto | pendiente |
-| 4 | Detección de oleadas sobre el feed vivo | pendiente |
-| 5 | Poda y commit | pendiente |
+| # | Pieza | Módulo | Estado |
+|---|---|---|---|
+| 1 | Descarte determinista contra calendarios reales | `descarte.py` | hecho |
+| 2 | Ingesta por Google News y Bing News RSS (es, en, pt) | `ingesta.py` | hecho |
+| 3 | Criba y redacción con un modelo abierto (Ollama · gemma4:e4b) | `criba.py` | hecho |
+| 4 | Detección de oleadas sobre el feed publicado | `oleadas.py` | hecho |
+| 5 | Bandeja de revisión, aprobación, poda y commit | `bandeja.py` | hecho |
+| + | Informe semanal como issue de GitHub | `informe.py` | hecho |
+
+## Cómo circula un caso
+
+```
+Google News / Bing News (RSS) ──▶ criba por palabras clave ──▶ gemma4 (Ollama, CPU)
+   2 veces al día                    sin red ni modelo           ¿pertinente? redacta en español
+                                                                 cifras comprobadas contra la nota
+                                                                          │
+                     Nominatim (coordenadas aproximadas) + descarte ◀─────┘
+                                          │
+          pasa todos los controles ──▶ se publica solo en «ÚLTIMOS VIDEOS»
+          dudoso ──▶ data/bandeja.json ──▶ issue «bandeja» (aviso por correo)
+                                          │
+              el dueño comenta /aprobar id, /descartar id o /retirar id
+                                          │
+                     data/recientes.json ──▶ oleadas ──▶ GitHub Pages (visor)
+                                          │
+                     lunes: informe semanal ──▶ issue «informe» (correo)
+```
+
+- **Publicación automática con controles.** Una entrada se publica sola en
+  «ÚLTIMOS VIDEOS» solo si la redactó el modelo (no la plantilla), todas sus
+  cifras aparecen en la nota, la nota menciona video o grabación, la redacción
+  no es trivial y, si es un posible montaje, hay un desmentido atribuido. Como
+  mucho 8 por ejecución. Sale marcada «redacción automática» y se retira con
+  `/retirar id`. Lo que no pasa queda en la bandeja con el motivo, y las cifras
+  dudosas se muestran con ⚠️. `NEREO_AUTOPUBLICAR=0` apaga la publicación
+  automática.
+- **Sin Ollama no se cae.** Si el modelo no arranca, la criba sigue por palabras
+  clave y el candidato conserva el titular original, marcado `motor: plantilla`.
+- **Memoria de lo visto.** Cada nota procesada deja su huella en
+  `bandeja.json → vistos` (45 días) para no gastar el modelo dos veces en ella.
+  Un candidato sin revisar caduca a los 14 días.
+- **El informe no inventa.** Las cifras y la escaleta las calcula Python; el
+  modelo solo escribe el párrafo DESTACADO, y si alguna de sus cifras no está en
+  los datos el párrafo se omite.
 
 ## Qué hace el descarte
 
@@ -66,8 +104,24 @@ pip install -r vigilancia/requirements.txt
 python -m vigilancia calendarios              # descarga y cachea los calendarios
 python -m vigilancia descarte 2026-11-20      # revisa una fecha (hora opcional: 21:27)
 python -m vigilancia feed                     # revisa todo data/recientes.json sin escribirlo
-python -m pytest -q vigilancia/tests          # 51 pruebas, todas sin red
+python -m vigilancia buscar                   # busca y deja candidatos en data/bandeja.json
+python -m vigilancia bandeja-md               # la bandeja en Markdown
+NEREO_COMENTARIO="/aprobar id" python -m vigilancia ordenes
+python -m vigilancia informe /tmp/informe     # titulo.txt y cuerpo.md del informe semanal
+python -m pytest -q vigilancia/tests          # 73 pruebas, todas sin red
 ```
+
+Para usar el modelo en local: `ollama pull gemma4:e4b && ollama serve`. Sin
+Ollama, todo funciona con la criba por palabras clave.
+
+Workflows:
+
+| Archivo | Cuándo | Qué hace |
+|---|---|---|
+| `vigilancia-busqueda.yml` | 08:17 y 20:17 (Chile, verano) | busca, redacta y actualiza el issue «bandeja» |
+| `vigilancia-bandeja.yml` | al comentar en el issue «bandeja» | aplica `/aprobar`, `/descartar` y `/retirar` del dueño |
+| `vigilancia-informe.yml` | lunes 07:57 (Chile, verano) | abre el issue «informe» con el resumen semanal |
+| `vigilancia-descarte.yml` | a diario | refresca la caché de calendarios |
 
 El workflow `vigilancia-descarte.yml` corre lo mismo a diario y refresca la
 caché. Por ahora **solo informa**: no escribe en `data/recientes.json`, para
