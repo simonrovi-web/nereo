@@ -1,6 +1,6 @@
 {
  "nota": "Instantánea del feed de NEREO generada por la tarea de vigilancia.",
- "generado": "2026-12-21T06:55:40Z",
+ "generado": "2026-12-28T13:57:01Z",
  "zonas": [
   {
    "n": "Chile central y sur",
@@ -11,6 +11,265 @@
  ],
  "alertas": [],
  "items": [
+  {
+   "id": "reporte-de-avistamientos-de-uap-y-drones-en-nueva-20261227",
+   "titulo": "Reporte de avistamientos de UAP y drones en Nueva Jersey",
+   "resumen": "Un video revisa reportes recientes de avistamientos de UFO, UAP y drones en Nueva Jersey. Se incluyen clips supuestamente grabados por testigos. El material es discutido sin confirmar la naturaleza de los objetos. Falta establecer la identidad de los fenómenos reportados.",
+   "lugar": "New Jersey, Estados Unidos",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-27T16:40:03Z",
+   "creado": "2026-12-28T13:57:01Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "YouTube on MSN",
+   "url": "https://www.msn.com/en-us/news/other/new-jersey-ufo-sighting/vi-AA23GTf3",
+   "enlaces": [
+    [
+     "New Jersey UFO sighting! (YouTube on MSN)",
+     "https://www.msn.com/en-us/news/other/new-jersey-ufo-sighting/vi-AA23GTf3"
+    ]
+   ],
+   "lat": 40.0757,
+   "lon": -74.4042,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de luces u objetos no identificados en el cielo",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "astronauta-de-la-nasa-reporta-luces-verdes-misteri-20261227",
+   "titulo": "Astronauta de la NASA reporta luces verdes misteriosas en el cielo desde la ISS",
+   "resumen": "Un astronauta de la NASA capturó en imágenes de la ISS luces verdes misteriosas que danzan en el cielo. El material viral muestra el fenómeno visto desde el espacio. La naturaleza de estas luces aún no ha sido establecida.",
+   "lugar": "no declarado",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-27T07:09:24Z",
+   "creado": "2026-12-28T13:57:01Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": true,
+   "fuente": "The Sunday Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQQmpUcTg0Qkg2YjN0cDlPRzNRVHR1aXdBSURLR0tEUDIzMHlNeG01Q2dmNEdtbjktM0xDVXZ6MjByQllncGFIYlA5NXF1NUlGRTl5aWdFMnBYY3FudzlKS3YtSVFtRmJYSEY0U0xEczFHSG9tajBPLUpXYmRsX3dFZ0hBLVN6akdEWXI3YzFsOV9iVnFTbFU0R1oxTzlnMkRBUjRTVWkzMU1peFY4UXRIVEJjQlZqZEw1THgyQ2gybnRjVWZieDNKbk5SNTdnQ0JaamZ1cEhjRFBWZEdjVVFxcGcyMW1JckFOcVdKUEZtNTM5d2pmT1BjU2N2VkNYYWxFNkpWSDdRMXVEaFJTNEdWYUJfUTNWVlcydkxYRGRqTHB4S3RHNm9fUmVJdmk5R1NvWm5N?oc=5",
+   "enlaces": [
+    [
+     "WATCH VIRAL VIDEO: NASA Astronaut Spots Something Unbelievable Above Earth! Mysterious Green Lights Dance Across The Sky In Stunning ISS Footage - What Are They? (The Sunday Guardian)",
+     "https://news.google.com/rss/articles/CBMiswJBVV95cUxQQmpUcTg0Qkg2YjN0cDlPRzNRVHR1aXdBSURLR0tEUDIzMHlNeG01Q2dmNEdtbjktM0xDVXZ6MjByQllncGFIYlA5NXF1NUlGRTl5aWdFMnBYY3FudzlKS3YtSVFtRmJYSEY0U0xEczFHSG9tajBPLUpXYmRsX3dFZ0hBLVN6akdEWXI3YzFsOV9iVnFTbFU0R1oxTzlnMkRBUjRTVWkzMU1peFY4UXRIVEJjQlZqZEw1THgyQ2gybnRjVWZieDNKbk5SNTdnQ0JaamZ1cEhjRFBWZEdjVVFxcGcyMW1JckFOcVdKUEZtNTM5d2pmT1BjU2N2VkNYYWxFNkpWSDdRMXVEaFJTNEdWYUJfUTNWVlcydkxYRGRqTHB4S3RHNm9fUmVJdmk5R1NvWm5N?oc=5"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "avistamiento de luces u objetos no identificados en el cielo",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "departamento-de-defensa-revela-video-de-fenomeno-a-20261226",
+   "titulo": "Departamento de Defensa revela video de fenómeno anómalo con forma de estrella sobre el Mar Amarillo",
+   "resumen": "El Departamento de Defensa ha liberado un video de un fenómeno anómalo no identificado con forma de estrella de seis puntas. Este fue capturado sobre el Mar Amarillo en la Península Coreana en enero del año pasado. El material fue desclasificado en un movimiento sorpresa.",
+   "lugar": "Mar Amarillo, Península Coreana",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-26T12:51:00Z",
+   "creado": "2026-12-28T13:57:01Z",
+   "clase": "prensa",
+   "estado": "estado · redacción automática",
+   "agua": true,
+   "fuente": "SBS News",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910509",
+   "enlaces": [
+    [
+     "Star-Shaped Unidentified Anomalous Phenomenon Over Yellow Sea on Korean Peninsula... Declassified in Surprise Move (SBS News)",
+     "https://news.sbs.co.kr/english/article.do?news_id=N1008910509"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Publicación de material oficial sobre UAP/ovnis",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "avistamiento-de-destellos-luminosos-en-san-martin-20261226",
+   "titulo": "Avistamiento de destellos luminosos en San Martín, Mendoza",
+   "resumen": "Un video grabado en San Martín, Mendoza, durante la noche del 25 de diciembre, muestra destellos y puntos luminosos aislados. Estos objetos cambian de intensidad y dejan trazos breves cerca de un techo. El registro alimenta consultas vecinales sobre posibles fenómenos aéreos no identificados. No existen confirmaciones oficiales ni reportes coincidentes en la fecha y localidad.",
+   "lugar": "departamento de San Martín, Mendoza",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-26T07:52:00Z",
+   "creado": "2026-12-28T13:57:01Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "2634.com.ar",
+   "url": "https://2634.com.ar/san-martin-extrano-avistamiento-de-luces-en-el-cielo/",
+   "enlaces": [
+    [
+     "San Martín: Extraño avistamiento de luces en el cielo (2634.com.ar)",
+     "https://2634.com.ar/san-martin-extrano-avistamiento-de-luces-en-el-cielo/"
+    ]
+   ],
+   "lat": -6.4403,
+   "lon": -77.0856,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de luces u objetos no identificados en el cielo",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "mas-de-30-avistamientos-de-objetos-no-identificado-20261225",
+   "titulo": "Más de 30 avistamientos de objetos no identificados registrados en Gales del Norte desde 2021",
+   "resumen": "El UK UFO Database ha registrado más de 30 avistamientos de fenómenos aéreos anómalos (UAP) en Gales del Norte desde 2021. Los reportes incluyen objetos descritos como discos, orbes y formas estelares en áreas como Anglesey, Llandudno y Wrexham. La base de datos documenta estos reportes, pero aclara que el hecho de ser reportado no significa que el objeto sea genuinamente inexplicable.",
+   "lugar": "Gales del Norte",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-25T23:51:00Z",
+   "creado": "2026-12-28T13:57:01Z",
+   "clase": "prensa",
+   "estado": "UK UFO Database · redacción automática",
+   "agua": false,
+   "fuente": "North Wales Live",
+   "url": "https://www.dailypost.co.uk/news/north-wales-news/anglesey-disc-llandudno-orb-ufos-35084961",
+   "enlaces": [
+    [
+     "From an Anglesey 'disc' to a Llandudno 'orb' - the UFOs spotted over North Wales skies (North Wales Live)",
+     "https://www.dailypost.co.uk/news/north-wales-news/anglesey-disc-llandudno-orb-ufos-35084961"
+    ]
+   ],
+   "lat": 34.7406,
+   "lon": -76.9085,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Informa de casos concretos y recientes de avistamientos de objetos no identificados en el cielo.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "pentagono-revela-archivos-de-fenomenos-anomalos-no-20261225",
+   "titulo": "Pentágono revela archivos de fenómenos anómalos no identificados, incluyendo objeto sobre el Mar Amarillo",
+   "resumen": "El Departamento de Defensa de EE. UU. (DoD) ha liberado archivos sobre Fenómenos Anómalos No Identificados. Uno de los casos reportados es un objeto con forma de \"estrella hexagonal\" capturado sobre el Mar Amarillo, frente a la Península Coreana. El material fue grabado el 1 de enero del año pasado. La información proviene del DoD.",
+   "lugar": "Mar Amarillo, Península Coreana, Corea",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-25T22:32:00Z",
+   "creado": "2026-12-28T13:57:01Z",
+   "clase": "oficial",
+   "estado": "Departamento de Defensa de EE. UU. (DoD) · redacción automática",
+   "agua": false,
+   "fuente": "en.fnnews.com",
+   "url": "https://en.fnnews.com/news/202612260501194257",
+   "enlaces": [
+    [
+     "Pentagon Unveils Unidentified Anomalous Phenomena Files, From West Sea Star to Transparent Target (en.fnnews.com)",
+     "https://en.fnnews.com/news/202612260501194257"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Publicación de material oficial sobre UAP/ovnis",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "departamento-de-defensa-de-ee-uu-publica-materiale-20261225",
+   "titulo": "Departamento de Defensa de EE. UU. publica materiales desclasificados sobre fenómenos anómalos",
+   "resumen": "El Departamento de Defensa de EE. UU. ha liberado materiales desclasificados relacionados con fenómenos anómalos no identificados (UAP). Los documentos revelan casos como un objeto triangular negro en una zona montañosa y un objeto con forma de estrella sobre el Mar Amarillo, frente a la Península Coreana. Los materiales incluyen informes del FBI, grabaciones infrarrojas militares y reportes de astronautas. Aunque se detallan múltiples avistamientos, no se ha confirmado la identidad ni la significancia de los fenómenos reportados.",
+   "lugar": "Estados Unidos y Península Coreana",
+   "fechaEvento": "2026-12-25",
+   "fechaPub": "2026-12-25T16:01:00Z",
+   "creado": "2026-12-28T13:57:01Z",
+   "clase": "oficial",
+   "estado": "Estado · redacción automática",
+   "agua": false,
+   "fuente": "Asia Economy",
+   "url": "https://www.asiae.co.kr/en/article/2026122610033550405",
+   "enlaces": [
+    [
+     "U.S. Department of Defense Releases Declassified UAP Materials (Asia Economy)",
+     "https://www.asiae.co.kr/en/article/2026122610033550405"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [
+    {
+     "tipo": "lanzamiento",
+     "detalle": "Long March 4B | Yaogan 56-04 to 09 (Long March 4B) despegó el día siguiente desde Jiuquan Satellite Launch Center, People's Republic of China, el 26-12-2026 a las 11:40 UTC. No se pudo comprobar si era visible desde el lugar del avistamiento, porque falta la coordenada del caso o la del sitio de lanzamiento. Ninguna fuente lo vincula con el avistamiento.",
+     "fuente": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/"
+    },
+    {
+     "tipo": "lanzamiento",
+     "detalle": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7) (Soyuz 2.1b Fregat) despegó el día siguiente desde Plesetsk Cosmodrome, Russian Federation, el 26-12-2026 a las 03:30 UTC. No se pudo comprobar si era visible desde el lugar del avistamiento, porque falta la coordenada del caso o la del sitio de lanzamiento. Ninguna fuente lo vincula con el avistamiento.",
+     "fuente": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/"
+    },
+    {
+     "tipo": "lanzamiento",
+     "detalle": "Long March 2C | Yaogan 51-01 to 03 (Long March 2C) despegó el día anterior desde Xichang Satellite Launch Center, People's Republic of China, el 24-12-2026 a las 14:27 UTC. No se pudo comprobar si era visible desde el lugar del avistamiento, porque falta la coordenada del caso o la del sitio de lanzamiento. Ninguna fuente lo vincula con el avistamiento.",
+     "fuente": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/"
+    },
+    {
+     "tipo": "meteoros",
+     "detalle": "El panorama de actividad de la American Meteor Society para la semana del 19 al 25 de diciembre de 2026 lista como activas: Anthelion (ANT) (máximo -, 30 km/s); Monocerotids (MON) (máximo Dec 10, 39 km/s); alpha Hydrids (AHY) (máximo Jan 04, 45 km/s); Geminids (GEM) (máximo Dec 14, 34 km/s); sigma Hydrids (HYD) (máximo Dec 07, 58 km/s); kappa Velids (KVE) (máximo Dec 26, 42 km/s); eta Hydrids (EHY) (máximo Dec 08, 61 km/s); Comae Berenicids (COM) (máximo Dec 19, 63 km/s); December chi Virginids (XVI) (máximo Dec 15, 68 km/s); December sigma Virginids (DSV) (máximo Dec 23, 66 km/s); Ursids (URS) (máximo Dec 22, 34 km/s); December alpha Bootids (DAB) (máximo Dec 14, 69 km/s). La coincidencia de calendario es real; que explique el caso depende de si el objeto se comportó como un meteoro.",
+     "fuente": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-19-25-2026/"
+    }
+   ],
+   "descarteRevisado": true,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Publicación de material oficial sobre UAP/ovnis",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
   {
    "id": "cl-ar-long-march-8a-20261220",
    "agua": false,
@@ -2289,275 +2548,6 @@
    "resumen": "Un estudio publicado en la revista Deep Sea Research Part I: Oceanographic Research Papers (volumen 232, artículo 104779) reunió 49 observaciones en video de peces rape de aguas profundas procedentes de los océanos Atlántico, Pacífico e Índico, de las cuales 19 confirmadas las aporta el MBARI a partir de un archivo propio de más de 40.000 horas acumulado en casi cuatro décadas. Lo difundió EcoMagazine el 11 de diciembre. La investigadora principal es Leah Bergman, postdoctoranda en el JAMSTEC, la agencia japonesa de ciencia y tecnología marino-terrestre, y la lista de autores incluye además a J. C. Drazen, J. Mao, E. V. Thuesen, T. S. Bachtel, S. Tsuchida, D. O. B. Jones, M. C. Benfield, E. Soto, B. Naranjo-Elizondo, D. J. Lindsay, E. Beattie, J. Rodriguez y T. W. Pietsch; en total participan seis organizaciones. Los videos documentan comportamientos que no se habían descrito así: los ejemplares del género Ceratias suelen orientarse en vertical con la cabeza hacia arriba, mientras los Gigantactis aparecen boca abajo y en horizontal, y se registraron movimientos de remado o «sculling», natación en ráfagas y exhibiciones de sobresalto dirigidas a intimidar depredadores. Entre las especies citadas están el pez diablo estrellado (Ceratias uranoscopus), el pez diablo negro (Melanocetus johnsonii), el soñador de cabeza espinosa (Bertella idomorpha), el soñador espinoso (Oneirodes acanthias) y un juvenil de la familia Linophrynidae; el soñador espinoso aparece a mayor profundidad de la reportada hasta ahora y el pez diablo estrellado, conocido del Pacífico occidental y central, tiene su primer registro en el Pacífico oriental, en el cañón de Monterrey. La mayoría de las observaciones se hizo en la capa de aguas medias y algunas cerca del fondo. Conviene anotar los límites del material consultado: la nota no da cifras concretas de profundidad para ninguna especie, no precisa las fechas de las inmersiones ni los vehículos empleados, no identifica las seis organizaciones participantes más allá del MBARI y el JAMSTEC, y señala que en ninguna de las observaciones se vio a los animales alimentarse. Por tratarse de material institucional de archivo sobre fauna marina, no se cruzó el caso con calendarios de lanzamientos, reentradas ni lluvias de meteoros. No se asignan coordenadas porque las observaciones abarcan tres océanos y la fuente solo nombra como punto concreto el cañón de Monterrey.",
    "titulo": "Casi cuatro décadas de video submarino del MBARI y el JAMSTEC revelan posturas y conductas inéditas de los peces rape abisales",
    "url": "https://ecomagazine.com/news/research/mbari-video-archive-reveals-new-insights-into-deep-sea-anglerfish-behavior-and-range"
-  },
-  {
-   "id": "jp-genkai-tres-luces-20261211",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-20T01:05:00Z",
-   "descarte": [
-    {
-     "detalle": "Es la hipótesis que favorece la policía y conviene registrarla como lo que es: tras cotejar el patrón de luces con el tráfico aéreo cercano, los investigadores se inclinaron por la confusión de aeronaves con drones. Contra esa lectura, Asakawa sostiene que las cámaras apuntan a las instalaciones y no al cielo, lo que a su juicio vuelve poco probable que captaran una aeronave a 2.000 o 3.000 metros, y un documento de la prefectura de Saga indica que no se llegó a una identificación definitiva.",
-     "fuente": "https://newspaceeconomy.ca/2026/12/16/japan-genkai-uap-lights-camera-accounts/",
-     "tipo": "avion"
-    },
-    {
-     "detalle": "El aviso inicial de Kyushu Electric Power planteaba como posible una pequeña aeronave no tripulada, y en junio un representante del gobierno declaró que la policía no había excluido por completo un dron. No hay identificación: no consta aparato recuperado, ni tipo, ni operador, y los instrumentos de la planta y los monitores de radiación no registraron nada anómalo.",
-     "fuente": "https://newspaceeconomy.ca/2026/12/16/japan-genkai-uap-lights-camera-accounts/",
-     "tipo": "dron"
-    },
-    {
-     "detalle": "Revisado el pronóstico de actividad de meteoros del 26 de julio al 1 de agosto de 2025 de la International Meteor Organization: en torno al 26 de julio de 2025 estaban activas las gamma Dracónidas de julio (23 de julio al 3 de agosto, máximo el 28, menos de una por hora), las alfa Capricórnidas (7 de julio al 13 de agosto, máximo el 30, unas 2 por hora), el Antihelión (unas 2 por hora), las delta Acuáridas del Sur (19 de julio al 13 de agosto, máximo el 30, unas 3 por hora) y las Perseidas en su fase inicial (17 de julio al 29 de agosto, máximo el 13 de agosto, unas 2 por hora), además de unos 3 esporádicos por hora al anochecer a 45° norte. La coincidencia de calendario es real, pero tres luces que se mantienen suspendidas y son seguidas durante veinte minutos por un vecino, y que quedan grabadas por cámaras fijas, no corresponden al perfil de un meteoro y ninguna fuente lo atribuye a una lluvia.",
-     "fuente": "https://www.imo.net/meteor-activity-outlook-for-26-july-1-august-2025/",
-     "tipo": "meteoros"
-    },
-    {
-     "detalle": "Revisado el listado de vuelos espaciales de julio a septiembre de 2025: el propio 26 de julio de 2025, a las 09:00 UTC, se lanzó la misión Starlink Group 10-26 de SpaceX, unas tres horas antes de la observación (las nueve de la noche en Japón son las 12:00 UTC). La coincidencia de calendario es por tanto real y conviene anotarla, pero un tren de satélites recién lanzado no se mantiene suspendido sobre un punto durante veinte minutos ni es seguido por cámaras fijas orientadas a una instalación, y ninguna fuente vincula ese lanzamiento con el caso.",
-     "fuente": "https://www.wikiwand.com/en/articles/2025_in_spaceflight_(July%E2%80%93September)",
-     "tipo": "starlink"
-    },
-    {
-     "detalle": "El mismo listado registra en la ventana previa el vuelo VV27 el 26 de julio de 2025 a las 02:03 UTC, con dos satélites de observación de la Tierra del CNES, y una misión rideshare de GK Launch Services el 25 de julio a las 05:54 UTC. La página no recoge ninguna reentrada en esas fechas y da todas esas cargas como en órbita; ninguna fuente las vincula con el caso.",
-     "fuente": "https://www.wikiwand.com/en/articles/2025_in_spaceflight_(July%E2%80%93September)",
-     "tipo": "lanzamiento"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "玄海原発〝謎の光〟複数の監視カメラが撮影していた 〝ＵＦＯ議員〟浅川義治氏が明かす (Tokyo Sports, 11 dic 06:00 hora de Japón): la revelación de las varias cámaras, el ángulo de encuadre hacia las instalaciones y las negativas de la policía y de Kyushu Electric",
-     "https://www.tokyo-sports.co.jp/articles/-/412859"
-    ],
-    [
-     "Former Japanese Lawmaker Says Several Cameras Recorded Lights in Genkai UAP Case (New Space Economy, 16 dic 20:56 UTC): las tres luces del 26 de julio de 2025, el aviso de Kyushu Electric sobre una posible aeronave no tripulada, los instrumentos de la planta sin anomalías, la posición de la policía y el documento de la prefectura de Saga",
-     "https://newspaceeconomy.ca/2026/12/16/japan-genkai-uap-lights-camera-accounts/"
-    ],
-    [
-     "Un video de diecisiete segundos grabado sobre Daegu, en Corea del Sur, muestra un objeto de ala volante y los militares dicen que no hubo vuelos estadounidenses en la zona ese día (entrada previa del feed, otro caso asiático en que la versión militar contradice la hipótesis aeronáutica)",
-     "https://en.koreadaily.com/rq-170-daegu-sky-stealth-drone/"
-    ],
-    [
-     "Los informes del FBI y la AFOSI sobre los drones de Wright-Patterson se cierran sin identificar a ningún operador (entrada previa del feed, otro expediente oficial sobre luces en torno a una instalación sensible)",
-     "https://dronexl.co/2026/11/27/fbi-files-wright-patterson-drone-incursions-cases-closed-no-operator/"
-    ],
-    [
-     "Meteor Activity Outlook for 26 July - 1 August 2025 (International Meteor Organization), consultado para el descarte",
-     "https://www.imo.net/meteor-activity-outlook-for-26-july-1-august-2025/"
-    ],
-    [
-     "2025 in spaceflight (July-September), consultado para el descarte de lanzamientos y reentradas del 25 y 26 de julio de 2025",
-     "https://www.wikiwand.com/en/articles/2025_in_spaceflight_(July%E2%80%93September)"
-    ]
-   ],
-   "estado": "sin identificar; el video existe pero no se ha publicado. La policía de la prefectura de Saga negó el material por tratarse de una investigación abierta y Kyushu Electric por motivos de prevención del delito, y la petición formal del presidente del grupo parlamentario, Yasukazu Hamada, no fue atendida. La policía se inclina por la confusión de aeronaves con drones tras cotejar el patrón de luces con el tráfico aéreo cercano, el aviso inicial de la eléctrica planteaba una pequeña aeronave no tripulada, en junio un representante del gobierno dijo que no se había excluido por completo un dron, y un documento de la prefectura de Saga señala que los investigadores no llegaron a una identificación definitiva",
-   "fechaEvento": "2025-07-26",
-   "fechaPub": "2026-12-10T21:00:00Z",
-   "fuente": "Tokyo Sports WEB (11 dic 2026, 06:00 hora de Japón), con declaraciones del exdiputado Yoshiharu Asakawa · New Space Economy (16 dic 2026, 20:56 UTC), a partir de una emisión del 10 de diciembre · referencias a Kyushu Electric Power, la policía de la prefectura de Saga, la Autoridad de Regulación Nuclear y un documento de la prefectura de Saga",
-   "lat": 33.5156,
-   "lon": 129.8375,
-   "lugar": "Central nuclear de Genkai, villa de Genkai, prefectura de Saga, Japón",
-   "por": "tarea",
-   "resumen": "El diario Tokyo Sports publicó el 11 de diciembre de 2026 a las 6:00 de la mañana hora de Japón (21:00 UTC del 10) que Yoshiharu Asakawa, exdiputado de la Cámara Baja conocido como el «diputado de los ovnis» y colaborador del grupo parlamentario suprapartidista que estudia los fenómenos anómalos no identificados, había averiguado que no fue una sino varias cámaras de vigilancia las que registraron la luz aparecida sobre la central nuclear de Genkai, en la villa de Genkai, prefectura de Saga, operada por Kyushu Electric Power. Hasta entonces se le había dicho que solo una cámara la había captado. El dato importa porque, como señala la propia nota, imágenes desde posiciones distintas permitirían estimar la posición, la altura y la trayectoria del objeto. Asakawa añadió que las cámaras que él vio apuntan a las instalaciones y no al cielo, lo que a su juicio vuelve poco probable que hubieran captado una aeronave volando a entre 2.000 y 3.000 metros. El hecho de fondo se remonta al 26 de julio de 2025, hacia las nueve de la noche hora local, cuando un guardia de seguridad vio tres luces en el cielo sobre la central; un vecino, según Tokyo Sports, siguió durante veinte minutos una luz que se mantenía suspendida y se desplazaba. El punto central del caso es que el registro audiovisual existe y no se ha publicado: la policía de la prefectura de Saga negó el material alegando que la investigación sigue abierta, y Kyushu Electric lo negó alegando motivos de prevención del delito; una solicitud formal por escrito del presidente del grupo parlamentario, el exministro de Defensa Yasukazu Hamada, tampoco fue atendida. El recuento en inglés de New Space Economy, publicado el 16 de diciembre a las 20:56 UTC a partir de una emisión del 10 de diciembre, añade el estado institucional del expediente y conviene registrarlo con precisión: el aviso inicial de Kyushu Electric planteaba como posible una pequeña aeronave no tripulada; los instrumentos de la planta y los monitores de radiación no registraron nada anómalo; la policía se inclinó por la confusión de aeronaves con drones tras cotejar el patrón de luces con el tráfico aéreo cercano; en junio un representante del gobierno declaró que la policía no había excluido por completo un dron; y un documento de la prefectura de Saga indica que los investigadores no llegaron a una identificación definitiva. También aparecen citadas la Autoridad de Regulación Nuclear y el gobierno japonés. Quedan sin establecer el número exacto de cámaras, la duración del registro, la altura y el rumbo de las luces, y cualquier análisis técnico independiente; tampoco consta pronunciamiento de la Fuerza Aérea de Autodefensa ni de la autoridad de aviación civil. La entrada se incorpora en esta ejecución del 19 de diciembre, al no haberse registrado antes, pese a que su publicación es de los días 10 al 16. Las coordenadas corresponden a la central nuclear de Genkai de manera aproximada, porque las fuentes nombran la planta y no el punto del cielo ni la posición de las cámaras.",
-   "titulo": "Un exdiputado japonés revela que varias cámaras de vigilancia grabaron las luces sobre la central nuclear de Genkai, y la eléctrica y la policía se niegan a entregar el video",
-   "url": "https://www.tokyo-sports.co.jp/articles/-/412859"
-  },
-  {
-   "id": "us-wright-patterson-fbi-20261127",
-   "agua": false,
-   "clase": "oficial",
-   "creado": "2026-11-28T07:20:00Z",
-   "descarte": [
-    {
-     "detalle": "El único registro audiovisual citado, un video de dieciséis segundos que las patrullas entregaron a los investigadores por el episodio del 16 de diciembre de 2024, muestra luces de punta de ala rojas y verdes y un destello rojo de baliza, propias de una aeronave; esa misma noche, a las 23:34, las patrullas reportaron un avión en aproximación baja a unos 150 metros sobre la pista. Un avistamiento del 13 de diciembre se descartó además como error del guardia tras las entrevistas.",
-     "fuente": "https://dronexl.co/2026/11/27/fbi-files-wright-patterson-drone-incursions-cases-closed-no-operator/",
-     "tipo": "avion"
-    },
-    {
-     "detalle": "Los propios informes de la AFOSI tratan los objetos como sistemas aéreos no tripulados pequeños (sUAS) y describen hélices protegidas, de modo que la naturaleza de los aparatos no está en discusión: lo que quedó sin establecer es el operador. La búsqueda llegó a revisar vehículos con cámaras Flock Safety y a entrevistar a un propietario registrado, sin vincular a nadie con los avistamientos.",
-     "fuente": "https://dronexl.co/2026/11/27/fbi-files-wright-patterson-drone-incursions-cases-closed-no-operator/",
-     "tipo": "dron"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "PDF de la entrega del FBI 1708151-000, citada y enlazada por DroneXL (no consultado en esta ejecución)",
-     "https://documents2.theblackvault.com/documents/fbifiles/1708151-000.pdf"
-    ],
-    [
-     "Inside the Wright-Patterson drone mystery: radio disruptions, synchronized maneuvers and conflicting accounts (The Black Vault; no consultado en esta ejecución)",
-     "https://www.theblackvault.com/documentarchive/inside-the-wrightpatterson-drone-mystery-radio-disruptions-synchronized-maneuvers-and-conflicting-accounts/"
-    ],
-    [
-     "Un dron no identificado cierra dos horas y media el aeropuerto de Colonia-Bonn (entrada de esta misma ejecución)",
-     "https://en.apa.az/europe/drone-sighting-temporarily-halts-flights-at-germanys-cologne-bonn-airport-539038"
-    ],
-    [
-     "Drones no identificados obligan a responder a la base aeronaval de Sigonella, en Sicilia (entrada previa del feed)",
-     "https://www.stripes.com/branches/navy/2026-11-23/drones-sigonella-iran-sicily-navy-23552110.html"
-    ]
-   ],
-   "estado": "material oficial publicado; los tres casos figuran cerrados sin operador identificado y sin que la cobertura indique quién decidió el cierre ni con qué criterio; un avistamiento se descartó como error del propio guardia, el único video entregado muestra luces de aeronave y no hay análisis de radiofrecuencia de los fallos de radio",
-   "fechaEvento": "2024-12-16",
-   "fechaPub": "2026-11-27T16:36:00Z",
-   "fuente": "DroneXL (Haye Kesteloo) · informes de la Air Force Office of Special Investigations (AFOSI) publicados por el FBI en la entrega 1708151-000 y obtenidos por The Black Vault mediante la ley de libertad de información",
-   "lat": 39.8261,
-   "lon": -84.0484,
-   "lugar": "Base aérea de Wright-Patterson, Dayton, Ohio, Estados Unidos",
-   "por": "tarea",
-   "resumen": "El portal especializado DroneXL publicó el 27 de noviembre, a las 11:36 hora del este (16:36 UTC), en una nota firmada por su director Haye Kesteloo, el contenido de siete páginas de informes de la Oficina de Investigaciones Especiales de la Fuerza Aérea de Estados Unidos (AFOSI) sobre tres noches de incursiones de drones en la base aérea de Wright-Patterson, en Ohio, entre el 11 y el 17 de diciembre de 2024. El archivero The Black Vault obtuvo los documentos por la ley de libertad de información y el FBI los publicó el 13 de noviembre con el número de entrega 1708151-000; todos llevan fecha de transmisión del 8 de septiembre de 2025 y los informes del 11 y del 16 de diciembre están etiquetados como dirigidos por el FBI, cuya carta de portada aclara que las tachaduras las hizo la AFOSI. Según The Black Vault, la AFOSI respondió primero que no tenía registros y, tras una apelación de julio de 2025, en enero de 2026 indicó que se habían enviado al FBI. El detalle operativo es concreto: la noche del 13 de diciembre un guardia describió un solo aparato de 30 a 60 centímetros, con cuerpo gris oscuro en forma de trébol y cuatro hélices protegidas, que hizo un bucle vertical «as if the sUAS was “performing tricks”», y después una formación de cuatro drones en diamante, separados unos treinta centímetros, a altura de farola, que apagaron sus luces al recibir el haz de la linterna del guardia, viraron juntos a la derecha, subieron a unos sesenta metros y se alejaron hacia la autopista 4 en unos siete segundos; durante ambos avistamientos las radios del guardia y de su compañero transmitían de forma amortiguada y distorsionada, y volvieron a funcionar cuando los aparatos se fueron. El control de tráfico aéreo de la base cerró el espacio aéreo a las 22:30 de ese día. La noche del 16 de diciembre, la más activa, hubo reportes entre las 21:38 y las 00:11 de patrullas de la base, un civil, un bombero y agentes de la AFOSI: patrullas que vieron entre cuatro y seis aparatos sobre el Museo Nacional de la Fuerza Aérea, la AFOSI que cifró en al menos seis los que merodeaban sobre la base, y un bombero con cámara térmica que contó cuatro, uno de ellos cerca del Centro Nacional de Inteligencia Aérea y Espacial. El valor del documento está tanto en lo que registra como en lo que no resuelve. Los tres casos figuran cerrados sin operador identificado, y la nota no dice quién decidió el cierre, en qué fecha ni con qué criterio. Las siete páginas no contienen ninguna prueba de las radios ni análisis de radiofrecuencia que explique los fallos. Los tamaños son incoherentes entre noches: un objeto de metro y medio por metro ochenta el 11 de diciembre frente a otro de treinta a sesenta centímetros dos días después. Un avistamiento reportado hacia las 22:08 del 13 de diciembre se descartó tras las entrevistas, porque los investigadores concluyeron que el guardia se había equivocado y no había visto nada. El único registro audiovisual que mencionan es un video de dieciséis segundos que las patrullas entregaron a los investigadores del supuesto aparato del 16 de diciembre, y en él se ven luces de punta de ala rojas y verdes y un destello rojo de baliza, es decir, las de una aeronave; a las 23:34 las patrullas reportaron además un avión en aproximación baja a unos 150 metros sobre la pista. La nota no dice que ese video se haya publicado y no incluye ninguna imagen de los aparatos. Hay también relatos en conflicto que el archivo no concilia: la policía de Metro Parks de Dayton reportó un dron rumbo a la base a las 23:10 y después afirmó que ninguna de sus patrullas vio uno, y las policías de Fairborn y Riverside, el control de tráfico aéreo y la gestión del aeródromo dicen no haber visto nada. The Black Vault sostiene que registros de la autoridad de aviación civil mostraron entre siete y diecisiete blancos de radar la noche del 16, un dato que los informes no mencionan y que esta cobertura no verifica. La búsqueda del piloto llegó a revisar vehículos aparcados fuera de la base con imágenes de cámaras Flock Safety y a entrevistar al propietario registrado de uno, que dijo prestarlo y tener solo un dron de aficionado de quince a veinte centímetros; el archivo no vincula a esa persona ni a ninguna otra con los avistamientos. No se nombra a ninguno de los guardias ni agentes.",
-   "titulo": "Los informes del FBI y la AFOSI sobre los drones de Wright-Patterson se cierran sin identificar a ningún operador",
-   "url": "https://dronexl.co/2026/11/27/fbi-files-wright-patterson-drone-incursions-cases-closed-no-operator/"
-  },
-  {
-   "id": "pursue-08-radar-20261122",
-   "agua": false,
-   "clase": "oficial",
-   "creado": "2026-11-25T12:40:00Z",
-   "descarte": [],
-   "descarteRevisado": false,
-   "enlaces": [
-    [
-     "Octava entrega de archivos UAP: tres videos militares, uno de 2026 con dos objetos (entrada previa del feed)",
-     "https://www.miragenews.com/war-department-publishes-eighth-uap-files-1781257/"
-    ],
-    [
-     "Portal oficial del programa PURSUE",
-     "https://www.war.gov/ufo/"
-    ],
-    [
-     "Strange triangular craft reported in new U.S. government UFO release (Scientific American)",
-     "https://www.scientificamerican.com/article/strange-triangular-craft-reported-in-new-u-s-government-ufo-release/"
-    ]
-   ],
-   "estado": "material oficial publicado; el propio análisis advierte que los datos de radar no permiten una determinación final ni establecer que las ocho detecciones sean de un mismo objeto",
-   "fechaEvento": "",
-   "fechaPub": "2026-11-22T12:34:00Z",
-   "fuente": "EarthSky (Paul Scott Anderson) · Department of War (PURSUE)",
-   "lat": null,
-   "lon": null,
-   "lugar": "Oeste de Estados Unidos (ubicación no revelada)",
-   "por": "tarea",
-   "resumen": "EarthSky publicó el 22 de noviembre un repaso detallado de la octava entrega de archivos desclasificados sobre fenómenos anómalos no identificados que el Departamento de Guerra de Estados Unidos difundió el 20 de noviembre en war.gov/UFO: 43 archivos, 40 documentos en PDF y tres videos, sin audio ni imágenes sueltas. El elemento nuevo frente a la cobertura inicial es el análisis de una traza de radar de un caso de 2023 en el oeste del país: un radar civil de vigilancia aérea registró ocho detecciones en 84 segundos, a entre 55.000 y 70.000 pies de altitud (unos 16.760 a 21.300 metros), separadas por 62 kilómetros; si correspondieran a un solo objeto, su velocidad sobre el suelo sería de unos 2.700 km/h, del orden de Mach 2,5 a esa altitud, con un cambio aparente de rumbo de 39 grados en sentido antihorario a los 48 segundos. El propio análisis advierte que un barrido de radar de 12 segundos no basta para establecer que las ocho detecciones provengan del mismo objeto ni que formen una traza continua, y que los datos no permiten una determinación final. Entre los documentos EarthSky destaca además un memorando de 1952 de S. Q. Reber, asistente del director de coordinación de inteligencia, sobre los «platillos volantes» y la guerra psicológica, el informe de Lockheed de 1953 firmado por Kelly Johnson sobre un objeto oscuro y elíptico visto el 16 de diciembre de 1953 cerca de Agoura y Point Mugu, en California, y un informe de BAASS de julio de 2009, de 538 páginas, dentro del programa AAWSAP de la DIA, que proponía una bóveda subterránea en North Las Vegas para material «exótico» y que, según el artículo, nunca se construyó. El texto no nombra a los analistas del radar, cita declaraciones del portavoz Sean Parnell y del secretario de Defensa Pete Hegseth, y no propone ninguna explicación para los casos. Al no publicarse la fecha exacta del episodio de radar de 2023 no fue posible cruzarlo con calendarios de lanzamientos, reentradas o lluvias de meteoros.",
-   "titulo": "La octava entrega UAP incluye una traza de radar civil: ocho detecciones en 84 segundos a unos Mach 2,5",
-   "url": "https://earthsky.org/human-world/pentagon-uap-files-part-8-radar-track-analysis/"
-  },
-  {
-   "id": "pe-pursue-1957-20261120",
-   "agua": false,
-   "clase": "oficial",
-   "creado": "2026-11-21T06:47:22Z",
-   "descarte": [],
-   "descarteRevisado": false,
-   "enlaces": [
-    [
-     "Octava entrega de archivos UAP del 20 de noviembre (entrada previa del feed)",
-     "https://www.miragenews.com/war-department-publishes-eighth-uap-files-1781257/"
-    ],
-    [
-     "Portal oficial de la octava entrega, enlace citado por UnoTV",
-     "https://www.war.gov/ufo/?releaseDate=Release+08&release=08"
-    ]
-   ],
-   "estado": "material oficial publicado; documentos de 1957 sin explicación establecida y sin evaluación del Departamento de Guerra",
-   "fechaEvento": "1957-10-28",
-   "fechaPub": "2026-11-20T19:59:16Z",
-   "fuente": "UnoTV (Georgina Becerril) · Departamento de Guerra de EE. UU. (PURSUE), informe IR-350-57 del agregado aéreo en Lima",
-   "lat": null,
-   "lon": null,
-   "lugar": "Andahuaylas y Talavera (Apurímac) y región de Cajamarca, Perú",
-   "por": "tarea",
-   "resumen": "Entre los documentos de la octava entrega del programa PURSUE, publicada el 20 de noviembre por el Departamento de Guerra de Estados Unidos, UnoTV localizó el informe de inteligencia aérea IR-350-57, fechado el 14 de noviembre de 1957 y firmado por el capitán Harry W. Deffebach, asistente del agregado aéreo estadounidense en Lima; está redactado en español y se difunde escaneado con la etiqueta «D200». Recoge dos reportes peruanos: el del 28 de octubre de 1957, hacia las 18:05, cuando un inspector de asuntos indígenas en Andahuaylas (Apurímac) describió una esfera luminosa de color verde azulado, de unos 60 centímetros, que emitía chispas y habría caído en el distrito de Talavera —la búsqueda posterior no encontró nada y el documento no confirma que tocara el suelo—, y el del 11 y 12 de noviembre de 1957 en la región de Cajamarca, donde Homer Hungerford, estadounidense empleado de la minera Incandium S.A., reportó un objeto con apariencia de globo visible todo el día y brillante de noche, demasiado alto para identificarlo y observado durante unas dos semanas, también desde Hualgayoc y cerca de la hacienda Porcón. El oficial escribió que desde la llegada del Sputnik I y II se había producido una oleada de avistamientos en Perú, pero el documento no establece ningún vínculo con esos lanzamientos ni propone una explicación. No hay fotografías ni video: lo publicado es documentación histórica, no un avistamiento nuevo, y no se nombra ninguna unidad militar peruana, solo el Ministerio de Trabajo y Asuntos Indígenas de Lima como destinatario del telegrama original.",
-   "titulo": "Los archivos PURSUE incluyen dos casos peruanos de 1957: una esfera verde en Apurímac y un objeto fijo en Cajamarca",
-   "url": "https://www.unotv.com/ciencia-y-tecnologia/esfera-verde-luminosa-en-peru-pentagono-revela-reportes-de-ovnis/"
-  },
-  {
-   "id": "pursue-release-08",
-   "agua": false,
-   "clase": "oficial",
-   "creado": "2026-11-20T18:49:32Z",
-   "descarte": [],
-   "descarteRevisado": false,
-   "enlaces": [
-    [
-     "Cobertura con el detalle de los tres videos y del informe de la CIA de 1952 (LiveNOW from FOX)",
-     "https://www.livenowfox.com/news/pentagon-releases-eighth-batch-declassified-ufo-files"
-    ],
-    [
-     "The Independent: el video de 2020 junto a un buque y la reacción del exjefe de AARO Sean Kirkpatrick",
-     "https://www.yahoo.com/news/us/articles/trump-releases-ufo-video-showing-152539132.html"
-    ],
-    [
-     "Séptima entrega del programa PURSUE, del 23 de octubre (entrada previa del feed)",
-     "https://starlust.org/pentagon-just-released-the-7th-batch-of-declassified-ufo-files-get-the-direct-link-here/"
-    ]
-   ],
-   "estado": "material oficial publicado; los tres videos no tienen explicación propuesta y el Pentágono declara no ofrecer evaluación",
-   "fechaEvento": "",
-   "fechaPub": "2026-11-20T13:18:00Z",
-   "fuente": "Department of War (PURSUE), comunicado reproducido por Mirage News · LiveNOW from FOX (Mark Richardson) · The Independent (Rhian Lubin) vía Yahoo",
-   "lat": null,
-   "lon": null,
-   "lugar": "Oriente Medio y ubicaciones no reveladas (plataformas militares de Estados Unidos)",
-   "por": "tarea",
-   "resumen": "El Departamento de Guerra de Estados Unidos publicó el viernes 20 de noviembre la octava entrega de archivos desclasificados sobre fenómenos anómalos no identificados (UAP), dentro del sistema PURSUE (Presidential Unsealing and Reporting System for UAP Encounters). El comunicado, firmado por el portavoz Sean Parnell, indica que la colección sigue alojada en WAR.GOV/UFO y que se publicarán más archivos de forma progresiva, sin dar cifras. Según LiveNOW from FOX, la entrega incluye tres videos y unos 40 documentos, en su mayoría de los años cincuenta. Los tres videos fueron remitidos por el Mando Central (CENTCOM) a la oficina AARO: uno de 2020, de 20 segundos, de un sensor infrarrojo a bordo de una plataforma militar estadounidense en Oriente Medio, donde un área de contraste entra por el borde derecho del cuadro y avanza hacia la izquierda; uno de 2023, de 13 segundos, de un sistema electroóptico e infrarrojo; y uno de 2026, de 54 segundos, en el que el sensor hace paneos y cambia el zoom para seguir dos áreas de contraste y pierde el contacto de forma intermitente. Entre los documentos destacan un briefing de la Oficina de Inteligencia Científica de la CIA del 14 de agosto de 1952, que evalúa la investigación de la Fuerza Aérea sobre «platillos voladores» y cifra en unos 1.500 los reportes en Estados Unidos, con cerca del 20 % clasificado como no explicado por el ATIC, y un informe de Lockheed del 20 de enero de 1954 sobre un avistamiento del 16 de diciembre de 1953 cerca de Agoura y Point Mugu, California, firmado por el ingeniero jefe Clarence «Kelly» Johnson, con dibujos de un objeto con llamas azul claro. Un funcionario del Pentágono dijo a The Independent que no hay información adicional sobre el avistamiento de 2020 y que el Departamento no ofrece comentarios ni evaluación sobre los archivos. Hay una discrepancia entre fuentes sobre el video de 2020: The Independent y el resumen de FOX hablan de un buque de la Armada, mientras el cuerpo de la nota de FOX habla de una plataforma militar, de modo que no queda establecido que ocurriera sobre el mar. Ninguna fuente propone una explicación para los tres videos. El sitio oficial war.gov no se pudo abrir desde esta ejecución y los datos provienen de la reproducción del comunicado en Mirage News y de la cobertura de FOX y The Independent.",
-   "titulo": "Octava entrega de archivos UAP: tres videos militares, uno de 2026 con dos objetos",
-   "url": "https://www.miragenews.com/war-department-publishes-eighth-uap-files-1781257/"
-  },
-  {
-   "id": "pursue-release-07",
-   "agua": false,
-   "clase": "oficial",
-   "creado": "2026-11-15T14:30:00Z",
-   "descarte": [],
-   "descarteRevisado": false,
-   "enlaces": [
-    [
-     "Página oficial de la séptima entrega (war.gov, enlace citado por Starlust)",
-     "https://www.war.gov/UFO/release/07/"
-    ],
-    [
-     "Comunicado del Departamento de Guerra (enlace citado por Starlust)",
-     "https://www.war.gov/News/Releases/Release/Article/4632058/department-of-war-publishes-seventh-release-of-unidentified-anomalous-phenomena/"
-    ],
-    [
-     "Cobertura en español (Gizmodo / Xataka)",
-     "https://es.gizmodo.com/estados-unidos-desclasifica-nuevos-archivos-ovni-revelan-platillos-voladores-de-los-anos-50-y-un-misterioso-objeto-triangular-2000272045"
-    ],
-    [
-     "Pentagon Releases Seventh Batch of UFO Files (Coast to Coast AM)",
-     "https://www.coasttocoastam.com/article/pentagon-releases-seventh-batch-of-ufo-files/"
-    ]
-   ],
-   "estado": "material oficial publicado; los documentos no ofrecen conclusiones",
-   "fechaEvento": "",
-   "fechaPub": "2026-10-23T18:15:00Z",
-   "fuente": "Department of War (PURSUE) · Starlust · Gizmodo/Xataka · Coast to Coast AM",
-   "lat": null,
-   "lon": null,
-   "lugar": "Oeste de Estados Unidos (sitio no revelado)",
-   "por": "tarea",
-   "resumen": "El Departamento de Guerra publicó el 23 de octubre la séptima entrega de archivos desclasificados del programa PURSUE: 28 registros nuevos que elevan el archivo a 478 documentos en siete entregas. El caso más citado es el expediente FBI-UAP-D043, una entrevista de 2026 con dos agentes federales que describen un objeto triangular negro de unos 2,7 a 4,6 metros de ancho, sin luces de aeronave ni sonido, a unas tres millas de un sitio de seguridad nacional en el oeste de Estados Unidos; según el documento ascendió unos 60 metros, se desplazó de lado y volvió a bajar, y el equipo térmico no detectó firma de calor. La entrega incluye además registros de los años cuarenta y cincuenta, reportes de Skinwalker Ranch y un informe mensual de BAASS de 2009. No contiene video ni fotografías de los avistamientos: lo difundido es documentación, más una representación gráfica del triángulo.",
-   "titulo": "Séptima entrega de archivos UAP: triángulo negro ante agentes federales",
-   "url": "https://starlust.org/pentagon-just-released-the-7th-batch-of-declassified-ufo-files-get-the-direct-link-here/"
-  },
-  {
-   "id": "pursue-fbi-2026",
-   "agua": false,
-   "clase": "oficial",
-   "creado": "2026-11-15T02:22:00Z",
-   "enlaces": [],
-   "estado": "material oficial publicado",
-   "fechaEvento": "",
-   "fechaPub": "2026-08-07T12:00:00Z",
-   "fuente": "Newsweek · Department of War",
-   "lat": null,
-   "lon": null,
-   "lugar": "Oeste de Estados Unidos",
-   "por": "siembra",
-   "resumen": "Quinta entrega de archivos desclasificados del programa PURSUE. Incluye imágenes térmicas con dos zonas de contraste «black-hot» de movimiento lento y registros del FBI sobre un incidente de 2026 en el oeste de Estados Unidos, donde testigos describieron luces rojas que parecían sincronizarse y desplazarse juntas.",
-   "titulo": "Nuevo lote PURSUE con video térmico del FBI",
-   "url": "https://www.newsweek.com/new-ufo-files-details-fbi-records-of-2026-sightings-12296595"
   }
  ]
 }
