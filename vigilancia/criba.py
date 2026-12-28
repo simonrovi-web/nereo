@@ -67,7 +67,7 @@ NO es pertinente: películas, series, juegos, opinión general sobre ovnis, cult
 Reglas de redacción:
 - Usa SOLO lo que dice la nota. No inventes lugares, fechas, cifras, nombres ni explicaciones. Si la nota no lo dice, deja el campo vacío.
 - Habla de lo que se reportó, se vio o se grabó; nunca afirmes que algo es extraterrestre.
-- Si la nota atribuye una explicación a alguien con nombre o institución, dilo con su autor en "estado"; si no, "estado" es "sin verificar".
+- "estado" describe la verificación, nunca la fuente: "sin verificar"; o "explicado como <explicación> según <autor o institución>"; o "desmentido por <verificador>"; o "material oficial publicado por <organismo>". Si la nota no atribuye una explicación a alguien con nombre o institución, "estado" es exactamente "sin verificar".
 - "titulo": una frase informativa, sin signos de exclamación ni clickbait.
 - "resumen": de 2 a 4 frases con qué se vio, dónde, cuándo, quién lo informa y qué falta por establecer.
 - "lugar": localidad, región y país tal como los nombra la nota.
@@ -161,6 +161,21 @@ def fecha_valida(f: str, publicada: str) -> str:
     return d.isoformat() if p - timedelta(days=60) <= d <= p else ""
 
 
+_ESTADO_OK = re.compile(r"sin verificar|explicad|identificad|atribu|seg[uú]n|desmentid|falso|confirmad|"
+                        r"descartad|en an[aá]lisis|investiga|publicad|liberad|desclasificad", re.I)
+
+
+def estado_valido(e: str) -> str:
+    """El modelo a veces pone en «estado» el nombre de la fuente o la palabra «estado».
+
+    Solo se acepta un estado que describa la verificación; si no, «sin verificar».
+    """
+    e = re.sub(r"\s+", " ", (e or "")).strip().rstrip(".")
+    if len(e) < 8 or not _ESTADO_OK.search(e):
+        return "sin verificar"
+    return e[:400]
+
+
 # ─────────────────────────────────────────────────────────────── entrada
 def plantilla(nota: dict) -> dict:
     """Redacción sin modelo: el titular y la descripción originales, sin traducir."""
@@ -188,7 +203,7 @@ def redactar(nota: dict, texto: str, usar_modelo: bool = True, sesion=None) -> d
         red["clase"] = "prensa"
     if red.get("rareza") not in ("mar", "natural", "montaje", "cielo"):
         red["rareza"] = ""
-    red["estado"] = (red.get("estado") or "sin verificar").strip()[:400]
+    red["estado"] = estado_valido(red.get("estado", ""))
     red.update(motor=motor, modelo=modelo, error_motor=error,
                verificacion={"no_verificadas": verificar(red, f"{nota['titulo']} {texto} {nota.get('fechaPub', '')}")})
     return red

@@ -85,8 +85,8 @@
      "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV1hLdC1Xb1dhZW1CMHpkeW1yXzBBMDFmWi1yVDVuYnNKck9QVkdyankyWTQwX0Zwazh5NHhMNVo1RmlObWM1Z09NeWJFWWRLcVlSaGN5aGw5U3g0SXFxUG4ybExaWi05RkN2ZUtYUE1CYTV3ZC1hclI1NG9HejVHcTduNFJzTWNKTXZmQUlMdW1ZU1FfMUNFSzJnWnlaUE5MSEtxOTU2ZjRUYjR4ZXgyT0ZoSGFMcnZzeGJoT0lhONIBxAFBVV95cUxQZ08zUW9FbW83YUNrTGcxSjgxaEs2dFVrQVMzMXE0VUdPVjB5eF9ocFo5TjE5eGdGUS1NYktQdVVNMno4elVmR1NjampPU1oyVWRmcVhLSURwNDlqbFZEaG8yTld6Zlh4Q2hwSWN3M2tHTXFQVnppeWk0WUdKd3VreUREVWRMOTJxSzYwck9kN3VjcEdlN1h6M09yY09lV0NWOGdPOHFkNWQ0eWFFdDBTMGxKeUw2NzlHTUxDeVRHQjk1dDZJ?oc=5"
     ]
    ],
-   "lat": 61.0667,
-   "lon": -107.9917,
+   "lat": null,
+   "lon": null,
    "descarte": [],
    "descarteRevisado": false,
    "por": "vigilancia-ia",
@@ -264,6 +264,16 @@
    "id": "departamento-de-defensa-revela-video-de-fenomeno-a-20261226",
    "decision": "publicada automáticamente",
    "cuando": "2026-12-28T13:57:01Z"
+  },
+  {
+   "id": "departamento-de-defensa-de-ee-uu-publica-materiale-20261225",
+   "decision": "retirada (duplicado)",
+   "cuando": "2026-12-28T14:44:18Z"
+  },
+  {
+   "id": "pentagono-revela-archivos-de-fenomenos-anomalos-no-20261225",
+   "decision": "retirada (duplicado)",
+   "cuando": "2026-12-28T14:44:18Z"
   }
  ],
  "generado": "2026-12-28T13:57:01Z"

@@ -42,6 +42,12 @@ Google News / Bing News (RSS) ──▶ criba por palabras clave ──▶ gemma
   `/retirar id`. Lo que no pasa queda en la bandeja con el motivo, y las cifras
   dudosas se muestran con ⚠️. `NEREO_AUTOPUBLICAR=0` apaga la publicación
   automática.
+- **Coordenadas solo si son fiables.** Cada parte del lugar tiene que aparecer
+  en el resultado de Nominatim, y solo se aceptan resultados de nivel
+  departamento o más fino. Sin eso, la entrada va sin coordenadas.
+- **Duplicados.** Si título, lugar y resumen comparten la mitad de las palabras
+  significativas con una entrada de los últimos 10 días, el candidato va a la
+  bandeja como posible duplicado.
 - **Sin Ollama no se cae.** Si el modelo no arranca, la criba sigue por palabras
   clave y el candidato conserva el titular original, marcado `motor: plantilla`.
 - **Memoria de lo visto.** Cada nota procesada deja su huella en
@@ -108,7 +114,7 @@ python -m vigilancia buscar                   # busca y deja candidatos en data/
 python -m vigilancia bandeja-md               # la bandeja en Markdown
 NEREO_COMENTARIO="/aprobar id" python -m vigilancia ordenes
 python -m vigilancia informe /tmp/informe     # titulo.txt y cuerpo.md del informe semanal
-python -m pytest -q vigilancia/tests          # 73 pruebas, todas sin red
+python -m pytest -q vigilancia/tests          # 80 pruebas, todas sin red
 ```
 
 Para usar el modelo en local: `ollama pull gemma4:e4b && ollama serve`. Sin

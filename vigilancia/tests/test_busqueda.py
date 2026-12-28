@@ -281,3 +281,53 @@ def test_informe_ordena_zona_primero_y_cuenta():
 def test_informe_semana_vacia():
     _, cuerpo = informe.armar({"items": [], "alertas": []}, AHORA)
     assert "Sin registros nuevos ni alertas" in cuerpo and "simonrovi-web.github.io/nereo" in cuerpo
+
+
+# ───────────────────────────────────────────────────────── calidad (primera ejecución real, 28 dic 2026)
+from pathlib import Path
+
+from vigilancia import geo
+
+REALES = json.loads((Path(__file__).parent / "casos_reales.json").read_text(encoding="utf-8"))
+
+
+def test_duplicados_reales_de_la_entrega_del_pentagono():
+    """Tres medios contaron la misma entrega de videos; las otras cuatro entradas son casos distintos."""
+    vistos, dups = [], []
+    for it in REALES:
+        if bandeja.duplicado(it, vistos, AHORA):
+            dups.append(it["id"])
+        else:
+            vistos.append(it)
+    assert sorted(dups) == sorted(["pentagono-revela-archivos-de-fenomenos-anomalos-no-20261225",
+                                   "departamento-de-defensa-de-ee-uu-publica-materiale-20261225"])
+
+
+PERU = {"lat": "-6.44", "lon": "-77.08", "place_rank": 8, "display_name": "San Martín, Perú"}
+MENDOZA = {"lat": "-33.08", "lon": "-68.47", "place_rank": 12,
+           "display_name": "Departamento San Martín, Mendoza, Argentina"}
+CAROLINA = {"lat": "34.74", "lon": "-76.9", "place_rank": 16,
+            "display_name": "North, Craven County, Carolina del Norte, Estados Unidos"}
+CANADA = {"lat": "61.06", "lon": "-107.99", "place_rank": 4, "display_name": "Canadá"}
+
+
+def test_geocodificacion_exige_coherencia_y_precision():
+    assert geo.elegir("departamento de San Martín, Mendoza", [PERU, MENDOZA])["lat"] == -33.08
+    assert geo.elegir("Gales del Norte", [CAROLINA]) is None
+    assert geo.elegir("Canadá", [CANADA]) is None                 # centro de un país: no dice dónde
+    assert geo.coherente("Tangshan, China", "Tangshan, Hebei, China")
+
+
+def test_cache_antigua_sin_controles_se_descarta(tmp_path):
+    c = tmp_path / "g.json"
+    c.write_text(json.dumps({"gales del norte": [34.7, -76.9], "arica": {"lat": -18.4, "lon": -70.3, "nombre": "Arica"}}))
+    g = geo.Geocodificador(cache=c)
+    assert "gales del norte" not in g.cache and g("Arica") == (-18.4, -70.3)
+
+
+def test_estado_que_no_describe_verificacion_se_normaliza():
+    assert criba.estado_valido("Estado") == "sin verificar"
+    assert criba.estado_valido("UK UFO Database") == "sin verificar"
+    assert criba.estado_valido("Departamento de Defensa de EE. UU. (DoD)") == "sin verificar"
+    assert criba.estado_valido("material oficial publicado por el Departamento de Defensa") .startswith("material oficial")
+    assert criba.estado_valido("explicado como bólido según el IMO").startswith("explicado")

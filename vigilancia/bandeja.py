@@ -101,22 +101,32 @@ def _palabras(t: str) -> set[str]:
     return {w for w in re.findall(r"[a-z0-9]{3,}", t) if w not in _VACIAS}
 
 
-def duplicado(it: dict, otros: list[dict], ahora: datetime, dias: int = 10) -> str:
-    """Título de una entrada reciente que cuenta lo mismo (mismas palabras clave), o ''.
+def _raices(t: str) -> set[str]:
+    """Palabras significativas en singular aproximado («fenómenos» → «fenomeno»)."""
+    return {re.sub(r"(es|s)$", "", w) if len(w) > 4 else w for w in _palabras(t)}
 
-    Varios medios replican la misma noticia con titulares distintos; dos
-    entradas cuyo título y lugar comparten al menos el 45 % de las palabras
-    significativas se tratan como el mismo caso.
+
+def duplicado(it: dict, otros: list[dict], ahora: datetime, dias: int = 10) -> str:
+    """Título de una entrada reciente que cuenta lo mismo, o ''.
+
+    Varios medios replican la misma noticia con titulares distintos. Se compara
+    título, lugar y resumen: si al menos la mitad de las palabras significativas
+    del texto más corto están en el otro, o los títulos comparten el 45 %, se
+    trata como el mismo caso.
     """
     lim = (ahora - timedelta(days=dias)).strftime(ISO)
-    a = _palabras(f"{it.get('titulo', '')} {it.get('lugar', '')}")
-    if len(a) < 3:
+    ta = _raices(f"{it.get('titulo', '')} {it.get('lugar', '')}")
+    a = ta | _raices(it.get("resumen", ""))
+    if len(ta) < 3:
         return ""
     for o in otros:
         if o.get("id") == it.get("id") or str(o.get("fechaPub", "")) < lim:
             continue
-        b = _palabras(f"{o.get('titulo', '')} {o.get('lugar', '')}")
-        if b and len(a & b) / len(a | b) >= 0.45:
+        tb = _raices(f"{o.get('titulo', '')} {o.get('lugar', '')}")
+        b = tb | _raices(o.get("resumen", ""))
+        if tb and len(ta & tb) / len(ta | tb) >= 0.45:
+            return o.get("titulo", "")
+        if min(len(a), len(b)) >= 8 and len(a & b) / min(len(a), len(b)) >= 0.5:
             return o.get("titulo", "")
     return ""
 

@@ -1,6 +1,6 @@
 {
  "nota": "Instantánea del feed de NEREO generada por la tarea de vigilancia.",
- "generado": "2026-12-28T13:57:01Z",
+ "generado": "2026-12-28T14:44:18Z",
  "zonas": [
   {
    "n": "Chile central y sur",
@@ -30,8 +30,8 @@
      "https://www.msn.com/en-us/news/other/new-jersey-ufo-sighting/vi-AA23GTf3"
     ]
    ],
-   "lat": 40.0757,
-   "lon": -74.4042,
+   "lat": null,
+   "lon": null,
    "descarte": [],
    "descarteRevisado": false,
    "por": "vigilancia-ia",
@@ -88,7 +88,7 @@
    "fechaPub": "2026-12-26T12:51:00Z",
    "creado": "2026-12-28T13:57:01Z",
    "clase": "prensa",
-   "estado": "estado · redacción automática",
+   "estado": "sin verificar · redacción automática",
    "agua": true,
    "fuente": "SBS News",
    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910509",
@@ -132,8 +132,8 @@
      "https://2634.com.ar/san-martin-extrano-avistamiento-de-luces-en-el-cielo/"
     ]
    ],
-   "lat": -6.4403,
-   "lon": -77.0856,
+   "lat": null,
+   "lon": null,
    "descarte": [],
    "descarteRevisado": false,
    "por": "vigilancia-ia",
@@ -156,7 +156,7 @@
    "fechaPub": "2026-12-25T23:51:00Z",
    "creado": "2026-12-28T13:57:01Z",
    "clase": "prensa",
-   "estado": "UK UFO Database · redacción automática",
+   "estado": "sin verificar · redacción automática",
    "agua": false,
    "fuente": "North Wales Live",
    "url": "https://www.dailypost.co.uk/news/north-wales-news/anglesey-disc-llandudno-orb-ufos-35084961",
@@ -166,8 +166,8 @@
      "https://www.dailypost.co.uk/news/north-wales-news/anglesey-disc-llandudno-orb-ufos-35084961"
     ]
    ],
-   "lat": 34.7406,
-   "lon": -76.9085,
+   "lat": null,
+   "lon": null,
    "descarte": [],
    "descarteRevisado": false,
    "por": "vigilancia-ia",
@@ -177,95 +177,6 @@
     "no_verificadas": []
    },
    "motivo": "Informa de casos concretos y recientes de avistamientos de objetos no identificados en el cielo.",
-   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
-   "rareza": "cielo",
-   "aprobado": "automático"
-  },
-  {
-   "id": "pentagono-revela-archivos-de-fenomenos-anomalos-no-20261225",
-   "titulo": "Pentágono revela archivos de fenómenos anómalos no identificados, incluyendo objeto sobre el Mar Amarillo",
-   "resumen": "El Departamento de Defensa de EE. UU. (DoD) ha liberado archivos sobre Fenómenos Anómalos No Identificados. Uno de los casos reportados es un objeto con forma de \"estrella hexagonal\" capturado sobre el Mar Amarillo, frente a la Península Coreana. El material fue grabado el 1 de enero del año pasado. La información proviene del DoD.",
-   "lugar": "Mar Amarillo, Península Coreana, Corea",
-   "fechaEvento": "",
-   "fechaPub": "2026-12-25T22:32:00Z",
-   "creado": "2026-12-28T13:57:01Z",
-   "clase": "oficial",
-   "estado": "Departamento de Defensa de EE. UU. (DoD) · redacción automática",
-   "agua": false,
-   "fuente": "en.fnnews.com",
-   "url": "https://en.fnnews.com/news/202612260501194257",
-   "enlaces": [
-    [
-     "Pentagon Unveils Unidentified Anomalous Phenomena Files, From West Sea Star to Transparent Target (en.fnnews.com)",
-     "https://en.fnnews.com/news/202612260501194257"
-    ]
-   ],
-   "lat": null,
-   "lon": null,
-   "descarte": [],
-   "descarteRevisado": false,
-   "por": "vigilancia-ia",
-   "motor": "ollama",
-   "modelo": "gemma4:e4b",
-   "verificacion": {
-    "no_verificadas": []
-   },
-   "motivo": "Publicación de material oficial sobre UAP/ovnis",
-   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
-   "rareza": "cielo",
-   "aprobado": "automático"
-  },
-  {
-   "id": "departamento-de-defensa-de-ee-uu-publica-materiale-20261225",
-   "titulo": "Departamento de Defensa de EE. UU. publica materiales desclasificados sobre fenómenos anómalos",
-   "resumen": "El Departamento de Defensa de EE. UU. ha liberado materiales desclasificados relacionados con fenómenos anómalos no identificados (UAP). Los documentos revelan casos como un objeto triangular negro en una zona montañosa y un objeto con forma de estrella sobre el Mar Amarillo, frente a la Península Coreana. Los materiales incluyen informes del FBI, grabaciones infrarrojas militares y reportes de astronautas. Aunque se detallan múltiples avistamientos, no se ha confirmado la identidad ni la significancia de los fenómenos reportados.",
-   "lugar": "Estados Unidos y Península Coreana",
-   "fechaEvento": "2026-12-25",
-   "fechaPub": "2026-12-25T16:01:00Z",
-   "creado": "2026-12-28T13:57:01Z",
-   "clase": "oficial",
-   "estado": "Estado · redacción automática",
-   "agua": false,
-   "fuente": "Asia Economy",
-   "url": "https://www.asiae.co.kr/en/article/2026122610033550405",
-   "enlaces": [
-    [
-     "U.S. Department of Defense Releases Declassified UAP Materials (Asia Economy)",
-     "https://www.asiae.co.kr/en/article/2026122610033550405"
-    ]
-   ],
-   "lat": null,
-   "lon": null,
-   "descarte": [
-    {
-     "tipo": "lanzamiento",
-     "detalle": "Long March 4B | Yaogan 56-04 to 09 (Long March 4B) despegó el día siguiente desde Jiuquan Satellite Launch Center, People's Republic of China, el 26-12-2026 a las 11:40 UTC. No se pudo comprobar si era visible desde el lugar del avistamiento, porque falta la coordenada del caso o la del sitio de lanzamiento. Ninguna fuente lo vincula con el avistamiento.",
-     "fuente": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/"
-    },
-    {
-     "tipo": "lanzamiento",
-     "detalle": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7) (Soyuz 2.1b Fregat) despegó el día siguiente desde Plesetsk Cosmodrome, Russian Federation, el 26-12-2026 a las 03:30 UTC. No se pudo comprobar si era visible desde el lugar del avistamiento, porque falta la coordenada del caso o la del sitio de lanzamiento. Ninguna fuente lo vincula con el avistamiento.",
-     "fuente": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/"
-    },
-    {
-     "tipo": "lanzamiento",
-     "detalle": "Long March 2C | Yaogan 51-01 to 03 (Long March 2C) despegó el día anterior desde Xichang Satellite Launch Center, People's Republic of China, el 24-12-2026 a las 14:27 UTC. No se pudo comprobar si era visible desde el lugar del avistamiento, porque falta la coordenada del caso o la del sitio de lanzamiento. Ninguna fuente lo vincula con el avistamiento.",
-     "fuente": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/"
-    },
-    {
-     "tipo": "meteoros",
-     "detalle": "El panorama de actividad de la American Meteor Society para la semana del 19 al 25 de diciembre de 2026 lista como activas: Anthelion (ANT) (máximo -, 30 km/s); Monocerotids (MON) (máximo Dec 10, 39 km/s); alpha Hydrids (AHY) (máximo Jan 04, 45 km/s); Geminids (GEM) (máximo Dec 14, 34 km/s); sigma Hydrids (HYD) (máximo Dec 07, 58 km/s); kappa Velids (KVE) (máximo Dec 26, 42 km/s); eta Hydrids (EHY) (máximo Dec 08, 61 km/s); Comae Berenicids (COM) (máximo Dec 19, 63 km/s); December chi Virginids (XVI) (máximo Dec 15, 68 km/s); December sigma Virginids (DSV) (máximo Dec 23, 66 km/s); Ursids (URS) (máximo Dec 22, 34 km/s); December alpha Bootids (DAB) (máximo Dec 14, 69 km/s). La coincidencia de calendario es real; que explique el caso depende de si el objeto se comportó como un meteoro.",
-     "fuente": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-19-25-2026/"
-    }
-   ],
-   "descarteRevisado": true,
-   "por": "vigilancia-ia",
-   "motor": "ollama",
-   "modelo": "gemma4:e4b",
-   "verificacion": {
-    "no_verificadas": []
-   },
-   "motivo": "Publicación de material oficial sobre UAP/ovnis",
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "rareza": "cielo",
    "aprobado": "automático"
