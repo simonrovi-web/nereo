@@ -5,8 +5,10 @@ name: NEREO · búsqueda con IA gratuita
 # abierto servido por Ollama (gemma4:e4b en CPU, el mismo del módulo ia/), cruza
 # cada candidato con los calendarios del descarte y lo deja en data/bandeja.json.
 #
-# Nada llega al visor desde aquí: los candidatos esperan en el issue con la
-# etiqueta «bandeja» hasta que el dueño del repo comenta /aprobar o /descartar
+# Lo que pasa todos los controles (redactado por el modelo, cifras comprobadas
+# contra la nota, menciona video o grabación) se publica solo en el panel
+# «ÚLTIMOS VIDEOS» del visor. Lo dudoso espera en el issue «bandeja» hasta que
+# el dueño comenta /aprobar o /descartar; lo publicado se quita con /retirar
 # (ver vigilancia-bandeja.yml). Todo es gratuito: Actions en un repo público,
 # modelo abierto y fuentes sin clave.
 on:
@@ -82,7 +84,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/bandeja.json data/descarte
+          git add data/bandeja.json data/recientes.json data/descarte
           if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
           git commit -m "vigilancia: búsqueda $(date -u +'%F %H:%M') UTC"
           git pull --rebase --autostash origin main
@@ -99,9 +101,20 @@ jobs:
           else
             gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/$num" -F body=@/tmp/bandeja.md > /dev/null
           fi
-          nuevos=$(python -c "import json; print(len(json.load(open('/tmp/buscar.json'))['agregadas']))")
-          if [ "$nuevos" -gt 0 ]; then
-            printf '@%s hay %s candidatos nuevos en la bandeja. Revisa la lista de arriba y comenta `/aprobar id` o `/descartar id`.\n' \
-              "${{ github.repository_owner }}" "$nuevos" > /tmp/aviso.md
+          python - "${{ github.repository_owner }}" > /tmp/aviso.md <<'PY'
+          import json, sys
+          r = json.load(open("/tmp/buscar.json"))
+          pub, pend = r["publicadas"], r["agregadas"]
+          if pub or pend:
+              print(f"@{sys.argv[1]} resultado de la búsqueda con IA gratuita:\n")
+          if pub:
+              print(f"**{len(pub)} publicados en ÚLTIMOS VIDEOS** (para quitar uno, comenta `/retirar id`):")
+              for p in pub:
+                  print(f"- `{p['id']}` · [{p['titulo']}]({p['url']})")
+              print()
+          if pend:
+              print(f"**{len(pend)} candidatos dudosos en espera.** Revisa la lista de arriba y comenta `/aprobar id` o `/descartar id`.")
+          PY
+          if [ -s /tmp/aviso.md ]; then
             gh api "repos/$GITHUB_REPOSITORY/issues/$num/comments" -F body=@/tmp/aviso.md > /dev/null
           fi

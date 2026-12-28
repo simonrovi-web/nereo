@@ -5,7 +5,7 @@
     python -m vigilancia feed                        revisa todo data/recientes.json sin escribirlo
     python -m vigilancia buscar                      busca notas nuevas y deja candidatos en la bandeja
     python -m vigilancia bandeja-md                  imprime la bandeja en Markdown (cuerpo del issue)
-    python -m vigilancia ordenes                     aplica /aprobar y /descartar de $NEREO_COMENTARIO
+    python -m vigilancia ordenes                     aplica /aprobar, /descartar y /retirar de $NEREO_COMENTARIO
     python -m vigilancia informe DIR                 escribe DIR/titulo.txt y DIR/cuerpo.md del informe semanal
 """
 from __future__ import annotations
@@ -86,9 +86,11 @@ def main(argv: list[str]) -> int:
         from . import bandeja
         r = bandeja.buscar()
         print(f"Motor: {r['motor']} · notas {r['notas']} · nuevas {r['nuevas']} · al modelo {r['al_modelo']} · "
-              f"a la bandeja {len(r['agregadas'])} · no pertinentes {r['rechazadas']} · caducadas {len(r['caducadas'])}")
+              f"publicadas {len(r['publicadas'])} · a la bandeja {len(r['agregadas'])} · no pertinentes {r['rechazadas']} · caducadas {len(r['caducadas'])}")
+        for i in r["publicadas"]:
+            print("  publicada:", i["id"])
         for i in r["agregadas"]:
-            print("  +", i)
+            print("  a revisión:", i)
         for e in r["errores"][:20]:
             print("  fuente con error:", e)
         Path(os.environ.get("NEREO_SALIDA", "/tmp/nereo-buscar.json")).write_text(json.dumps(r, ensure_ascii=False))
@@ -107,7 +109,8 @@ def main(argv: list[str]) -> int:
                 lineas.append(f"`/{o}` sin identificadores: no se hizo nada.")
                 continue
             r = bandeja.decidir(o, ids)
-            hecho = "publicados en el visor" if o == "aprobar" else "quitados de la bandeja"
+            hecho = {"aprobar": "publicados en el visor", "descartar": "quitados de la bandeja",
+                     "retirar": "retirados del visor"}[o]
             lineas.append(f"**/{o}** · {len(r['aplicados'])} {hecho}"
                           + (": " + ", ".join(f"`{i}`" for i in r["aplicados"]) if r["aplicados"] else "")
                           + (f" · no encontrados: {', '.join(f'`{i}`' for i in r['desconocidos'])}"

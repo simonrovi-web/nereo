@@ -138,12 +138,13 @@ class Geo:
 CAL = {"lanzamientos": {"lanzamientos": []}, "meteoros": {"lluvias": []}, "notas": []}
 
 
-def _buscar(tmp_path, monkeypatch, red):
+def _buscar(tmp_path, monkeypatch, red, auto=False):
     monkeypatch.setattr(criba, "_ollama", lambda nota, texto, sesion=None: red)
     bp, fp = tmp_path / "bandeja.json", tmp_path / "recientes.json"
     fp.write_text(json.dumps({"items": [], "zonas": [{"n": "Arizona", "km": 300, "lat": 33.4, "lon": -112}],
                               "alertas": []}))
-    r = bandeja.buscar(Sesion(), usar_modelo=True, ahora=AHORA, bandeja_p=bp, feed_p=fp, geo=Geo(), cal=CAL)
+    r = bandeja.buscar(Sesion(), usar_modelo=True, ahora=AHORA, bandeja_p=bp, feed_p=fp, geo=Geo(), cal=CAL,
+                       autopublicar=auto)
     return r, bp, fp
 
 
@@ -155,7 +156,8 @@ def test_buscar_deja_candidatos_en_la_bandeja_y_recuerda_lo_visto(tmp_path, monk
     assert it["por"] == "vigilancia-ia" and it["lat"] == 33.45 and it["fechaEvento"] == "2026-12-26"
     assert len(b["vistos"]) == r["nuevas"]
     assert json.loads(fp.read_text())["items"] == []           # nada llega al visor sin aprobar
-    r2 = bandeja.buscar(Sesion(), usar_modelo=True, ahora=AHORA, bandeja_p=bp, feed_p=fp, geo=Geo(), cal=CAL)
+    r2 = bandeja.buscar(Sesion(), usar_modelo=True, ahora=AHORA, bandeja_p=bp, feed_p=fp, geo=Geo(), cal=CAL,
+                        autopublicar=False)
     assert r2["nuevas"] == 0                                   # no reprocesa lo ya visto
 
 
@@ -174,9 +176,39 @@ def test_aprobar_publica_en_el_feed_y_descartar_quita(tmp_path, monkeypatch):
     assert d["aplicados"] == []
 
 
+LARGO = "Decenas de vecinos de Phoenix filmaron 5 luces que cruzaron el cielo el sábado por la noche, según el medio local."
+
+
+def test_autopublica_lo_que_pasa_los_controles_y_se_puede_retirar(tmp_path, monkeypatch):
+    r, bp, fp = _buscar(tmp_path, monkeypatch, _red(resumen=LARGO), auto=True)
+    feed = json.loads(fp.read_text())
+    assert len(r["publicadas"]) == 1 and r["agregadas"] == []
+    it = feed["items"][0]
+    assert it["aprobado"] == "automático" and "redacción automática" in it["estado"]
+    assert json.loads(bp.read_text())["pendientes"] == []
+    d = bandeja.decidir("retirar", [it["id"]], ahora=AHORA, bandeja_p=bp, feed_p=fp)
+    assert d["aplicados"] == [it["id"]] and json.loads(fp.read_text())["items"] == []
+
+
+def test_cifra_no_verificada_va_a_la_bandeja(tmp_path, monkeypatch):
+    r, bp, fp = _buscar(tmp_path, monkeypatch, _red(resumen=LARGO.replace("5 luces", "300 luces")), auto=True)
+    assert r["publicadas"] == [] and len(r["agregadas"]) == 1
+    assert "cifras" in json.loads(bp.read_text())["pendientes"][0]["espera"]
+
+
+def test_autopublicable_exige_modelo_y_video():
+    it = {"motor": "ollama", "verificacion": {"no_verificadas": []}, "titulo": "Luces sobre Phoenix en el cielo",
+          "resumen": LARGO}
+    assert bandeja.autopublicable(it, "residents filmed lights")[0]
+    assert not bandeja.autopublicable(it, "residents saw lights")[0]
+    assert not bandeja.autopublicable({**it, "motor": "plantilla"}, "filmed")[0]
+    assert not bandeja.autopublicable({**it, "rareza": "montaje", "estado": "sin verificar"}, "video")[0]
+
+
 def test_interpretar_comentario():
-    o = bandeja.interpretar_comentario("Gracias\n/aprobar `caso-uno-20261227` caso-dos-20261227\n/descartar todo")
-    assert o == [("aprobar", ["caso-uno-20261227", "caso-dos-20261227"]), ("descartar", ["todo"])]
+    o = bandeja.interpretar_comentario("Gracias\n/aprobar `caso-uno-20261227` caso-dos-20261227\n/descartar todo\n/retirar x-y-z")
+    assert o == [("aprobar", ["caso-uno-20261227", "caso-dos-20261227"]), ("descartar", ["todo"]),
+                 ("retirar", ["x-y-z"])]
 
 
 def test_markdown_bandeja_lista_ids_y_avisa_cifras(tmp_path, monkeypatch):

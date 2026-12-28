@@ -6,7 +6,9 @@ data/bandeja.json guarda:
   gastar el modelo en ellas.
 - `historial`: las últimas decisiones, para la bitácora.
 
-Nada pasa a data/recientes.json sin una orden /aprobar del dueño del repo.
+Un candidato se publica solo en data/recientes.json (panel «ÚLTIMOS VIDEOS»)
+si pasa todos los controles de `autopublicable`; el resto espera una orden
+/aprobar del dueño del repo. Cualquier entrada publicada se retira con /retirar.
 """
 from __future__ import annotations
 
@@ -69,6 +71,32 @@ def _ya_conocida(nota: dict, feed: dict, bandeja: dict) -> bool:
 
 
 # ─────────────────────────────────────────────────────────────── buscar
+_VIDEO = re.compile(r"v[ií]deo|grab|film|footage|clip|c[aá]mara|camera|captad|captur|recorded|timelapse", re.I)
+
+
+def autopublicable(it: dict, texto: str) -> tuple[bool, str]:
+    """¿Puede publicarse sin revisión? Devuelve (sí/no, motivo si no)."""
+    if it.get("motor") != "ollama":
+        return False, "redactado sin modelo"
+    if it.get("verificacion", {}).get("no_verificadas"):
+        return False, "cifras que no aparecen en la nota"
+    if it.get("rareza") == "montaje" and "desment" not in (it.get("estado") or "").lower() \
+            and "falso" not in (it.get("estado") or "").lower():
+        return False, "posible montaje sin desmentido atribuido"
+    if not _VIDEO.search(f"{it.get('titulo', '')} {texto}"):
+        return False, "la nota no menciona video ni grabación"
+    if len(it.get("titulo", "")) < 20 or len(it.get("resumen", "")) < 80:
+        return False, "redacción demasiado breve"
+    return True, ""
+
+
+def _publicar(feed: dict, nuevos: list[dict], ahora: datetime):
+    ids = {i["id"] for i in nuevos}
+    feed["items"] = [x for x in feed["items"] if x.get("id") not in ids] + nuevos
+    feed["items"].sort(key=lambda x: str(x.get("fechaPub", "")), reverse=True)
+    feed["items"] = feed["items"][:CFG.max_feed]
+    feed["alertas"] = oleadas.fusionar(feed["alertas"], oleadas.detectar(feed["items"], ahora), ahora)
+    feed["generado"] = ahora.strftime(ISO)
 def entrada(nota: dict, red: dict, lat, lon, desc: dict, ahora: datetime) -> dict:
     """Arma una entrada con el esquema del feed a partir de la nota y su redacción."""
     fpub = nota.get("fechaPub") or ahora.strftime(ISO)
@@ -93,8 +121,9 @@ def entrada(nota: dict, red: dict, lat, lon, desc: dict, ahora: datetime) -> dic
 
 
 def buscar(sesion=None, usar_modelo: bool | None = None, ahora: datetime | None = None,
-           bandeja_p: Path | None = None, feed_p: Path | None = None, geo=None, cal=None) -> dict:
-    """Recolecta, criba, redacta y deja los candidatos pertinentes en la bandeja."""
+           bandeja_p: Path | None = None, feed_p: Path | None = None, geo=None, cal=None,
+           autopublicar: bool | None = None) -> dict:
+    """Recolecta, criba y redacta; publica lo que pasa los controles y deja el resto en la bandeja."""
     from . import descarte as _desc
     from .geo import Geocodificador
     ahora = ahora or _ahora()
@@ -107,7 +136,8 @@ def buscar(sesion=None, usar_modelo: bool | None = None, ahora: datetime | None 
     geo = geo or Geocodificador(sesion)
     cal = cal if cal is not None else (_desc.calendarios(ahora.date()) if elegidas else None)
 
-    agregadas, rechazadas = [], 0
+    autopublicar = CFG.autopublicar if autopublicar is None else autopublicar
+    agregadas, publicadas, rechazadas = [], [], 0
     hoy = ahora.strftime("%Y-%m-%d")
     for n in nuevas:                                    # todo lo visto se recuerda, pase o no
         bandeja["vistos"][n["clave"]] = hoy
@@ -121,10 +151,19 @@ def buscar(sesion=None, usar_modelo: bool | None = None, ahora: datetime | None 
         desc = _desc.revisar(cal, red.get("fechaEvento"), None, lat, lon, red.get("rareza") or None) if cal \
             else {"descarte": [], "descarteRevisado": False}
         it = entrada(n, red, lat, lon, desc, ahora)
-        if any(p["id"] == it["id"] for p in bandeja["pendientes"]) or any(i["id"] == it["id"] for i in feed["items"]):
+        if any(x["id"] == it["id"] for x in bandeja["pendientes"] + feed["items"] + publicadas):
             continue
-        bandeja["pendientes"].append(it)
-        agregadas.append(it["id"])
+        ok, motivo = autopublicable(it, texto) if autopublicar else (False, "publicación automática apagada")
+        if ok and len(publicadas) < CFG.max_auto:
+            it["aprobado"] = "automático"
+            it["estado"] = it["estado"] + " · redacción automática"
+            publicadas.append(it)
+            bandeja["historial"].append({"id": it["id"], "decision": "publicada automáticamente",
+                                         "cuando": ahora.strftime(ISO)})
+        else:
+            it["espera"] = motivo or "tope de publicaciones automáticas por ejecución"
+            bandeja["pendientes"].append(it)
+            agregadas.append(it["id"])
 
     # caducidad de pendientes sin revisar y poda de la memoria
     lim_p = (ahora - timedelta(days=CFG.dias_bandeja)).strftime(ISO)
@@ -137,21 +176,25 @@ def buscar(sesion=None, usar_modelo: bool | None = None, ahora: datetime | None 
     bandeja["historial"] = bandeja["historial"][-200:]
     bandeja["generado"] = ahora.strftime(ISO)
     _escribir(bandeja_p or CFG.bandeja, bandeja)
+    if publicadas:
+        _publicar(feed, publicadas, ahora)
+        _escribir(feed_p or CFG.recientes, feed)
     try:
         geo.guardar()
     except Exception:                                    # noqa: BLE001
         pass
     return {"notas": len(notas), "nuevas": len(nuevas), "al_modelo": len(elegidas), "agregadas": agregadas,
+            "publicadas": [{"id": i["id"], "titulo": i["titulo"], "url": i["url"]} for i in publicadas],
             "rechazadas": rechazadas, "caducadas": caducadas, "errores": errores,
             "motor": "ollama" if usar_modelo else "plantilla"}
 
 
 # ─────────────────────────────────────────────────────────────── decidir
 def interpretar_comentario(texto: str) -> list[tuple[str, list[str]]]:
-    """Órdenes '/aprobar id1 id2', '/aprobar todo', '/descartar id' (una por línea)."""
+    """Órdenes '/aprobar id1 id2', '/aprobar todo', '/descartar id', '/retirar id' (una por línea)."""
     out = []
     for linea in (texto or "").splitlines():
-        m = re.match(r"\s*/(aprobar|descartar)\b(.*)", linea, re.I)
+        m = re.match(r"\s*/(aprobar|descartar|retirar)\b(.*)", linea, re.I)
         if m:
             ids = re.findall(r"[a-z0-9][a-z0-9-]{2,80}", m.group(2).lower().replace("`", " "))
             out.append((m.group(1).lower(), ids))
@@ -162,6 +205,18 @@ def decidir(orden: str, ids: list[str], ahora: datetime | None = None,
             bandeja_p: Path | None = None, feed_p: Path | None = None) -> dict:
     ahora = ahora or _ahora()
     bandeja, feed = leer_bandeja(bandeja_p), leer_feed(feed_p)
+    if orden == "retirar":                          # quita del visor entradas ya publicadas
+        quitar = [i for i in ids if any(x.get("id") == i for x in feed["items"])]
+        feed["items"] = [x for x in feed["items"] if x.get("id") not in quitar]
+        for i in quitar:
+            bandeja["historial"].append({"id": i, "decision": "retirada", "cuando": ahora.strftime(ISO)})
+        if quitar:
+            feed["alertas"] = oleadas.fusionar(feed["alertas"], oleadas.detectar(feed["items"], ahora), ahora)
+            feed["generado"] = ahora.strftime(ISO)
+            _escribir(feed_p or CFG.recientes, feed)
+        _escribir(bandeja_p or CFG.bandeja, bandeja)
+        return {"orden": orden, "aplicados": quitar, "desconocidos": [i for i in ids if i not in quitar],
+                "quedan": len(bandeja["pendientes"])}
     pend = {p["id"]: p for p in bandeja["pendientes"]}
     sel = list(pend) if ids == ["todo"] or ids == ["todos"] else [i for i in ids if i in pend]
     desconocidos = [i for i in ids if i not in pend and i not in ("todo", "todos")]
@@ -174,10 +229,7 @@ def decidir(orden: str, ids: list[str], ahora: datetime | None = None,
     bandeja["pendientes"] = list(pend.values())
     bandeja["historial"] = bandeja["historial"][-200:]
     if orden == "aprobar" and sel:
-        feed["items"].sort(key=lambda x: str(x.get("fechaPub", "")), reverse=True)
-        feed["items"] = feed["items"][:CFG.max_feed]
-        feed["alertas"] = oleadas.fusionar(feed["alertas"], oleadas.detectar(feed["items"], ahora), ahora)
-        feed["generado"] = ahora.strftime(ISO)
+        _publicar(feed, [], ahora)
         _escribir(feed_p or CFG.recientes, feed)
     _escribir(bandeja_p or CFG.bandeja, bandeja)
     return {"orden": orden, "aplicados": sel, "desconocidos": desconocidos, "quedan": len(bandeja["pendientes"])}
@@ -193,8 +245,9 @@ def markdown_bandeja(bandeja: dict, limite: int = 60000) -> str:
     p = sorted(bandeja["pendientes"], key=lambda x: x.get("fechaPub", ""), reverse=True)
     cab = [f"**Bandeja de revisión del feed de NEREO** · {len(p)} pendientes · actualizada {bandeja.get('generado', '')}",
            "",
-           "Para publicar en el visor, comenta `/aprobar id1 id2` (o `/aprobar todo`). "
-           "Para quitar de la bandeja, `/descartar id1 id2`. Solo cuentan los comentarios del dueño del repositorio.",
+           "La IA publica sola en «ÚLTIMOS VIDEOS» los casos que pasan todos los controles; aquí quedan los dudosos. "
+           "Para publicarlos, comenta `/aprobar id1 id2` (o `/aprobar todo`); para quitarlos, `/descartar id1`. "
+           "Para retirar del visor algo ya publicado, `/retirar id`. Solo cuentan los comentarios del dueño del repositorio.",
            "",
            "> Redacción automática con un modelo abierto a partir de una sola nota. Revisa la nota original antes "
            "de aprobar: un registro difundido no es un hecho verificado.", ""]
@@ -213,7 +266,8 @@ def markdown_bandeja(bandeja: dict, limite: int = 60000) -> str:
              + ("" if it.get("lat") is not None else " · sin coordenadas"),
              f"Qué: {_corta(it['resumen'], 700)}",
              f"Estado: {it['estado']} · Descarte: {desc}",
-             f"Motor: {it.get('motor')}" + (f" ({it['modelo']})" if it.get("modelo") else ""),
+             f"Motor: {it.get('motor')}" + (f" ({it['modelo']})" if it.get("modelo") else "")
+             + (f" · En espera porque: {it['espera']}" if it.get("espera") else ""),
              ]
         if nv:
             b.append(f"⚠️ Cifras que no aparecen en la nota: {', '.join(nv)}")

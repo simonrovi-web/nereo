@@ -71,6 +71,11 @@ class Config:
     dias_vistos: int = _env("DIAS_VISTOS", 45)           # memoria de notas ya procesadas
     http_timeout: int = _env("HTTP_TIMEOUT", 25)
 
+    # Publicación automática en «ÚLTIMOS VIDEOS» de los candidatos que pasan
+    # todos los controles (ver bandeja.autopublicable). El resto espera revisión.
+    autopublicar: bool = _env("AUTOPUBLICAR", True)
+    max_auto: int = _env("MAX_AUTO", 8)                  # tope por ejecución
+
     nominatim: str = _env("NOMINATIM", "https://nominatim.openstreetmap.org/search")
 
     # oleadas: al menos N registros a menos de X km entre sí en H horas

@@ -24,19 +24,24 @@ Google News / Bing News (RSS) ──▶ criba por palabras clave ──▶ gemma
                                                                           │
                      Nominatim (coordenadas aproximadas) + descarte ◀─────┘
                                           │
-                               data/bandeja.json ──▶ issue «bandeja» (aviso por correo)
+          pasa todos los controles ──▶ se publica solo en «ÚLTIMOS VIDEOS»
+          dudoso ──▶ data/bandeja.json ──▶ issue «bandeja» (aviso por correo)
                                           │
-                     el dueño comenta /aprobar id  o  /descartar id
+              el dueño comenta /aprobar id, /descartar id o /retirar id
                                           │
                      data/recientes.json ──▶ oleadas ──▶ GitHub Pages (visor)
                                           │
                      lunes: informe semanal ──▶ issue «informe» (correo)
 ```
 
-- **Nada se publica solo.** El modelo es pequeño: redacta a partir de una única
-  nota, marca todo «sin verificar» salvo que la nota atribuya una explicación a
-  alguien con nombre, y cada cifra que no aparece en la nota se muestra con ⚠️ en
-  la bandeja.
+- **Publicación automática con controles.** Una entrada se publica sola en
+  «ÚLTIMOS VIDEOS» solo si la redactó el modelo (no la plantilla), todas sus
+  cifras aparecen en la nota, la nota menciona video o grabación, la redacción
+  no es trivial y, si es un posible montaje, hay un desmentido atribuido. Como
+  mucho 8 por ejecución. Sale marcada «redacción automática» y se retira con
+  `/retirar id`. Lo que no pasa queda en la bandeja con el motivo, y las cifras
+  dudosas se muestran con ⚠️. `NEREO_AUTOPUBLICAR=0` apaga la publicación
+  automática.
 - **Sin Ollama no se cae.** Si el modelo no arranca, la criba sigue por palabras
   clave y el candidato conserva el titular original, marcado `motor: plantilla`.
 - **Memoria de lo visto.** Cada nota procesada deja su huella en
@@ -103,7 +108,7 @@ python -m vigilancia buscar                   # busca y deja candidatos en data/
 python -m vigilancia bandeja-md               # la bandeja en Markdown
 NEREO_COMENTARIO="/aprobar id" python -m vigilancia ordenes
 python -m vigilancia informe /tmp/informe     # titulo.txt y cuerpo.md del informe semanal
-python -m pytest -q vigilancia/tests          # 70 pruebas, todas sin red
+python -m pytest -q vigilancia/tests          # 73 pruebas, todas sin red
 ```
 
 Para usar el modelo en local: `ollama pull gemma4:e4b && ollama serve`. Sin
@@ -114,7 +119,7 @@ Workflows:
 | Archivo | Cuándo | Qué hace |
 |---|---|---|
 | `vigilancia-busqueda.yml` | 08:17 y 20:17 (Chile, verano) | busca, redacta y actualiza el issue «bandeja» |
-| `vigilancia-bandeja.yml` | al comentar en el issue «bandeja» | aplica `/aprobar` y `/descartar` del dueño y publica |
+| `vigilancia-bandeja.yml` | al comentar en el issue «bandeja» | aplica `/aprobar`, `/descartar` y `/retirar` del dueño |
 | `vigilancia-informe.yml` | lunes 07:57 (Chile, verano) | abre el issue «informe» con el resumen semanal |
 | `vigilancia-descarte.yml` | a diario | refresca la caché de calendarios |
 
