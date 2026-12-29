@@ -1,6 +1,6 @@
 {
  "nota": "Instantánea del feed de NEREO generada por la tarea de vigilancia.",
- "generado": "2026-12-28T14:44:18Z",
+ "generado": "2026-12-29T05:22:12Z",
  "zonas": [
   {
    "n": "Chile central y sur",
@@ -11,6 +11,108 @@
  ],
  "alertas": [],
  "items": [
+  {
+   "id": "video-desclasificado-del-pentagono-muestra-esfera-20261228",
+   "titulo": "Video desclasificado del Pentágono muestra esfera negra desvaneciéndose sobre el Pacífico",
+   "resumen": "Archivos desclasificados del Pentágono revelan material misterioso de un objeto esférico no identificado que se desvanece sobre el Pacífico. El video, desclasificado en 2026, intensifica la intriga pública sobre encuentros militares UAP. No se ha establecido la naturaleza del objeto.",
+   "lugar": "Pacífico",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-28T14:24:00Z",
+   "creado": "2026-12-29T04:42:10Z",
+   "clase": "oficial",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "The Unseen Realm on MSN",
+   "url": "https://www.msn.com/en-us/lifestyle/other/declassified-2026-pentagon-video-shows-a-black-sphere-vanish-over-the-pacific/vi-AA2kvish",
+   "enlaces": [
+    [
+     "Declassified 2026 Pentagon video shows a black sphere vanish over the Pacific (The Unseen Realm on MSN)",
+     "https://www.msn.com/en-us/lifestyle/other/declassified-2026-pentagon-video-shows-a-black-sphere-vanish-over-the-pacific/vi-AA2kvish"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Publicación de material oficial sobre UAP/ovnis",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "meteoro-brillante-ilumina-cielos-sobre-el-oeste-de-20261228",
+   "titulo": "Meteoro brillante ilumina cielos sobre el oeste de Washington",
+   "resumen": "Un meteoro brillante fue visto sobre King County, en el oeste de Washington. Este evento, reportado por residentes locales, forma parte de una serie de avistamientos. El material fue captado en cámara. No se ha establecido la causa del fenómeno.",
+   "lugar": "King County, Western Washington",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-28T08:41:00Z",
+   "creado": "2026-12-29T04:42:10Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "KIRO 7 News Seattle",
+   "url": "https://www.kiro7.com/news/local/caught-camera-bright-meteor-lights-up-skies-over-western-washington/BU5TXKUIIZC3XO7E7V2HNJO23U/",
+   "enlaces": [
+    [
+     "Caught on camera: Bright meteor lights up skies over Western Washington (KIRO 7 News Seattle)",
+     "https://www.kiro7.com/news/local/caught-camera-bright-meteor-lights-up-skies-over-western-washington/BU5TXKUIIZC3XO7E7V2HNJO23U/"
+    ]
+   ],
+   "lat": 47.6451,
+   "lon": -122.3205,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "avistamiento de luces u objetos no identificados en el cielo",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "paises-bajos-cierra-el-aeropuerto-de-eindhoven-tra-20261227",
+   "titulo": "Países Bajos cierra el aeropuerto de Eindhoven tras imágenes de drones",
+   "resumen": "El aeropuerto de Eindhoven en Países Bajos fue cerrado. La decisión se tomó después de que se publicaran imágenes capturadas por drones. La nota no especifica la naturaleza de las imágenes ni la causa exacta del cierre.",
+   "lugar": "Eindhoven, Países Bajos",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-27T23:22:47Z",
+   "creado": "2026-12-29T04:42:10Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "Bota Sot",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZlpEZEZkTS1sQ1hFdUtPaUZ0WjltLTliLVdPNkJEY2pkLVRaWVNRRDFvTFBDOG9JdXpCQWtObklMU3pPRkRqLW5Kc1ZHT3daRExMOEpnaTdkUTV1SWtjTUI5M1VvcFhnQTBOejNGZ0l0NVZ0S1dmTkVlNWFObXY2Q2RXbWVOclJNOGRrSUF4aG1kVGR3YjhQakhmZzh0aTZBMC1wQXlDVUNGSFhOTXY4R3d3?oc=5",
+   "enlaces": [
+    [
+     "Netherlands closes Eindhoven airport after drone footage (Bota Sot)",
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZlpEZEZkTS1sQ1hFdUtPaUZ0WjltLTliLVdPNkJEY2pkLVRaWVNRRDFvTFBDOG9JdXpCQWtObklMU3pPRkRqLW5Kc1ZHT3daRExMOEpnaTdkUTV1SWtjTUI5M1VvcFhnQTBOejNGZ0l0NVZ0S1dmTkVlNWFObXY2Q2RXbWVOclJNOGRrSUF4aG1kVGR3YjhQakhmZzh0aTZBMC1wQXlDVUNGSFhOTXY4R3d3?oc=5"
+    ]
+   ],
+   "lat": 51.4393,
+   "lon": 5.4786,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Incursión de drones no identificados (o material relacionado con ellos) que causa un evento concreto.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
   {
    "id": "reporte-de-avistamientos-de-uap-y-drones-en-nueva-20261227",
    "titulo": "Reporte de avistamientos de UAP y drones en Nueva Jersey",
@@ -41,6 +143,40 @@
     "no_verificadas": []
    },
    "motivo": "Avistamiento de luces u objetos no identificados en el cielo",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "la-luz-extrana-en-san-martin-es-identificada-como-20261227",
+   "titulo": "La luz extraña en San Martín es identificada como la Estación Espacial Internacional",
+   "resumen": "Un video viral captó una luz misteriosa en el cielo de San Martín el 25 de diciembre. El licenciado Walter Elías, asesor del Centro de Identificación Aeroespacial de la Fuerza Aérea Argentina, analizó las imágenes. Determinó que el fenómeno es compatible con el paso visible de la Estación Espacial Internacional (ISS). El especialista aguarda confirmar la hora exacta y la orientación en la que fue tomado el video para dar un cierre definitivo al caso.",
+   "lugar": "San Martín, Mendoza, Argentina",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-27T13:57:00Z",
+   "creado": "2026-12-29T04:42:10Z",
+   "clase": "prensa",
+   "estado": "explicado de forma preliminar como el paso de la Estación Espacial Internacional según Walter Elías, asesor del Centro de Identificación Aeroespacial de la Fuerza Aérea Argentina, que aún debe confirmar la hora y la orientación del video · redacción automática",
+   "agua": true,
+   "fuente": "2634.com.ar",
+   "url": "https://www.2634.com.ar/la-luz-extrana-en-el-cielo-de-san-martin-seria-la-estacion-espacial-internacional/",
+   "enlaces": [
+    [
+     "La \"luz extraña\" en el cielo de San Martín sería la Estación Espacial Internacional (2634.com.ar)",
+     "https://www.2634.com.ar/la-luz-extrana-en-el-cielo-de-san-martin-seria-la-estacion-espacial-internacional/"
+    ]
+   ],
+   "lat": -33.0804,
+   "lon": -68.4705,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Desmentido de video viral de fenómeno en el cielo",
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "rareza": "cielo",
    "aprobado": "automático"
@@ -109,40 +245,6 @@
     "no_verificadas": []
    },
    "motivo": "Publicación de material oficial sobre UAP/ovnis",
-   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
-   "rareza": "cielo",
-   "aprobado": "automático"
-  },
-  {
-   "id": "avistamiento-de-destellos-luminosos-en-san-martin-20261226",
-   "titulo": "Avistamiento de destellos luminosos en San Martín, Mendoza",
-   "resumen": "Un video grabado en San Martín, Mendoza, durante la noche del 25 de diciembre, muestra destellos y puntos luminosos aislados. Estos objetos cambian de intensidad y dejan trazos breves cerca de un techo. El registro alimenta consultas vecinales sobre posibles fenómenos aéreos no identificados. No existen confirmaciones oficiales ni reportes coincidentes en la fecha y localidad.",
-   "lugar": "departamento de San Martín, Mendoza",
-   "fechaEvento": "",
-   "fechaPub": "2026-12-26T07:52:00Z",
-   "creado": "2026-12-28T13:57:01Z",
-   "clase": "prensa",
-   "estado": "sin verificar · redacción automática",
-   "agua": false,
-   "fuente": "2634.com.ar",
-   "url": "https://2634.com.ar/san-martin-extrano-avistamiento-de-luces-en-el-cielo/",
-   "enlaces": [
-    [
-     "San Martín: Extraño avistamiento de luces en el cielo (2634.com.ar)",
-     "https://2634.com.ar/san-martin-extrano-avistamiento-de-luces-en-el-cielo/"
-    ]
-   ],
-   "lat": null,
-   "lon": null,
-   "descarte": [],
-   "descarteRevisado": false,
-   "por": "vigilancia-ia",
-   "motor": "ollama",
-   "modelo": "gemma4:e4b",
-   "verificacion": {
-    "no_verificadas": []
-   },
-   "motivo": "Avistamiento de luces u objetos no identificados en el cielo",
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "rareza": "cielo",
    "aprobado": "automático"
@@ -2296,169 +2398,6 @@
    "resumen": "Un pilar solar —una columna de luz vertical sobre el sol— quedó registrado en zonas altas cubiertas de nieve de la provincia de Afyonkarahisar, en el oeste de Turquía. Lo publicó el diario local Yeni Birlik el 14 de diciembre a las 13:35 hora de Turquía (10:35 UTC), con video en la propia página. Las imágenes las obtuvo Hakan Yılmaz, investigador de la Dirección de Prensa, Publicación y Relaciones Públicas de la Universidad Afyon Kocatepe. La explicación que ofrece el texto es la habitual para el fenómeno: la luz del sol reflejada por pequeños cristales de hielo suspendidos en el aire frío. Conviene ser estricto con la atribución, porque es el punto débil del caso: esa explicación la da el propio medio y no se cita a ningún meteorólogo, al Servicio Meteorológico de Turquía ni a ningún otro especialista. Quedan sin establecer la fecha y la hora de la observación, que la página no indica en ningún momento, el punto exacto dentro de la provincia, la duración del fenómeno y la del video, y las condiciones de temperatura y humedad que lo habrían producido. Por tratarse de un fenómeno óptico atmosférico identificado como pilar solar, y no de una luz sin identificar, no se cruzó con los calendarios de lanzamientos, reentradas ni lluvias de meteoros. Las coordenadas corresponden a la ciudad de Afyonkarahisar de manera aproximada, porque la fuente solo nombra la provincia y «zonas altas nevadas».",
    "titulo": "Un pilar solar sobre las alturas nevadas de Afyonkarahisar, en Turquía, filmado por un investigador de la universidad local",
    "url": "https://www.gazetebirlik.com/yerel-haberler/afyonkarahisarda-gunes-sutunu-goruntulendi/1128609"
-  },
-  {
-   "id": "cielo-hawai-espiral-20261211",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-18T07:00:00Z",
-   "descarte": [
-    {
-     "detalle": "La coincidencia es real y es la explicación del caso: un Falcon 9 despegó de la Base de la Fuerza Espacial de Vandenberg, en California, a las seis de la tarde hora del Pacífico del 10 de diciembre, las cuatro de la madrugada del 11 en Hawái, y la espiral se vio poco antes de las seis de esa misma madrugada. La fuente no publica la designación de la misión.",
-     "fuente": "https://www.hawaiinewsnow.com/2026/12/12/blue-spiral-lights-up-hawaii-sky-heres-what-caused-it/",
-     "tipo": "lanzamiento"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "Is it an alien? Is it AI? No, here's what these real images of an otherworldly sky spiral actually depict (Digital Camera World, 17 dic): los fotógrafos del observatorio, la altura del vaciado y la explicación de O'Meara",
-     "https://www.digitalcameraworld.com/photography/astrophotography/is-it-a-ufo-is-it-ai-no-this-is-what-these-real-photos-of-this-otherworldly-phenomenon-actually-show"
-    ],
-    [
-     "Giant SpaceX Swirl Appears in the Skies Above Hawaii (PetaPixel, 15 dic; no consultado en esta ejecución)",
-     "https://petapixel.com/2026/12/15/giant-spacex-swirl-appears-in-the-skies-above-hawaii/"
-    ],
-    [
-     "La SPMN del CSIC atribuye el bólido que iluminó el cielo de Galicia a la reentrada de la segunda fase de un cohete chino (entrada previa del feed, otro fenómeno luminoso de origen espacial)",
-     "https://www.elimparcial.es/noticia/305362/sociedad/el-bolido-que-ilumino-el-cielo-de-galicia-no-era-un-meteorito-sino-un-cohete-chino.html"
-    ]
-   ],
-   "estado": "explicado por John O'Meara, del observatorio W. M. Keck, como el combustible sobrante vaciado por la etapa superior en rotación de un Falcon 9, congelado en cristales de hielo que dispersan la luz solar",
-   "fechaEvento": "2026-12-11",
-   "fechaPub": "2026-12-12T03:58:00Z",
-   "fuente": "Hawaii News Now, con la explicación de John O'Meara, del observatorio W. M. Keck · Digital Camera World (17 dic), con las fotografías acreditadas a Michael Dayawon, Sarah Anderson y Matt Doloff, del propio observatorio",
-   "lat": 21.3069,
-   "lon": -157.8583,
-   "lugar": "Islas de Oahu y Maui, Hawái, Estados Unidos (puntos no precisados por las fuentes)",
-   "por": "tarea",
-   "rareza": "cielo",
-   "resumen": "Una espiral azul luminosa apareció en el cielo de Hawái en la madrugada del viernes 11 de diciembre de 2026, poco antes de las seis de la mañana hora local, y quedó registrada en fotografías y videos desde Oahu y Maui. Hawaii News Now publicó el caso ese mismo 11 de diciembre a las 17:58 hora de Hawái (03:58 UTC del 12) con la explicación que da nombre al fenómeno: John O'Meara, del observatorio W. M. Keck, atribuyó la espiral a la etapa superior en rotación de un cohete Falcon 9 que vaciaba el combustible sobrante, el cual se congela en cristales de hielo a esa altura y dispersa la luz del Sol. El cohete había despegado de la Base de la Fuerza Espacial de Vandenberg, en California, a las seis de la tarde hora del Pacífico, las cuatro de la madrugada en Hawái. El caso volvió a circular el 17 de diciembre, cuando Digital Camera World publicó a las 12:21 UTC una nota con las imágenes acreditadas a personal del propio observatorio —Michael Dayawon, Sarah Anderson y Matt Doloff, que las tomaron con teléfonos móviles— y con la precisión técnica de que el vaciado ocurrió a unos 150 millas de altura, en la termosfera, y de que el color azul proviene de la luz solar dispersada por el hielo. Conviene anotar las discrepancias y los vacíos: Hawaii News Now presenta a O'Meara como subdirector del observatorio y Digital Camera World como su científico jefe; ninguna de las dos coberturas consultadas identifica a quien grabó los videos ni enlaza un clip concreto, de modo que el registro acreditado son fotografías; y no se da la designación de la misión del Falcon 9 ni la hora exacta de la observación más allá de «poco antes de las seis». No se trata de un avistamiento anómalo: la explicación institucional es la del propio observatorio. Las coordenadas corresponden a Honolulu de manera aproximada, porque las imágenes se tomaron en al menos dos islas y la fuente no da un punto.",
-   "titulo": "Una espiral azul sobre Hawái, fotografiada por personal del observatorio Keck, se explica como el vaciado de combustible de un Falcon 9",
-   "url": "https://www.hawaiinewsnow.com/2026/12/12/blue-spiral-lights-up-hawaii-sky-heres-what-caused-it/"
-  },
-  {
-   "id": "pursue-release-09-20261211",
-   "agua": false,
-   "clase": "oficial",
-   "creado": "2026-12-16T22:55:00Z",
-   "descarte": [],
-   "descarteRevisado": false,
-   "enlaces": [
-    [
-     "Comunicado oficial: Department of War Publishes Ninth Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO (no pudo abrirse desde esta ejecución)",
-     "https://www.war.gov/News/Releases/Release/Article/4673706/department-of-war-publishes-ninth-release-of-unidentified-anomalous-phenomena-f/"
-    ],
-    [
-     "What Does the Ninth PURSUE Release Reveal About Declassified UAP Encounters? (New Space Economy, 11 dic; no consultado en esta ejecución)",
-     "https://newspaceeconomy.ca/2026/12/11/what-does-the-ninth-pursue-release-reveal-about-declassified-uap-encounters/"
-    ],
-    [
-     "Octava entrega de archivos UAP: tres videos militares, uno de 2026 con dos objetos (entrada previa del feed)",
-     "https://www.miragenews.com/war-department-publishes-eighth-uap-files-1781257/"
-    ],
-    [
-     "La octava entrega UAP incluye una traza de radar civil: ocho detecciones en 84 segundos a unos Mach 2,5 (entrada previa del feed)",
-     "https://earthsky.org/human-world/pentagon-uap-files-part-8-radar-track-analysis/"
-    ]
-   ],
-   "estado": "material oficial publicado; 81 archivos sin evaluación ni conclusiones del Departamento de Guerra, y sin que la cobertura consultada establezca si el lote incluye video inédito",
-   "fechaEvento": "",
-   "fechaPub": "2026-12-11T20:20:00Z",
-   "fuente": "MLQ.ai (redacción; edición de Peter Foy), con el recuento de la entrega 09 del sistema PURSUE del Department of War y la confirmación del portavoz jefe del Pentágono, Sean Parnell",
-   "lat": null,
-   "lon": null,
-   "lugar": "Estados Unidos (oleada de Washington D. C. de 1952, Atlántico y un sitio de seguridad nacional no identificado)",
-   "por": "tarea",
-   "resumen": "El Departamento de Guerra de Estados Unidos publicó el 11 de diciembre, a las 15:20 hora del este (20:20 UTC), la novena entrega de archivos desclasificados sobre fenómenos anómalos no identificados dentro del sistema PURSUE, alojada en WAR.GOV/UFO. Según el portal MLQ.ai, que publicó el recuento ese mismo día y lo firma su redacción, son 81 archivos nuevos: 78 documentos en PDF y tres grabaciones de audio, con lo que el archivo total de PURSUE llega a 602 archivos. Por procedencia, 67 corresponden al propio Departamento de Guerra, 12 a la autoridad de aviación civil (FAA) y dos a los Archivos Nacionales. El grueso del lote es histórico y se concentra en la oleada de Washington D. C. de 1952, con 58 registros: 18 expedientes del Proyecto Blue Book, 14 informes de inteligencia aérea, 16 informes de objetos voladores y los tres audios, identificados como DOW-UAP-PR171 a PR173, con la transcripción de la conferencia de prensa del 29 de julio de 1952 del mayor general John Samford. El documento más reciente es un memorando de la oficina AARO de 2026, el «Smoke Object AARO Memorandum for Record» (DOW-UAP-D276), referido a un incidente del 18 de julio de 2005 en un sitio de seguridad nacional que no se identifica. La entrega incluye además ocho reportes de peligro aéreo de la Marina sobre el Atlántico fechados entre 2013 y 2019, doce reportes SkyWatch de la FAA de entre 2015 y 2024, y dos archivos de la Biblioteca Presidencial George W. Bush, de 2004 y 2006. El portavoz jefe del Pentágono, Sean Parnell, confirmó la publicación y señaló que las agencias asociadas preparan el siguiente lote. Conviene anotar los límites de esta cobertura, que son varios: la fuente consultada es un portal agregador y no el comunicado oficial, que no pudo abrirse desde esta ejecución; la nota no indica que el lote incluya videos nuevos, aunque menciona 645 MB de paquetes de video en las descargas masivas del portal, de modo que no queda establecido si hay material audiovisual inédito; no se publica ninguna evaluación ni conclusión del Departamento de Guerra sobre los casos; y el memorando de la AARO se describe sin detallar qué se observó ni qué resolución se le dio. No se asignan coordenadas porque los casos abarcan Washington D. C., el Atlántico y un sitio no identificado.",
-   "titulo": "Novena entrega de archivos UAP: 81 documentos, tres audios de 1952 y un memorando de la AARO sobre un caso de humo",
-   "url": "https://mlq.ai/news/pentagon-drops-81-uap-files-in-ninth-pursue-release-including-1952-dc-flap-audio-and-2026-aaro-memo/"
-  },
-  {
-   "id": "es-galicia-cohete-20261210",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-16T22:55:00Z",
-   "descarte": [
-    {
-     "detalle": "La coincidencia es real y es la explicación central del caso: la SPMN del CSIC atribuyó el fenómeno a la reentrada de la segunda fase de un cohete chino, con hora de 22:55 local (21:55 UTC) del 10 de diciembre, sin identificar la misión. La Fuerza Aérea Portuguesa completó después la identificación: con «elevada probabilidad» el CZ-2F R/B, catálogo 101513, etapa del Long March 2F que lanzó la Shenzhou 24 el 25 de noviembre de 2026 desde Jiuquan y que reentró dentro de la ventana prevista unas dos semanas después.",
-     "fuente": "https://www.nit.pt/fora-de-casa/viagens/o-misterioso-rasto-de-luz-que-atravessou-o-ceu-de-portugal-ja-tem-uma-explicacao",
-     "tipo": "lanzamiento"
-    },
-    {
-     "detalle": "Revisado el calendario de lluvias de meteoros de diciembre de 2026 de Star Walk: el 10 de diciembre estaban activas las Gemínidas (4 al 20, máximo el 14), las sigma Hídridas (3 al 20, máximo del 8 al 10), las Monocerótidas de diciembre (1 al 19, máximo hacia el 9), las Púpidas-Vélidas (aproximadamente del 1 al 15) y las Comae Berenícidas (desde el 4). La coincidencia de calendario es real, y la cobertura gallega de Pontevedra Viva recoge las Gemínidas como hipótesis alternativa que circuló esa noche, pero la propia SPMN descarta un origen meteórico y atribuye el fenómeno a basura espacial.",
-     "fuente": "https://starwalk.space/ay/en/ms-dec",
-     "tipo": "meteoros"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "La red del CSIC registra un bólido de magnitud -8 sobre el sur de España y lo asocia a las Púpidas de noviembre (entrada previa del feed, misma red científica)",
-     "https://www.estrelladigital.es/sociedad/bolido-csic-cielo-espana-pupidas-noviembre-2026/20261127100906453974.html"
-    ],
-    [
-     "Una bola de fuego que se fragmenta cruza el cielo de Chitá, en Rusia, y la atribuyen a la reentrada de una etapa del cohete chino Zhuque-2E (entrada previa del feed, caso comparable de reentrada)",
-     "https://chita.aif.ru/incidents/ognennyy-sled-v-nebe-chto-proletelo-nad-chitoy-1-dekabrya-i-svyazano-li-s-nlo"
-    ],
-    [
-     "O misterioso rasto de luz que atravessou o céu de Portugal já tem uma explicação (NiT, Pedro Castro, 11 dic 10:57): la identificación del CZ-2F R/B, catálogo 101513, por la Fuerza Aérea Portuguesa y el origen en el lanzamiento del Shenzhou 24",
-     "https://www.nit.pt/fora-de-casa/viagens/o-misterioso-rasto-de-luz-que-atravessou-o-ceu-de-portugal-ja-tem-uma-explicacao"
-    ],
-    [
-     "Una espectacular bola de fuego ilumina el cielo de las Rías Baixas (Pontevedra Viva, 11 dic 07:34 CET): la fragmentación en trozos incandescentes, el estruendo reportado y los videos de testigos en cinco localidades gallegas",
-     "https://www.pontevedraviva.com/es/general/espectacular-bola-fuego-bolido-cielo-rias-baixas_523578_102.html"
-    ],
-    [
-     "Luz misteriosa cruza o céu de Portugal e assusta moradores na noite de quinta-feira (BRA1, 11 dic): versión brasileña con la misma identificación oficial portuguesa",
-     "https://www.bra1.com.br/tecnologia/id-743101/luz_misteriosa_cruza_o_ceu_de_portugal_e_assusta_moradores_na_noite_de_quinta_feira"
-    ]
-   ],
-   "estado": "explicado como la reentrada de la segunda fase de un cohete chino por la SPMN del CSIC; la Fuerza Aérea Portuguesa identificó después el objeto, con «elevada probabilidad», como el CZ-2F R/B (catálogo 101513), la etapa del Long March 2F que lanzó la misión Shenzhou 24 el 25 de noviembre desde Jiuquan, y previó que la mayor parte de sus componentes se destruyera sin riesgo significativo de impacto en tierra",
-   "fechaEvento": "2026-12-10",
-   "fechaPub": "2026-12-11T10:08:00Z",
-   "fuente": "El Imparcial, España (sin firma personal), con la identificación de la Red de Investigación de Bólidos y Meteoritos (SPMN) del Instituto de Ciencias del Espacio del CSIC y su cuenta @RedSpmn",
-   "lat": null,
-   "lon": null,
-   "lugar": "Atlántico frente a Galicia y Portugal, con avistamientos en Pontevedra, Asturias, Castilla y León, Cantabria y Extremadura, España",
-   "por": "tarea",
-   "resumen": "El fenómeno luminoso que se vio en el noroeste de la península ibérica la noche del jueves 10 de diciembre, hacia las 22:55 hora local (21:55 UTC), no fue un meteorito sino la reentrada de la segunda fase de un cohete chino, según la Red de Investigación de Bólidos y Meteoritos (SPMN), del Instituto de Ciencias del Espacio del CSIC. Lo publicó El Imparcial el 11 de diciembre a las 11:08, con actualización a las 11:22. Según esa cobertura, el objeto empezó a verse sobre el Atlántico frente a Galicia y sobrevoló Portugal, y el rango de observación alcanzó Asturias, Castilla y León, Cantabria y Extremadura, con especial presencia en la provincia de Pontevedra; los servicios de emergencias recibieron llamadas desde O Rosal, Nigrán y O Grove. La atribución institucional es el punto fuerte del caso y el detalle técnico el débil: la nota no identifica qué cohete concreto era ni su misión, no nombra a ningún investigador del CSIC, y no publica altura, velocidad, trayectoria reconstruida ni punto de extinción. El registro audiovisual queda también sin acreditar: la página habla de numerosos testimonios y videos de ciudadanos en redes sociales, pero no indica quién grabó ninguno ni enlaza a un video concreto, la única publicación citada de la SPMN es un mensaje de texto en su cuenta @RedSpmn y la imagen destacada no lleva crédito de autor. No se reporta caída de fragmentos ni daños. No se asignan coordenadas porque el fenómeno se vio en una franja amplia entre el Atlántico, Portugal y el noroeste y centro de España, y la fuente no da la trayectoria. Actualización de la ejecución del 18 de diciembre: el cohete concreto sí quedó identificado, pero por la vía portuguesa y no por la española. La Fuerza Aérea Portuguesa declaró que las luces correspondían, «com elevada probabilidade», al CZ-2F R/B, con número de catálogo 101513, es decir la etapa del Long March 2F que lanzó la misión tripulada Shenzhou 24 el 25 de noviembre de 2026 desde el centro de lanzamiento de Jiuquan, en el norte de China, y que permaneció en órbita unas dos semanas hasta perder altura y reentrar dentro de la ventana prevista; añadió que se esperaba la destrucción de la mayor parte de sus componentes y que no preveía riesgo significativo de impacto en tierra. Lo publicaron NiT el 11 de diciembre a las 10:57, con la precisión de que Protección Civil no tenía reportes de daños ni heridos a las 22:15, y el portal brasileño BRA1 ese mismo día. La cobertura gallega de Pontevedra Viva, publicada el 11 de diciembre a las 07:34 CET, sitúa el fenómeno hacia las 23:00 del jueves, recoge que la SPMN hablaba entonces de la «segunda fase de un satélite chino» a la espera de confirmación oficial, describe una trayectoria rasante y una velocidad «relativamente baja», y añade dos datos que no estaban en la cobertura original: el objeto se fragmentó en varios trozos incandescentes con estelas luminosas y algunos vecinos reportaron un estruendo; esa misma nota cita videos de testigos en Pontevedra, Ponte Caldelas, Vigo, A Guarda y Santiago de Compostela, aunque tampoco acredita a sus autores.",
-   "titulo": "La SPMN del CSIC atribuye el bólido que iluminó el cielo de Galicia a la reentrada de la segunda fase de un cohete chino",
-   "url": "https://www.elimparcial.es/noticia/305362/sociedad/el-bolido-que-ilumino-el-cielo-de-galicia-no-era-un-meteorito-sino-un-cohete-chino.html"
-  },
-  {
-   "id": "mar-mbari-rapes-20261211",
-   "agua": true,
-   "clase": "prensa",
-   "creado": "2026-12-16T22:55:00Z",
-   "descarte": [],
-   "descarteRevisado": false,
-   "enlaces": [
-    [
-     "Deep-sea footage reveals anglerfish in unexpected places, from new waters to greater depths (Phys.org; la página no pudo abrirse desde esta ejecución)",
-     "https://phys.org/news/2026-12-deep-sea-footage-reveals-anglerfish.html"
-    ],
-    [
-     "Un robot submarino filma un atolón de coral fósil a 900 metros en la fractura de Romanche (entrada previa del feed, otro hallazgo institucional en video submarino)",
-     "https://www.discoverwildlife.com/animal-facts/marine-animals/romanche-fracture-zone-atlantic-ocean"
-    ],
-    [
-     "Describen un gusano marino rayado nuevo para la ciencia, agarrado a una esponja de vidrio en un monte submarino de Yap (entrada previa del feed)",
-     "https://nautil.us/new-species-of-striped-deep-sea-marine-worm-found-clinging-to-glass-sponge-1287251"
-    ]
-   ],
-   "estado": "especies y conductas identificadas en un estudio publicado en Deep Sea Research Part I (vol. 232, art. 104779), con el MBARI y el JAMSTEC entre las seis organizaciones participantes; la nota no publica profundidades concretas, no fecha las inmersiones y precisa que no se observó alimentación",
-   "fechaEvento": "",
-   "fechaPub": "2026-12-11T00:00:00Z",
-   "fuente": "EcoMagazine · estudio en Deep Sea Research Part I, vol. 232, art. 104779, con Leah Bergman (JAMSTEC) como investigadora principal · archivo de video del MBARI",
-   "lat": null,
-   "lon": null,
-   "lugar": "Océanos Atlántico, Pacífico e Índico (único punto nombrado: el cañón de Monterrey, California, Estados Unidos)",
-   "por": "tarea",
-   "rareza": "mar",
-   "resumen": "Un estudio publicado en la revista Deep Sea Research Part I: Oceanographic Research Papers (volumen 232, artículo 104779) reunió 49 observaciones en video de peces rape de aguas profundas procedentes de los océanos Atlántico, Pacífico e Índico, de las cuales 19 confirmadas las aporta el MBARI a partir de un archivo propio de más de 40.000 horas acumulado en casi cuatro décadas. Lo difundió EcoMagazine el 11 de diciembre. La investigadora principal es Leah Bergman, postdoctoranda en el JAMSTEC, la agencia japonesa de ciencia y tecnología marino-terrestre, y la lista de autores incluye además a J. C. Drazen, J. Mao, E. V. Thuesen, T. S. Bachtel, S. Tsuchida, D. O. B. Jones, M. C. Benfield, E. Soto, B. Naranjo-Elizondo, D. J. Lindsay, E. Beattie, J. Rodriguez y T. W. Pietsch; en total participan seis organizaciones. Los videos documentan comportamientos que no se habían descrito así: los ejemplares del género Ceratias suelen orientarse en vertical con la cabeza hacia arriba, mientras los Gigantactis aparecen boca abajo y en horizontal, y se registraron movimientos de remado o «sculling», natación en ráfagas y exhibiciones de sobresalto dirigidas a intimidar depredadores. Entre las especies citadas están el pez diablo estrellado (Ceratias uranoscopus), el pez diablo negro (Melanocetus johnsonii), el soñador de cabeza espinosa (Bertella idomorpha), el soñador espinoso (Oneirodes acanthias) y un juvenil de la familia Linophrynidae; el soñador espinoso aparece a mayor profundidad de la reportada hasta ahora y el pez diablo estrellado, conocido del Pacífico occidental y central, tiene su primer registro en el Pacífico oriental, en el cañón de Monterrey. La mayoría de las observaciones se hizo en la capa de aguas medias y algunas cerca del fondo. Conviene anotar los límites del material consultado: la nota no da cifras concretas de profundidad para ninguna especie, no precisa las fechas de las inmersiones ni los vehículos empleados, no identifica las seis organizaciones participantes más allá del MBARI y el JAMSTEC, y señala que en ninguna de las observaciones se vio a los animales alimentarse. Por tratarse de material institucional de archivo sobre fauna marina, no se cruzó el caso con calendarios de lanzamientos, reentradas ni lluvias de meteoros. No se asignan coordenadas porque las observaciones abarcan tres océanos y la fuente solo nombra como punto concreto el cañón de Monterrey.",
-   "titulo": "Casi cuatro décadas de video submarino del MBARI y el JAMSTEC revelan posturas y conductas inéditas de los peces rape abisales",
-   "url": "https://ecomagazine.com/news/research/mbari-video-archive-reveals-new-insights-into-deep-sea-anglerfish-behavior-and-range"
   }
  ]
 }

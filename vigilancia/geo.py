@@ -9,9 +9,13 @@ Dos controles evitan poner un punto en el lugar equivocado:
 - coherencia: cada parte del lugar («San Martín, Mendoza») tiene que aparecer
   en el nombre completo que devuelve Nominatim; así «San Martín, Mendoza» no
   cae en la región peruana de San Martín;
-- precisión: solo se aceptan resultados de nivel provincia o departamento
-  hacia abajo (place_rank ≥ 12). El centro de un país o de un estado no dice
-  dónde ocurrió nada y se deja sin coordenadas.
+- precisión: solo se aceptan resultados entre departamento y localidad
+  (place_rank de 12 a 20). El centro de un país o de un estado no dice dónde
+  ocurrió nada, y una calle o un barrio con el mismo nombre es un falso
+  positivo («Pacífico» devolvía un barrio de Madrid);
+- ambigüedad: el lugar tiene que traer al menos dos partes («localidad,
+  región o país»). Un nombre suelto como «Washington» o «San Martín» es
+  demasiado ambiguo y se deja sin coordenadas.
 """
 from __future__ import annotations
 
@@ -49,7 +53,7 @@ def en_zona(item: dict, zonas: list[dict]) -> dict | None:
 GENERICOS = set("""departamento provincia region condado estado ciudad municipio distrito comuna
 localidad pueblo zona area norte este oeste centro cerca costa island isla county state city
 district province region republic republica del las los the""".split())
-RANGO_MIN = 12
+RANGO_MIN, RANGO_MAX = 12, 20        # de departamento a localidad; nada de países, estados ni calles
 
 
 def _plano(t: str) -> str:
@@ -72,13 +76,20 @@ def coherente(lugar: str, nombre: str) -> bool:
     return vistas > 0
 
 
+def _partes(lugar: str) -> list[str]:
+    return [p for p in (lugar or "").split(",")
+            if [w for w in re.findall(r"[a-z0-9]{3,}", _plano(p)) if w not in GENERICOS]]
+
+
 def elegir(lugar: str, resultados: list[dict]) -> dict | None:
+    if len(_partes(lugar)) < 2:
+        return None
     for r in resultados or []:
         try:
             rango = int(r.get("place_rank", 0))
         except (TypeError, ValueError):
             rango = 0
-        if rango >= RANGO_MIN and coherente(lugar, r.get("display_name", "")):
+        if RANGO_MIN <= rango <= RANGO_MAX and coherente(lugar, r.get("display_name", "")):
             return {"lat": round(float(r["lat"]), 4), "lon": round(float(r["lon"]), 4),
                     "nombre": r.get("display_name", "")[:160]}
     return None
@@ -101,6 +112,8 @@ class Geocodificador:
         if len(lugar) < 3:
             return None, None
         k = lugar.lower()
+        if len(_partes(lugar)) < 2:
+            return None, None
         if k in self.cache:
             v = self.cache[k]
             return (v["lat"], v["lon"]) if v else (None, None)

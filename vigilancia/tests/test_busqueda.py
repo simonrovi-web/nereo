@@ -316,13 +316,19 @@ def test_geocodificacion_exige_coherencia_y_precision():
     assert geo.elegir("Gales del Norte", [CAROLINA]) is None
     assert geo.elegir("Canadá", [CANADA]) is None                 # centro de un país: no dice dónde
     assert geo.coherente("Tangshan, China", "Tangshan, Hebei, China")
+    madrid = {"lat": "40.40", "lon": "-3.67", "place_rank": 22, "display_name": "Pacífico, Retiro, Madrid, España"}
+    assert geo.elegir("Pacífico", [madrid]) is None                # nombre suelto: ambiguo
+    assert geo.elegir("Pacífico, España", [madrid]) is None        # barrio: demasiado fino para fiarse
+    tang = {"lat": "39.63", "lon": "118.17", "place_rank": 16, "display_name": "Tangshan, Hebei, China"}
+    assert geo.elegir("Tangshan, China", [tang])["lat"] == 39.63
 
 
 def test_cache_antigua_sin_controles_se_descarta(tmp_path):
     c = tmp_path / "g.json"
-    c.write_text(json.dumps({"gales del norte": [34.7, -76.9], "arica": {"lat": -18.4, "lon": -70.3, "nombre": "Arica"}}))
+    c.write_text(json.dumps({"gales del norte": [34.7, -76.9],
+                             "arica, chile": {"lat": -18.4, "lon": -70.3, "nombre": "Arica"}}))
     g = geo.Geocodificador(cache=c)
-    assert "gales del norte" not in g.cache and g("Arica") == (-18.4, -70.3)
+    assert "gales del norte" not in g.cache and g("Arica, Chile") == (-18.4, -70.3)
 
 
 def test_estado_que_no_describe_verificacion_se_normaliza():

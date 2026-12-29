@@ -118,8 +118,8 @@
      "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX28yaDBBdGtyNTJoVmRZZ1dlcmpBM3doWS1lNU9mUjVwQ29FZTA0Z3RuTXpnYlJYdURIeVM1N0o5ZzVKNi0xVU9CM3g5WnlQWG56SGhKT2pZMGZYUEhQT21pUkNSUURxNUloM2tuTjRWRnRFOVhYY2tfWWtSUXpBVXVrYmhyV2I0eVNCWnBGQXBjQkJNblNQWDBQV0NiSXpUVmFoUGVlbFd5UzFudzFFVDNZenpqMkNRdkdVSlhINjEyUHN1NWNvMjFn?oc=5"
     ]
    ],
-   "lat": 38.8951,
-   "lon": -77.0364,
+   "lat": null,
+   "lon": null,
    "descarte": [],
    "descarteRevisado": false,
    "por": "vigilancia-ia",
@@ -131,6 +131,181 @@
    "motivo": "publicacion de material oficial sobre UAP/ovnis",
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "drones-y-objetos-no-identificados-detienen-el-traf-20261229",
+   "titulo": "Drones y objetos no identificados detienen el tráfico en más de una docena de aeropuertos europeos",
+   "resumen": "Drones y objetos no identificados causaron la detención del tráfico en más de una docena de aeropuertos europeos. Una agencia de relaciones públicas ha emitido una guía para comunicadores de aerolíneas. No se especifican detalles sobre los objetos ni la naturaleza de la interrupción.",
+   "lugar": "Europa",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-29T00:17:45Z",
+   "creado": "2026-12-29T04:42:10Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "Avi-Go",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEcXloWHZ5RnU4b1Q3T08yRDdSbDh2bC1iZGxuZ2xjcGtHZTlzOGdzT1AtLTlPZGxhSWpFQzJuQVlBU2NfZ2wyREFZbjV6VzFJWmpublcxYzF2a21iaW9fcHhaNkYwMVlGVWRvSFhhQWFnV2c?oc=5",
+   "enlaces": [
+    [
+     "Drones and unidentified objects halted traffic at more than a dozen European airports; PR agency outlines guidance for airline communicators (Avi-Go)",
+     "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEcXloWHZ5RnU4b1Q3T08yRDdSbDh2bC1iZGxuZ2xjcGtHZTlzOGdzT1AtLTlPZGxhSWpFQzJuQVlBU2NfZ2wyREFZbjV6VzFJWmpublcxYzF2a21iaW9fcHhaNkYwMVlGVWRvSFhhQWFnV2c?oc=5"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Incursiones de drones y objetos no identificados en el cielo.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "fenomeno-de-cielo-brillante-avistado-en-sabah-20261228",
+   "titulo": "Fenómeno de cielo brillante avistado en Sabah",
+   "resumen": "Se reportó un fenómeno de cielo brillante en Sabah. El avistamiento ha generado curiosidad entre los observadores. No se especifica la fecha del evento ni la naturaleza del fenómeno. La explicación del fenómeno se encuentra sin verificar.",
+   "lugar": "Sabah, Malaysia",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-28T18:49:00Z",
+   "creado": "2026-12-29T04:42:10Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "Daily Express Malaysia",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VdVZFOHN5OHZYRUwwRjhwRThTbVAwT2FyLXpMVEVFQ2ttM0dUa05MWTd3S29LZFIwMUE2RGJBbERBQ3FCZm1tNUIwSm9MQWhTZktpTk0wRzhLdHQ5SDU1aV9B?oc=5",
+   "enlaces": [
+    [
+     "Glowing sky phenomenon spotted across Sabah sparks curiosity (Daily Express Malaysia)",
+     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VdVZFOHN5OHZYRUwwRjhwRThTbVAwT2FyLXpMVEVFQ2ttM0dUa05MWTd3S29LZFIwMUE2RGJBbERBQ3FCZm1tNUIwSm9MQWhTZktpTk0wRzhLdHQ5SDU1aV9B?oc=5"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de fenómeno luminoso en el cielo.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "se-explica-avistamiento-de-meteorito-mientras-se-r-20261228",
+   "titulo": "Se explica avistamiento de meteorito mientras se restablece la energía de PSE",
+   "resumen": "Se reportó un avistamiento de meteorito. La nota indica que la energía de PSE fue restablecida mientras se daba la explicación del fenómeno. No se especifica la ubicación exacta del avistamiento ni quién proporcionó la explicación del evento.",
+   "lugar": "Seattle",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-28T17:55:35Z",
+   "creado": "2026-12-29T04:42:10Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "KIRO 7 News Seattle",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVDNlbTFaLVoyQi16VlJHc285SFZGdjlxbV9LOHZGcE9NSXJIVE1nVHlfNnJjcl84REtlWkVjTTZLR09rUTZSTlJHYnBkME5aak1CU0JyRTUteGFXaWxmRUhQMVdGczYzLXVvd3dtaklqZkllM2diNGo1V1V0QXBWV2pRa0Y4X1MzcWkzRVpEZlNpbmxVUzMzX0w1Nm40NE9y?oc=5",
+   "enlaces": [
+    [
+     "PSE Power Restored as Meteor Sighting Explained (KIRO 7 News Seattle)",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVDNlbTFaLVoyQi16VlJHc285SFZGdjlxbV9LOHZGcE9NSXJIVE1nVHlfNnJjcl84REtlWkVjTTZLR09rUTZSTlJHYnBkME5aak1CU0JyRTUteGFXaWxmRUhQMVdGczYzLXVvd3dtaklqZkllM2diNGo1V1V0QXBWV2pRa0Y4X1MzcWkzRVpEZlNpbmxVUzMzX0w1Nm40NE9y?oc=5"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Informa de un avistamiento de un fenómeno luminoso inusual (meteorito/bólido).",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "alarma-por-objeto-no-identificado-cerca-de-chipre-20261228",
+   "titulo": "Alarma por objeto no identificado cerca de Chipre, se atribuye a globo meteorológico",
+   "resumen": "Residentes de Akrotiri fueron alarmados la tarde de la víspera de Navidad por una alerta falsa en las Bases Británicas de Akrotiri, Chipre. El incidente fue causado por un globo meteorológico. La nota informa sobre la alarma generada por el objeto no identificado.",
+   "lugar": "Akrotiri, Chipre",
+   "fechaEvento": "2026-12-28",
+   "fechaPub": "2026-12-28T04:07:00Z",
+   "creado": "2026-12-29T04:42:10Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "The National Herald",
+   "url": "https://www.thenationalherald.com/anxiety-over-unidentified-object-near-cyprus-weather-balloon-triggers-false-alarm/",
+   "enlaces": [
+    [
+     "Anxiety over Unidentified Object Near Cyprus – Weather Balloon Triggers False Alarm (The National Herald)",
+     "https://www.thenationalherald.com/anxiety-over-unidentified-object-near-cyprus-weather-balloon-triggers-false-alarm/"
+    ]
+   ],
+   "lat": 34.6008,
+   "lon": 32.9562,
+   "descarte": [
+    {
+     "tipo": "starlink",
+     "detalle": "Falcon 9 Block 5 | Starlink Group 15-21 despegó 38 h antes del avistamiento desde Vandenberg SFB, CA, USA. Los trenes de satélites se ven como una fila de puntos durante las noches siguientes al lanzamiento, y a gran distancia del sitio de despegue, así que la lejanía no lo descarta.",
+     "fuente": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json"
+    }
+   ],
+   "descarteRevisado": true,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Desmentido de un avistamiento de objeto no identificado.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "reino-unido-afirma-que-los-ovnis-son-reales-tras-r-20261227",
+   "titulo": "Reino Unido afirma que los OVNIs son 'reales' tras reaparecer documentos",
+   "resumen": "El Reino Unido ha afirmado que los OVNIs son 'reales' debido a la resurrección de documentos. La nota informa sobre esta declaración oficial. No se especifica la naturaleza de los documentos ni los fenómenos reportados.",
+   "lugar": "Reino Unido",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-27T17:36:22Z",
+   "creado": "2026-12-29T04:42:10Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": true,
+   "fuente": "AOL.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KTjlTb25sZHVGZ2FqbjdzSlU2VHVOR083eERpdW1tYjJrMzhCdTNfTHBuQUFFMkRWeHhBelk0SGlIaWx5TWhSMXM3dU51S2xoZGRuSmZhb1JjcjBqUVh0QzhvZGt4aHhUamlkNmNmWkNjZTAzaWhoQ004d0hZUQ?oc=5",
+   "enlaces": [
+    [
+     "UK told UFOs are 'real' as bombshell documents resurface (AOL.co.uk)",
+     "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KTjlTb25sZHVGZ2FqbjdzSlU2VHVOR083eERpdW1tYjJrMzhCdTNfTHBuQUFFMkRWeHhBelk0SGlIaWx5TWhSMXM3dU51S2xoZGRuSmZhb1JjcjBqUVh0QzhvZGt4aHhUamlkNmNmWkNjZTAzaWhoQ004d0hZUQ?oc=5"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "publicación de material oficial sobre UAP/ovnis",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "espera": "la nota no menciona video ni grabación"
   }
  ],
@@ -227,7 +402,50 @@
   "thermal drone vigil on amid wildlife sighting concerns": "2026-12-28",
   "ovnis sobre washington y un objeto parecido a una nube los archivos que estados unidos rev": "2026-12-28",
   "watch viral video nasa astronaut spots something unbelievable above earth mysterious green": "2026-12-28",
-  "star shaped unidentified anomalous phenomenon over yellow sea on korean peninsula declassi": "2026-12-28"
+  "star shaped unidentified anomalous phenomenon over yellow sea on korean peninsula declassi": "2026-12-28",
+  "ana claudia talancon narra escalofriantes experiencias por protagonizar el exorcista muy f": "2026-12-29",
+  "el pentagono confirmara la existencia de extraterrestres la ia enciende las alarmas con su": "2026-12-29",
+  "9 documentos desclasificados y archivos oficiales que alimentaron las teorias sobre extrat": "2026-12-29",
+  "gaspi cumpliria 24 anos el video homenaje con ibai el rubius y dillom": "2026-12-29",
+  "senen moran cuela un edificio de bizkaia entre los 5 mas feos de espana y las redes estall": "2026-12-29",
+  "602 archivos ovni del pentagono que esconde la novena entrega": "2026-12-29",
+  "el invierno y sus nostalgias": "2026-12-29",
+  "harvard team finds possible interstellar material what s next": "2026-12-29",
+  "10 sci fi books from 2026 that could become the next big streaming adaptation": "2026-12-29",
+  "light and fog build floating cities cooler than instagram s parallel universe": "2026-12-29",
+  "caught on camera meteor seen over king county": "2026-12-29",
+  "faa issues brief ground stop for miami airport": "2026-12-29",
+  "madeira airport guide the runway built on stilts over the sea": "2026-12-29",
+  "jogao alien isolation de graca hoje": "2026-12-29",
+  "epic games store libera alien isolation de graca hoje 28 veja como resgatar": "2026-12-29",
+  "alien isolation esta gratis na epic games ate terca 29": "2026-12-29",
+  "alien isolation fica gratis na epic games store ate 29 de dezembro": "2026-12-29",
+  "de 39 99 para 0 epic games oferece um aclamado jogo de terror nesta segunda feira 28": "2026-12-29",
+  "alien isolation esta gratis na epic games store por tempo limitado": "2026-12-29",
+  "alien isolation esta de graca na epic ate as 13h de terca 29 veja se roda no seu pc": "2026-12-29",
+  "sena madureira e rio branco representam 73 da exploracao madeireira no acre": "2026-12-29",
+  "seagri mecaniza mais de 13 mil hectares no acre em 2026": "2026-12-29",
+  "tres suspeitos de latrocinio sao mortos em confrontos em porto velho": "2026-12-29",
+  "governo do acre suspende retirada da passarela joaquim macedo": "2026-12-29",
+  "sede do mdb em rio branco e invadida e prejuizo pode ultrapassar r 50 mil": "2026-12-29",
+  "silas camara e vereadora aparecem juntos e reacendem polemica de traicao": "2026-12-29",
+  "show de luzes silencioso intriga influenciador no ceu de anapolis entenda o fenomeno": "2026-12-29",
+  "no natal o amor tambem circula na autoestrada": "2026-12-29",
+  "drones and unidentified objects halted traffic at more than a dozen european airports pr a": "2026-12-29",
+  "declassified 2026 pentagon video shows a black sphere vanish over the pacific": "2026-12-29",
+  "alistan foro internacional sobre ovnis y fenomenos paranormales en tampico tamaulipas": "2026-12-29",
+  "glowing sky phenomenon spotted across sabah sparks curiosity": "2026-12-29",
+  "russian missiles and drones in nato airspace a running tracker": "2026-12-29",
+  "pse power restored as meteor sighting explained": "2026-12-29",
+  "fireball meteor shower to end the year and start 2027": "2026-12-29",
+  "us strikes cuba trump says havana drone site is destroyed": "2026-12-29",
+  "caught on camera bright meteor lights up skies over western washington": "2026-12-29",
+  "anxiety over unidentified object near cyprus": "2026-12-29",
+  "silent invasions drones and the privatization of defense": "2026-12-29",
+  "netherlands closes eindhoven airport after drone footage": "2026-12-29",
+  "mina flies high with her broom bramble a mysterious beam of light strikes the sky": "2026-12-29",
+  "uk told ufos are real as bombshell documents resurface": "2026-12-29",
+  "la luz extrana en el cielo de san martin seria la estacion espacial internacional": "2026-12-29"
  },
  "historial": [
   {
@@ -266,15 +484,40 @@
    "cuando": "2026-12-28T13:57:01Z"
   },
   {
-   "id": "departamento-de-defensa-de-ee-uu-publica-materiale-20261225",
-   "decision": "retirada (duplicado)",
-   "cuando": "2026-12-28T14:44:18Z"
+   "id": "video-desclasificado-del-pentagono-muestra-esfera-20261228",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-29T04:42:10Z"
+  },
+  {
+   "id": "meteoro-brillante-ilumina-cielos-sobre-el-oeste-de-20261228",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-29T04:42:10Z"
+  },
+  {
+   "id": "paises-bajos-cierra-el-aeropuerto-de-eindhoven-tra-20261227",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-29T04:42:10Z"
+  },
+  {
+   "id": "la-luz-extrana-en-san-martin-es-identificada-como-20261227",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-29T04:42:10Z"
   },
   {
    "id": "pentagono-revela-archivos-de-fenomenos-anomalos-no-20261225",
    "decision": "retirada (duplicado)",
-   "cuando": "2026-12-28T14:44:18Z"
+   "cuando": "2026-12-29T05:22:12Z"
+  },
+  {
+   "id": "departamento-de-defensa-de-ee-uu-publica-materiale-20261225",
+   "decision": "retirada (duplicado)",
+   "cuando": "2026-12-29T05:22:12Z"
+  },
+  {
+   "id": "avistamiento-de-destellos-luminosos-en-san-martin-20261226",
+   "decision": "retirada (superada por la-luz-extrana-en-san-martin-es-identificada-como-20261227)",
+   "cuando": "2026-12-29T05:22:12Z"
   }
  ],
- "generado": "2026-12-28T13:57:01Z"
+ "generado": "2026-12-29T04:42:10Z"
 }

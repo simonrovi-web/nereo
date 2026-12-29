@@ -70,7 +70,7 @@ Reglas de redacción:
 - "estado" describe la verificación, nunca la fuente: "sin verificar"; o "explicado como <explicación> según <autor o institución>"; o "desmentido por <verificador>"; o "material oficial publicado por <organismo>". Si la nota no atribuye una explicación a alguien con nombre o institución, "estado" es exactamente "sin verificar".
 - "titulo": una frase informativa, sin signos de exclamación ni clickbait.
 - "resumen": de 2 a 4 frases con qué se vio, dónde, cuándo, quién lo informa y qué falta por establecer.
-- "lugar": localidad, región y país tal como los nombra la nota.
+- "lugar": localidad, región y país separados por comas, tal como los nombra la nota (por ejemplo "San Martín, Mendoza, Argentina"). Si la nota solo da el país o una zona amplia, pon solo eso.
 - "fechaEvento": AAAA-MM-DD solo si la nota da la fecha del hecho; si no, "".
 - "clase": "oficial" si la fuente principal es un organismo del Estado, "redes" si el material viene de redes sociales sin medio que lo respalde, "prensa" en los demás casos.
 - "rareza": "mar" (fauna o hallazgo marino), "natural" (fenómeno natural identificado), "montaje" (video falso o generado con IA), "cielo" (fenómeno del cielo ya identificado), o "" si no aplica.
