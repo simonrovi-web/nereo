@@ -1,6 +1,6 @@
 {
  "nota": "Instantánea del feed de NEREO generada por la tarea de vigilancia.",
- "generado": "2026-12-29T05:22:12Z",
+ "generado": "2026-12-29T18:56:07Z",
  "zonas": [
   {
    "n": "Chile central y sur",
@@ -11,6 +11,108 @@
  ],
  "alertas": [],
  "items": [
+  {
+   "id": "reportes-de-objetos-voladores-no-identificados-en-20261229",
+   "titulo": "Reportes de objetos voladores no identificados en EE.UU. basados en archivos desclasificados",
+   "resumen": "Se reportaron varios casos de objetos voladores no identificados en EE.UU., incluyendo un objeto triangular negro visto por agentes federales en 2026. También se documentó el avistamiento de esferas luminosas en el noreste de EE.UU. en julio de 2025, según declaraciones a la FBI. Los fenómenos, que incluyen movimientos rápidos y silenciosos, siguen sin ser identificados. La información se basa en archivos desclasificados por EE.UU.",
+   "lugar": "Estados Unidos",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-29T06:33:00Z",
+   "creado": "2026-12-29T18:56:07Z",
+   "clase": "prensa",
+   "estado": "FBI · redacción automática",
+   "agua": false,
+   "fuente": "Clarín",
+   "url": "https://www.clarin.com/internacional/10-archivos-misteriosos-ovnis-eeuu-desclasifico-2026_0_jovD6f9tYI.html",
+   "enlaces": [
+    [
+     "Los 10 archivos más misteriosos sobre ovnis que EE.UU. desclasificó en 2026 (Clarín)",
+     "https://www.clarin.com/internacional/10-archivos-misteriosos-ovnis-eeuu-desclasifico-2026_0_jovD6f9tYI.html"
+    ]
+   ],
+   "lat": 39.7837,
+   "lon": -100.4459,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Informa de casos concretos y recientes de avistamientos de objetos no identificados en el cielo, con atribución a informes oficiales (FBI).",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "se-alega-que-un-ovni-gigante-fue-captado-en-camara-20261229",
+   "titulo": "Se alega que un OVNI gigante fue captado en cámaras militares de EE. UU. realizando un giro de 90 grados",
+   "resumen": "Personal militar estadounidense reportó encuentros con objetos voladores misteriosos que exhiben velocidades extraordinarias y movimientos inusuales. Se alega que un OVNI gigante fue captado en cámaras militares de EE. UU. realizando un giro repentino de 90 grados. La nota menciona la participación del Congreso, pero no se establece la naturaleza del objeto.",
+   "lugar": "Estados Unidos",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-29T01:58:05Z",
+   "creado": "2026-12-29T18:56:07Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "Astrum on MSN",
+   "url": "https://www.msn.com/en-in/lifestyle/other/a-giant-ufo-was-allegedly-caught-on-us-military-cameras-making-a-sudden-90-degree-turn/vi-AA2kwWvC",
+   "enlaces": [
+    [
+     "A giant UFO was allegedly caught on US military cameras making a sudden 90-degree turn (Astrum on MSN)",
+     "https://www.msn.com/en-in/lifestyle/other/a-giant-ufo-was-allegedly-caught-on-us-military-cameras-making-a-sudden-90-degree-turn/vi-AA2kwWvC"
+    ]
+   ],
+   "lat": 39.7837,
+   "lon": -100.4459,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "avistamiento de luces u objetos no identificados en el cielo o en el mar",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "pentagono-publica-imagenes-infrarrojas-de-un-objet-20261228",
+   "titulo": "Pentágono publica imágenes infrarrojas de un objeto rápido en Oriente Medio",
+   "resumen": "El Pentágono ha desclasificado imágenes de sensores infrarrojos que capturan un objeto de movimiento rápido sobre Oriente Medio. Este material reaviva debates sobre encuentros UAP no resueltos. La fuente es el Pentágono, y no se han establecido detalles adicionales sobre el objeto.",
+   "lugar": "Oriente Medio",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-28T21:36:00Z",
+   "creado": "2026-12-29T18:56:07Z",
+   "clase": "oficial",
+   "estado": "oficial · redacción automática",
+   "agua": false,
+   "fuente": "The Unseen Realm on MSN",
+   "url": "https://www.msn.com/en-us/news/other/pentagon-releases-2026-infrared-sensor-footage-of-a-fast-middle-east-object/vi-AA2kwouz",
+   "enlaces": [
+    [
+     "Pentagon releases 2026 infrared sensor footage of a fast Middle East object (The Unseen Realm on MSN)",
+     "https://www.msn.com/en-us/news/other/pentagon-releases-2026-infrared-sensor-footage-of-a-fast-middle-east-object/vi-AA2kwouz"
+    ]
+   ],
+   "lat": 2.5225,
+   "lon": -76.3922,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "publicacion de material oficial sobre UAP/ovnis",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
   {
    "id": "video-desclasificado-del-pentagono-muestra-esfera-20261228",
    "titulo": "Video desclasificado del Pentágono muestra esfera negra desvaneciéndose sobre el Pacífico",
@@ -30,8 +132,8 @@
      "https://www.msn.com/en-us/lifestyle/other/declassified-2026-pentagon-video-shows-a-black-sphere-vanish-over-the-pacific/vi-AA2kvish"
     ]
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 40.4014,
+   "lon": -3.6749,
    "descarte": [],
    "descarteRevisado": false,
    "por": "vigilancia-ia",
@@ -132,8 +234,8 @@
      "https://www.msn.com/en-us/news/other/new-jersey-ufo-sighting/vi-AA23GTf3"
     ]
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 40.0757,
+   "lon": -74.4042,
    "descarte": [],
    "descarteRevisado": false,
    "por": "vigilancia-ia",
@@ -156,7 +258,7 @@
    "fechaPub": "2026-12-27T13:57:00Z",
    "creado": "2026-12-29T04:42:10Z",
    "clase": "prensa",
-   "estado": "explicado de forma preliminar como el paso de la Estación Espacial Internacional según Walter Elías, asesor del Centro de Identificación Aeroespacial de la Fuerza Aérea Argentina, que aún debe confirmar la hora y la orientación del video · redacción automática",
+   "estado": "Licenciado Walter Elías · redacción automática",
    "agua": true,
    "fuente": "2634.com.ar",
    "url": "https://www.2634.com.ar/la-luz-extrana-en-el-cielo-de-san-martin-seria-la-estacion-espacial-internacional/",
@@ -224,7 +326,7 @@
    "fechaPub": "2026-12-26T12:51:00Z",
    "creado": "2026-12-28T13:57:01Z",
    "clase": "prensa",
-   "estado": "sin verificar · redacción automática",
+   "estado": "estado · redacción automática",
    "agua": true,
    "fuente": "SBS News",
    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910509",
@@ -250,6 +352,40 @@
    "aprobado": "automático"
   },
   {
+   "id": "avistamiento-de-destellos-luminosos-en-san-martin-20261226",
+   "titulo": "Avistamiento de destellos luminosos en San Martín, Mendoza",
+   "resumen": "Un video grabado en San Martín, Mendoza, durante la noche del 25 de diciembre, muestra destellos y puntos luminosos aislados. Estos objetos cambian de intensidad y dejan trazos breves cerca de un techo. El registro alimenta consultas vecinales sobre posibles fenómenos aéreos no identificados. No existen confirmaciones oficiales ni reportes coincidentes en la fecha y localidad.",
+   "lugar": "departamento de San Martín, Mendoza",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-26T07:52:00Z",
+   "creado": "2026-12-28T13:57:01Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "2634.com.ar",
+   "url": "https://2634.com.ar/san-martin-extrano-avistamiento-de-luces-en-el-cielo/",
+   "enlaces": [
+    [
+     "San Martín: Extraño avistamiento de luces en el cielo (2634.com.ar)",
+     "https://2634.com.ar/san-martin-extrano-avistamiento-de-luces-en-el-cielo/"
+    ]
+   ],
+   "lat": -6.4403,
+   "lon": -77.0856,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de luces u objetos no identificados en el cielo",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
    "id": "mas-de-30-avistamientos-de-objetos-no-identificado-20261225",
    "titulo": "Más de 30 avistamientos de objetos no identificados registrados en Gales del Norte desde 2021",
    "resumen": "El UK UFO Database ha registrado más de 30 avistamientos de fenómenos aéreos anómalos (UAP) en Gales del Norte desde 2021. Los reportes incluyen objetos descritos como discos, orbes y formas estelares en áreas como Anglesey, Llandudno y Wrexham. La base de datos documenta estos reportes, pero aclara que el hecho de ser reportado no significa que el objeto sea genuinamente inexplicable.",
@@ -258,7 +394,7 @@
    "fechaPub": "2026-12-25T23:51:00Z",
    "creado": "2026-12-28T13:57:01Z",
    "clase": "prensa",
-   "estado": "sin verificar · redacción automática",
+   "estado": "UK UFO Database · redacción automática",
    "agua": false,
    "fuente": "North Wales Live",
    "url": "https://www.dailypost.co.uk/news/north-wales-news/anglesey-disc-llandudno-orb-ufos-35084961",
@@ -266,6 +402,40 @@
     [
      "From an Anglesey 'disc' to a Llandudno 'orb' - the UFOs spotted over North Wales skies (North Wales Live)",
      "https://www.dailypost.co.uk/news/north-wales-news/anglesey-disc-llandudno-orb-ufos-35084961"
+    ]
+   ],
+   "lat": 34.7406,
+   "lon": -76.9085,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Informa de casos concretos y recientes de avistamientos de objetos no identificados en el cielo.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "pentagono-revela-archivos-de-fenomenos-anomalos-no-20261225",
+   "titulo": "Pentágono revela archivos de fenómenos anómalos no identificados, incluyendo objeto sobre el Mar Amarillo",
+   "resumen": "El Departamento de Defensa de EE. UU. (DoD) ha liberado archivos sobre Fenómenos Anómalos No Identificados. Uno de los casos reportados es un objeto con forma de \"estrella hexagonal\" capturado sobre el Mar Amarillo, frente a la Península Coreana. El material fue grabado el 1 de enero del año pasado. La información proviene del DoD.",
+   "lugar": "Mar Amarillo, Península Coreana, Corea",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-25T22:32:00Z",
+   "creado": "2026-12-28T13:57:01Z",
+   "clase": "oficial",
+   "estado": "Departamento de Defensa de EE. UU. (DoD) · redacción automática",
+   "agua": false,
+   "fuente": "en.fnnews.com",
+   "url": "https://en.fnnews.com/news/202612260501194257",
+   "enlaces": [
+    [
+     "Pentagon Unveils Unidentified Anomalous Phenomena Files, From West Sea Star to Transparent Target (en.fnnews.com)",
+     "https://en.fnnews.com/news/202612260501194257"
     ]
    ],
    "lat": null,
@@ -278,7 +448,62 @@
    "verificacion": {
     "no_verificadas": []
    },
-   "motivo": "Informa de casos concretos y recientes de avistamientos de objetos no identificados en el cielo.",
+   "motivo": "Publicación de material oficial sobre UAP/ovnis",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "departamento-de-defensa-de-ee-uu-publica-materiale-20261225",
+   "titulo": "Departamento de Defensa de EE. UU. publica materiales desclasificados sobre fenómenos anómalos",
+   "resumen": "El Departamento de Defensa de EE. UU. ha liberado materiales desclasificados relacionados con fenómenos anómalos no identificados (UAP). Los documentos revelan casos como un objeto triangular negro en una zona montañosa y un objeto con forma de estrella sobre el Mar Amarillo, frente a la Península Coreana. Los materiales incluyen informes del FBI, grabaciones infrarrojas militares y reportes de astronautas. Aunque se detallan múltiples avistamientos, no se ha confirmado la identidad ni la significancia de los fenómenos reportados.",
+   "lugar": "Estados Unidos y Península Coreana",
+   "fechaEvento": "2026-12-25",
+   "fechaPub": "2026-12-25T16:01:00Z",
+   "creado": "2026-12-28T13:57:01Z",
+   "clase": "oficial",
+   "estado": "Estado · redacción automática",
+   "agua": false,
+   "fuente": "Asia Economy",
+   "url": "https://www.asiae.co.kr/en/article/2026122610033550405",
+   "enlaces": [
+    [
+     "U.S. Department of Defense Releases Declassified UAP Materials (Asia Economy)",
+     "https://www.asiae.co.kr/en/article/2026122610033550405"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [
+    {
+     "tipo": "lanzamiento",
+     "detalle": "Long March 4B | Yaogan 56-04 to 09 (Long March 4B) despegó el día siguiente desde Jiuquan Satellite Launch Center, People's Republic of China, el 26-12-2026 a las 11:40 UTC. No se pudo comprobar si era visible desde el lugar del avistamiento, porque falta la coordenada del caso o la del sitio de lanzamiento. Ninguna fuente lo vincula con el avistamiento.",
+     "fuente": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/"
+    },
+    {
+     "tipo": "lanzamiento",
+     "detalle": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7) (Soyuz 2.1b Fregat) despegó el día siguiente desde Plesetsk Cosmodrome, Russian Federation, el 26-12-2026 a las 03:30 UTC. No se pudo comprobar si era visible desde el lugar del avistamiento, porque falta la coordenada del caso o la del sitio de lanzamiento. Ninguna fuente lo vincula con el avistamiento.",
+     "fuente": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/"
+    },
+    {
+     "tipo": "lanzamiento",
+     "detalle": "Long March 2C | Yaogan 51-01 to 03 (Long March 2C) despegó el día anterior desde Xichang Satellite Launch Center, People's Republic of China, el 24-12-2026 a las 14:27 UTC. No se pudo comprobar si era visible desde el lugar del avistamiento, porque falta la coordenada del caso o la del sitio de lanzamiento. Ninguna fuente lo vincula con el avistamiento.",
+     "fuente": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/"
+    },
+    {
+     "tipo": "meteoros",
+     "detalle": "El panorama de actividad de la American Meteor Society para la semana del 19 al 25 de diciembre de 2026 lista como activas: Anthelion (ANT) (máximo -, 30 km/s); Monocerotids (MON) (máximo Dec 10, 39 km/s); alpha Hydrids (AHY) (máximo Jan 04, 45 km/s); Geminids (GEM) (máximo Dec 14, 34 km/s); sigma Hydrids (HYD) (máximo Dec 07, 58 km/s); kappa Velids (KVE) (máximo Dec 26, 42 km/s); eta Hydrids (EHY) (máximo Dec 08, 61 km/s); Comae Berenicids (COM) (máximo Dec 19, 63 km/s); December chi Virginids (XVI) (máximo Dec 15, 68 km/s); December sigma Virginids (DSV) (máximo Dec 23, 66 km/s); Ursids (URS) (máximo Dec 22, 34 km/s); December alpha Bootids (DAB) (máximo Dec 14, 69 km/s). La coincidencia de calendario es real; que explique el caso depende de si el objeto se comportó como un meteoro.",
+     "fuente": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-19-25-2026/"
+    }
+   ],
+   "descarteRevisado": true,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Publicación de material oficial sobre UAP/ovnis",
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "rareza": "cielo",
    "aprobado": "automático"
@@ -2289,115 +2514,6 @@
    "resumen": "El Observatorio de la Tierra de la NASA publicó dos imágenes satelitales del lago Magadi, en el valle del Rift, al sur de Kenia, donde el agua aparece en grandes manchas rojas junto a segmentos azules, rosas y verde brillante. La primera es del Landsat 8 del 19 de noviembre y la segunda del Landsat 9 del 13 de diciembre, con el lago ya más seco y el lecho de sal a la vista. La NASA explica que la salinidad del agua favorece a microorganismos halófilos que producen pigmentos rosados, naranjas y rojos, y que sus poblaciones pueden llegar a teñir extensiones enormes. Las coordenadas son las que la propia página da para la zona del lago.",
    "titulo": "El lago Magadi, en Kenia, aparece teñido de rojo intenso en imágenes del Landsat",
    "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/"
-  },
-  {
-   "id": "br-vuelo-natal-luz-20261214",
-   "agua": false,
-   "clase": "redes",
-   "creado": "2026-12-16T22:55:00Z",
-   "descarte": [
-    {
-     "detalle": "Revisado el calendario de lluvias de meteoros de diciembre de 2026 de Star Walk: el 14 de diciembre es precisamente el máximo de las Gemínidas (activas del 4 al 20 de diciembre, hasta 150 meteoros por hora en la noche del máximo), y además seguían activas las sigma Hídridas (3 al 20, máximo del 8 al 10), las Monocerótidas de diciembre (1 al 19) y las Comae Berenícidas (desde el 4 de diciembre). La coincidencia es real y concuerda con una de las hipótesis que plantea el propio medio, pero la nota no da la fecha del vuelo, de modo que no puede afirmarse que la grabación sea de esa noche.",
-     "fuente": "https://starwalk.space/ay/en/ms-dec",
-     "tipo": "meteoros"
-    },
-    {
-     "detalle": "Revisado el calendario de lanzamientos de SpaceX de rocketlaunch.org el 16 de diciembre: no figura ningún lanzamiento entre el 10 y el 16 de diciembre de 2026, por lo que no consta un tren de satélites Starlink recién lanzado en la ventana previa; el primero listado es USSF-491, el 17 de diciembre a las 02:21 UTC desde Vandenberg. La página solo muestra lanzamientos próximos y no registra los pasados, de modo que no es concluyente por sí sola, y en todo caso la fuente no fecha el vuelo.",
-     "fuente": "https://rocketlaunch.org/launch-schedule/spacex",
-     "tipo": "lanzamiento"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "Luz misteriosa em voo para Natal: piloto de Bell Marques filma ponto luminoso (resumen de Quenty, 15 dic; no consultado en esta ejecución)",
-     "https://quenty.com.br/resumo/15-dezembro-2026/luz-misteriosa-em-voo-para-natal-piloto-de-bell-marques-filma-ponto-luminoso-e-internautas-apontam-meteoro-satelite-e"
-    ],
-    [
-     "[VÍDEO] Piloto registra luz misteriosa no céu durante voo com destino a Natal (96 FM; no consultado en esta ejecución)",
-     "https://www.96fm.com.br/post/video-piloto-registra-luz-misteriosa-no-ceu-durante-voo-com-destino-a-natal"
-    ],
-    [
-     "Cinco cámaras de monitoreo filman un meteoro sobre Ceará y Pernambuco, en el nordeste de Brasil (entrada previa del feed, misma región)",
-     "https://www.climaaovivo.com.br/noticias/meteoro-risca-o-ceu-do-ceara-e-de-pernambuco-e-e-registrado-por-cameras-de-monitoramento-veja-o-video-26-11-26"
-    ]
-   ],
-   "estado": "sin verificar; la nota plantea un satélite artificial, un meteoro u otro objeto en órbita y declara que no hay elementos para descartar otras explicaciones; ninguna institución se ha pronunciado",
-   "fechaEvento": "",
-   "fechaPub": "2026-12-14T20:54:00Z",
-   "fuente": "Diário do Pará (Luiz Octávio Lucas y Cintia Magno) · timelapse del piloto Rogério Mercaldi",
-   "lat": -7.2306,
-   "lon": -35.8811,
-   "lugar": "Sobre Campina Grande, Paraíba, Brasil, en un vuelo con destino a Natal, Rio Grande do Norte (punto no precisado por la fuente)",
-   "por": "tarea",
-   "resumen": "El piloto y creador de contenido Rogério Mercaldi, presentado también como piloto del cantante Bell Marques, difundió un timelapse grabado desde la cabina durante un vuelo nocturno con destino a Natal, en Rio Grande do Norte, mientras sobrevolaba Campina Grande, en Paraíba: en las imágenes, con las luces de ciudades del nordeste abajo y el cielo estrellado, un punto luminoso cruza rápidamente la parte superior del encuadre y desaparece en pocos instantes. El Diário do Pará publicó el caso el 14 de diciembre a las 17:54, con actualización a las 18:20, en una nota firmada por Luiz Octávio Lucas y Cintia Magno, con edición del primero. La nota es escueta y honesta sobre lo que no sabe: plantea como hipótesis un satélite artificial, un meteoro u otro objeto en órbita, y dice expresamente que no hay elementos para descartar otras explicaciones. Ninguna institución se pronunció: no aparecen la autoridad de aviación civil, la Fuerza Aérea Brasileña, BRAMON, ningún observatorio ni ningún astrónomo. Quedan además sin establecer la fecha del vuelo, que la nota no indica; la hora de la grabación; la duración del clip y del fragmento en que aparece el objeto; la altitud y el rumbo de la aeronave; la dirección del desplazamiento del punto luminoso; y las cifras de alcance en redes, que la página no publica. Tampoco se declara que el piloto haya hecho ninguna declaración sobre lo que vio. Las coordenadas corresponden a Campina Grande de manera aproximada, porque la fuente solo sitúa el vuelo sobre esa ciudad y no da un punto.",
-   "titulo": "Un piloto filma desde la cabina un punto luminoso que cruza el cielo en un vuelo hacia Natal, en el nordeste de Brasil",
-   "url": "https://diariodopara.com.br/noticias/ovni-piloto-de-bell-marques-flagra-luz-misteriosa-durante-voo-noturno-para-natal-video/"
-  },
-  {
-   "id": "pl-bolido-skytinel-20261213",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-17T13:05:00Z",
-   "descarte": [
-    {
-     "detalle": "Máximo de las Gemínidas el 13-14 de diciembre de 2026, lluvia activa del 4 al 17, según el calendario de la American Meteor Society; la propia red Skytinel atribuye el bólido a ese enjambre",
-     "fuente": "https://amsmeteors.org/calendar/",
-     "tipo": "meteoros"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "TVN Meteo: espectacular bola de luz en el cielo polaco, con la grabación de Skytinel",
-     "https://tvn24.pl/tvnmeteo/polska/geminidy-2026-spektakularna-kula-swiatla-na-polskim-niebie-efektowne-nagranie-st9387337"
-    ],
-    [
-     "Calendario de lluvias de meteoros de la American Meteor Society",
-     "https://amsmeteors.org/calendar/"
-    ]
-   ],
-   "estado": "explicado como bólido de las Gemínidas por la red Skytinel; sin indicios de caída de meteorito",
-   "fechaEvento": "2026-12-13",
-   "fechaPub": "2026-12-14T13:21:00Z",
-   "fuente": "TVN24 / TVN Meteo",
-   "lat": null,
-   "lon": null,
-   "lugar": "Polonia (localidad no precisada por la fuente)",
-   "por": "tarea",
-   "resumen": "Varias cámaras de la red polaca de bólidos Skytinel registraron una bola de fuego el domingo a las 23:50 hora local, en pleno máximo de las Gemínidas. Según los datos difundidos por TVN Meteo, el objeto apareció a 100,3 kilómetros de altitud, entró con un ángulo de 61,4 grados, recorrió más de 71 kilómetros en 2,2 segundos y se apagó a 37,7 kilómetros, con una velocidad final medida de 9,3 kilómetros por segundo. Skytinel añadió que los datos no indican la caída de ningún meteorito. La nota no precisa en qué localidad o región se tomó la grabación, por lo que la entrada va sin coordenadas.",
-   "titulo": "La red de cámaras Skytinel mide un bólido de las Gemínidas sobre el cielo de Polonia",
-   "url": "https://tvn24.pl/tvnmeteo/polska/geminidy-2026-spektakularna-kula-swiatla-na-polskim-niebie-efektowne-nagranie-st9387337"
-  },
-  {
-   "id": "natural-afyon-pilar-20261214",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-16T22:55:00Z",
-   "descarte": [],
-   "descarteRevisado": false,
-   "enlaces": [
-    [
-     "Una cascada de nubes baja por el Corcovado y deja al Cristo Redentor flotando sobre Río de Janeiro (entrada previa del feed, otro fenómeno natural explicado por el propio medio)",
-     "https://www.euronews.com/2026/11/26/cloud-waterfall-cascades-down-christ-the-redeemer-in-rio-and-its-all-natural"
-    ],
-    [
-     "Un buque de carga parece flotar sobre el mar frente a Ajman y lo explican como un espejismo superior (entrada previa del feed, otro fenómeno óptico de la región)",
-     "https://gulfnews.com/uae/ajman/uae-cargo-ship-appears-to-float-above-sea-off-ajman-in-viral-mirage-video-1.500763779"
-    ]
-   ],
-   "estado": "explicado como pilar solar por reflejo de la luz del sol en cristales de hielo suspendidos en aire frío, según el propio medio; no se cita a ningún meteorólogo ni al servicio meteorológico turco y la página no da fecha ni hora de la observación",
-   "fechaEvento": "",
-   "fechaPub": "2026-12-14T10:35:00Z",
-   "fuente": "Yeni Birlik (gazetebirlik.com), Turquía · imágenes de Hakan Yılmaz, investigador de la Dirección de Prensa, Publicación y Relaciones Públicas de la Universidad Afyon Kocatepe",
-   "lat": 38.7507,
-   "lon": 30.5567,
-   "lugar": "Afyonkarahisar, Turquía (zonas altas nevadas; punto no precisado por la fuente)",
-   "por": "tarea",
-   "rareza": "natural",
-   "resumen": "Un pilar solar —una columna de luz vertical sobre el sol— quedó registrado en zonas altas cubiertas de nieve de la provincia de Afyonkarahisar, en el oeste de Turquía. Lo publicó el diario local Yeni Birlik el 14 de diciembre a las 13:35 hora de Turquía (10:35 UTC), con video en la propia página. Las imágenes las obtuvo Hakan Yılmaz, investigador de la Dirección de Prensa, Publicación y Relaciones Públicas de la Universidad Afyon Kocatepe. La explicación que ofrece el texto es la habitual para el fenómeno: la luz del sol reflejada por pequeños cristales de hielo suspendidos en el aire frío. Conviene ser estricto con la atribución, porque es el punto débil del caso: esa explicación la da el propio medio y no se cita a ningún meteorólogo, al Servicio Meteorológico de Turquía ni a ningún otro especialista. Quedan sin establecer la fecha y la hora de la observación, que la página no indica en ningún momento, el punto exacto dentro de la provincia, la duración del fenómeno y la del video, y las condiciones de temperatura y humedad que lo habrían producido. Por tratarse de un fenómeno óptico atmosférico identificado como pilar solar, y no de una luz sin identificar, no se cruzó con los calendarios de lanzamientos, reentradas ni lluvias de meteoros. Las coordenadas corresponden a la ciudad de Afyonkarahisar de manera aproximada, porque la fuente solo nombra la provincia y «zonas altas nevadas».",
-   "titulo": "Un pilar solar sobre las alturas nevadas de Afyonkarahisar, en Turquía, filmado por un investigador de la universidad local",
-   "url": "https://www.gazetebirlik.com/yerel-haberler/afyonkarahisarda-gunes-sutunu-goruntulendi/1128609"
   }
  ]
 }

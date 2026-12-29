@@ -85,8 +85,8 @@
      "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV1hLdC1Xb1dhZW1CMHpkeW1yXzBBMDFmWi1yVDVuYnNKck9QVkdyankyWTQwX0Zwazh5NHhMNVo1RmlObWM1Z09NeWJFWWRLcVlSaGN5aGw5U3g0SXFxUG4ybExaWi05RkN2ZUtYUE1CYTV3ZC1hclI1NG9HejVHcTduNFJzTWNKTXZmQUlMdW1ZU1FfMUNFSzJnWnlaUE5MSEtxOTU2ZjRUYjR4ZXgyT0ZoSGFMcnZzeGJoT0lhONIBxAFBVV95cUxQZ08zUW9FbW83YUNrTGcxSjgxaEs2dFVrQVMzMXE0VUdPVjB5eF9ocFo5TjE5eGdGUS1NYktQdVVNMno4elVmR1NjampPU1oyVWRmcVhLSURwNDlqbFZEaG8yTld6Zlh4Q2hwSWN3M2tHTXFQVnppeWk0WUdKd3VreUREVWRMOTJxSzYwck9kN3VjcEdlN1h6M09yY09lV0NWOGdPOHFkNWQ0eWFFdDBTMGxKeUw2NzlHTUxDeVRHQjk1dDZJ?oc=5"
     ]
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 61.0667,
+   "lon": -107.9917,
    "descarte": [],
    "descarteRevisado": false,
    "por": "vigilancia-ia",
@@ -118,8 +118,8 @@
      "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX28yaDBBdGtyNTJoVmRZZ1dlcmpBM3doWS1lNU9mUjVwQ29FZTA0Z3RuTXpnYlJYdURIeVM1N0o5ZzVKNi0xVU9CM3g5WnlQWG56SGhKT2pZMGZYUEhQT21pUkNSUURxNUloM2tuTjRWRnRFOVhYY2tfWWtSUXpBVXVrYmhyV2I0eVNCWnBGQXBjQkJNblNQWDBQV0NiSXpUVmFoUGVlbFd5UzFudzFFVDNZenpqMkNRdkdVSlhINjEyUHN1NWNvMjFn?oc=5"
     ]
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 38.8951,
+   "lon": -77.0364,
    "descarte": [],
    "descarteRevisado": false,
    "por": "vigilancia-ia",
@@ -152,8 +152,8 @@
      "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEcXloWHZ5RnU4b1Q3T08yRDdSbDh2bC1iZGxuZ2xjcGtHZTlzOGdzT1AtLTlPZGxhSWpFQzJuQVlBU2NfZ2wyREFZbjV6VzFJWmpublcxYzF2a21iaW9fcHhaNkYwMVlGVWRvSFhhQWFnV2c?oc=5"
     ]
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 51.0,
+   "lon": 10.0,
    "descarte": [],
    "descarteRevisado": false,
    "por": "vigilancia-ia",
@@ -186,8 +186,8 @@
      "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VdVZFOHN5OHZYRUwwRjhwRThTbVAwT2FyLXpMVEVFQ2ttM0dUa05MWTd3S29LZFIwMUE2RGJBbERBQ3FCZm1tNUIwSm9MQWhTZktpTk0wRzhLdHQ5SDU1aV9B?oc=5"
     ]
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 5.4257,
+   "lon": 117.0326,
    "descarte": [],
    "descarteRevisado": false,
    "por": "vigilancia-ia",
@@ -220,8 +220,8 @@
      "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVDNlbTFaLVoyQi16VlJHc285SFZGdjlxbV9LOHZGcE9NSXJIVE1nVHlfNnJjcl84REtlWkVjTTZLR09rUTZSTlJHYnBkME5aak1CU0JyRTUteGFXaWxmRUhQMVdGczYzLXVvd3dtaklqZkllM2diNGo1V1V0QXBWV2pRa0Y4X1MzcWkzRVpEZlNpbmxVUzMzX0w1Nm40NE9y?oc=5"
     ]
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 47.6038,
+   "lon": -122.3301,
    "descarte": [],
    "descarteRevisado": false,
    "por": "vigilancia-ia",
@@ -284,7 +284,7 @@
    "fechaPub": "2026-12-27T17:36:22Z",
    "creado": "2026-12-29T04:42:10Z",
    "clase": "prensa",
-   "estado": "sin verificar",
+   "estado": "estado",
    "agua": true,
    "fuente": "AOL.co.uk",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KTjlTb25sZHVGZ2FqbjdzSlU2VHVOR083eERpdW1tYjJrMzhCdTNfTHBuQUFFMkRWeHhBelk0SGlIaWx5TWhSMXM3dU51S2xoZGRuSmZhb1JjcjBqUVh0QzhvZGt4aHhUamlkNmNmWkNjZTAzaWhoQ004d0hZUQ?oc=5",
@@ -292,6 +292,73 @@
     [
      "UK told UFOs are 'real' as bombshell documents resurface (AOL.co.uk)",
      "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KTjlTb25sZHVGZ2FqbjdzSlU2VHVOR083eERpdW1tYjJrMzhCdTNfTHBuQUFFMkRWeHhBelk0SGlIaWx5TWhSMXM3dU51S2xoZGRuSmZhb1JjcjBqUVh0QzhvZGt4aHhUamlkNmNmWkNjZTAzaWhoQ004d0hZUQ?oc=5"
+    ]
+   ],
+   "lat": 54.7024,
+   "lon": -3.2766,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "publicación de material oficial sobre UAP/ovnis",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "avistamientos-de-objetos-voladores-y-luces-inusual-20261229",
+   "titulo": "Avistamientos de objetos voladores y luces inusuales en Shetland en 1992",
+   "resumen": "En 1992, Shetland fue escenario de múltiples avistamientos de objetos en el cielo, incluyendo luces que cruzaban el firmamento y un objeto ardiente que aterrizó en un campo. Los incidentes más notables ocurrieron el 12 de diciembre y en enero, siendo reportados por miembros del público y testigos. Las autoridades locales no pudieron verificar los reportes, aunque un autor escéptico sugirió que los eventos podrían ser un meteoro brillante.",
+   "lugar": "Shetland, Reino Unido",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-29T07:27:00Z",
+   "creado": "2026-12-29T18:56:07Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "The Shetland Times",
+   "url": "https://www.shetlandtimes.co.uk/news/mysterious-lights-and-fiery-objects-shetlands-ufo-sighting-453744/",
+   "enlaces": [
+    [
+     "When UFOs caught Shetland's imagination: Strange sightings and Up-Helly-Aa mischief (The Shetland Times)",
+     "https://www.shetlandtimes.co.uk/news/mysterious-lights-and-fiery-objects-shetlands-ufo-sighting-453744/"
+    ]
+   ],
+   "lat": 60.3333,
+   "lon": -1.3333,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Informa de casos concretos y recientes (aunque retrospectivos) de avistamientos de luces y objetos no identificados en el cielo.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "carguero-lng-catari-golpeado-por-objetos-no-identi-20261229",
+   "titulo": "Carguero LNG catarí golpeado por objetos no identificados en el Estrecho de Ormuz",
+   "resumen": "Un carguero LNG catarí fue golpeado por objetos no identificados en el Estrecho de Ormuz. La información fue reportada por Daijiworld. No se especifican detalles adicionales sobre el incidente.",
+   "lugar": "Estrecho de Ormuz, Qatar",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-29T07:22:29Z",
+   "creado": "2026-12-29T18:56:07Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "Daijiworld",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPV2g2TjM2WVJ6aDdaajZaR1VueFI2OFo2NzBuSl9YNUlrY1U0RWl0TTJnbFNEVG9kcU82SVJwMXVEVWdiQUlfekpBb0lYbDlUekZmeUlTSlVkVlo2c3pBNUdMYUhXWlJuTF92d3B2OF9xc3owMjFV?oc=5",
+   "enlaces": [
+    [
+     "Qatari LNG carrier hit by unidentified objects in Strait of Hormuz (Daijiworld)",
+     "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPV2g2TjM2WVJ6aDdaajZaR1VueFI2OFo2NzBuSl9YNUlrY1U0RWl0TTJnbFNEVG9kcU82SVJwMXVEVWdiQUlfekpBb0lYbDlUekZmeUlTSlVkVlo2c3pBNUdMYUhXWlJuTF92d3B2OF9xc3owMjFV?oc=5"
     ]
    ],
    "lat": null,
@@ -304,8 +371,179 @@
    "verificacion": {
     "no_verificadas": []
    },
-   "motivo": "publicación de material oficial sobre UAP/ovnis",
+   "motivo": "Reporte de objetos no identificados afectando un buque en el mar.",
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "mar",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "gasero-catari-danado-por-objetos-no-identificados-20261229",
+   "titulo": "Gasero catarí dañado por objetos no identificados en el Estrecho de Ormuz",
+   "resumen": "Un gasero catarí fue dañado por objetos no identificados en el Estrecho de Ormuz. La información fue reportada por Anadolu Agency. No se especifica la fecha del evento ni la naturaleza de los objetos.",
+   "lugar": "Estrecho de Ormuz",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-29T06:41:36Z",
+   "creado": "2026-12-29T18:56:07Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": true,
+   "fuente": "UA.NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRkwxVUF5U0JrTDN3QzM1NTkzV1BISEJ0bTZNMFctM2hSTVVucXdUeDFtVTdqaGhYSXN3TEZ1VEFQWjBxQnZqQlNTQTBhamxqTDYxOEF3WFdZVVc3Z0QzSzdtRHNaNjl4UXkteml5eDI0V011Mzg5OGN4NjVrbTNkcmlYc2pqWTdqUWZXRWVGb1BfbDFpVGNUUU43bzNlTFU4UlRWSGZLQ0R6Ql9CYzJ4OVhuQXY0eVpBMDZJNmFSenZKbHM?oc=5",
+   "enlaces": [
+    [
+     "Qatari gas tanker damaged by unidentified objects in Strait of Hormuz — Anadolu Agency (UA.NEWS)",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRkwxVUF5U0JrTDN3QzM1NTkzV1BISEJ0bTZNMFctM2hSTVVucXdUeDFtVTdqaGhYSXN3TEZ1VEFQWjBxQnZqQlNTQTBhamxqTDYxOEF3WFdZVVc3Z0QzSzdtRHNaNjl4UXkteml5eDI0V011Mzg5OGN4NjVrbTNkcmlYc2pqWTdqUWZXRWVGb1BfbDFpVGNUUU43bzNlTFU4UlRWSGZLQ0R6Ql9CYzJ4OVhuQXY0eVpBMDZJNmFSenZKbHM?oc=5"
+    ]
+   ],
+   "lat": 26.4494,
+   "lon": 56.2028,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de objetos no identificados en el mar",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "mar",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "buque-cisterna-de-gnl-catari-golpeado-por-objetos-20261229",
+   "titulo": "Buque cisterna de GNL catarí golpeado por 'objetos no identificados' en el Estrecho de Ormuz",
+   "resumen": "Un buque cisterna de GNL catarí fue golpeado por 'objetos no identificados' en el Estrecho de Ormuz. La tripulación no resultó herida. El incidente fue reportado por NST Online, y no se ha establecido la naturaleza de los objetos.",
+   "lugar": "Estrecho de Ormuz, Qatar",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-29T06:28:17Z",
+   "creado": "2026-12-29T18:56:07Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": true,
+   "fuente": "NST Online",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVmVmNkVDUG9JaVJiOWdvUjdYdW9sWDhZbUI2ZGpRUEpYQUJzenBrcHJkRmZDOWNGdHhGYV9oTUxVZDVUSDZtWndEQzJMTjFxNWxhdDd3aHhzdDZDamtVMEFZLTYyVHFnNjROM1hYejdlV2JwSF96aFBTN193Z0xjaXNqMjN5SnZSU1RpZFFEUWhqQnd3dzJxcUZtQXBSVjd0akZjX1dENHdydmRjQlp5UXRGOFp5QdIBuwFBVV95cUxNWjhVb3l6bTh1cDZ3VkZHN1pYa1FMX0QyM2c4Z1pGMlZLRGVDMll0ZkxEOGZmLTNiTEFzblpjWGxhRVVFZzBIbldTVzNKMGhneldxV05sSTgtQWg5X09hc3hBeW52ZEpvSld3clBobHFEREdBZHhIWnJBbERIVndNSnhmemJqYTM3RmtrNWQ1R0JKOTI1OHJlRVFXaDVvdm5EeWpLS1BkUE5DbkVDS3hoRGZuMldFb3RxTWgw?oc=5",
+   "enlaces": [
+    [
+     "Qatari LNG tanker struck by 'unidentified objects' in Strait of Hormuz, crew unharmed (NST Online)",
+     "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVmVmNkVDUG9JaVJiOWdvUjdYdW9sWDhZbUI2ZGpRUEpYQUJzenBrcHJkRmZDOWNGdHhGYV9oTUxVZDVUSDZtWndEQzJMTjFxNWxhdDd3aHhzdDZDamtVMEFZLTYyVHFnNjROM1hYejdlV2JwSF96aFBTN193Z0xjaXNqMjN5SnZSU1RpZFFEUWhqQnd3dzJxcUZtQXBSVjd0akZjX1dENHdydmRjQlp5UXRGOFp5QdIBuwFBVV95cUxNWjhVb3l6bTh1cDZ3VkZHN1pYa1FMX0QyM2c4Z1pGMlZLRGVDMll0ZkxEOGZmLTNiTEFzblpjWGxhRVVFZzBIbldTVzNKMGhneldxV05sSTgtQWg5X09hc3hBeW52ZEpvSld3clBobHFEREdBZHhIWnJBbERIVndNSnhmemJqYTM3RmtrNWQ1R0JKOTI1OHJlRVFXaDVvdm5EeWpLS1BkUE5DbkVDS3hoRGZuMldFb3RxTWgw?oc=5"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "avistamiento de objetos no identificados en el mar",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "mar",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "buque-cisterna-de-gnl-catari-danado-por-objetos-no-20261229",
+   "titulo": "Buque cisterna de GNL catarí dañado por objetos no identificados en el Estrecho de Ormuz",
+   "resumen": "Un buque cisterna de GNL catarí fue dañado por objetos no identificados. El incidente ocurrió en el Estrecho de Ormuz. La nota informa del suceso, pero no se especifica la fecha del evento ni la naturaleza de los objetos.",
+   "lugar": "Estrecho de Ormuz",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-29T05:59:18Z",
+   "creado": "2026-12-29T18:56:07Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": true,
+   "fuente": "Operativ Məlumat Mərkəzi",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR0ZGRTVfTWo3WkFaVW1OdkxQY1dvOXhKQU5tM0lNQjl6X0QzMHJDaktCd3VUQl9fcEliV3pEWHB1dWtiazVFYllPTnV3MUE4ZXhqcHV2ZjcxWlp5QWdSRXVsaFpyYmhTbVd5c3lGSmFZOW5wMUZkVUlHWTlfTTlTMmhOcGdNb1VnWTkyREpKSVpsdGNyaHBHajY1c3BuLXBPbmFnblRuXy0?oc=5",
+   "enlaces": [
+    [
+     "Qatari LNG tanker damaged by unidentified objects in Strait of Hormuz (Operativ Məlumat Mərkəzi)",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR0ZGRTVfTWo3WkFaVW1OdkxQY1dvOXhKQU5tM0lNQjl6X0QzMHJDaktCd3VUQl9fcEliV3pEWHB1dWtiazVFYllPTnV3MUE4ZXhqcHV2ZjcxWlp5QWdSRXVsaFpyYmhTbVd5c3lGSmFZOW5wMUZkVUlHWTlfTTlTMmhOcGdNb1VnWTkyREpKSVpsdGNyaHBHajY1c3BuLXBPbmFnblRuXy0?oc=5"
+    ]
+   ],
+   "lat": 26.4494,
+   "lon": 56.2028,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Reporte de un incidente marítimo con objetos no identificados.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "mar",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "captaron-una-extrana-luz-cerca-de-salta-que-pudo-v-20261229",
+   "titulo": "Captaron una extraña luz cerca de Salta que pudo verse en toda la provincia",
+   "resumen": "Se reportó la captura de una extraña luz cerca de Salta. Este fenómeno pudo ser visto en toda la provincia. La fuente no especifica la fecha del evento ni proporciona una explicación sobre su naturaleza, planteando si podría ser un ovni, satélite o fenómeno inexplicable.",
+   "lugar": "Salta",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-29T05:56:57Z",
+   "creado": "2026-12-29T18:56:07Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "www.examedia.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDa0kyZC1OWDl1WlllZUpvR0h6SnZMMzFqSUxpdDRac0lKYWY0R3RPYnA3MGRBLVVvajR3VWdCSjd4ZDZXbzNHUjFYcG01RDlZLUJLUEpEM3cyMnI5cVE?oc=5",
+   "enlaces": [
+    [
+     "¿Ovni, satélite o fenómeno inexplicable? Captaron una extraña luz muy cerca de Salta que pudo verse en toda la provincia: ¿vos la viste? (www.examedia.com.ar)",
+     "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDa0kyZC1OWDl1WlllZUpvR0h6SnZMMzFqSUxpdDRac0lKYWY0R3RPYnA3MGRBLVVvajR3VWdCSjd4ZDZXbzNHUjFYcG01RDlZLUJLUEpEM3cyMnI5cVE?oc=5"
+    ]
+   ],
+   "lat": -25.227,
+   "lon": -64.5912,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "avistamiento de luces u objetos no identificados en el cielo",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "luces-brillantes-en-el-horizonte-en-los-vilos-20261228",
+   "titulo": "Luces brillantes en el horizonte en Los Vilos",
+   "resumen": "Se reportaron luces brillantes en el horizonte en Los Vilos. El evento ha reavivado teorías sobre fenómenos no identificados. No se proporciona información adicional sobre la naturaleza de las luces ni la fecha exacta del avistamiento.",
+   "lugar": "Los Vilos",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-28T15:38:39Z",
+   "creado": "2026-12-29T18:56:07Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "David Noticias",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZUpOMUVzcTc4VUk3NktXdE1wMFFWN1o1QjR1OHQ0dFdrMWVDTlFvQ2FzamU5SGFsMWM0MXE2d0RGSDNPMTVoXzlBck1nd19mdnhfTmR6cGhRTHJ6US15a21PV1E4ZG9KREJzLS1mVmFoTVJwR1N5M0UxSlV2cDdoWk9YSThfbl9rak1NYlNULTBZN1E3TTZzQVJZWUJKUQ?oc=5",
+   "enlaces": [
+    [
+     "Luces brillantes en el horizonte reavivan teorías ovni en Los Vilos (David Noticias)",
+     "https://news.google.com/rss/articles/CBMingFBVV95cUxOZUpOMUVzcTc4VUk3NktXdE1wMFFWN1o1QjR1OHQ0dFdrMWVDTlFvQ2FzamU5SGFsMWM0MXE2d0RGSDNPMTVoXzlBck1nd19mdnhfTmR6cGhRTHJ6US15a21PV1E4ZG9KREJzLS1mVmFoTVJwR1N5M0UxSlV2cDdoWk9YSThfbl9rak1NYlNULTBZN1E3TTZzQVJZWUJKUQ?oc=5"
+    ]
+   ],
+   "lat": -31.9122,
+   "lon": -71.5139,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "avistamiento de luces u objetos no identificados en el cielo",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
    "espera": "la nota no menciona video ni grabación"
   }
  ],
@@ -445,7 +683,58 @@
   "netherlands closes eindhoven airport after drone footage": "2026-12-29",
   "mina flies high with her broom bramble a mysterious beam of light strikes the sky": "2026-12-29",
   "uk told ufos are real as bombshell documents resurface": "2026-12-29",
-  "la luz extrana en el cielo de san martin seria la estacion espacial internacional": "2026-12-29"
+  "la luz extrana en el cielo de san martin seria la estacion espacial internacional": "2026-12-29",
+  "critica de un ovni sobre mi cama el deseo frente al control tecnologico": "2026-12-29",
+  "el brujo mayor de catemaco presentia su muerte estas fueron las inquietantes declaraciones": "2026-12-29",
+  "artistas dominicanos se pronuncian sobre la inteligencia artificial en la musica": "2026-12-29",
+  "putin reconoce que un misil ruso entro en finlandia y asegura que se debio a un error tecn": "2026-12-29",
+  "adios a las colonoscopias desarrollan una nueva prueba no invasiva que detecta hasta el 90": "2026-12-29",
+  "el tiempo en palma manana miercoles 30 de diciembre prevision de aemet": "2026-12-29",
+  "lluvias veraniegas se registran en diversos distritos de lima en medio del fenomeno el nin": "2026-12-29",
+  "u s central command video gallery": "2026-12-29",
+  "a navy cryptologist who saw the gimbal ufo wants all the footage released": "2026-12-29",
+  "experts raise red flags over republican congressman s ufo adviser who won t speak to the p": "2026-12-29",
+  "qatari lng tanker hit in strait of hormuz no crew member injured": "2026-12-29",
+  "looking for meteors illinois eyewitness spots black boomerang": "2026-12-29",
+  "78 movies that could light up festivals in 2027 from pedro pascal s gay romance to billie ": "2026-12-29",
+  "teesside university therapy dog retires after eight years": "2026-12-29",
+  "quadrantid meteor shower peaks january 3 4 with up to 120 an hour": "2026-12-29",
+  "motorcyclist seriously injured in three vehicle crash in boston": "2026-12-29",
+  "cuba ambassador in uk we re ready to defend ourselves": "2026-12-29",
+  "a feeling this isn t over": "2026-12-29",
+  "blast sounds heard in havana as us strikes cuba": "2026-12-29",
+  "man charged over death of 73 year old at house in north lanarkshire": "2026-12-29",
+  "why i opened a soft play for dogs": "2026-12-29",
+  "james mcclean announces retirement": "2026-12-29",
+  "drug driving arrest after crash closes motorway near wakefield": "2026-12-29",
+  "six fire engines sent to newquay hotel fire": "2026-12-29",
+  "a414 near harlow shut due to serious crash": "2026-12-29",
+  "us people elated and dancing in miami s little havana": "2026-12-29",
+  "overturned vehicle halts m25 traffic near london colney": "2026-12-29",
+  "how is china reacting to us strikes on cuba": "2026-12-29",
+  "people seen celebrating in miami s little havana": "2026-12-29",
+  "why are so many things in northern ireland named lesley": "2026-12-29",
+  "ni train disruption what you need to know": "2026-12-29",
+  "firefighters tackle blaze in derelict hotel": "2026-12-29",
+  "dog with contact lenses qualifies for crufts": "2026-12-29",
+  "parents receive messages worldwide for child s time capsule": "2026-12-29",
+  "meet the dog helping conserve england s water supplies": "2026-12-29",
+  "alien isolation esta gratis na epic games mas prazo para resgate termina nesta terca feira": "2026-12-29",
+  "mysterious lights and fiery objects shetland s ufo sightings of 1992": "2026-12-29",
+  "when ufos caught shetland s imagination strange sightings and up helly aa mischief": "2026-12-29",
+  "los 10 archivos mas misteriosos sobre ovnis que ee uu desclasifico en 2026": "2026-12-29",
+  "a giant ufo was allegedly caught on us military cameras making a sudden 90 degree turn": "2026-12-29",
+  "how to make a ufo strange soho video explained": "2026-12-29",
+  "quadrantid fireball meteor shower peaks early january 2027": "2026-12-29",
+  "a little cosmic mystery look nasa shared a captured image captured by the hubble space tel": "2026-12-29",
+  "qatari lng carrier hit by unidentified objects in strait of hormuz": "2026-12-29",
+  "qatari gas tanker damaged by unidentified objects in strait of hormuz anadolu agency": "2026-12-29",
+  "qatari lng tanker struck by unidentified objects in strait of hormuz crew unharmed": "2026-12-29",
+  "qatari lng tanker damaged by unidentified objects in strait of hormuz": "2026-12-29",
+  "ovni satelite o fenomeno inexplicable captaron una extrana luz muy cerca de salta que pudo": "2026-12-29",
+  "pentagon releases 2026 infrared sensor footage of a fast middle east object": "2026-12-29",
+  "aemet asi sera el tiempo en calahorra manana miercoles 30 de diciembre": "2026-12-29",
+  "luces brillantes en el horizonte reavivan teorias ovni en los vilos": "2026-12-29"
  },
  "historial": [
   {
@@ -504,20 +793,20 @@
    "cuando": "2026-12-29T04:42:10Z"
   },
   {
-   "id": "pentagono-revela-archivos-de-fenomenos-anomalos-no-20261225",
-   "decision": "retirada (duplicado)",
-   "cuando": "2026-12-29T05:22:12Z"
+   "id": "reportes-de-objetos-voladores-no-identificados-en-20261229",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-29T18:56:07Z"
   },
   {
-   "id": "departamento-de-defensa-de-ee-uu-publica-materiale-20261225",
-   "decision": "retirada (duplicado)",
-   "cuando": "2026-12-29T05:22:12Z"
+   "id": "se-alega-que-un-ovni-gigante-fue-captado-en-camara-20261229",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-29T18:56:07Z"
   },
   {
-   "id": "avistamiento-de-destellos-luminosos-en-san-martin-20261226",
-   "decision": "retirada (superada por la-luz-extrana-en-san-martin-es-identificada-como-20261227)",
-   "cuando": "2026-12-29T05:22:12Z"
+   "id": "pentagono-publica-imagenes-infrarrojas-de-un-objet-20261228",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-29T18:56:07Z"
   }
  ],
- "generado": "2026-12-29T04:42:10Z"
+ "generado": "2026-12-29T18:56:07Z"
 }

@@ -337,3 +337,56 @@ def test_estado_que_no_describe_verificacion_se_normaliza():
     assert criba.estado_valido("Departamento de Defensa de EE. UU. (DoD)") == "sin verificar"
     assert criba.estado_valido("material oficial publicado por el Departamento de Defensa") .startswith("material oficial")
     assert criba.estado_valido("explicado como bólido según el IMO").startswith("explicado")
+
+
+# ───────────────────────────────────────────────────────── saneo de lo ya publicado
+def _geo_fijo(lugar):
+    tabla = {"san martín, mendoza, argentina": (-33.08, -68.47)}
+    return tabla.get(lugar.lower(), (None, None)) if len(geo._partes(lugar)) >= 2 else (None, None)
+
+
+def test_sanear_retira_duplicados_corrige_estado_y_coordenadas():
+    items = [{**r, "por": "vigilancia-ia", "estado": "Estado · redacción automática", "lat": 34.7, "lon": -76.9,
+              "clase": "prensa"} for r in REALES]
+    feed, b = {"items": items, "alertas": []}, {"pendientes": [], "historial": []}
+    c = bandeja.sanear(feed, b, _geo_fijo, AHORA)
+    assert len(c["retiradas"]) == 2 and len(feed["items"]) == 5
+    assert all(i["estado"] == "sin verificar · redacción automática" for i in feed["items"])
+    assert all(i["lat"] is None for i in feed["items"])        # ninguno de esos lugares pasa los controles
+    assert bandeja.sanear(feed, b, _geo_fijo, AHORA) == {"estado": 0, "coordenadas": 0, "retiradas": []}
+
+
+def test_la_nota_que_explica_reemplaza_a_la_del_avistamiento():
+    viejo = {"id": "destellos", "por": "vigilancia-ia", "titulo": "Avistamiento de destellos luminosos en San Martín",
+             "lugar": "San Martín, Mendoza, Argentina", "resumen": "Un video muestra destellos sobre un techo.",
+             "estado": "sin verificar · redacción automática", "fechaPub": "2026-12-26T10:00:00Z"}
+    nuevo = {"id": "iss", "por": "vigilancia-ia",
+             "titulo": "La luz extraña en San Martín es identificada como la Estación Espacial Internacional",
+             "lugar": "San Martín, Mendoza, Argentina", "resumen": "Un asesor analizó el video viral.",
+             "estado": "Licenciado Walter Elías · redacción automática", "fechaPub": "2026-12-27T10:00:00Z"}
+    feed, b = {"items": [viejo, nuevo], "alertas": []}, {"pendientes": [], "historial": []}
+    c = bandeja.sanear(feed, b, _geo_fijo, AHORA)
+    assert c["retiradas"] == ["destellos"] and [i["id"] for i in feed["items"]] == ["iss"]
+    assert feed["items"][0]["estado"].startswith("con explicación propuesta en la nota")
+    assert feed["items"][0]["lat"] == -33.08
+
+
+def test_no_identificado_no_es_una_explicacion():
+    assert not bandeja.resuelto({"titulo": "Más de 30 avistamientos de objetos no identificados"})
+    assert criba.estado_valido("objeto no identificado") == "sin verificar"
+    assert bandeja.resuelto({"titulo": "Luz identificada como la ISS"})
+
+
+def test_busqueda_reemplaza_el_avistamiento_por_la_nota_que_lo_explica(tmp_path, monkeypatch):
+    viejo = {"id": "phoenix-luces", "por": "vigilancia-ia", "titulo": "Luces sobre Phoenix filmadas por vecinos",
+             "lugar": "Phoenix, Arizona, Estados Unidos", "resumen": "Vecinos filmaron luces.", "clase": "prensa",
+             "estado": "sin verificar · redacción automática", "fechaPub": "2026-12-26T10:00:00Z", "url": "https://v"}
+    bp, fp = tmp_path / "bandeja.json", tmp_path / "recientes.json"
+    fp.write_text(json.dumps({"items": [viejo], "zonas": [], "alertas": []}))
+    red = _red(titulo="Las luces de Phoenix son identificadas como bengalas militares",
+               resumen=LARGO, estado="explicado como bengalas según la Guardia Nacional")
+    monkeypatch.setattr(criba, "_ollama", lambda nota, texto, sesion=None: red)
+    r = bandeja.buscar(Sesion(), usar_modelo=True, ahora=AHORA, bandeja_p=bp, feed_p=fp,
+                       geo=lambda l: (None, None), cal=CAL, autopublicar=True)
+    ids = [i["id"] for i in json.loads(fp.read_text())["items"]]
+    assert r["reemplazos"] == ["phoenix-luces"] and "phoenix-luces" not in ids and len(ids) == 1

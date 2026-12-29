@@ -161,17 +161,21 @@ def fecha_valida(f: str, publicada: str) -> str:
     return d.isoformat() if p - timedelta(days=60) <= d <= p else ""
 
 
-_ESTADO_OK = re.compile(r"sin verificar|explicad|identificad|atribu|seg[uú]n|desmentid|falso|confirmad|"
+_ESTADO_OK = re.compile(r"sin verificar|explicad|explicaci|(?<!no )identificad|atribu|seg[uú]n|desmentid|falso|confirmad|"
                         r"descartad|en an[aá]lisis|investiga|publicad|liberad|desclasificad", re.I)
 
 
-def estado_valido(e: str) -> str:
+def estado_valido(e: str, titulo: str = "") -> str:
     """El modelo a veces pone en «estado» el nombre de la fuente o la palabra «estado».
 
-    Solo se acepta un estado que describa la verificación; si no, «sin verificar».
+    Solo se acepta un estado que describa la verificación. Si no lo describe pero
+    el título ya anuncia una explicación o un desmentido, se dice eso sin
+    inventar el autor; en los demás casos, «sin verificar».
     """
     e = re.sub(r"\s+", " ", (e or "")).strip().rstrip(".")
     if len(e) < 8 or not _ESTADO_OK.search(e):
+        if re.search(r"(?<!no )identificad|explicad|desmentid|falso", titulo or "", re.I):
+            return "con explicación propuesta en la nota (ver resumen); sin verificar de forma independiente"
         return "sin verificar"
     return e[:400]
 
@@ -203,7 +207,7 @@ def redactar(nota: dict, texto: str, usar_modelo: bool = True, sesion=None) -> d
         red["clase"] = "prensa"
     if red.get("rareza") not in ("mar", "natural", "montaje", "cielo"):
         red["rareza"] = ""
-    red["estado"] = estado_valido(red.get("estado", ""))
+    red["estado"] = estado_valido(red.get("estado", ""), red.get("titulo", ""))
     red.update(motor=motor, modelo=modelo, error_motor=error,
                verificacion={"no_verificadas": verificar(red, f"{nota['titulo']} {texto} {nota.get('fechaPub', '')}")})
     return red

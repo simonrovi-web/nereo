@@ -106,29 +106,51 @@ def _raices(t: str) -> set[str]:
     return {re.sub(r"(es|s)$", "", w) if len(w) > 4 else w for w in _palabras(t)}
 
 
-def duplicado(it: dict, otros: list[dict], ahora: datetime, dias: int = 10) -> str:
-    """Título de una entrada reciente que cuenta lo mismo, o ''.
+def resuelto(it: dict) -> bool:
+    """¿La entrada trae una explicación o un desmentido (en el título o en el estado)?"""
+    return bool(_RESUELTO.search(f"{it.get('titulo', '')} {it.get('estado', '')}"))
+
+
+def _lugar_principal(it: dict) -> set[str]:
+    from .geo import GENERICOS, _plano
+    primera = (it.get("lugar") or "").split(",")[0]
+    return {w for w in re.findall(r"[a-z0-9]{3,}", _plano(primera)) if w not in GENERICOS | _VACIAS}
+
+
+def duplicado(it: dict, otros: list[dict], ahora: datetime, dias: int = 10) -> dict | None:
+    """Una entrada reciente que cuenta el mismo caso, o None.
 
     Varios medios replican la misma noticia con titulares distintos. Se compara
     título, lugar y resumen: si al menos la mitad de las palabras significativas
     del texto más corto están en el otro, o los títulos comparten el 45 %, se
-    trata como el mismo caso.
+    trata como el mismo caso. También es el mismo caso la nota de seguimiento
+    que explica un avistamiento: mismo lugar, menos de 4 días de diferencia y
+    solo una de las dos trae explicación.
     """
     lim = (ahora - timedelta(days=dias)).strftime(ISO)
     ta = _raices(f"{it.get('titulo', '')} {it.get('lugar', '')}")
     a = ta | _raices(it.get("resumen", ""))
     if len(ta) < 3:
-        return ""
+        return None
+    la = _lugar_principal(it)
     for o in otros:
         if o.get("id") == it.get("id") or str(o.get("fechaPub", "")) < lim:
             continue
         tb = _raices(f"{o.get('titulo', '')} {o.get('lugar', '')}")
         b = tb | _raices(o.get("resumen", ""))
         if tb and len(ta & tb) / len(ta | tb) >= 0.45:
-            return o.get("titulo", "")
+            return o
         if min(len(a), len(b)) >= 8 and len(a & b) / min(len(a), len(b)) >= 0.5:
-            return o.get("titulo", "")
-    return ""
+            return o
+        if la and la == _lugar_principal(o) and resuelto(it) != resuelto(o):
+            try:
+                d = abs((datetime.fromisoformat(str(it.get("fechaPub")).replace("Z", "+00:00"))
+                         - datetime.fromisoformat(str(o.get("fechaPub")).replace("Z", "+00:00"))).days)
+            except ValueError:
+                d = 99
+            if d <= 3:
+                return o
+    return None
 
 
 def _publicar(feed: dict, nuevos: list[dict], ahora: datetime):
@@ -161,6 +183,59 @@ def entrada(nota: dict, red: dict, lat, lon, desc: dict, ahora: datetime) -> dic
     return it
 
 
+_RESUELTO = re.compile(r"explicad|(?<!no )identificad|desmentid|falso", re.I)
+SUFIJO = " · redacción automática"
+
+
+def sanear(feed: dict, bandeja: dict, geo, ahora: datetime) -> dict:
+    """Vuelve a aplicar los controles actuales a lo que ya publicó o dejó en espera la búsqueda.
+
+    Así una mejora de los controles corrige también las entradas anteriores sin
+    tocar los datos a mano: estado que describa la verificación, coordenadas
+    recalculadas con las reglas vigentes y un solo registro por caso. Entre dos
+    entradas del mismo caso se queda la que trae una explicación o un desmentido
+    y, si ninguna, la más antigua. Solo toca entradas con por == "vigilancia-ia".
+    """
+    cambios = {"estado": 0, "coordenadas": 0, "retiradas": []}
+
+    def _revisar(it: dict, sufijo: str):
+        base = (it.get("estado") or "").replace(SUFIJO, "")
+        nuevo = criba.estado_valido(base, it.get("titulo", "")) + sufijo
+        if nuevo != it.get("estado"):
+            it["estado"] = nuevo
+            cambios["estado"] += 1
+        lat, lon = geo(it.get("lugar", "")) if it.get("lugar") else (None, None)
+        if (lat, lon) != (it.get("lat"), it.get("lon")):
+            it["lat"], it["lon"] = lat, lon
+            cambios["coordenadas"] += 1
+
+    for it in feed["items"]:
+        if it.get("por") == "vigilancia-ia":
+            _revisar(it, SUFIJO)
+    for it in bandeja["pendientes"]:
+        _revisar(it, "")
+
+    auto = sorted((i for i in feed["items"] if i.get("por") == "vigilancia-ia"),
+                  key=lambda x: str(x.get("fechaPub", "")))
+    quedan: list[dict] = []
+    for it in auto:
+        gemelo = next((o for o in quedan if duplicado(it, [o], ahora, dias=60)), None)
+        if gemelo is None:
+            quedan.append(it)
+            continue
+        sale = gemelo if resuelto(it) and not resuelto(gemelo) else it
+        if sale is gemelo:
+            quedan[quedan.index(gemelo)] = it
+        cambios["retiradas"].append(sale["id"])
+        bandeja["historial"].append({"id": sale["id"], "decision": "retirada (duplicado)",
+                                     "cuando": ahora.strftime(ISO)})
+    if cambios["retiradas"]:
+        feed["items"] = [i for i in feed["items"] if i.get("id") not in cambios["retiradas"]]
+    if any((cambios["estado"], cambios["coordenadas"], cambios["retiradas"])):
+        _publicar(feed, [], ahora)
+    return cambios
+
+
 def buscar(sesion=None, usar_modelo: bool | None = None, ahora: datetime | None = None,
            bandeja_p: Path | None = None, feed_p: Path | None = None, geo=None, cal=None,
            autopublicar: bool | None = None) -> dict:
@@ -169,16 +244,17 @@ def buscar(sesion=None, usar_modelo: bool | None = None, ahora: datetime | None 
     from .geo import Geocodificador
     ahora = ahora or _ahora()
     bandeja, feed = leer_bandeja(bandeja_p), leer_feed(feed_p)
+    geo = geo or Geocodificador(sesion)
+    saneo = sanear(feed, bandeja, geo, ahora)
     notas, errores = ingesta.recolectar(sesion, ahora)
     nuevas = [n for n in notas if not _ya_conocida(n, feed, bandeja)]
     elegidas = criba.preseleccionar(nuevas)
     if usar_modelo is None:
         usar_modelo = criba.ollama_disponible()
-    geo = geo or Geocodificador(sesion)
     cal = cal if cal is not None else (_desc.calendarios(ahora.date()) if elegidas else None)
 
     autopublicar = CFG.autopublicar if autopublicar is None else autopublicar
-    agregadas, publicadas, rechazadas = [], [], 0
+    agregadas, publicadas, rechazadas, reemplazos = [], [], 0, []
     hoy = ahora.strftime("%Y-%m-%d")
     # Se recuerda lo que no pasó la criba previa y lo que el modelo revisó. Lo
     # que quedó fuera por tope o por tiempo no se marca: entra en la próxima.
@@ -206,7 +282,11 @@ def buscar(sesion=None, usar_modelo: bool | None = None, ahora: datetime | None 
         ok, motivo = autopublicable(it, texto) if autopublicar else (False, "publicación automática apagada")
         gemelo = duplicado(it, feed["items"] + publicadas + bandeja["pendientes"], ahora)
         if ok and gemelo:
-            ok, motivo = False, f"posible duplicado de «{gemelo}»"
+            publicado = any(gemelo is x for x in feed["items"] + publicadas)
+            if publicado and resuelto(it) and not resuelto(gemelo):
+                reemplazos.append(gemelo["id"])       # la nota que explica el caso reemplaza a la anterior
+            else:
+                ok, motivo = False, f"posible duplicado de «{gemelo.get('titulo', '')}»"
         if ok and len(publicadas) < CFG.max_auto:
             it["aprobado"] = "automático"
             it["estado"] = it["estado"] + " · redacción automática"
@@ -229,8 +309,16 @@ def buscar(sesion=None, usar_modelo: bool | None = None, ahora: datetime | None 
     bandeja["historial"] = bandeja["historial"][-200:]
     bandeja["generado"] = ahora.strftime(ISO)
     _escribir(bandeja_p or CFG.bandeja, bandeja)
+    if reemplazos:
+        feed["items"] = [i for i in feed["items"] if i.get("id") not in reemplazos]
+        publicadas = [i for i in publicadas if i["id"] not in reemplazos]
+        for i in reemplazos:
+            bandeja["historial"].append({"id": i, "decision": "reemplazada por una nota que la explica",
+                                         "cuando": ahora.strftime(ISO)})
+        _escribir(bandeja_p or CFG.bandeja, bandeja)
     if publicadas:
         _publicar(feed, publicadas, ahora)
+    if publicadas or reemplazos or any((saneo["estado"], saneo["coordenadas"], saneo["retiradas"])):
         _escribir(feed_p or CFG.recientes, feed)
     try:
         geo.guardar()
@@ -238,7 +326,7 @@ def buscar(sesion=None, usar_modelo: bool | None = None, ahora: datetime | None 
         pass
     return {"notas": len(notas), "nuevas": len(nuevas), "al_modelo": len(elegidas), "agregadas": agregadas,
             "publicadas": [{"id": i["id"], "titulo": i["titulo"], "url": i["url"]} for i in publicadas],
-            "rechazadas": rechazadas, "sin_tiempo": pendientes_tiempo, "caducadas": caducadas, "errores": errores,
+            "rechazadas": rechazadas, "sin_tiempo": pendientes_tiempo, "saneo": saneo, "reemplazos": reemplazos, "caducadas": caducadas, "errores": errores,
             "motor": "ollama" if usar_modelo else "plantilla"}
 
 
