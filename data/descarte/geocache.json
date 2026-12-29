@@ -15,7 +15,16 @@
   51.4393,
   5.4786
  ],
+ "estados unidos": [
+  39.7837,
+  -100.4459
+ ],
  "estados unidos y península coreana": null,
+ "estrecho de ormuz": [
+  26.4494,
+  56.2028
+ ],
+ "estrecho de ormuz, qatar": null,
  "europa": [
   51.0,
   10.0
@@ -28,11 +37,19 @@
   47.6451,
   -122.3205
  ],
+ "los vilos": [
+  -31.9122,
+  -71.5139
+ ],
  "mar amarillo, península coreana": null,
  "mar amarillo, península coreana, corea": null,
  "new jersey, estados unidos": [
   40.0757,
   -74.4042
+ ],
+ "oriente medio": [
+  2.5225,
+  -76.3922
  ],
  "pacífico": [
   40.4014,
@@ -46,6 +63,10 @@
   5.4257,
   117.0326
  ],
+ "salta": [
+  -25.227,
+  -64.5912
+ ],
  "san martín, mendoza, argentina": [
   -33.0804,
   -68.4705
@@ -53,6 +74,10 @@
  "seattle": [
   47.6038,
   -122.3301
+ ],
+ "shetland, reino unido": [
+  60.3333,
+  -1.3333
  ],
  "tangshan, china": [
   39.6296,
