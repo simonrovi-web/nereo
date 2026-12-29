@@ -1,4 +1,8 @@
 {
+ "akrotiri, chipre": [
+  34.6008,
+  32.9562
+ ],
  "canadá": [
   61.0667,
   -107.9917
@@ -7,16 +11,48 @@
   -6.4403,
   -77.0856
  ],
+ "eindhoven, países bajos": [
+  51.4393,
+  5.4786
+ ],
  "estados unidos y península coreana": null,
+ "europa": [
+  51.0,
+  10.0
+ ],
  "gales del norte": [
   34.7406,
   -76.9085
+ ],
+ "king county, western washington": [
+  47.6451,
+  -122.3205
  ],
  "mar amarillo, península coreana": null,
  "mar amarillo, península coreana, corea": null,
  "new jersey, estados unidos": [
   40.0757,
   -74.4042
+ ],
+ "pacífico": [
+  40.4014,
+  -3.6749
+ ],
+ "reino unido": [
+  54.7024,
+  -3.2766
+ ],
+ "sabah, malaysia": [
+  5.4257,
+  117.0326
+ ],
+ "san martín, mendoza, argentina": [
+  -33.0804,
+  -68.4705
+ ],
+ "seattle": [
+  47.6038,
+  -122.3301
  ],
  "tangshan, china": [
   39.6296,
