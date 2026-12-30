@@ -645,6 +645,108 @@
    "motivo": "publicacion de material oficial sobre UAP/ovnis",
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "se-reportan-lanzamientos-misteriosos-de-misiles-y-20261230",
+   "titulo": "Se reportan lanzamientos misteriosos de misiles y drones cerca de base de defensa aérea en Cuba",
+   "resumen": "Según The Times of India, se reportaron lanzamientos misteriosos de misiles y drones cerca de una base de defensa aérea clave en Cuba. El incidente ha puesto a Cuba en alerta. No se especifica la fecha del avistamiento ni la naturaleza de los objetos reportados.",
+   "lugar": "Cuba",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-30T09:56:00Z",
+   "creado": "2026-12-30T18:32:10Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUldOamZraFJZRGpUUXhqZTNFRDZiaEN2a2dTVlNYRjZvcTh4Mks5SzlFdXZWdEhXQ0N0QkthUjY0Sm4xRDBCejZ5dTdHemZhS3BDTS1IVnNHMWxKLWxMYVZwdUtFYUh1N0lvX3R1b1o2MVRTNXpvUTg3Xy01VWhsaDRZUHltaVZlR016ZlJuT1ZaTWVOaXUxU2tOSU5NaWE5NFNFUWlvT1kyMTczU0FfX0tkbzlGNEV6SzJhbUwtRUNxbEVvdzlOcFJpXzU3S21lY09mcDBaXzNLTGk3TWdjMUlUbEIzRnJVSmxYaUdzUWd2azdqd3fSAfsBQVVfeXFMT1VWQ0tzc095M3Q5VGhlMXJnOHBic01SRzdxaVRQZG0tS0ZTWEZQSUg0R1ZmdUtYUE85RHpUWXAyR051dk1iSkhoS2FtREs3T0lQQ3FDbk8xZC1BVHpod1ZqNFRGQ0k3S2s0ZWF4TnNLTDlUX2FmY0oweXJ6YkZFeE93Slo3YktseTFQX241V0VyU0xUeDhUM3FZNmJLQl9Ka0VqMVk0bjVzVXNPT2NjSG15elVWTDFBb18tT0FXNTltT1ROeFo4eEYza25Sdmd2MnJqQU0xcVVaLWdSenE3dU8zaEkwX1E2OC0wWDNjeWRCczM2RktpSnlNWDg?oc=5",
+   "enlaces": [
+    [
+     "Cuba On Alert: Mystery Missile And Drone Launches Spotted Near Key Air Defence Base (The Times of India)",
+     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUldOamZraFJZRGpUUXhqZTNFRDZiaEN2a2dTVlNYRjZvcTh4Mks5SzlFdXZWdEhXQ0N0QkthUjY0Sm4xRDBCejZ5dTdHemZhS3BDTS1IVnNHMWxKLWxMYVZwdUtFYUh1N0lvX3R1b1o2MVRTNXpvUTg3Xy01VWhsaDRZUHltaVZlR016ZlJuT1ZaTWVOaXUxU2tOSU5NaWE5NFNFUWlvT1kyMTczU0FfX0tkbzlGNEV6SzJhbUwtRUNxbEVvdzlOcFJpXzU3S21lY09mcDBaXzNLTGk3TWdjMUlUbEIzRnJVSmxYaUdzUWd2azdqd3fSAfsBQVVfeXFMT1VWQ0tzc095M3Q5VGhlMXJnOHBic01SRzdxaVRQZG0tS0ZTWEZQSUg0R1ZmdUtYUE85RHpUWXAyR051dk1iSkhoS2FtREs3T0lQQ3FDbk8xZC1BVHpod1ZqNFRGQ0k3S2s0ZWF4TnNLTDlUX2FmY0oweXJ6YkZFeE93Slo3YktseTFQX241V0VyU0xUeDhUM3FZNmJLQl9Ka0VqMVk0bjVzVXNPT2NjSG15elVWTDFBb18tT0FXNTltT1ROeFo4eEYza25Sdmd2MnJqQU0xcVVaLWdSenE3dU8zaEkwX1E2OC0wWDNjeWRCczM2RktpSnlNWDg?oc=5"
+    ]
+   ],
+   "lat": 23.0131,
+   "lon": -80.8329,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de objetos no identificados en el cielo (misiles y drones)",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "avistamientos-de-ovnis-reportados-en-pensilvania-e-20261230",
+   "titulo": "Avistamientos de OVNIs reportados en Pensilvania en 2026",
+   "resumen": "Se reportaron avistamientos de OVNIs en Pensilvania durante el año 2026. La información fue publicada por Yahoo. No se detallan los avistamientos ni se establece la fuente de los reportes.",
+   "lugar": "Pennsylvania",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-30T17:33:52Z",
+   "creado": "2026-12-30T18:32:10Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONG52OUR3YldxZlZfblh2T3hwaFBRTDdfaW1KTWtqWEdIeHAxWDllMnRyajBDNnJicXQwZGdhckx3cmlMZElISTk0TGlKdjlrZkE4UGNfQ3BESjRWRXVXaXBCVGtaYmJLUi1YWXpsVXRScGdFbUR0WHRueXBOMF82eFNDeS1VYVFjczdDM21hM04yZHYwMnprQmtybTg1SG52YnBr?oc=5",
+   "enlaces": [
+    [
+     "UFO sightings reported across Pennsylvania in 2026 (Yahoo)",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxONG52OUR3YldxZlZfblh2T3hwaFBRTDdfaW1KTWtqWEdIeHAxWDllMnRyajBDNnJicXQwZGdhckx3cmlMZElISTk0TGlKdjlrZkE4UGNfQ3BESjRWRXVXaXBCVGtaYmJLUi1YWXpsVXRScGdFbUR0WHRueXBOMF82eFNDeS1VYVFjczdDM21hM04yZHYwMnprQmtybTg1SG52YnBr?oc=5"
+    ]
+   ],
+   "lat": 40.97,
+   "lon": -77.7279,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de objetos no identificados en el cielo.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "captan-foto-de-un-extrano-ojo-rojo-en-catemaco-20261230",
+   "titulo": "Captan foto de un extraño “ojo rojo” en Catemaco",
+   "resumen": "Una imagen de un supuesto “ojo rojo” en el cielo de Catemaco se viralizó en redes sociales. El reporte surgió tras el asesinato de Edwin Jaziel Baxín Sánchez, conocido como el Brujo Mayor, y su esposa. La imagen fue captada y compartida en redes sociales. Falta establecer la naturaleza del fenómeno.",
+   "lugar": "Catemaco",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-30T09:02:00Z",
+   "creado": "2026-12-30T18:32:10Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "Debate",
+   "url": "https://www.debate.com.mx/policiacas/captan-foto-de-un-extrano-ojo-rojo-en-catemaco-tras-asesinato-del-brujo-mayor-y-su-esposa-20261230-0082.html",
+   "enlaces": [
+    [
+     "Captan foto de un extraño “ojo rojo” en Catemaco tras asesinato del Brujo Mayor y su esposa (Debate)",
+     "https://www.debate.com.mx/policiacas/captan-foto-de-un-extrano-ojo-rojo-en-catemaco-tras-asesinato-del-brujo-mayor-y-su-esposa-20261230-0082.html"
+    ]
+   ],
+   "lat": 18.4352,
+   "lon": -95.0094,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de luces u objetos no identificados en el cielo.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
   }
  ],
  "vistos": {
@@ -877,7 +979,49 @@
   "french ufo report claimed some sightings were not the result of human technology what 8 me": "2026-12-30",
   "ovnis en tandil": "2026-12-30",
   "una extrana fila de luces paso por el cielo de tandil": "2026-12-30",
-  "ufos beyond human technology what french officials told uk in secret documents": "2026-12-30"
+  "ufos beyond human technology what french officials told uk in secret documents": "2026-12-30",
+  "flavio mendoza admitio un error por el video de su hijo en cuatriciclo": "2026-12-30",
+  "extraterrestres en mexico captan a misteriosos seres durante la noche": "2026-12-30",
+  "fenomenos inexplicables diez casos que la ciencia no ha resuelto": "2026-12-30",
+  "como tributa en el irpf un alquiler con opcion a compra antes de la venta": "2026-12-30",
+  "impactantes imagenes de una bola de fuego que cruzo el cielo de costa rica": "2026-12-30",
+  "raw footage of a military filmed uap incursion within a united states joint operations bas": "2026-12-30",
+  "eye on the sky tracking space traffic from maui": "2026-12-30",
+  "artemis ii and a year of breakthroughs top 2026 s biggest space stories": "2026-12-30",
+  "gta 6 alien abduction how to access the alien storyline explained": "2026-12-30",
+  "year ender 2026 blood moon solar eclipse and other stunning sky events we witnessed this y": "2026-12-30",
+  "82 movies that could light up festivals in 2027 from pedro pascal s gay romance to billie ": "2026-12-30",
+  "fireworks to light up sky after fresno falcons game on new year s eve": "2026-12-30",
+  "i m really looking forward to get going": "2026-12-30",
+  "were the us strikes on cuba legal": "2026-12-30",
+  "jesse eisenberg writing the debut for julianne moore was dumb": "2026-12-30",
+  "stop the war the world needs peace": "2026-12-30",
+  "cushendun teenager joins project to save hometown coastline": "2026-12-30",
+  "three injured in crawley crash as driver leaves scene": "2026-12-30",
+  "the birmingham orchestra bringing video games to life": "2026-12-30",
+  "suffolk news quiz of the year 2026": "2026-12-30",
+  "overturned lorry closes a14 westbound in cambridgeshire": "2026-12-30",
+  "humberside police motorcyclist rammed into ditch during beesby pursuit": "2026-12-30",
+  "crews tackle 500 tonne highley farm machinery and straw fire": "2026-12-30",
+  "officers get powers to tackle anti social behaviour in horley": "2026-12-30",
+  "a6097 closed after lorry overturns on roundabout in oxton": "2026-12-30",
+  "nhs warns of nearly 20 heart attack spike at year end": "2026-12-30",
+  "new year s fireworks can spook many pets some european airports and hotels offer a helping": "2026-12-30",
+  "cailee spaeny se pronuncia sobre alien romulus 2": "2026-12-30",
+  "alien isolation esta de graca na epic games store mas por tempo limitado resgate aqui": "2026-12-30",
+  "cailee spaeny aguarda novidades sobre sequencia de alien romulus": "2026-12-30",
+  "prometheus ganha data de estreia no catalogo do peacock em 2027": "2026-12-30",
+  "alien romulus cailee spaeny fala sobre futuro da franquia": "2026-12-30",
+  "alien romulus 2 segue sem confirmacao oficial da 20th century": "2026-12-30",
+  "narrative the mystery of air france flight 3532 an object 300 m in diameter observed by pi": "2026-12-30",
+  "cuba on alert mystery missile and drone launches spotted near key air defence base": "2026-12-30",
+  "astronomo explica extrano fenomeno que aparecio en el cielo y fue registrado en video en s": "2026-12-30",
+  "ufo sightings reported across pennsylvania in 2026": "2026-12-30",
+  "from the archive the ufo sightings reported over shepton mallet and glastonbury": "2026-12-30",
+  "captan foto de un extrano ojo rojo en catemaco tras asesinato del brujo mayor y su esposa": "2026-12-30",
+  "gop congressman hires ufo adviser claiming levitating eggs and rodent injections experts r": "2026-12-30",
+  "buscan comprender los misterios del espacio tampico sera sede del world ufo fest en 2027": "2026-12-30",
+  "el tiempo en zamora para hoy alerta amarilla por nieblas": "2026-12-30"
  },
  "historial": [
   {
@@ -969,7 +1113,17 @@
    "id": "inmigrante-afirma-haber-filmado-ovnis-en-su-viaje-20261228",
    "decision": "publicada automáticamente",
    "cuando": "2026-12-30T03:34:52Z"
+  },
+  {
+   "id": "pilotos-de-air-france-observan-objeto-de-300-m-de-20261229",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-30T18:32:10Z"
+  },
+  {
+   "id": "astronomo-explica-formacion-luminosa-en-san-antoni-20261230",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-30T18:32:10Z"
   }
  ],
- "generado": "2026-12-30T03:34:52Z"
+ "generado": "2026-12-30T18:32:10Z"
 }

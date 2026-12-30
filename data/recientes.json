@@ -1,6 +1,6 @@
 {
  "nota": "Instantánea del feed de NEREO generada por la tarea de vigilancia.",
- "generado": "2026-12-30T03:34:52Z",
+ "generado": "2026-12-30T18:32:10Z",
  "zonas": [
   {
    "n": "Chile central y sur",
@@ -11,6 +11,40 @@
  ],
  "alertas": [],
  "items": [
+  {
+   "id": "astronomo-explica-formacion-luminosa-en-san-antoni-20261230",
+   "titulo": "Astrónomo explica formación luminosa en San Antonio como estela de condensación de avión",
+   "resumen": "Un video circuló en redes sociales mostrando una llamativa formación luminosa en el cielo de San Antonio, Región de Valparaíso. El astrónomo Jaime Giannelloni, de la Fundación Parque de la Ciencia de Santo Domingo, revisó el registro. Según el especialista, lo más probable es que se trate de la estela de condensación de un avión iluminada por los últimos rayos del sol.",
+   "lugar": "San Antonio, Región de Valparaíso",
+   "fechaEvento": "2026-12-30",
+   "fechaPub": "2026-12-30T07:39:00Z",
+   "creado": "2026-12-30T18:32:10Z",
+   "clase": "prensa",
+   "estado": "Jaime Giannelloni, de la Fundación Parque de la Ciencia de Santo Domingo · redacción automática",
+   "agua": false,
+   "fuente": "Meganoticias",
+   "url": "https://www.meganoticias.cl/nacional/539824-astronomo-explica-extrana-formacion-luminosa-cielo-estela-avion-30-12-2026.html",
+   "enlaces": [
+    [
+     "Astrónomo explica extraño fenómeno que apareció en el cielo y fue registrado en video en San Antonio (Meganoticias)",
+     "https://www.meganoticias.cl/nacional/539824-astronomo-explica-extrana-formacion-luminosa-cielo-estela-avion-30-12-2026.html"
+    ]
+   ],
+   "lat": -33.5809,
+   "lon": -71.6132,
+   "descarte": [],
+   "descarteRevisado": true,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de luces u objetos no identificados en el cielo",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
   {
    "id": "bola-de-fuego-cruza-el-cielo-de-costa-rica-20261229",
    "titulo": "Bola de fuego cruza el cielo de Costa Rica",
@@ -47,6 +81,40 @@
     "no_verificadas": []
    },
    "motivo": "Avistamiento de luces u objetos no identificados en el cielo.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "pilotos-de-air-france-observan-objeto-de-300-m-de-20261229",
+   "titulo": "Pilotos de Air France observan objeto de 300 m de diámetro sobre Coulommiers en 1994",
+   "resumen": "El 28 de enero de 1994, la tripulación de un vuelo de Air France sobre Coulommiers observó un objeto de 300 metros de diámetro. El objeto, descrito como de geometría variable, fue detectado por radares militares y por el Centro de Operaciones de Defensa Aérea (CODA). Investigadores de GEIPAN (CNES) estudiaron el evento, que fue registrado como el único caso oficial de UAP en Francia.",
+   "lugar": "Coulommiers, Seine-et-Marne, Francia",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-29T16:00:00Z",
+   "creado": "2026-12-30T18:32:10Z",
+   "clase": "prensa",
+   "estado": "Jean-Jacques Velasco (director de GEIPAN) · redacción automática",
+   "agua": false,
+   "fuente": "europesays",
+   "url": "https://www.europesays.com/3477672/",
+   "enlaces": [
+    [
+     "NARRATIVE. The mystery of Air France Flight 3532: an object 300 m in diameter observed by pilots, investigation into “the only case of UFO officially recorded in France” (europesays)",
+     "https://www.europesays.com/3477672/"
+    ]
+   ],
+   "lat": 48.8121,
+   "lon": 3.0844,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Publicación de material oficial sobre UAP/ovnis",
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "rareza": "cielo",
    "aprobado": "automático"
@@ -2439,91 +2507,6 @@
    "resumen": "La revista Oceanographic publicó el 16 de diciembre, en una nota firmada por Eva Cahill, que al menos 159 tortugas marinas han aparecido muertas en la provincia filipina de Romblon, en el centro del país, desde que se reportaron los primeros cadáveres el 27 de noviembre. El recuento pasó de 85 el 13 de diciembre a casi el doble en los días siguientes según cifras provinciales, con registros en diez municipios: 71 solo en Magdiwang, en la isla de Sibuyan, donde se concentra la mayoría, y 48 en torno a la capital provincial, Romblon. Son sobre todo tortugas verdes, con ejemplares de carey —especie en peligro crítico según la UICN— y reportes aún no verificados de tortugas golfinas. Las necropsias no han cerrado el caso y ese es el dato central: de doce ejemplares examinados, diez estaban demasiado descompuestos para un análisis fiable, y los veterinarios describieron signos compatibles con ahogamiento o con trastornos gastrointestinales sin llegar a una conclusión; los dos ejemplares más frescos, revisados por la Oficina de Gestión de la Biodiversidad del Departamento de Medio Ambiente y Recursos Naturales, no presentaban heridas externas pero contenían un material gelatinoso que las autoridades intentan identificar. Se analizan tejidos en busca de metales pesados, biotoxinas marinas y daño tisular, con resultados previstos en una o dos semanas. El secretario de Medio Ambiente, Juan Miguel Cuna, declaró en una conferencia que «la ciencia debe guiar nuestras conclusiones y la evidencia debe guiar nuestras acciones», y la gobernadora de Romblon, Trina Firmalo-Fabic, dijo que «en este momento no tenemos una respuesta establecida científicamente»; un grupo de trabajo interinstitucional que incluye a la oficina de pesca BFAR y a la Guardia Costera reforzó los patrullajes con embarcaciones y drones, y el diputado Chel Diokno presentó una resolución para que la Cámara investigue. Entre las líneas de investigación abiertas, ninguna confirmada ni descartada, están el enredo en redes de pesca, la pesca con explosivos, una enfermedad, floraciones de algas nocivas y la contaminación; un pescador local reportó al Philippine Daily Inquirer redes extensas cerca de la isla de Burias a finales de noviembre. Conviene anotar el límite del registro: la nota no menciona video y sus fotografías, acreditadas a Gregory Piper y Olga Ga, no se presentan con claridad como imágenes de los cadáveres de Romblon. Las coordenadas corresponden al centro de la provincia de Romblon de manera aproximada, porque los hallazgos se reparten por diez municipios y la fuente no nombra playas concretas. Por tratarse de un caso de fauna marina en investigación institucional, no se cruzó con calendarios de lanzamientos, reentradas ni lluvias de meteoros.",
    "titulo": "Al menos 159 tortugas marinas aparecen muertas en las costas de Romblon, en Filipinas, y las necropsias no dan una causa",
    "url": "https://oceanographicmagazine.com/news/scientists-mystified-as-nearly-160-sea-turtles-wash-up-dead-in-philippines/"
-  },
-  {
-   "id": "natural-sprite-iss-20261216",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-17T13:05:00Z",
-   "descarte": [
-    {
-     "detalle": "La estela junto al sprite es un meteoro de las Gemínidas, activas del 4 al 17 de diciembre de 2026 con máximo el 13-14, como indica la propia fuente",
-     "fuente": "https://amsmeteors.org/calendar/",
-     "tipo": "meteoros"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "Orbital Wire: el sprite rojo y el meteoro Gemínida vistos desde la ISS",
-     "https://orbital-wire.com/astronomy-astrophysics/nasa-astronaut-red-sprite-geminid-meteor-iss/"
-    ],
-    [
-     "Calendario de lluvias de meteoros de la American Meteor Society",
-     "https://amsmeteors.org/calendar/"
-    ]
-   ],
-   "estado": "fenómeno identificado como sprite rojo; imágenes de un astronauta de la NASA",
-   "fechaEvento": "",
-   "fechaPub": "2026-12-16T00:00:00Z",
-   "fuente": "Orbital Wire",
-   "lat": null,
-   "lon": null,
-   "lugar": "Órbita terrestre, a bordo de la Estación Espacial Internacional (región sobrevolada no precisada por la fuente)",
-   "por": "tarea",
-   "rareza": "natural",
-   "resumen": "El astronauta de la NASA Luke Delaney fotografió desde la Estación Espacial Internacional un sprite rojo, una descarga eléctrica que se forma en la mesosfera muy por encima de las nubes de tormenta, y en el mismo encuadre quedó la estela de un meteoro de las Gemínidas. Las imágenes, difundidas por su compañero Anil Menon, se tomaron con lentes de 200 y 400 milímetros. Son fotografías, no video, y la fuente no precisa sobre qué región de la Tierra se tomaron.",
-   "titulo": "Un astronauta de la NASA capta un sprite rojo y un meteoro de las Gemínidas en la misma imagen",
-   "url": "https://orbital-wire.com/astronomy-astrophysics/nasa-astronaut-red-sprite-geminid-meteor-iss/"
-  },
-  {
-   "id": "jp-hokkaido-geminidas-20261214",
-   "agua": false,
-   "clase": "redes",
-   "creado": "2026-12-17T07:15:00Z",
-   "descarte": [
-    {
-     "detalle": "Revisado el calendario de lluvias de meteoros de diciembre de 2026 de Star Walk: el 14 de diciembre es el máximo de las Gemínidas (activas del 4 al 20, ZHR de 150) y estaban además activas las Púpidas-Vélidas (del 1 al 15 aproximadamente), las Monocerótidas de diciembre (1 al 19) y las sigma Hídridas (3 al 20). La coincidencia es real y el registro se obtuvo precisamente mientras se grababa esa lluvia, pero el propio comentarista Ryo K sostiene que la trayectoria no encaja con las Gemínidas y que el comportamiento posterior no corresponde a una estela de meteoro.",
-     "fuente": "https://starwalk.space/ay/en/ms-dec",
-     "tipo": "meteoros"
-    },
-    {
-     "detalle": "Revisado el calendario de lanzamientos de diciembre de 2026 de Starport: el mismo 14 de diciembre hubo tres lanzamientos, el Falcon 9 con USSF-321 a las 02:10 UTC desde Vandenberg, el Long March 12 con SatNet LEO Group 31 a las 07:25 UTC desde Wenchang y un Electron de Rocket Lab a las 12:34 UTC desde Mahia, en Nueva Zelanda. El registro de Hokkaido es de las 13:15:55 UTC, es decir, unos cuarenta y dos minutos después del Electron y unas seis horas después del Long March 12. La coincidencia de calendario es real y concuerda con la hipótesis de reentrada que plantea uno de los comentaristas, pero ninguna fuente vincula estos lanzamientos con el registro y el calendario no recoge avisos de reentrada en esas fechas.",
-     "fuente": "https://starport.im/launches/december-2026",
-     "tipo": "lanzamiento"
-    },
-    {
-     "detalle": "El mismo calendario no registra ningún lanzamiento Starlink entre el 5 y el 17 de diciembre de 2026 —los siguientes son el grupo 15-21 el 19 y el grupo 31-3 el 20—, de modo que se descarta un tren de satélites recién lanzado.",
-     "fuente": "https://starport.im/launches/december-2026",
-     "tipo": "starlink"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "Segunda página del mismo recopilatorio de Togetter, con más comentarios",
-     "https://togetter.com/li/2784407?page=2"
-    ],
-    [
-     "Un dibujante de manga filma 36 segundos de un objeto luminoso sobre Hanno, en Saitama (entrada previa del feed, otro caso japonés difundido desde redes y sin pronunciamiento oficial)",
-     "https://encount.press/archives/1105485/"
-    ],
-    [
-     "Una bola de fuego que se fragmenta cruza el cielo de Chitá, en Rusia, y la atribuyen a la reentrada de una etapa del cohete chino Zhuque-2E (entrada previa del feed, caso comparable de fragmentación)",
-     "https://chita.aif.ru/incidents/ognennyy-sled-v-nebe-chto-proletelo-nad-chitoy-1-dekabrya-i-svyazano-li-s-nlo"
-    ]
-   ],
-   "estado": "sin verificar; ninguna institución se ha pronunciado y las lecturas disponibles son de usuarios de redes y se contradicen entre sí: bólido con trayectoria que no encaja con las Gemínidas, reflejo de luces de automóvil, o fragmentación en reentrada de un satélite o etapa de cohete",
-   "fechaEvento": "2026-12-14",
-   "fechaPub": "2026-12-15T18:31:00Z",
-   "fuente": "Togetter (recopilación de publicaciones de X, sin firma editorial) · registro de la cuenta @simao3 con cámaras ATOMCam2 · comentarios de los usuarios Ryo K, TTOSAKA, Tempos Lamorant, FUKUBLOG y Sonic Blue",
-   "lat": 42.8167,
-   "lon": 143.4667,
-   "lugar": "Estacionamiento Harunire, Toyokoro, Hokkaido, Japón (cámara orientada al este, hacia Urahoro)",
-   "por": "tarea",
-   "resumen": "Una cuenta japonesa dedicada a la astronomía de aficionado, @simao3, difundió un registro obtenido a las 22:15:55 de la hora de Japón del 14 de diciembre de 2026 desde el estacionamiento Harunire, en la localidad de Toyokoro, en Hokkaido, mientras grababa las Gemínidas con una cámara ATOMCam2 y una segunda cámara apuntando al este, hacia la zona de Urahoro; el recopilatorio de Togetter que reúne la discusión se publicó el 16 de diciembre a las 03:31 de la hora de Japón. Según las propias publicaciones, un objeto de aspecto de bólido entra por la parte inferior derecha del encuadre, se separa en dos, un fragmento queda brevemente quieto en el aire mientras el otro cae casi en vertical parpadeando en rojo, y el cuerpo principal sigue emitiendo luz. El autor sincronizó el código de tiempo con un reloj GPS y advierte que el reloj de la ATOMCam2 iba desajustado. El caso es muy débil en verificación institucional: no hay pronunciamiento de ningún observatorio, de la Agencia Meteorológica de Japón ni de la agencia espacial, y todo el análisis disponible son comentarios de usuarios cuyas credenciales la propia página no acredita. Entre esas lecturas conviene anotar las que se contradicen: Ryo K sostiene que al principio parece un bólido pero que la trayectoria no encaja con las Gemínidas y que el movimiento posterior no corresponde ni a una estela de meteoro ni a un destello de satélite; TTOSAKA propone el reflejo de las luces de un automóvil en un semáforo y pide un análisis espectral; Tempos Lamorant plantea la fragmentación en reentrada de un satélite o de una etapa superior de cohete, con piezas ligeras que de lejos parecerían flotar; FUKUBLOG descarta un artefacto óptico de la lente porque la luz desaparece detrás del borde de un tejado; y Sonic Blue duda de que un resto pueda detenerse realmente en la atmósfera. Quedan sin establecer la duración del registro, el número de fragmentos, el rumbo y la altura, y cualquier medición. Las coordenadas corresponden a Toyokoro de manera aproximada, porque la fuente nombra un estacionamiento pero no publica una posición.",
-   "titulo": "Una cámara de detección de meteoros en Hokkaido registra un objeto que se fragmenta y parece quedar suspendido en la noche de las Gemínidas",
-   "url": "https://togetter.com/li/2784407"
   }
  ]
 }
