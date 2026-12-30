@@ -1,6 +1,6 @@
 {
  "nota": "Instantánea del feed de NEREO generada por la tarea de vigilancia.",
- "generado": "2026-12-29T18:56:07Z",
+ "generado": "2026-12-30T03:34:52Z",
  "zonas": [
   {
    "n": "Chile central y sur",
@@ -11,6 +11,135 @@
  ],
  "alertas": [],
  "items": [
+  {
+   "id": "bola-de-fuego-cruza-el-cielo-de-costa-rica-20261229",
+   "titulo": "Bola de fuego cruza el cielo de Costa Rica",
+   "resumen": "Se reportó el cruce de una enorme bola de fuego en el cielo de Costa Rica. El fenómeno fue captado desde distintos puntos durante la madrugada de Navidad. Actualmente circula un nuevo video con otro ángulo del evento. La naturaleza del objeto no ha sido establecida.",
+   "lugar": "Costa Rica",
+   "fechaEvento": "2026-12-25",
+   "fechaPub": "2026-12-29T23:27:02Z",
+   "creado": "2026-12-30T03:34:52Z",
+   "clase": "redes",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "Instagram",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YUEVMb05GT0ExdFhuYzZac3RyV3ZYeTRhaEN2WGE5ZzhpSU91S0hJTXpPNFpFdE0xQzBKdzdJSDdPTlNoazA4ZERPblA1QXFEdERReUFn?oc=5",
+   "enlaces": [
+    [
+     "¡Una ENORME BOLA DE FUEGO cruza el cielo de Costa Rica! ☄️😱 El fenómeno fue captado desde distintos puntos durante la madrugada de Navidad y ahora circula un nuevo video con otro ángulo. ¿Qué fue lo que cayó del cielo? 👀⁣ ⁣ #Internacional #C (Instagram)",
+     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YUEVMb05GT0ExdFhuYzZac3RyV3ZYeTRhaEN2WGE5ZzhpSU91S0hJTXpPNFpFdE0xQzBKdzdJSDdPTlNoazA4ZERPblA1QXFEdERReUFn?oc=5"
+    ]
+   ],
+   "lat": 10.2736,
+   "lon": -84.0739,
+   "descarte": [
+    {
+     "tipo": "meteoros",
+     "detalle": "El panorama de actividad de la American Meteor Society para la semana del 19 al 25 de diciembre de 2026 lista como activas: Anthelion (ANT) (máximo -, 30 km/s); Monocerotids (MON) (máximo Dec 10, 39 km/s); alpha Hydrids (AHY) (máximo Jan 04, 45 km/s); Geminids (GEM) (máximo Dec 14, 34 km/s); sigma Hydrids (HYD) (máximo Dec 07, 58 km/s); kappa Velids (KVE) (máximo Dec 26, 42 km/s); eta Hydrids (EHY) (máximo Dec 08, 61 km/s); Comae Berenicids (COM) (máximo Dec 19, 63 km/s); December chi Virginids (XVI) (máximo Dec 15, 68 km/s); December sigma Virginids (DSV) (máximo Dec 23, 66 km/s); Ursids (URS) (máximo Dec 22, 34 km/s); December alpha Bootids (DAB) (máximo Dec 14, 69 km/s). La coincidencia de calendario es real; que explique el caso depende de si el objeto se comportó como un meteoro.",
+     "fuente": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-19-25-2026/"
+    }
+   ],
+   "descarteRevisado": true,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de luces u objetos no identificados en el cielo.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "vuelos-de-drones-amenazan-la-colonia-de-flamencos-20261229",
+   "titulo": "Vuelos de drones amenazan la colonia de flamencos en el Lago Atanasovsko",
+   "resumen": "Vuelos de drones no autorizados sobre el Lago Atanasovsko están amenazando la colonia de flamencos en Bulgaria. Los conservacionistas advierten que la perturbación podría hacer que los pájaros abandonen el lago. Se han presentado informes ante la Inspectoría Ambiental y la policía, y las autoridades han advertido sobre las sanciones aplicables.",
+   "lugar": "Burgas, Bulgaria",
+   "fechaEvento": "2026-12-29",
+   "fechaPub": "2026-12-29T15:11:00Z",
+   "creado": "2026-12-30T03:34:52Z",
+   "clase": "prensa",
+   "estado": "Regional Inspectorate of Environment and Water – Burgas · redacción automática",
+   "agua": false,
+   "fuente": "Fakti.bg",
+   "url": "https://fakti.bg/en/bulgaria/1115872-drones-threaten-the-flamingo-colony-near-burgas",
+   "enlaces": [
+    [
+     "Drones threaten the flamingo colony near Burgas (Fakti.bg)",
+     "https://fakti.bg/en/bulgaria/1115872-drones-threaten-the-flamingo-colony-near-burgas"
+    ]
+   ],
+   "lat": 42.4937,
+   "lon": 27.4721,
+   "descarte": [
+    {
+     "tipo": "starlink",
+     "detalle": "Falcon 9 Block 5 | Starlink Group 15-21 despegó 62 h antes del avistamiento desde Vandenberg SFB, CA, USA. Los trenes de satélites se ven como una fila de puntos durante las noches siguientes al lanzamiento, y a gran distancia del sitio de despegue, así que la lejanía no lo descarta.",
+     "fuente": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/"
+    }
+   ],
+   "descarteRevisado": true,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "incursiones de drones no identificados",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "aprobado": "automático"
+  },
+  {
+   "id": "fireball-brillante-captado-en-camara-cruzando-el-c-20261229",
+   "titulo": "Fireball brillante captado en cámara cruzando el cielo en Nochebuena",
+   "resumen": "Un bólido brillante fue captado en cámara cruzando el cielo nocturno en Nochebuena. El objeto fue visto cerca de Dos Ríos de Upala, en la región de Rincón de la Vieja. Según el grupo astronómico local SkyCR, se cree que fue un bólido, aunque su identidad exacta no ha sido confirmada.",
+   "lugar": "Dos Ríos de Upala, Rincón de la Vieja",
+   "fechaEvento": "2026-12-24",
+   "fechaPub": "2026-12-29T13:00:00Z",
+   "creado": "2026-12-30T03:34:52Z",
+   "clase": "redes",
+   "estado": "SkyCR · redacción automática",
+   "agua": false,
+   "fuente": "Yahoo",
+   "url": "https://www.yahoo.com/lifestyle/videos/bright-fireball-caught-camera-crossing-210048256.html",
+   "enlaces": [
+    [
+     "Bright Fireball Caught on Camera Crossing Sky on Christmas Eve (Yahoo)",
+     "https://www.yahoo.com/lifestyle/videos/bright-fireball-caught-camera-crossing-210048256.html"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [
+    {
+     "tipo": "lanzamiento",
+     "detalle": "Long March 2C | Yaogan 51-01 to 03 (Long March 2C) despegó el mismo día desde Xichang Satellite Launch Center, People's Republic of China, el 24-12-2026 a las 14:27 UTC. No se pudo comprobar si era visible desde el lugar del avistamiento, porque falta la coordenada del caso o la del sitio de lanzamiento. Ninguna fuente lo vincula con el avistamiento.",
+     "fuente": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/"
+    },
+    {
+     "tipo": "starlink",
+     "detalle": "Starship | Starlink Group 31-3 (Starship Flight 16) despegó 63 h antes del avistamiento desde SpaceX Starbase, TX, USA. Los trenes de satélites se ven como una fila de puntos durante las noches siguientes al lanzamiento, y a gran distancia del sitio de despegue, así que la lejanía no lo descarta.",
+     "fuente": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/"
+    },
+    {
+     "tipo": "meteoros",
+     "detalle": "El panorama de actividad de la American Meteor Society para la semana del 19 al 25 de diciembre de 2026 lista como activas: Anthelion (ANT) (máximo -, 30 km/s); Monocerotids (MON) (máximo Dec 10, 39 km/s); alpha Hydrids (AHY) (máximo Jan 04, 45 km/s); Geminids (GEM) (máximo Dec 14, 34 km/s); sigma Hydrids (HYD) (máximo Dec 07, 58 km/s); kappa Velids (KVE) (máximo Dec 26, 42 km/s); eta Hydrids (EHY) (máximo Dec 08, 61 km/s); Comae Berenicids (COM) (máximo Dec 19, 63 km/s); December chi Virginids (XVI) (máximo Dec 15, 68 km/s); December sigma Virginids (DSV) (máximo Dec 23, 66 km/s); Ursids (URS) (máximo Dec 22, 34 km/s); December alpha Bootids (DAB) (máximo Dec 14, 69 km/s). La coincidencia de calendario es real; que explique el caso depende de si el objeto se comportó como un meteoro.",
+     "fuente": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-19-25-2026/"
+    }
+   ],
+   "descarteRevisado": true,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "avistamiento de luces u objetos no identificados en el cielo",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
   {
    "id": "reportes-de-objetos-voladores-no-identificados-en-20261229",
    "titulo": "Reportes de objetos voladores no identificados en EE.UU. basados en archivos desclasificados",
@@ -109,6 +238,40 @@
     "no_verificadas": []
    },
    "motivo": "publicacion de material oficial sobre UAP/ovnis",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "inmigrante-afirma-haber-filmado-ovnis-en-su-viaje-20261228",
+   "titulo": "Inmigrante afirma haber filmado OVNIs en su viaje a Kosovo",
+   "resumen": "Un inmigrante afirma haber filmado objetos no identificados con su teléfono móvil mientras se dirigía a Kosovo. El reporte fue publicado por Bota Sot. Aún no se ha establecido la veracidad de los hechos ni la autenticidad del material grabado.",
+   "lugar": "Kosovo",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-28T17:15:41Z",
+   "creado": "2026-12-30T03:34:52Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "Bota Sot",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRWF3UkVyWGJOMV9HVVcxb0hteERfVUM5ei1ET29pMGFZSDFTOC1NVE90dTVSdTRPcjZ4THVQUVVGSTNpbnB0TDBONVdaZDB3di01S1h3VFFMTFpzWHotSldkQzdzZlc0TDRBQWw5Slg5X05UTi1SOWVlcGdqTmhFVmJWS2l6NlBiOTVmTUw1WWQ2M2Q1LXhPR2p0djhMOUJMd19PTGhPMVZ1NWVsWEFWblJVWWRmTUtfclhmYkJqUEFod2tOZ250d20wV3RtVkk?oc=5",
+   "enlaces": [
+    [
+     "The immigrant who claims to have filmed UFOs on his phone while coming to Kosovo speaks out (Bota Sot)",
+     "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRWF3UkVyWGJOMV9HVVcxb0hteERfVUM5ei1ET29pMGFZSDFTOC1NVE90dTVSdTRPcjZ4THVQUVVGSTNpbnB0TDBONVdaZDB3di01S1h3VFFMTFpzWHotSldkQzdzZlc0TDRBQWw5Slg5X05UTi1SOWVlcGdqTmhFVmJWS2l6NlBiOTVmTUw1WWQ2M2Q1LXhPR2p0djhMOUJMd19PTGhPMVZ1NWVsWEFWblJVWWRmTUtfclhmYkJqUEFod2tOZ250d20wV3RtVkk?oc=5"
+    ]
+   ],
+   "lat": 42.587,
+   "lon": 20.9021,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Informa de un caso concreto de avistamiento de objetos no identificados (OVNIs) filmados en el cielo.",
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "rareza": "cielo",
    "aprobado": "automático"
@@ -2361,159 +2524,6 @@
    "resumen": "Una cuenta japonesa dedicada a la astronomía de aficionado, @simao3, difundió un registro obtenido a las 22:15:55 de la hora de Japón del 14 de diciembre de 2026 desde el estacionamiento Harunire, en la localidad de Toyokoro, en Hokkaido, mientras grababa las Gemínidas con una cámara ATOMCam2 y una segunda cámara apuntando al este, hacia la zona de Urahoro; el recopilatorio de Togetter que reúne la discusión se publicó el 16 de diciembre a las 03:31 de la hora de Japón. Según las propias publicaciones, un objeto de aspecto de bólido entra por la parte inferior derecha del encuadre, se separa en dos, un fragmento queda brevemente quieto en el aire mientras el otro cae casi en vertical parpadeando en rojo, y el cuerpo principal sigue emitiendo luz. El autor sincronizó el código de tiempo con un reloj GPS y advierte que el reloj de la ATOMCam2 iba desajustado. El caso es muy débil en verificación institucional: no hay pronunciamiento de ningún observatorio, de la Agencia Meteorológica de Japón ni de la agencia espacial, y todo el análisis disponible son comentarios de usuarios cuyas credenciales la propia página no acredita. Entre esas lecturas conviene anotar las que se contradicen: Ryo K sostiene que al principio parece un bólido pero que la trayectoria no encaja con las Gemínidas y que el movimiento posterior no corresponde ni a una estela de meteoro ni a un destello de satélite; TTOSAKA propone el reflejo de las luces de un automóvil en un semáforo y pide un análisis espectral; Tempos Lamorant plantea la fragmentación en reentrada de un satélite o de una etapa superior de cohete, con piezas ligeras que de lejos parecerían flotar; FUKUBLOG descarta un artefacto óptico de la lente porque la luz desaparece detrás del borde de un tejado; y Sonic Blue duda de que un resto pueda detenerse realmente en la atmósfera. Quedan sin establecer la duración del registro, el número de fragmentos, el rumbo y la altura, y cualquier medición. Las coordenadas corresponden a Toyokoro de manera aproximada, porque la fuente nombra un estacionamiento pero no publica una posición.",
    "titulo": "Una cámara de detección de meteoros en Hokkaido registra un objeto que se fragmenta y parece quedar suspendido en la noche de las Gemínidas",
    "url": "https://togetter.com/li/2784407"
-  },
-  {
-   "id": "ae-abudabi-bolido-infrarrojo-20261215",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-18T00:54:03Z",
-   "descarte": [
-    {
-     "detalle": "La lluvia de las Gemínidas estaba activa: la IMO sitúa su pico el 14 de diciembre y mantiene pronóstico de actividad del 12 al 18 de diciembre. La propia observación se presenta como un meteoro de ese enjambre, de modo que la coincidencia es la explicación del caso y no una alternativa descartada.",
-     "fuente": "https://www.imo.net/",
-     "tipo": "meteoros"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "International Meteor Organization: noticia del 7 de diciembre sobre las Gemínidas de 2026 y pronóstico de actividad del 12 al 18 de diciembre",
-     "https://www.imo.net/"
-    ],
-    [
-     "La red de cámaras Skytinel mide un bólido de las Gemínidas sobre el cielo de Polonia (entrada previa del feed)",
-     "https://tvn24.pl/tvnmeteo/polska/geminidy-2026-spektakularna-kula-swiatla-na-polskim-niebie-efektowne-nagranie-st9387337"
-    ]
-   ],
-   "estado": "explicado como bólido de las Gemínidas por el International Astronomy Center",
-   "fechaEvento": "2026-12-15",
-   "fechaPub": "2026-12-15T13:41:00Z",
-   "fuente": "Gulf News, con las observaciones del International Astronomy Center (Mohammed Shawkat Odeh, director, y Alaa Shaheen)",
-   "lat": 24.49,
-   "lon": 54.37,
-   "lugar": "Centro de Abu Dabi, Emiratos Árabes Unidos (punto exacto no precisado por la fuente)",
-   "por": "tarea",
-   "resumen": "Gulf News publicó el 15 de diciembre, con última actualización ese día a las 17:41 hora de los Emiratos (13:41 UTC), las imágenes que el International Astronomy Center obtuvo de la lluvia de las Gemínidas desde el centro de Abu Dabi. El observador principal fue el ingeniero Mohammed Shawkat Odeh, director del centro y miembro de la International Meteor Organization, con apoyo del astrónomo e ingeniero Alaa Shaheen. Registraron un bólido muy brillante a las 3:48 de la madrugada del martes 15 de diciembre, hora local, y una segunda imagen a las 4:27; en los mismos cuadros aparecen Venus, Júpiter, Marte, las estrellas Regulus, Arcturus y Spica, además de un avión y un satélite. La técnica es lo singular del caso: usaron una cámara astronómica sensible al infrarrojo con un filtro que bloquea la luz de longitud de onda inferior a 825 nanómetros, con lo que eliminaron buena parte de la contaminación lumínica urbana que normalmente impide este tipo de registro en el centro de una ciudad. Conviene precisar los límites de la cobertura: la fuente publica fotografías y una curva de luz del bólido acreditadas a la cuenta del centro, pero no menciona video; la ubicación se da solo como «centro de Abu Dabi», sin dirección precisa, de modo que las coordenadas anotadas son aproximadas y corresponden a esa zona de la ciudad; y no hay un boletín propio del centro consultado en esta ejecución, solo la nota de prensa. No se trata de un avistamiento anómalo: tanto el centro como la fuente lo identifican como un meteoro de las Gemínidas.",
-   "titulo": "Astrónomos en Abu Dabi captan en infrarrojo un bólido de las Gemínidas pese al resplandor de la ciudad",
-   "url": "https://gulfnews.com/uae/geminid-meteor-shower-how-astronomers-used-infrared-imaging-to-capture-a-dazzling-fireball-over-abu-dhabi-despite-city-lights-1.500784823"
-  },
-  {
-   "id": "mx-toluca-esferas-20261208",
-   "agua": false,
-   "clase": "redes",
-   "creado": "2026-12-17T07:15:00Z",
-   "descarte": [
-    {
-     "detalle": "La explicación convencional la introducen la propia fuente y el autor del video: Kevin Rojas dice que podrían ser basura y TOCANA apunta a bolsas de plástico o globos flotando, lo que concuerda con el movimiento ondulante que describe el texto. No es una identificación: nadie con nombre ni institución la respalda y no se recuperó ningún objeto.",
-     "fuente": "https://tocana.jp/2026/12/post_302725_entry.html",
-     "tipo": "globo"
-    },
-    {
-     "detalle": "Revisado el calendario de lanzamientos de diciembre de 2026 de Starport: entre el 5 y el 17 de diciembre no figura ningún lanzamiento Starlink, de modo que se descarta un tren de satélites recién lanzado; en todo caso, puntos luminosos fijos a plena luz del día no corresponden a ese perfil.",
-     "fuente": "https://starport.im/launches/december-2026",
-     "tipo": "starlink"
-    },
-    {
-     "detalle": "El mismo calendario registra en la ventana previa el Falcon 9 con OneWeb 21 el 7 de diciembre a las 15:50 UTC desde Vandenberg y, posterior al avistamiento, el Long March 4B con Yaogan 56-22 a 27 el 9 a las 23:27 UTC desde Jiuquan. Ninguna fuente los vincula con el caso y la página no recoge avisos de reentrada en esas fechas.",
-     "fuente": "https://starport.im/launches/december-2026",
-     "tipo": "lanzamiento"
-    },
-    {
-     "detalle": "Revisado el calendario de lluvias de meteoros de diciembre de 2026 de Star Walk: el 8 de diciembre estaban activas las Gemínidas (desde el 4), las Púpidas-Vélidas (del 1 al 15 aproximadamente, máximo hacia el 7), las Monocerótidas de diciembre (1 al 19, máximo el 9) y las sigma Hídridas (3 al 20, con máximo del 8 al 10). La coincidencia de calendario es real, pero esferas casi inmóviles a media mañana no corresponden al perfil de un meteoro.",
-     "fuente": "https://starwalk.space/ay/en/ms-dec",
-     "tipo": "meteoros"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "15 glowing UFOs spotted near Mexico's Toluca Airport (UFO Feed, agregador del mismo caso; no consultado en esta ejecución)",
-     "https://www.ufofeed.com/310952/15-glowing-ufos-spotted-near-mexicos-toluca-airport/"
-    ],
-    [
-     "Captan supuestos OVNIS volando cerca del Aeropuerto de Toluca (Heraldo de México, 9 dic; no consultado en esta ejecución)",
-     "https://heraldodemexico.com.mx/tendencias/2026/12/9/captan-supuestos-ovnis-volando-cerca-del-aeropuerto-de-toluca-video-2929743.html"
-    ],
-    [
-     "Esferas naranjas en formación de V sobre Rotterdam, filmadas al amanecer (entrada previa del feed, otro caso del mismo portal y el mismo divulgador)",
-     "https://tocana.jp/2026/12/post_302056_entry.html"
-    ],
-    [
-     "Una esfera plateada filmada de día sobre Monterrey, difundida por Jaime Maussan (entrada previa del feed, caso mexicano comparable)",
-     "https://www.expreso.com.mx/"
-    ]
-   ],
-   "estado": "sin verificar; el propio autor del video plantea que podrían ser basura flotante, el portal añade por su cuenta bolsas de plástico o globos como explicación posible, la única lectura extraordinaria es la del divulgador Scott Waring y ninguna autoridad aeronáutica se ha pronunciado",
-   "fechaEvento": "2026-12-08",
-   "fechaPub": "2026-12-15T07:00:00Z",
-   "fuente": "TOCANA (編集部, sin firma personal), Japón · video de Kevin Rojas difundido por la cuenta «Qué Poca Madre» en X · interpretación del divulgador Scott Waring",
-   "lat": 19.3371,
-   "lon": -99.566,
-   "lugar": "Serrillo Vista Hermosa, junto al Aeropuerto Internacional de Toluca, Estado de México, México",
-   "por": "tarea",
-   "resumen": "El portal japonés de fenómenos extraños TOCANA publicó el 15 de diciembre a las 16:00 de la hora de Japón, en una nota firmada solo por su redacción, un video de aproximadamente un minuto y cuarenta segundos grabado el 8 de diciembre de 2026 hacia las 11:30 de la mañana en la zona de Serrillo Vista Hermosa, junto al Aeropuerto Internacional de Toluca, en el Estado de México. Según el texto, el clip empieza con un objeto blanco, luminoso y alargado que se retuerce lentamente en el cielo azul y, cuando la cámara se abre, quedan a la vista al menos quince puntos luminosos redondos similares, algunos aparentemente fijos y otros que se desplazan despacio. El autor es Kevin Rojas, que lo grabó con su teléfono; la cuenta mexicana «Qué Poca Madre» lo difundió en X y un sitio informativo vinculado a TV Azteca también lo cubrió. El propio Rojas introduce la explicación más prudente del caso: dice que podría tratarse simplemente de basura, aunque la forma le pareció extraña, que estaban demasiado lejos para registrarlos con nitidez y que deja el juicio al espectador. Frente a eso, el divulgador Scott Waring afirma que son de origen extraterrestre y que la agrupación en altura es propia de una «flota» que vigilaría el aeropuerto, una interpretación sin respaldo. El propio portal apunta, por su cuenta, que objetos flotantes como bolsas de plástico o globos explicarían el movimiento ondulante, y conviene anotar que es especulación del medio y no un hallazgo oficial. No hay pronunciamiento de ninguna autoridad aeronáutica, del aeropuerto ni de la Fuerza Aérea Mexicana, y quedan sin establecer las coordenadas, la altitud, el encuadre y el zoom, la zona horaria de esas 11:30, el número de testigos, la duración de la observación, el video original completo con sus metadatos y la confirmación del recuento de quince objetos. Las coordenadas corresponden al Aeropuerto Internacional de Toluca de manera aproximada.",
-   "titulo": "Al menos quince esferas luminosas filmadas a plena luz del día junto al aeropuerto de Toluca, en México",
-   "url": "https://tocana.jp/2026/12/post_302725_entry.html"
-  },
-  {
-   "id": "montaje-semeru-ia-20261215",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-16T22:55:00Z",
-   "descarte": [],
-   "descarteRevisado": false,
-   "enlaces": [
-    [
-     "Desmienten el pez de piel roja del río Prachin Buri, en Tailandia: el material está hecho con IA (entrada previa del feed, otro caso asiático verificado)",
-     "https://www.thaipbs.or.th/verify/en/content/18802"
-    ],
-    [
-     "Circula un video del derrumbe del Burj Khalifa tras un supuesto sismo en Dubái y lo señalan como hecho con IA (entrada previa del feed)",
-     "https://www.tunota.com/entretenimiento/que-paso-hoy-en-el-burj-khalifa-de-dubai-hubo-un-terremoto-circula-video-2026-11-27"
-    ],
-    [
-     "Desmienten el video de burbujas gigantes de gas en Sa Kaeo, Tailandia: está hecho con inteligencia artificial (entrada previa del feed)",
-     "https://www.thaipbs.or.th/verify/en/content/18754"
-    ]
-   ],
-   "estado": "calificado de engañoso por Fact Crescendo: video generado con inteligencia artificial, con señales visuales concretas y dos detectores; el hecho real de fondo son al menos cuatro erupciones del volcán Semeru el 14 de diciembre de 2026",
-   "fechaEvento": "",
-   "fechaPub": "2026-12-15T00:00:00Z",
-   "fuente": "Fact Crescendo (Usha Manoj), edición en inglés · detectores deploy.com y truthscan",
-   "lat": null,
-   "lon": null,
-   "lugar": "No declarado (atribuido falsamente a una erupción volcánica en Indonesia; el hecho real de fondo son erupciones del volcán Semeru, Java Oriental)",
-   "por": "tarea",
-   "rareza": "montaje",
-   "resumen": "Fact Crescendo concluyó el 15 de diciembre que es engañoso un video difundido en redes sociales, con una publicación en Facebook y una copia en Vimeo, que se presentaba como el registro de una erupción volcánica masiva en Indonesia, con nubes de ceniza y humo en una escena descrita como dramática y aterradora. La verificación, firmada por Usha Manoj, concluye que el material fue creado con inteligencia artificial y se apoya en señales visuales concretas dentro del propio clip: tras la erupción un automóvil empieza a moverse y pasa por delante de un hombre vestido de azul que esperaba frente a él, algo que la verificadora considera imposible; varias personas cercanas al vehículo desaparecen de pronto; y la cabeza de una persona desaparece. A eso suma dos herramientas de detección, deploy.com y truthscan, que apuntaron a generación con inteligencia artificial, aunque la página no detalla sus resultados exactos. El hecho real de fondo sí existe y apunta a otra cosa: el volcán Semeru, en la provincia de Java Oriental, registró al menos cuatro erupciones el 14 de diciembre de 2026, con ceniza que alcanzó hasta 1,3 kilómetros sobre su cima, y el video no corresponde a ese evento. Conviene anotar los límites del material consultado: la nota no identifica la fuente original del video ni la cuenta que lo difundió primero, no da cifras de visualizaciones, reacciones ni veces compartido más allá de afirmar que se volvió viral, no indica la duración del clip ni cuándo empezó a circular, y no cita a ninguna autoridad volcanológica indonesia sobre el material. No se asignan coordenadas porque el video no documenta ningún hecho real.",
-   "titulo": "Desmienten el video viral de una erupción volcánica «masiva» en Indonesia: está hecho con inteligencia artificial",
-   "url": "https://english.factcrescendo.com/2026/12/15/ai-generated-video-goes-viral-as-volcanic-eruption-in-indonesia"
-  },
-  {
-   "id": "natural-magadi-rojo-20261215",
-   "agua": true,
-   "clase": "oficial",
-   "creado": "2026-12-17T13:05:00Z",
-   "descarte": [],
-   "descarteRevisado": false,
-   "enlaces": [
-    [
-     "NASA Earth Observatory: Many Shades of Lake Magadi",
-     "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/"
-    ]
-   ],
-   "estado": "explicado por la NASA como floraciones de microorganismos halófilos pigmentados",
-   "fechaEvento": "2026-12-13",
-   "fechaPub": "2026-12-15T00:00:00Z",
-   "fuente": "NASA Earth Observatory",
-   "lat": -1.911,
-   "lon": 36.247,
-   "lugar": "Lago Magadi, valle del Gran Rift, sur de Kenia",
-   "por": "tarea",
-   "rareza": "natural",
-   "resumen": "El Observatorio de la Tierra de la NASA publicó dos imágenes satelitales del lago Magadi, en el valle del Rift, al sur de Kenia, donde el agua aparece en grandes manchas rojas junto a segmentos azules, rosas y verde brillante. La primera es del Landsat 8 del 19 de noviembre y la segunda del Landsat 9 del 13 de diciembre, con el lago ya más seco y el lecho de sal a la vista. La NASA explica que la salinidad del agua favorece a microorganismos halófilos que producen pigmentos rosados, naranjas y rojos, y que sus poblaciones pueden llegar a teñir extensiones enormes. Las coordenadas son las que la propia página da para la zona del lago.",
-   "titulo": "El lago Magadi, en Kenia, aparece teñido de rojo intenso en imágenes del Landsat",
-   "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/"
   }
  ]
 }

@@ -545,6 +545,106 @@
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "rareza": "cielo",
    "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "informe-frances-clasifica-algunos-avistamientos-co-20261228",
+   "titulo": "Informe francés clasifica algunos avistamientos como no resultado de tecnología humana",
+   "resumen": "Un informe francés ha clasificado algunos avistamientos como no resultado de tecnología humana. El documento menciona que el 8% de los casos reportados no se explica por tecnología conocida. La información proviene de un medio internacional y no se especifica la fecha de los avistamientos.",
+   "lugar": "Francia",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-28T13:22:57Z",
+   "creado": "2026-12-30T03:34:52Z",
+   "clase": "oficial",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "International Business Times UK",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOHFMSXVHQVdCTlFaMUY1ZmdETU1aaHVFRmdILTdHQm42R2dENVJMMng2bEVwelprWkRLOU5DMzRRYURfS1FtRGJpWkZuR1NKRk5PazlpQjR4UG1tMUhkTkVnc3A5SzRJa1gwaDRkSVE4OFZTTmlMSklLN3VZMkd1LTBkNzhwSDJUcHRtZjFySWJEc2xNcTFUSTdCQjd5MHlEZ2FxLVZQcXpobk8tdTFVOVNWb0NEdWlUdmkxLQ?oc=5",
+   "enlaces": [
+    [
+     "French UFO Report Claimed Some Sightings Were 'Not the Result of Human Technology': What 8% Means (International Business Times UK)",
+     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOHFMSXVHQVdCTlFaMUY1ZmdETU1aaHVFRmdILTdHQm42R2dENVJMMng2bEVwelprWkRLOU5DMzRRYURfS1FtRGJpWkZuR1NKRk5PazlpQjR4UG1tMUhkTkVnc3A5SzRJa1gwaDRkSVE4OFZTTmlMSklLN3VZMkd1LTBkNzhwSDJUcHRtZjFySWJEc2xNcTFUSTdCQjd5MHlEZ2FxLVZQcXpobk8tdTFVOVNWb0NEdWlUdmkxLQ?oc=5"
+    ]
+   ],
+   "lat": 46.6034,
+   "lon": 1.8883,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Publicación de material oficial sobre UAP/ovnis.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "extrana-fila-de-luces-avistada-en-el-cielo-de-tand-20261228",
+   "titulo": "Extraña fila de luces avistada en el cielo de Tandil",
+   "resumen": "El diario de Tandil reportó el avistamiento de una extraña fila de luces. El fenómeno fue observado en el cielo de Tandil. No se proporcionaron detalles adicionales sobre el evento.",
+   "lugar": "Tandil",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-28T08:00:00Z",
+   "creado": "2026-12-30T03:34:52Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "El diario de Tandil",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb3dONE5ZQVY0TVpJWjRqaENYWUhGRzBGa3ZnZ3p1OVFmMnlVSjB1OEVQbzNUdk5CV1Vqc3BUd1I5TmowMWJRTnZUanMzQU83NFJpeW1ScmVRdm92SmU0cEhRQTVwMGNGVlpBTzNHSkkyN3E3V2VaNTVnZUNUWjRfVW0wYkkzN2E0VVZ3U0ZsdTRUYXhidGNCc1JfYVBvZw?oc=5",
+   "enlaces": [
+    [
+     "Una extraña fila de luces pasó por el cielo de Tandil (El diario de Tandil)",
+     "https://news.google.com/rss/articles/CBMingFBVV95cUxNb3dONE5ZQVY0TVpJWjRqaENYWUhGRzBGa3ZnZ3p1OVFmMnlVSjB1OEVQbzNUdk5CV1Vqc3BUd1I5TmowMWJRTnZUanMzQU83NFJpeW1ScmVRdm92SmU0cEhRQTVwMGNGVlpBTzNHSkkyN3E3V2VaNTVnZUNUWjRfVW0wYkkzN2E0VVZ3U0ZsdTRUYXhidGNCc1JfYVBvZw?oc=5"
+    ]
+   ],
+   "lat": -37.3283,
+   "lon": -59.1357,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "avistamiento de luces u objetos no identificados en el cielo",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "documentos-secretos-revelan-lo-que-funcionarios-fr-20261227",
+   "titulo": "Documentos secretos revelan lo que funcionarios franceses informaron al Reino Unido sobre UAP",
+   "resumen": "La nota de prensa aborda la discusión sobre UAP que podrían estar más allá de la tecnología humana. Se hace referencia a documentos secretos en los que funcionarios franceses habrían compartido información con el Reino Unido. No se especifica el lugar ni la fecha de los eventos reportados, ni se detalla el contenido de los documentos.",
+   "lugar": "no declarado",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-27T16:59:00Z",
+   "creado": "2026-12-30T03:34:52Z",
+   "clase": "prensa",
+   "estado": "funcionarios franceses",
+   "agua": true,
+   "fuente": "The News International",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ2RneUJfNVJETXgtWE9rMHVJU09LQWtubk9yVFpnMjEwS0pETTg0MUV1Sk5KQktxam5TZXBmREY4dkFDR3hGb1RnZHotMHIwVlRJNE5mOUVfVGMxY29QaWdRMlptSEwxZzkyUHNaVHI0RlYyVlpDWUtXc3JuZl91QVBEb3dkOGJ4TTQ3R0t3dmVUVUxUOV9IcE44QzctSm5HR3R2R3NSbU5PYlgzaXl1VGxHc0VCeWI2bk91Q9IBuAFBVV95cUxPZEFSOFBtUXBhRjU4ZUIyR1FtaGxkaTdYb2R6Y0hmbTdkMWMwZ19zcFBEV0VQeHpfMUluMkdRME4xNXZQMGxUMWpUeHp5b3dtUnNUdmdVWUtXU2RDN2hPS2pJdnlXNGtDblFVMTFOTm9MUEo1RUhiVXlMa1FuVUcyekpMQTNlbE93Qmd4akhpazgtMnZVbTdnYlhZekFIOWkwX2hHX2hDV1NKZTQ1cmxPUGNUZ1ZtazY4?oc=5",
+   "enlaces": [
+    [
+     "UFOs beyond human technology? What French officials told UK in secret documents (The News International)",
+     "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ2RneUJfNVJETXgtWE9rMHVJU09LQWtubk9yVFpnMjEwS0pETTg0MUV1Sk5KQktxam5TZXBmREY4dkFDR3hGb1RnZHotMHIwVlRJNE5mOUVfVGMxY29QaWdRMlptSEwxZzkyUHNaVHI0RlYyVlpDWUtXc3JuZl91QVBEb3dkOGJ4TTQ3R0t3dmVUVUxUOV9IcE44QzctSm5HR3R2R3NSbU5PYlgzaXl1VGxHc0VCeWI2bk91Q9IBuAFBVV95cUxPZEFSOFBtUXBhRjU4ZUIyR1FtaGxkaTdYb2R6Y0hmbTdkMWMwZ19zcFBEV0VQeHpfMUluMkdRME4xNXZQMGxUMWpUeHp5b3dtUnNUdmdVWUtXU2RDN2hPS2pJdnlXNGtDblFVMTFOTm9MUEo1RUhiVXlMa1FuVUcyekpMQTNlbE93Qmd4akhpazgtMnZVbTdnYlhZekFIOWkwX2hHX2hDV1NKZTQ1cmxPUGNUZ1ZtazY4?oc=5"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "publicacion de material oficial sobre UAP/ovnis",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "espera": "la nota no menciona video ni grabación"
   }
  ],
  "vistos": {
@@ -734,7 +834,50 @@
   "ovni satelite o fenomeno inexplicable captaron una extrana luz muy cerca de salta que pudo": "2026-12-29",
   "pentagon releases 2026 infrared sensor footage of a fast middle east object": "2026-12-29",
   "aemet asi sera el tiempo en calahorra manana miercoles 30 de diciembre": "2026-12-29",
-  "luces brillantes en el horizonte reavivan teorias ovni en los vilos": "2026-12-29"
+  "luces brillantes en el horizonte reavivan teorias ovni en los vilos": "2026-12-29",
+  "un piloto escapa de un ovni": "2026-12-30",
+  "estas lleno de terror la teoria que relaciona al youtuber gusgri con la muerte del brujo m": "2026-12-30",
+  "el 2 de agosto de 2027 el pueblo de cadiz que se quedara a oscuras casi cuatro minutos de ": "2026-12-30",
+  "impactante bola de fuego ilumina el cielo en navidad que era": "2026-12-30",
+  "the cities in which i ve loved you": "2026-12-30",
+  "watch puzzling ufo spotted over indian city newsradio 95 wxtk": "2026-12-30",
+  "ufo disclosure then what": "2026-12-30",
+  "2026 is the year of the james webb space telescope s little red dots": "2026-12-30",
+  "starlink tracker how to find starlink satellites tonight": "2026-12-30",
+  "the year in space the best space stories of 2026": "2026-12-30",
+  "dead star is moving toward our solar system right now": "2026-12-30",
+  "procure space etf ufo declares quarterly dividend": "2026-12-30",
+  "coyne ufo 1973 an army helicopter crew reported a near miss over ohio": "2026-12-30",
+  "french air force ufo report called secret was a 1976 magazine article": "2026-12-30",
+  "watch puzzling ufo spotted over indian city": "2026-12-30",
+  "alien life claims sorted 3 refuted 5 testable and 3 stuck without an answer": "2026-12-30",
+  "filmmaker returns to mammoth for new feature film": "2026-12-30",
+  "10538 overture why jeff lynne revisited elo s debut single 40 years later": "2026-12-30",
+  "gary neville blasts embarrassing man utd star in nottingham forest win": "2026-12-30",
+  "gma news minor strombolian activity observed at mayon volcano gma news watch a minor strom": "2026-12-30",
+  "miliband uk can t support us strikes on cuba": "2026-12-30",
+  "will the uk get snow as the year comes to an end": "2026-12-30",
+  "should there be a law to microchip pet cats in ni": "2026-12-30",
+  "heartbreak after soulmate assistance dog dies": "2026-12-30",
+  "new video games and industry trends to watch in 2027": "2026-12-30",
+  "washington post questiona assessor de ovni de burlison": "2026-12-30",
+  "jorge viana pode assumir o ministerio do meio ambiente": "2026-12-30",
+  "lista mostra mais de 400 livros que serao lancados no brasil em 2027": "2026-12-30",
+  "mount shasta mysterious lights lost cities and volcano science": "2026-12-30",
+  "uap a mysterious object turns a reunion into a sci fi nightmare": "2026-12-30",
+  "una enorme bola de fuego cruza el cielo de costa rica el fenomeno fue captado desde distin": "2026-12-30",
+  "rb 47 ufo 1957 an air force jet a strange signal and the wrong date": "2026-12-30",
+  "gaur on kolhapur airport grounds sparks alert drone crashes during search": "2026-12-30",
+  "ovnis en leonida pt 2": "2026-12-30",
+  "drones threaten the flamingo colony near burgas": "2026-12-30",
+  "bright fireball caught on camera crossing sky on christmas eve": "2026-12-30",
+  "aemet y la prevision del tiempo en el ejido para manana miercoles 30 de diciembre": "2026-12-30",
+  "exeter ufo 1965 two police officers five red lights and a pentagon retreat": "2026-12-30",
+  "the immigrant who claims to have filmed ufos on his phone while coming to kosovo speaks ou": "2026-12-30",
+  "french ufo report claimed some sightings were not the result of human technology what 8 me": "2026-12-30",
+  "ovnis en tandil": "2026-12-30",
+  "una extrana fila de luces paso por el cielo de tandil": "2026-12-30",
+  "ufos beyond human technology what french officials told uk in secret documents": "2026-12-30"
  },
  "historial": [
   {
@@ -806,7 +949,27 @@
    "id": "pentagono-publica-imagenes-infrarrojas-de-un-objet-20261228",
    "decision": "publicada automáticamente",
    "cuando": "2026-12-29T18:56:07Z"
+  },
+  {
+   "id": "bola-de-fuego-cruza-el-cielo-de-costa-rica-20261229",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-30T03:34:52Z"
+  },
+  {
+   "id": "vuelos-de-drones-amenazan-la-colonia-de-flamencos-20261229",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-30T03:34:52Z"
+  },
+  {
+   "id": "fireball-brillante-captado-en-camara-cruzando-el-c-20261229",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-30T03:34:52Z"
+  },
+  {
+   "id": "inmigrante-afirma-haber-filmado-ovnis-en-su-viaje-20261228",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-30T03:34:52Z"
   }
  ],
- "generado": "2026-12-29T18:56:07Z"
+ "generado": "2026-12-30T03:34:52Z"
 }

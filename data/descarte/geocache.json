@@ -3,14 +3,23 @@
   34.6008,
   32.9562
  ],
+ "burgas, bulgaria": [
+  42.4937,
+  27.4721
+ ],
  "canadá": [
   61.0667,
   -107.9917
+ ],
+ "costa rica": [
+  10.2736,
+  -84.0739
  ],
  "departamento de san martín, mendoza": [
   -6.4403,
   -77.0856
  ],
+ "dos ríos de upala, rincón de la vieja": null,
  "eindhoven, países bajos": [
   51.4393,
   5.4786
@@ -29,6 +38,10 @@
   51.0,
   10.0
  ],
+ "francia": [
+  46.6034,
+  1.8883
+ ],
  "gales del norte": [
   34.7406,
   -76.9085
@@ -36,6 +49,10 @@
  "king county, western washington": [
   47.6451,
   -122.3205
+ ],
+ "kosovo": [
+  42.587,
+  20.9021
  ],
  "los vilos": [
   -31.9122,
@@ -78,6 +95,10 @@
  "shetland, reino unido": [
   60.3333,
   -1.3333
+ ],
+ "tandil": [
+  -37.3283,
+  -59.1357
  ],
  "tangshan, china": [
   39.6296,
