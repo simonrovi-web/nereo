@@ -1,5 +1,5 @@
 {
-  "obtenido": "2026-12-30T13:06:37Z",
+  "obtenido": "2026-12-31T13:26:50Z",
   "fuente": "https://ll.thespacedevs.com/2.3.0/launches/previous/?ordering=-net&limit=100&include_suborbital=false",
   "lanzamientos": [
     {
@@ -192,7 +192,7 @@
       "cohete": "Kinetica 1",
       "sitio": "Haiyang Oriental Spaceport",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/",
       "lat": 35.15,
       "lon": 120.766667,
       "starlink": false
@@ -348,7 +348,7 @@
       "cohete": "Kuaizhou 11",
       "sitio": "Jiuquan Satellite Launch Center, People's Republic of China",
       "pais": "CHN",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/",
       "lat": 40.969117,
       "lon": 100.343333,
       "starlink": false
@@ -842,7 +842,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Cape Canaveral SFS, FL, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/3b430f81-0ff1-4d85-8a1a-cef0de326198/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3b430f81-0ff1-4d85-8a1a-cef0de326198/",
       "lat": 28.56194122,
       "lon": -80.57735736,
       "starlink": false
@@ -868,7 +868,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Vandenberg SFB, CA, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/df88cfbf-f504-4e11-8370-e33dd6280b5b/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/df88cfbf-f504-4e11-8370-e33dd6280b5b/",
       "lat": 34.632,
       "lon": -120.611,
       "starlink": false
@@ -894,7 +894,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Cape Canaveral SFS, FL, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/bf2c3027-a314-403e-a416-2bfd5d165ad1/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/bf2c3027-a314-403e-a416-2bfd5d165ad1/",
       "lat": 28.56194122,
       "lon": -80.57735736,
       "starlink": false
@@ -907,7 +907,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Vandenberg SFB, CA, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/97c6f5e1-299e-4652-b72d-9618ac047076/?format=api",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/97c6f5e1-299e-4652-b72d-9618ac047076/",
       "lat": 34.632,
       "lon": -120.611,
       "starlink": true
@@ -920,7 +920,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Vandenberg SFB, CA, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/da43dc2c-00af-4cc1-8ef1-90a60b2eb9e5/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/da43dc2c-00af-4cc1-8ef1-90a60b2eb9e5/",
       "lat": 34.632,
       "lon": -120.611,
       "starlink": false
@@ -959,7 +959,7 @@
       "cohete": "Falcon Heavy",
       "sitio": "Kennedy Space Center, FL, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/4651fd8a-43de-4166-bf8f-c168b3bd1d2c/?format=api",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/4651fd8a-43de-4166-bf8f-c168b3bd1d2c/",
       "lat": 28.60822681,
       "lon": -80.60428186,
       "starlink": false
@@ -972,7 +972,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Vandenberg SFB, CA, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/67213393-7983-4c06-8b44-b8c785a5ed79/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/67213393-7983-4c06-8b44-b8c785a5ed79/",
       "lat": 34.632,
       "lon": -120.611,
       "starlink": false
@@ -998,7 +998,7 @@
       "cohete": "Starship V3",
       "sitio": "SpaceX Starbase, TX, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/7d1afb26-6f9c-429b-9ccf-29012fd1e519/?format=api",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/7d1afb26-6f9c-429b-9ccf-29012fd1e519/",
       "lat": 25.99677,
       "lon": -97.15799,
       "starlink": true
@@ -1011,7 +1011,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Vandenberg SFB, CA, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/7330d83b-c478-426c-8859-f9e3a335876d/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/7330d83b-c478-426c-8859-f9e3a335876d/",
       "lat": 34.632,
       "lon": -120.611,
       "starlink": false
@@ -1076,7 +1076,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Vandenberg SFB, CA, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/d1471f9d-e9d0-4146-8e97-90863e48bfc8/?format=api",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/d1471f9d-e9d0-4146-8e97-90863e48bfc8/",
       "lat": 34.632,
       "lon": -120.611,
       "starlink": true
@@ -1115,7 +1115,7 @@
       "cohete": "Soyuz 2.1b Fregat-M",
       "sitio": "Plesetsk Cosmodrome, Russian Federation",
       "pais": "RUS",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/ab3c1e6c-03fe-48a7-b6ce-30c79569bdfb/?format=api",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ab3c1e6c-03fe-48a7-b6ce-30c79569bdfb/",
       "lat": 62.9273,
       "lon": 40.45,
       "starlink": false
@@ -1141,7 +1141,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Vandenberg SFB, CA, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/17c71937-dd80-406f-bb47-0c9ee9a24276/?format=api",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/17c71937-dd80-406f-bb47-0c9ee9a24276/",
       "lat": 34.632,
       "lon": -120.611,
       "starlink": false
@@ -1219,7 +1219,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Cape Canaveral SFS, FL, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/ad358a4d-c541-409b-9366-9c2f2da4aeb9/?format=api",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ad358a4d-c541-409b-9366-9c2f2da4aeb9/",
       "lat": 28.56194122,
       "lon": -80.57735736,
       "starlink": false
@@ -1245,7 +1245,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Vandenberg SFB, CA, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/3e0456da-14b1-4ac3-b59e-35fefb1d1530/?format=api",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3e0456da-14b1-4ac3-b59e-35fefb1d1530/",
       "lat": 34.632,
       "lon": -120.611,
       "starlink": false
@@ -1271,7 +1271,7 @@
       "cohete": "Falcon 9 Block 5",
       "sitio": "Vandenberg SFB, CA, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/153ef8ef-b12b-43f4-a4bf-05b225c0cd37/?format=api",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/153ef8ef-b12b-43f4-a4bf-05b225c0cd37/",
       "lat": 34.632,
       "lon": -120.611,
       "starlink": true
