@@ -917,6 +917,108 @@
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "rareza": "cielo",
    "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "luz-misteriosa-en-el-cielo-nocturno-se-ilumina-ate-20261228",
+   "titulo": "Luz misteriosa en el cielo nocturno se ilumina, atenúa y desaparece",
+   "resumen": "Se reportó una luz misteriosa en el cielo nocturno que se ilumina, atenúa y casi desaparece repetidamente. El fenómeno podría ser controlado inteligentemente, un fenómeno atmosférico inusual o algo que responde. La información fue publicada por NewsBreak, y la naturaleza del objeto o fenómeno aún no está establecida.",
+   "lugar": "no declarado",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-28T21:00:35Z",
+   "creado": "2026-12-31T18:52:48Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxOZWxhZWhjUzZfUW1TU3JWdHctWDhyWWFnQ1EyYlAzcW5Ic3dRb0JiT3RXd2tWVU9DNW1QeVhxYmg4WFVMbGJSN2NJcFhGME5OdGFNSXZTcklVWUdyMmdmSC0wN180YUhHZXI4MlpzSGtwazlzaGpCUnAtV1E4NWdldnhQZ3FSaHhEVGVCTW04TW1HbjVYUlo1YXBvT1c5Vjh2UlFPbU1MYllER0UzRFZ0V0l4Z2RaaTh6VjZ1UXdBTzQxbmJnM1lBcHBEMlhaZ0prMy1XS2p3UWotdEU1eVFmQWhvOWRzOWk4aG1WczU5QXM4UDNWb2l0VTRqQXNmZGxsc2ZnXzYtWnU2NkhZZXFwX2FtMkRiSW4wYUlQRWtycDJQWW5TUF8yNlVxY291QlVXZ2hOaVY1SHJEa1V3S1FQMmEydXRpUjU4cnRkT1J5OGVlc0owbFZpMndVU0ZGMDczdWppZnBPRnNYbG81S3ZLdmltdk9PWVdaemRScFMtTEZ1RVE1SDBqQnk2ejNFWm95amc?oc=5",
+   "enlaces": [
+    [
+     "Does This UFO Know It's Being Watched? 👁️🛸 A mysterious light in the night sky repeatedly brightens, dims, and nearly disappears. Could it be intelligently controlled, an unusual atmospheric phenomenon, or something responding ... (NewsBreak: Local News & Alerts)",
+     "https://news.google.com/rss/articles/CBMikgNBVV95cUxOZWxhZWhjUzZfUW1TU3JWdHctWDhyWWFnQ1EyYlAzcW5Ic3dRb0JiT3RXd2tWVU9DNW1QeVhxYmg4WFVMbGJSN2NJcFhGME5OdGFNSXZTcklVWUdyMmdmSC0wN180YUhHZXI4MlpzSGtwazlzaGpCUnAtV1E4NWdldnhQZ3FSaHhEVGVCTW04TW1HbjVYUlo1YXBvT1c5Vjh2UlFPbU1MYllER0UzRFZ0V0l4Z2RaaTh6VjZ1UXdBTzQxbmJnM1lBcHBEMlhaZ0prMy1XS2p3UWotdEU1eVFmQWhvOWRzOWk4aG1WczU5QXM4UDNWb2l0VTRqQXNmZGxsc2ZnXzYtWnU2NkhZZXFwX2FtMkRiSW4wYUlQRWtycDJQWW5TUF8yNlVxY291QlVXZ2hOaVY1SHJEa1V3S1FQMmEydXRpUjU4cnRkT1J5OGVlc0owbFZpMndVU0ZGMDczdWppZnBPRnNYbG81S3ZLdmltdk9PWVdaemRScFMtTEZ1RVE1SDBqQnk2ejNFWm95amc?oc=5"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de luces u objetos no identificados en el cielo.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "meteoro-visto-en-rj-y-sp-con-energia-equivalente-a-20261231",
+   "titulo": "Meteoro visto en RJ y SP con energía equivalente a 80 toneladas de TNT",
+   "resumen": "Moradores de la costa de Río de Janeiro y São Paulo avistaron un superbólido diurno el 22 de diciembre. La energía cinética estimada fue de 80 toneladas de TNT, según análisis de datos satelitales. Investigadores brasileños y americanos realizaron los cálculos, y el objeto se desintegró sobre el Océano Atlántico. El evento aún no está catalogado por el proyecto Neo-Bolide.",
+   "lugar": "Río de Janeiro, São Paulo, Brasil",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-31T00:00:00Z",
+   "creado": "2026-12-31T18:52:48Z",
+   "clase": "prensa",
+   "estado": "Investigadores brasileños y americanos (Exoss y Neo-Bolide)",
+   "agua": true,
+   "fuente": "g1",
+   "url": "https://g1.globo.com/ciencia/noticia/2026/12/31/meteoro-visto-no-rj-e-em-sp-no-dia-22.ghtml",
+   "enlaces": [
+    [
+     "Meteoro visto no RJ e em SP no dia 22 tinha energia equivalente a 80 t de TNT (g1)",
+     "https://g1.globo.com/ciencia/noticia/2026/12/31/meteoro-visto-no-rj-e-em-sp-no-dia-22.ghtml"
+    ]
+   ],
+   "lat": -23.4461,
+   "lon": -46.536,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de un bólido/meteoro con datos de energía cuantificados.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "reportan-avistamientos-de-ovnis-a-la-policia-en-ir-20261231",
+   "titulo": "Reportan avistamientos de OVNIs a la policía en Irlanda del Norte",
+   "resumen": "Se reportaron avistamientos de OVNIs a la policía en Irlanda del Norte. La nota indica que los avistamientos fueron reportados a las autoridades locales. No se proporciona información adicional sobre los objetos ni la fecha del evento.",
+   "lugar": "Northern Ireland",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-31T16:14:42Z",
+   "creado": "2026-12-31T18:52:48Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "Extra.ie",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEZXRCMlFDSVpkMFZibnViYzJ5SFpvQjEzR3FtSXFSVG51emZSblNzZ2RmbHFkTzRsdTA3d0hfUkNPU3R6UC1yeXJDdTh1RWtUMlJPLUpBWk5KaU1vMDB5QUVNSEFYcl9QS29TWG9jVms2LWk3YnU3eTc5MA?oc=5",
+   "enlaces": [
+    [
+     "UFO sightings reported to police in Northern Ireland (Extra.ie)",
+     "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEZXRCMlFDSVpkMFZibnViYzJ5SFpvQjEzR3FtSXFSVG51emZSblNzZ2RmbHFkTzRsdTA3d0hfUkNPU3R6UC1yeXJDdTh1RWtUMlJPLUpBWk5KaU1vMDB5QUVNSEFYcl9QS29TWG9jVms2LWk3YnU3eTc5MA?oc=5"
+    ]
+   ],
+   "lat": 54.586,
+   "lon": -6.9592,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de objetos no identificados en el cielo.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
   }
  ],
  "vistos": {
@@ -1226,7 +1328,60 @@
   "uap analysis of u s air force crew sighting": "2026-12-31",
   "2026 the year everyone became a drone expert apparently owning a drone was optional": "2026-12-31",
   "wild bison inside airport drone sent to track it crashed instead": "2026-12-31",
-  "video captan ovni en chinampa de gorostiza veracruz habitantes quedan impactados": "2026-12-31"
+  "video captan ovni en chinampa de gorostiza veracruz habitantes quedan impactados": "2026-12-31",
+  "barbara mori se vuelve viral tras entrar en trance y narrar un encuentro con extraterrestr": "2026-12-31",
+  "encontraron en el fondo del mar un barco de hace casi 5 000 anos que podria ser el naufrag": "2026-12-31",
+  "enigma unicornio negro deja un lugar como brujo mayor quien tiene posibilidades de ocuparl": "2026-12-31",
+  "dos aviones f 16 chocan en el aeropuerto de tucson arizona": "2026-12-31",
+  "asi fue el ultimo posteo en redes sociales del brujo unicornio negro antes de ser privado ": "2026-12-31",
+  "caso valentich el expediente oficial de australia sobre el piloto desaparecido en 1978": "2026-12-31",
+  "el pentagono no logra identificar un misterioso triangulo negro sobre eeuu": "2026-12-31",
+  "ano nuevo 2027 en vivo los festejos en la argentina y en el mundo del 31 de diciembre y 1 ": "2026-12-31",
+  "aemet el tiempo en garrucha para hoy martes 29 de diciembre al detalle": "2026-12-31",
+  "ufo expert predicts crazy ride in 2027": "2026-12-31",
+  "latest video": "2026-12-31",
+  "watch jellyfish ufo spotted over caspian sea": "2026-12-31",
+  "ufo spotted in nagpur residents report bright streaks of light and vibrations across khapa": "2026-12-31",
+  "green and red light then a flash": "2026-12-31",
+  "ex pentagon insider says millions of uap files still await review after nine declassified ": "2026-12-31",
+  "qatari gas transport company confirms tanker hit in strait of hormuz monday": "2026-12-31",
+  "fireworks light up sydney and auckland as the world welcomes 2027 with heightened security": "2026-12-31",
+  "billion light year cosmic ring raises new questions about the structure of the universe": "2026-12-31",
+  "northern lights alert 12 states may see aurora tonight as 2027 begins": "2026-12-31",
+  "video shows apparent meteor in ohio pennsylvania": "2026-12-31",
+  "earthsky s top 10 stories of 2026 mars jellyfish mini moon more": "2026-12-31",
+  "storm eric to bring snow and strong winds in new year as warnings issued for parts of uk": "2026-12-31",
+  "yellow warning for south east as new year s day snow forecast": "2026-12-31",
+  "boy among three arrested over serious assault in gravesend": "2026-12-31",
+  "police probe theft of brecon cathedral collection box containing 2 000": "2026-12-31",
+  "cold weather health alert issued across south east": "2026-12-31",
+  "woman dies after fire breaks out at house in edinburgh": "2026-12-31",
+  "bishop auckland family s christmas presents recovered after theft": "2026-12-31",
+  "man dies after car hits tree and catches fire in little snoring": "2026-12-31",
+  "murder investigation launched after man stabbed in battersea": "2026-12-31",
+  "wales papers schoolgirl s killer could be freed and rapist fights deportation": "2026-12-31",
+  "man dies and woman hurt when car hits tree near hereford": "2026-12-31",
+  "wirral attempted murder charge after woman critically injured": "2026-12-31",
+  "firefighters tackle early hours bathroom fire at bracknell flat": "2026-12-31",
+  "warning as fake qr codes appear in reading car parks": "2026-12-31",
+  "how vulnerable is germany s infrastructure": "2026-12-31",
+  "alien romulus cailee spaeny diz que ainda espera noticias sobre sequencia dedos cruzados": "2026-12-31",
+  "spacex quer ate 1 milhao de satelites em orbita e astronomos brasileiros alertam para risc": "2026-12-31",
+  "ufo sightings soar in northern ireland as police receive bizarre reports of flying discs a": "2026-12-31",
+  "uap and ufo classification guide skywatcher identifies nine reported patterns in unidentif": "2026-12-31",
+  "does this ufo know it s being watched a mysterious light in the night sky repeatedly brigh": "2026-12-31",
+  "russian drones ai threat and mystery sightings why us is deploying laser weapons to guard ": "2026-12-31",
+  "strange invisible force uap hotspot s helicopter experiment uncovers shocking anomalies": "2026-12-31",
+  "new uap footage just released pentagon fbi clips 6 sightings in 66 seconds which one can t": "2026-12-31",
+  "ano viejo se despide con misteriosas luces en el cielo de toluca video": "2026-12-31",
+  "ivor the engine": "2026-12-31",
+  "7 night sky events to see in january from a spectacular meteor shower to a planetary trio": "2026-12-31",
+  "meteoro visto no rj e em sp no dia 22 tinha energia equivalente a 80 t de tnt": "2026-12-31",
+  "ufo landing in nagpur bright light steaks across sky vibrations felt": "2026-12-31",
+  "trump promised to release the alien files the results have been pretty crappy": "2026-12-31",
+  "released 90 s ufo video footage closeencounters closeupufo ovni ufo uap": "2026-12-31",
+  "unexplained ufo sightings that will leave you speechless ll ufosighting paranormal": "2026-12-31",
+  "ufo sightings reported to police in northern ireland": "2026-12-31"
  },
  "historial": [
   {
@@ -1363,7 +1518,37 @@
    "id": "captan-luz-misteriosa-en-chinampa-de-gorostiza-ver-20261230",
    "decision": "publicada automáticamente",
    "cuando": "2026-12-31T03:47:11Z"
+  },
+  {
+   "id": "aumento-de-reportes-de-avistamientos-de-ovnis-en-i-20261231",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-31T18:52:48Z"
+  },
+  {
+   "id": "experimento-de-helicoptero-en-skinwalker-ranch-des-20261230",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-31T18:52:48Z"
+  },
+  {
+   "id": "se-liberan-nuevos-clips-de-uap-del-pentagono-y-el-20261228",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-31T18:52:48Z"
+  },
+  {
+   "id": "misteriosas-luces-en-el-cielo-de-toluca-durante-an-20261231",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-31T18:52:48Z"
+  },
+  {
+   "id": "objeto-luminoso-visto-en-el-cielo-cerca-de-nagpur-20261230",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-31T18:52:48Z"
+  },
+  {
+   "id": "gobierno-de-ee-uu-publica-nueve-tramos-de-archivos-20261229",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-31T18:52:48Z"
   }
  ],
- "generado": "2026-12-31T03:47:11Z"
+ "generado": "2026-12-31T18:52:48Z"
 }

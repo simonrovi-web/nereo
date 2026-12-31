@@ -1,6 +1,6 @@
 {
  "nota": "Instantánea del feed de NEREO generada por la tarea de vigilancia.",
- "generado": "2026-12-31T03:47:11Z",
+ "generado": "2026-12-31T18:52:48Z",
  "zonas": [
   {
    "n": "Chile central y sur",
@@ -11,6 +11,108 @@
  ],
  "alertas": [],
  "items": [
+  {
+   "id": "misteriosas-luces-en-el-cielo-de-toluca-durante-an-20261231",
+   "titulo": "Misteriosas luces en el cielo de Toluca durante Año Viejo",
+   "resumen": "Se reportaron misteriosas luces en el cielo de Toluca durante la celebración de Año Viejo. El fenómeno fue captado en video y reportado por UnoTV. Aún no se ha establecido la naturaleza de estos objetos luminosos.",
+   "lugar": "Toluca",
+   "fechaEvento": "2026-12-31",
+   "fechaPub": "2026-12-31T15:39:41Z",
+   "creado": "2026-12-31T18:52:48Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "UnoTV",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUHlXXzl2MXlQVnJxUTlLR0g2REZ2cE9vY3NQeGNyQU84MUd3VFFVOG5BSXVfalloczVrdmlFOTN0UVc5Qkh0WmI5aU81clVkdXdVNmtReU1YNXVVajdLQWV1bGpWdU5vTU1VSklFTWVES21qdzlZODJYRjduVUJiUnVFeENsaE9uWkNKblA4XzdUVTFTY1lFNmc0SG5uVVZlcy1abGtuNFdMTk01alRER3RVd0pTRE5MWFE?oc=5",
+   "enlaces": [
+    [
+     "Año Viejo se despide con misteriosas luces en el cielo de Toluca: video (UnoTV)",
+     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUHlXXzl2MXlQVnJxUTlLR0g2REZ2cE9vY3NQeGNyQU84MUd3VFFVOG5BSXVfalloczVrdmlFOTN0UVc5Qkh0WmI5aU81clVkdXdVNmtReU1YNXVVajdLQWV1bGpWdU5vTU1VSklFTWVES21qdzlZODJYRjduVUJiUnVFeENsaE9uWkNKblA4XzdUVTFTY1lFNmc0SG5uVVZlcy1abGtuNFdMTk01alRER3RVd0pTRE5MWFE?oc=5"
+    ]
+   ],
+   "lat": 19.2925,
+   "lon": -99.6569,
+   "descarte": [],
+   "descarteRevisado": true,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de luces u objetos no identificados en el cielo",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "aumento-de-reportes-de-avistamientos-de-ovnis-en-i-20261231",
+   "titulo": "Aumento de reportes de avistamientos de OVNIs en Irlanda del Norte",
+   "resumen": "La PSNI de Irlanda del Norte recibió siete reportes de avistamientos de OVNIs o actividad alienígena en 2026. Los reportes, que incluyen luces misteriosas, discos voladores y una supuesta 'mothership', se concentraron en Belfast y Crumlin, Co Antrim. Aunque se describieron avistamientos extraordinarios, no se registró la asistencia de oficiales a ninguno de los incidentes. No existe confirmación oficial de que los objetos reportados fueran de origen extraterrestre.",
+   "lugar": "Northern Ireland",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-31T08:13:00Z",
+   "creado": "2026-12-31T18:52:48Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "Extra.ie",
+   "url": "https://extra.ie/2026/12/31/news/ufo-sightings-soar-in-northern-ireland",
+   "enlaces": [
+    [
+     "UFO sightings soar in Northern Ireland as police receive bizarre reports of flying discs and alien activity (Extra.ie)",
+     "https://extra.ie/2026/12/31/news/ufo-sightings-soar-in-northern-ireland"
+    ]
+   ],
+   "lat": 54.586,
+   "lon": -6.9592,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Informa de un caso concreto y reciente de avistamiento de luces u objetos no identificados en el cielo, con reporte policial.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "objeto-luminoso-visto-en-el-cielo-cerca-de-nagpur-20261230",
+   "titulo": "Objeto luminoso visto en el cielo cerca de Nagpur, se reportan vibraciones",
+   "resumen": "Residentes reportaron haber visto un objeto brillante y naranja moviéndose en el cielo nocturno cerca de Nagpur, que luego pareció descender. Los testigos también sintieron fuertes vibraciones. La policía de Nagpur inició una investigación, pero hasta ahora no se ha encontrado evidencia de una explosión o de la causa del fenómeno.",
+   "lugar": "Nagpur, India",
+   "fechaEvento": "2026-12-30",
+   "fechaPub": "2026-12-30T22:48:00Z",
+   "creado": "2026-12-31T18:52:48Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "rediff.com",
+   "url": "https://www.rediff.com/news/commentary/2026/dec/31/ufo-landing-in-nagpur-bright-light-steaks-across-sky-vibrations-felt/24625ef36dcd2dff6d068d00f9160275",
+   "enlaces": [
+    [
+     "UFO landing in Nagpur? Bright light steaks across sky, vibrations felt (rediff.com)",
+     "https://www.rediff.com/news/commentary/2026/dec/31/ufo-landing-in-nagpur-bright-light-steaks-across-sky-vibrations-felt/24625ef36dcd2dff6d068d00f9160275"
+    ]
+   ],
+   "lat": 21.1498,
+   "lon": 79.0821,
+   "descarte": [],
+   "descarteRevisado": true,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de luces u objetos no identificados en el cielo.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
   {
    "id": "captan-luz-misteriosa-en-chinampa-de-gorostiza-ver-20261230",
    "titulo": "Captan luz misteriosa en Chinampa de Gorostiza, Veracruz",
@@ -154,6 +256,40 @@
    "aprobado": "automático"
   },
   {
+   "id": "experimento-de-helicoptero-en-skinwalker-ranch-des-20261230",
+   "titulo": "Experimento de helicóptero en Skinwalker Ranch descubre anomalías",
+   "resumen": "Un equipo de investigación en Skinwalker Ranch realizó un experimento sobre el East Field. Durante el experimento, notaron algo inusual sucediendo en el aire, relacionado con una \"extraña fuerza invisible\". La información proviene de Soap Central y no se ha establecido una explicación oficial para las anomalías observadas.",
+   "lugar": "Skinwalker Ranch",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-30T04:35:00Z",
+   "creado": "2026-12-31T18:52:48Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "Soap Central",
+   "url": "https://www.soapcentral.com/entertainment/strange-invisible-force-uap-hotspot-s-helicopter-experiment-uncovers-shocking-anomalies",
+   "enlaces": [
+    [
+     "\"Strange invisible force\": UAP hotspot's helicopter experiment uncovers shocking anomalies (Soap Central)",
+     "https://www.soapcentral.com/entertainment/strange-invisible-force-uap-hotspot-s-helicopter-experiment-uncovers-shocking-anomalies"
+    ]
+   ],
+   "lat": 40.2581,
+   "lon": -109.888,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Reporte de anomalías observadas durante un experimento de investigación en un punto caliente de UAP.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
    "id": "bola-de-fuego-cruza-el-cielo-de-costa-rica-20261229",
    "titulo": "Bola de fuego cruza el cielo de Costa Rica",
    "resumen": "Se reportó el cruce de una enorme bola de fuego en el cielo de Costa Rica. El fenómeno fue captado desde distintos puntos durante la madrugada de Navidad. Actualmente circula un nuevo video con otro ángulo del evento. La naturaleza del objeto no ha sido establecida.",
@@ -191,6 +327,45 @@
    "motivo": "Avistamiento de luces u objetos no identificados en el cielo.",
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "gobierno-de-ee-uu-publica-nueve-tramos-de-archivos-20261229",
+   "titulo": "Gobierno de EE. UU. publica nueve tramos de archivos sobre fenómenos anómalos no identificados",
+   "resumen": "El gobierno de EE. UU. ha liberado nueve tramos de informes y videos de fenómenos anómalos no identificados (UAP) en 2026, incluyendo descripciones de orbes y triángulos negros. Expertos como Michael Shermer y Avi Loeb señalan que, aunque los datos son interesantes, no presentan evidencia concluyente. Los archivos contienen relatos de testigos y videos borrosos, y la falta de datos de distancia y seguimiento dificulta el análisis científico.",
+   "lugar": "Estados Unidos",
+   "fechaEvento": "2026-12-11",
+   "fechaPub": "2026-12-29T22:30:00Z",
+   "creado": "2026-12-31T18:52:48Z",
+   "clase": "prensa",
+   "estado": "Michael Shermer (Skeptic magazine) y Avi Loeb (Harvard astrophysicist) · redacción automática",
+   "agua": true,
+   "fuente": "Wired",
+   "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+   "enlaces": [
+    [
+     "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’ (Wired)",
+     "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/"
+    ]
+   ],
+   "lat": 39.7837,
+   "lon": -100.4459,
+   "descarte": [
+    {
+     "tipo": "lanzamiento",
+     "detalle": "Falcon 9 Block 5 | NROL-53 (Falcon 9 Block 5) despegó el mismo día desde Vandenberg SFB, CA, USA, el 11-12-2026 a las 14:00 UTC. El sitio de lanzamiento está a unos 1.871 km del avistamiento. Ninguna fuente lo vincula con el avistamiento.",
+     "fuente": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/?format=json"
+    }
+   ],
+   "descarteRevisado": true,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Publicación de material oficial sobre UAP/ovnis",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "aprobado": "automático"
   },
   {
@@ -416,6 +591,39 @@
    "motivo": "publicacion de material oficial sobre UAP/ovnis",
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "se-liberan-nuevos-clips-de-uap-del-pentagono-y-el-20261228",
+   "titulo": "Se liberan nuevos clips de UAP del Pentágono y el FBI con 6 avistamientos",
+   "resumen": "Se ha liberado nuevo material de UAP proveniente del Pentágono y el FBI. El video muestra seis avistamientos registrados en un lapso de 66 segundos. La nota no especifica la ubicación de los avistamientos ni proporciona una explicación sobre los fenómenos.",
+   "lugar": "no declarado",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-28T20:30:39Z",
+   "creado": "2026-12-31T18:52:48Z",
+   "clase": "oficial",
+   "estado": "Pentágono/FBI · redacción automática",
+   "agua": false,
+   "fuente": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQMlhHUFRnVFhaZVc2QjdUSndIQjEzRXZsYTg3bkhRTTE1NGVkdFFLY3Q4Q21HM1F1NzFDV3poN2JQV2RlUENVV3ozQzU1bnZOVUJCc1Ftb2ItdWx1clQ0THF6cS12b2ZZYkFYX255V1JXT09IeHgxYlM3Wkg1WkNVUzZBWXNyQjBFUmlXWW1xN3NuVVVSOTdBQmFHdTIyb2NiczhvMGlQRjVvWTVFR0ZYUTdXamViTXNXR09ObGFEV0NQTEpROHpRVUlDeUdzX2RkMTFYRDF4X2syVUc5dXVvV29RczhsTWNtY2FKWW1GcjlfbGFjaWJEaS1PZWFFS1RyZ0g4NF9JUEpfY0pkMWJDNC1nUjMwTHFNSGdhOFFuNWotVTlJbEhSN091a0g?oc=5",
+   "enlaces": [
+    [
+     "New UAP footage just released 👀 Pentagon/FBI clips, 6 sightings in 66 seconds. Which one can’t you explain? #UAP #UFO #Aliens #Pentagon #UFOSightings (NewsBreak: Local News & Alerts)",
+     "https://news.google.com/rss/articles/CBMirAJBVV95cUxQMlhHUFRnVFhaZVc2QjdUSndIQjEzRXZsYTg3bkhRTTE1NGVkdFFLY3Q4Q21HM1F1NzFDV3poN2JQV2RlUENVV3ozQzU1bnZOVUJCc1Ftb2ItdWx1clQ0THF6cS12b2ZZYkFYX255V1JXT09IeHgxYlM3Wkg1WkNVUzZBWXNyQjBFUmlXWW1xN3NuVVVSOTdBQmFHdTIyb2NiczhvMGlQRjVvWTVFR0ZYUTdXamViTXNXR09ObGFEV0NQTEpROHpRVUlDeUdzX2RkMTFYRDF4X2syVUc5dXVvV29RczhsTWNtY2FKWW1GcjlfbGFjaWJEaS1PZWFFS1RyZ0g4NF9JUEpfY0pkMWJDNC1nUjMwTHFNSGdhOFFuNWotVTlJbEhSN091a0g?oc=5"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "publicacion de material oficial sobre UAP/ovnis",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "aprobado": "automático"
   },
   {
@@ -2250,234 +2458,6 @@
    "resumen": "El Instituto Nacional de Recursos Biológicos de Corea del Sur, dependiente del Ministerio de Clima, Energía y Medio Ambiente, anunció el hallazgo de un cangrejo topo tropical en la costa de Andeok-myeon, en la ciudad de Seogwipo, en la isla de Jeju, el primer registro de esta especie de crustáceo en el país. Lo publicó la edición en inglés del diario económico EDAILY el 17 de diciembre de 2026. El animal, identificado provisionalmente como Hippa truncatifrons, carece de pinzas y tiene las patas anchas y aplanadas para enterrarse en la arena de la zona de rompiente; el equipo investigador confirmó su identidad por morfología y análisis genético. El interés del caso es de distribución: la especie vive en costas tropicales y subtropicales y está confirmada también en Japón y Taiwán, y entre los ejemplares apareció una hembra con huevos, lo que abre la posibilidad de que llegue a reproducirse y establecerse en aguas coreanas, aunque la propia nota señala que hacen falta más estudios y que no queda establecido si el cambio climático explica su llegada. Yoo Ho, director del instituto, es la única voz citada y se refiere en general al aumento de especies tropicales y subtropicales que aparecen en Corea. Conviene anotar los límites de la cobertura: no hay video, solo dos fotografías acreditadas al instituto, una de una hembra mostrando las patas y otra del cangrejo; el equipo investigador no está identificado; el hallazgo no es reciente, porque la nota lo sitúa en julio pasado sin dar día; y no se publica el punto concreto de la costa. La página muestra la hora de publicación 10:04 sin declarar la zona horaria y aquí se registra esa hora tal cual. Las coordenadas corresponden a Andeok-myeon de manera aproximada. Por tratarse de un caso de fauna marina, no se cruzó con calendarios de lanzamientos, reentradas ni lluvias de meteoros.",
    "titulo": "Hallan en una playa de Jeju un cangrejo topo tropical, primer registro de la especie en Corea del Sur",
    "url": "https://en.edaily.co.kr/news/eda202612175207/"
-  },
-  {
-   "id": "jp-chiba-bolido-20261215",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-19T01:10:00Z",
-   "descarte": [
-    {
-     "detalle": "La coincidencia es real y es la explicación del caso. Según el pronóstico de actividad del 12 al 18 de diciembre de 2026 de la American Meteor Society, el 15 de diciembre las Gemínidas (1 al 24 de diciembre) venían de su máximo del día 14 con unas 25 por hora a 45° norte, y estaban además activas las Monocerótidas (23 de noviembre al 24 de diciembre), las sigma y eta Hídridas, las Comae Berenícidas, las alfa Boótidas de diciembre (máximo el 14), las Úrsidas (desde el 13) y las chi Virgínidas de diciembre, que alcanzaban su máximo ese mismo 15 con una por hora.",
-     "fuente": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/",
-     "tipo": "meteoros"
-    },
-    {
-     "detalle": "Revisada la base de datos de lanzamientos de Orbital Radar para el 13 al 19 de diciembre de 2026: el 14 de diciembre, la víspera del registro, hubo tres lanzamientos —el Falcon 9 con USSF-321 desde Vandenberg, un Chang Zheng 12 con WHDW 31 desde el puerto espacial comercial de Hainan y un Electron de Rocket Lab desde Nueva Zelanda—, y después el Lijian-1 del 16 y el Falcon 9 con USSF-491 del 17. La página no publica horas UTC ni avisos de reentrada, ninguna fuente vincula esos lanzamientos con el registro y el fenómeno está atribuido a un meteoro por un astrónomo.",
-     "fuente": "https://orbitalradar.com/launch-database/year/2026",
-     "tipo": "lanzamiento"
-    },
-    {
-     "detalle": "La misma base de datos no registra ningún lanzamiento Starlink entre el 13 y el 19 de diciembre de 2026, de modo que se descarta un tren de satélites recién lanzado en las 72 horas previas.",
-     "fuente": "https://orbitalradar.com/launch-database/year/2026",
-     "tipo": "starlink"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "千葉の夜空がエメラルドグリーンに！ 巨大流れ星、カメラがとらえた (Asahi Shimbun vía Yahoo! Japan; la página no pudo abrirse desde esta ejecución por restricciones del sitio)",
-     "https://news.yahoo.co.jp/articles/045b4ce12e8660c6678d4617d7ccfebd3ad4df58"
-    ],
-    [
-     "Emerald Fireball Over Chiba Blazes Across Japan During Geminids (Asia Daily, 18 dic 01:32 UTC): la masa de un kilogramo, los 35 km/s, la magnitud -10 y la atribución de la cámara al club de astronomía del Asahi Shimbun",
-     "https://asiadaily.org/news/23175/"
-    ],
-    [
-     "Una cámara de detección de meteoros en Hokkaido registra un objeto que se fragmenta y parece quedar suspendido en la noche de las Gemínidas (entrada previa del feed, la misma lluvia y la noche anterior)",
-     "https://togetter.com/li/2784407"
-    ],
-    [
-     "Astrónomos en Abu Dabi captan en infrarrojo un bólido de las Gemínidas pese al resplandor de la ciudad (entrada previa del feed, la misma madrugada del 15 de diciembre)",
-     "https://gulfnews.com/uae/geminid-meteor-shower-how-astronomers-used-infrared-imaging-to-capture-a-dazzling-fireball-over-abu-dhabi-despite-city-lights-1.500784823"
-    ],
-    [
-     "Meteor Activity Outlook for December 12-18, 2026 (American Meteor Society), consultado para el descarte",
-     "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/"
-    ]
-   ],
-   "estado": "explicado como un gran bólido en los días del máximo de las Gemínidas; Shinsuke Abe, de la Universidad de Nihon, estima según la versión de Asia Daily un cuerpo de alrededor de un kilogramo a unos 35 km/s y considera improbable que ningún fragmento llegara al suelo; la traducción de Beloud da en cambio un tamaño de «aproximadamente un kilómetro», cifra implausible que no se da por buena",
-   "fechaEvento": "2026-12-15",
-   "fechaPub": "2026-12-17T08:16:00Z",
-   "fuente": "Asahi Shimbun, republicado por Beloud · Asia Daily, nota que declara estar «escrita con IA» · declaraciones de Shinsuke Abe, profesor asociado de la Universidad de Nihon",
-   "lat": 35.7219,
-   "lon": 139.9311,
-   "lugar": "Ichikawa y Funabashi, prefectura de Chiba, Japón (registro desde Yamatsuri, prefectura de Fukushima; visto en todo Kanto)",
-   "por": "tarea",
-   "resumen": "Un bólido muy brillante cruzó el cielo del área de Kanto, en Japón, poco después de las 2:54 de la madrugada del 15 de diciembre de 2026, en los días del máximo de las Gemínidas. Según la nota del Asahi Shimbun republicada por el agregador Beloud, el objeto entró en la atmósfera sobre la ciudad de Ichikawa, en la prefectura de Chiba, se extinguió sobre Funabashi y fue registrado por una cámara situada en Yamatsuri, en la prefectura de Fukushima, que lo muestra estallando repetidamente mientras cae y tiñendo el cielo de azul verdoso. El especialista citado es Shinsuke Abe, profesor asociado de la Universidad de Nihon. Conviene marcar con cuidado los datos técnicos, porque las dos versiones consultadas no concuerdan: la traducción de Beloud atribuye al cuerpo un tamaño «de aproximadamente un kilómetro», una cifra implausible para un bólido de este tipo que parece un error de conversión, mientras el portal Asia Daily —que publicó el 18 de diciembre a las 01:32 UTC y declara expresamente que su texto está «escrito con IA»— habla de una roca de alrededor de un kilogramo entrando a unos 35 kilómetros por segundo, con un brillo estimado de magnitud -10, comparable al de una media luna, y considera improbable que algún fragmento llegara al suelo. No consta búsqueda ni recuperación de meteoritos. Asia Daily añade que el fenómeno se vio a través de claros entre nubes en Miyagi y Tokio y que en Nagano el cielo nublado se iluminó casi como de día, y recoge que el Observatorio Astronómico Nacional de Japón había previsto el máximo de las Gemínidas para las once de la noche del 14 de diciembre, con unos sesenta meteoros por hora entre medianoche y las dos de la madrugada en cielos oscuros cerca de Tokio; ese pronóstico se refiere a la lluvia y no a este bólido en particular. Tampoco se identifica a quien opera la cámara de Yamatsuri más allá de la atribución al club de astronomía del propio Asahi Shimbun que hace Asia Daily, ni se publica trayectoria, altura ni duración. Sobre la hora de publicación: la página de Beloud muestra 17.12.2026, 08:16 sin declarar la zona horaria y aquí se registra esa hora tal cual. Las coordenadas corresponden a Ichikawa de manera aproximada.",
-   "titulo": "Un gran bólido tiñe de verde esmeralda el cielo de Chiba en la noche de las Gemínidas y queda grabado por una cámara en Fukushima",
-   "url": "https://www.beloud.com/news/152860537"
-  },
-  {
-   "id": "natural-tumbes-tromba-20261216",
-   "agua": true,
-   "clase": "prensa",
-   "creado": "2026-12-19T06:55:00Z",
-   "descarte": [],
-   "descarteRevisado": false,
-   "enlaces": [
-    [
-     "Tromba marina aparece frente a Tumbes y queda registrada en video (Infobae Perú): el reporte del Senamhi de las 6:45 p. m., la advertencia a pescadores y los daños en techos citados a Tumbes En Línea",
-     "https://www.infobae.com/peru/2026/12/17/tromba-marina-aparece-frente-a-tumbes-y-queda-registrada-en-video-fenomeno-sorprendio-a-pobladores-de-la-cruz/"
-    ],
-    [
-     "Tromba marina en Tumbes: inusual fenómeno sorprende frente a La Cruz en medio de las lluvias en el norte (El Comercio; no consultado en esta ejecución)",
-     "https://elcomercio.pe/lima/tromba-marina-en-tumbes-inusual-fenomeno-sorprende-frente-a-la-cruz-en-medio-de-las-lluvias-en-el-norte-ultimas-noticia/"
-    ],
-    [
-     "Una tromba marina frente a Lárnaca, en Chipre, queda grabada en video en plena tormenta (entrada previa del feed, el mismo fenómeno sin confirmación de un servicio meteorológico)",
-     "https://www.politis.com.cy/politis-news/koinonia/1076319/katarraktwdeis-vrokhes-stin-eparkhia-ammokhwstoy-dromoi-metatrapikan-se-potamia-i-pirosvestiki-antapokrinetai-se-plimmyres-ydrostrovilos-sti-thalassa-tis-larnakas-vinteo"
-    ],
-    [
-     "La Dirección Meteorológica de Chile confirma un tornado EF-0 en Puerto Montt, filmado por vecinos y por la red de aficionados RedMeteo (entrada previa del feed, otro fenómeno de rotación confirmado por el servicio meteorológico nacional)",
-     "https://elcontraste.cl/nacional/2026/12/17/confirman-tornado-en-puerto-montt-con-vientos-de-hasta-137-km-h-y-decenas-de-viviendas-afectadas/"
-    ]
-   ],
-   "estado": "confirmada por el Senamhi como tromba marina, reportada a las 18:45 hora local frente a La Cruz, con advertencia a pescadores y embarcaciones; no hay balance oficial de daños ni de heridos, no se identifica al autor de las imágenes y no se publican tamaño, duración ni distancia a la costa",
-   "fechaEvento": "2026-12-16",
-   "fechaPub": "2026-12-17T03:01:00Z",
-   "fuente": "Infobae Perú · reporte del Servicio Nacional de Meteorología e Hidrología del Perú (Senamhi) en sus redes sociales · imágenes atribuidas por la nota a «X / Senamhi», sin autor identificado · reporte de daños en techos de Tumbes En Línea citado por el medio",
-   "lat": -3.5697,
-   "lon": -80.5869,
-   "lugar": "Litoral del distrito de La Cruz, región de Tumbes, Perú",
-   "por": "tarea",
-   "rareza": "natural",
-   "resumen": "Una tromba marina se formó frente al litoral del distrito de La Cruz, en la región de Tumbes, en el extremo norte de Perú, la tarde del miércoles 16 de diciembre de 2026, y quedó registrada en video desde tierra en medio de las lluvias que afectaban la zona. La confirmación es institucional y es el punto fuerte del caso: el Servicio Nacional de Meteorología e Hidrología del Perú (Senamhi) publicó en sus redes «¡Tromba marina frente a La Cruz, Tumbes! Reportada a las 6:45 p. m. Pescadores y embarcaciones deben mantenerse alejados», de modo que hay hora oficial del reporte y una advertencia a la navegación. Lo recogió Infobae Perú en una nota publicada el 16 de diciembre a las 22:01 en hora del este de Estados Unidos, es decir el 17 a las 03:01 UTC; la entrada se incorpora en esta ejecución del 19 de diciembre, al no haberse registrado antes. Conviene anotar los límites de la cobertura. El registro audiovisual es real pero no está acreditado: la nota dice que las imágenes fueron captadas «desde una vía terrestre» y las atribuye a «X / Senamhi», menciona además «registros audiovisuales difundidos por usuarios» y en ningún momento identifica a quien grabó. No se publican la duración del fenómeno, su tamaño, la distancia a la costa, si tocó tierra ni ninguna medición. Sobre daños, el medio cita a Tumbes En Línea, que reportó afectaciones en techos de viviendas por las ráfagas, pero advierte que no hay balance oficial de afectaciones ni de heridos. Ninguna otra institución se pronunció y la fuente no da una ubicación más precisa que el frente costero del distrito. Las coordenadas corresponden a La Cruz de manera aproximada. Por tratarse de un fenómeno meteorológico confirmado por el servicio meteorológico nacional, y no de una luz sin identificar, no se cruzó con los calendarios de lanzamientos, reentradas ni lluvias de meteoros.",
-   "titulo": "El Senamhi confirma una tromba marina frente a La Cruz, en Tumbes, filmada desde la costa del norte de Perú",
-   "url": "https://www.infobae.com/peru/2026/12/17/tromba-marina-aparece-frente-a-tumbes-y-queda-registrada-en-video-fenomeno-sorprendio-a-pobladores-de-la-cruz/"
-  },
-  {
-   "id": "mar-ocean-shores-pez-erizo-20261217",
-   "agua": true,
-   "clase": "prensa",
-   "creado": "2026-12-18T13:10:00Z",
-   "descarte": [],
-   "descarteRevisado": false,
-   "enlaces": [
-    [
-     "Una serpiente marina de vientre amarillo aparece viva en una playa del sur de California y se la lleva el museo de San Diego (entrada previa del feed, otro caso de especie cálida fuera de su rango habitual en la costa del Pacífico)",
-     "https://yahoo.com/news/science/articles/highly-venomous-predator-washes-california-171526455.html"
-    ],
-    [
-     "Veintidós calderones varan en las playas de Cape Cod y solo seis sobreviven al rescate del IFAW (entrada previa del feed)",
-     "https://vineyardgazette.com/nature-science/2026/12/16/cape-cod-experiences-mass-pilot-whale-stranding/"
-    ]
-   ],
-   "estado": "especie descrita como pez erizo tropical a partir de una búsqueda en internet de quien lo encontró, sin identificación científica publicada ni declaración del WDFW; el ejemplar iba a ser enviado a la Universidad de Washington para investigación",
-   "fechaEvento": "",
-   "fechaPub": "2026-12-17T00:32:00Z",
-   "fuente": "KING 5 (Tess Wagner), difundido por Yahoo News · hallazgo y fotografía de Susan Conniry · Departamento de Pesca y Vida Silvestre de Washington (WDFW), sin respuesta a la consulta del medio",
-   "lat": 46.9735,
-   "lon": -124.1562,
-   "lugar": "Ocean Shores, área de vida silvestre y recreación de Oyhut, condado de Grays Harbor, estado de Washington, Estados Unidos",
-   "por": "tarea",
-   "rareza": "mar",
-   "resumen": "Susan Conniry encontró un pez erizo tropical muerto en la playa de Ocean Shores, en el estado de Washington, dentro del área de vida silvestre y recreación de Oyhut, en la semana del 17 de diciembre de 2026. Lo publicó la cadena KING 5 en una nota de Tess Wagner difundida también por Yahoo News, con marca de publicación el 17 de diciembre a las 00:32 UTC. El interés del caso es de distribución: la especie vive en arrecifes de mares tropicales y subtropicales y su rango en la costa oeste de Norteamérica llega normalmente hasta el sur de California, porque las aguas frías de Oregón y Washington no le permiten sobrevivir. Conviene ser estricto con la identificación, que es el punto débil: la hizo la propia hallazgora con una búsqueda en internet, el Departamento de Pesca y Vida Silvestre de Washington (WDFW) le pidió recoger el ejemplar y según la nota el animal iría a la Universidad de Washington para investigación, pero no se publica ninguna determinación científica, no se nombra a ningún biólogo y KING 5 señala que el WDFW no había respondido a su consulta. La atribución a El Niño y al calentamiento del océano que aparece en la nota es una opinión de Conniry y no un hallazgo verificado. El registro es una sola fotografía acreditada a ella; no hay video, y tampoco se precisan el día exacto del hallazgo, el tamaño del ejemplar ni el nombre científico de la especie. Las coordenadas son aproximadas y corresponden a la zona de Ocean Shores. Por tratarse de un caso de fauna marina, no se cruzó con calendarios de lanzamientos, reentradas ni lluvias de meteoros.",
-   "titulo": "Un pez erizo tropical aparece muerto en una playa del estado de Washington, muy al norte de su área de distribución",
-   "url": "https://www.yahoo.com/news/science/articles/tropical-porcupinefish-found-dead-ocean-003255147.html"
-  },
-  {
-   "id": "it-roma-bolido-20261216",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-17T18:49:30Z",
-   "descarte": [
-    {
-     "detalle": "Las Gemínidas seguían activas tras su máximo del 14 de diciembre, con unos 25 meteoros por hora en el hemisferio norte, y las Úrsidas estaban activas desde el 13 de diciembre, según el pronóstico semanal de la American Meteor Society para el 12 al 18 de diciembre de 2026.",
-     "fuente": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/",
-     "tipo": "meteoros"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "Bolide nel cielo di Roma, squarcio di luce accanto a San Pietro (Virgilio InItalia)",
-     "https://initalia.virgilio.it/bolide-avvistato-nel-cielo-di-roma-squarcio-di-luce-a-san-pietro-137564"
-    ],
-    [
-     "Meteor Activity Outlook for December 12-18, 2026 (American Meteor Society)",
-     "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/"
-    ]
-   ],
-   "estado": "sin verificar; la fuente lo describe como bólido y no cita ningún análisis de la red PRISMA ni del INAF sobre este caso",
-   "fechaEvento": "2026-12-16",
-   "fechaPub": "2026-12-17T00:00:00Z",
-   "fuente": "Virgilio InItalia",
-   "lat": 41.9028,
-   "lon": 12.4964,
-   "lugar": "Roma, Lacio, Italia (estela reportada también en otras zonas del Lacio y del centro de Italia)",
-   "por": "tarea",
-   "resumen": "La tarde del 16 de diciembre de 2026, hacia las 17:36, una estela luminosa cruzó el cielo de Roma y quedó registrada por una webcam orientada a la cúpula de la Basílica de San Pedro. El video fue difundido en Facebook por la página Meteo Lazio. El medio aclara que la cercanía del objeto a la cúpula es un efecto de perspectiva de la cámara y que no pasó necesariamente sobre San Pedro; también hubo reportes desde otras zonas del Lacio y del centro de Italia. Las coordenadas corresponden al centro de Roma y son aproximadas: la fuente no precisa ni la trayectoria ni la ubicación de la cámara.",
-   "titulo": "Una webcam apuntada a San Pedro graba el bólido que cruzó el cielo de Roma",
-   "url": "https://initalia.virgilio.it/bolide-avvistato-nel-cielo-di-roma-squarcio-di-luce-a-san-pietro-137564"
-  },
-  {
-   "id": "jp-nishinomiya-circo-20261216",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-17T13:05:00Z",
-   "descarte": [
-    {
-     "detalle": "Reflectores de montaje de la carpa del circo Sakura en Tsumon Iidacho; el medio trianguló los avistamientos de sus lectores hacia ese punto",
-     "fuente": "https://nishi2.jp/350434/",
-     "tipo": "otro"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "nishi2.jp: de dónde salía la luz misteriosa de Nishinomiya",
-     "https://nishi2.jp/350434/"
-    ],
-    [
-     "nishi2.jp: la primera nota, con el video de las dos luces girando",
-     "https://nishi2.jp/350377/"
-    ]
-   ],
-   "estado": "explicado como reflectores de la carpa del circo Sakura, según la investigación del medio local (sin confirmación del circo)",
-   "fechaEvento": "2026-12-16",
-   "fechaPub": "2026-12-17T00:00:00Z",
-   "fuente": "Nishinomiya Nishitsu Shinpo (nishi2.jp)",
-   "lat": 34.7373,
-   "lon": 135.3414,
-   "lugar": "Nishinomiya, prefectura de Hyogo, Japón (origen situado en la carpa del circo Sakura, en Tsumon Iidacho)",
-   "por": "tarea",
-   "resumen": "Dos haces de luz que se movían en círculos sobre el cielo de Nishinomiya las noches del 15 y el 16 de diciembre fueron filmados por varios lectores del medio local Nishitsu Shinpo y desataron especulaciones. El diario reunió los avistamientos de distintos barrios, los situó en un mapa y comprobó que todas las direcciones apuntaban a la carpa del circo Sakura, en Tsumon Iidacho, cuya función inaugural es el 19 de diciembre. Una vecina de Fukatsu-cho declaró que la luz salía del predio del circo y una publicación del propio circo de 2023 mostraba dos haces idénticos saliendo de la carpa. El medio aclara que no obtuvo confirmación directa del circo. Las coordenadas corresponden al centro de la ciudad y son aproximadas.",
-   "titulo": "Las luces misteriosas sobre Nishinomiya resultaron ser los focos de un circo",
-   "url": "https://nishi2.jp/350434/"
-  },
-  {
-   "id": "cl-sefaa-dgac-174-casos-20261216",
-   "agua": false,
-   "clase": "oficial",
-   "creado": "2026-12-18T07:00:00Z",
-   "descarte": [],
-   "descarteRevisado": false,
-   "enlaces": [
-    [
-     "Novena entrega de archivos UAP: 81 documentos, tres audios de 1952 y un memorando de la AARO sobre un caso de humo (entrada previa del feed, otro archivo oficial)",
-     "https://mlq.ai/news/pentagon-drops-81-uap-files-in-ninth-pursue-release-including-1952-dc-flap-audio-and-2026-aaro-memo/"
-    ],
-    [
-     "Alien Watch Opens Searches Across Government UFO Records From 32 Countries (New Space Economy, 17 dic): archivo independiente que indexa, entre otros, 1.583 entradas de la oficina de investigación aeronáutica de Chile",
-     "https://newspaceeconomy.ca/2026/12/17/alien-watch-government-ufo-records-32-countries/"
-    ],
-    [
-     "Un objeto oscuro cruza a gran velocidad el cielo de Santa Fe y el CODE dice que el video no permite identificarlo (entrada previa del feed, caso sudamericano evaluado por especialistas)",
-     "https://www.airedesantafe.com.ar/santa-fe/el-misterioso-objeto-que-cruzo-el-cielo-santa-fe-que-explico-un-especialista-del-code-el-video-aire-n680329"
-    ]
-   ],
-   "estado": "material oficial publicado; 121 casos resueltos y 53 cerrados según el recuento de ANOMALÍAS, sin que la cobertura consultada detalle las determinaciones concretas ni nombre a ningún analista de la SEFAA",
-   "fechaEvento": "",
-   "fechaPub": "2026-12-16T23:30:00Z",
-   "fuente": "New Space Economy, en una serie elaborada con el UAP News Center · boletines de la Sección de Estudios de Fenómenos Aéreos Anómalos (SEFAA) de la Dirección General de Aeronáutica Civil de Chile · recuento de la publicación chilena ANOMALÍAS",
-   "lat": null,
-   "lon": null,
-   "lugar": "Chile (expedientes de todo el país; entre los casos citados, Cuesta Barriga, Talca y Rancagua)",
-   "por": "tarea",
-   "resumen": "La Sección de Estudios de Fenómenos Aéreos Anómalos (SEFAA), dependiente de la Dirección General de Aeronáutica Civil de Chile, publicó a lo largo de 2026 un total de 174 expedientes de investigación sobre reportes de fenómenos aéreos inusuales, repartidos en doce boletines mensuales que van del 8 de enero al 4 de diciembre. Lo recogió el portal New Space Economy el 16 de diciembre a las 23:30 UTC, dentro de una serie elaborada con el UAP News Center, apoyándose en el recuento que la publicación chilena ANOMALÍAS compiló el 12 de diciembre: 121 casos resueltos y 53 cerrados. Cada expediente documenta el relato del testigo, el material aportado y la determinación de la SEFAA, y varios de los archivos públicos reproducen fotografías o fotogramas sueltos del video empleado en la evaluación; entre los ejemplos citados están una fotografía diurna en Cuesta Barriga (caso 1354), material revisado en Talca (caso 2305) y una grabación de teléfono en Rancagua (caso 2298). Algunos expedientes se refieren a observaciones que se remontan a 2020. Conviene anotar los límites de esta cobertura: la fuente consultada es un portal agregador y no la propia DGAC, no se nombra a ningún funcionario ni analista de la SEFAA, no se detalla qué criterio separa un caso «resuelto» de uno «cerrado» ni cuáles fueron las determinaciones concretas, y no queda establecido si alguno de los expedientes publica video completo y no solo fotogramas. Los boletines están alojados en el sitio de la SEFAA dentro del dominio de la DGAC, con archivo de 2026 y PDF individuales, y ANOMALÍAS los reunió en su propio sitio. No se asignan coordenadas porque los expedientes abarcan todo el país. Por tratarse de documentación institucional de archivo sin una fecha de evento única, no se cruzó con calendarios de lanzamientos, reentradas ni lluvias de meteoros.",
-   "titulo": "La DGAC de Chile publica 174 expedientes de fenómenos aéreos anómalos en los doce boletines mensuales de 2026",
-   "url": "https://newspaceeconomy.ca/2026/12/16/chile-sefaa-174-uap-case-files-2026/"
   }
  ]
 }

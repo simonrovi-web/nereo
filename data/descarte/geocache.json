@@ -100,9 +100,17 @@
   20.3363,
   -103.02
  ],
+ "nagpur, india": [
+  21.1498,
+  79.0821
+ ],
  "new jersey, estados unidos": [
   40.0757,
   -74.4042
+ ],
+ "northern ireland": [
+  54.586,
+  -6.9592
  ],
  "oriente medio": [
   2.5225,
@@ -119,6 +127,10 @@
  "reino unido": [
   54.7024,
   -3.2766
+ ],
+ "río de janeiro, são paulo, brasil": [
+  -23.4461,
+  -46.536
  ],
  "sabah, malaysia": [
   5.4257,
@@ -144,6 +156,10 @@
   60.3333,
   -1.3333
  ],
+ "skinwalker ranch": [
+  40.2581,
+  -109.888
+ ],
  "tandil": [
   -37.3283,
   -59.1357
@@ -151,6 +167,10 @@
  "tangshan, china": [
   39.6296,
   118.1739
+ ],
+ "toluca": [
+  19.2925,
+  -99.6569
  ],
  "volcán de fuego, guatemala": [
   14.4741,
