@@ -747,6 +747,176 @@
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "rareza": "cielo",
    "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "objeto-misterioso-tipo-meteoro-ilumina-cielo-y-ala-20261231",
+   "titulo": "Objeto misterioso tipo meteoro ilumina cielo y alarma residentes en Khapa, Saoner",
+   "resumen": "Un objeto misterioso con características de meteoro iluminó el cielo, alarmando a los residentes de Khapa, Saoner. La información fue reportada por The Live Nagpur. No se han establecido detalles sobre la naturaleza del objeto.",
+   "lugar": "Khapa, Saoner",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-31T03:00:37Z",
+   "creado": "2026-12-31T03:47:11Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "The Live Nagpur",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZHhMSXpDUEc1T1V5Q2JsN2FVZGw5cGlpZGJOYUU1LWctQnJPVzY2MDNBNVBlX0pmMXNyOC1TUVdZUW5wdjBWWkZVN05waS0wel81aHdDN0pYalNwOXF0YnYwQV9KclY1V2tCWHFiV1BCUlBHSkIzNUlTWDdZOXVHTjVJQVVZY25YVFFrQ3hhODZ0S29wbnlUR3hMek1lckVvNmItZHF1V0M2eEE3UE5LZ1Y1a2E?oc=5",
+   "enlaces": [
+    [
+     "Mysterious Meteor-like Object Lights Up Sky, Alarms Residents in Khapa, Saoner (The Live Nagpur)",
+     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZHhMSXpDUEc1T1V5Q2JsN2FVZGw5cGlpZGJOYUU1LWctQnJPVzY2MDNBNVBlX0pmMXNyOC1TUVdZUW5wdjBWWkZVN05waS0wel81aHdDN0pYalNwOXF0YnYwQV9KclY1V2tCWHFiV1BCUlBHSkIzNUlTWDdZOXVHTjVJQVVZY25YVFFrQ3hhODZ0S29wbnlUR3hMek1lckVvNmItZHF1V0M2eEE3UE5LZ1Y1a2E?oc=5"
+    ]
+   ],
+   "lat": 21.2933,
+   "lon": 79.0784,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Fenómeno luminoso inusual (objeto tipo meteoro)",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "ruido-misterioso-y-explosivo-ilumina-cielo-y-sacud-20261231",
+   "titulo": "Ruido misterioso y explosivo ilumina cielo y sacude pueblos a 35km de una ciudad",
+   "resumen": "Se reportó un ruido misterioso y ensordecedor, similar a una explosión, que iluminó el cielo y sacudió pueblos ubicados a 35km de una ciudad. El fenómeno fue reportado por The Times of India. La causa de este evento permanece sin verificar.",
+   "lugar": "no declarado",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-31T00:19:00Z",
+   "creado": "2026-12-31T03:47:11Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYW8xNThCV1Y3ZjJYc2I5eFpzeVpJZFBiVnNHODBjeWdHVU0zamQya3JlLWFDR3IwZzhJcUhCZW8wMGIwQ2JCS3NMcEc5aTNhLVJlSnJnbklxS2FGbnVkQWlSUjFqVVBWOHdXUzI4VDlGSHZ1aC1CLWVkWDdoYnpEQlBfeFVFQUFLTTFhYk4ybmxKMTVSdjJlZEZ2Y2xGcktwamZXVmkyZ1dYbzQwQUUxSGZRMjdsVjNUdTM1MkxBUFM0ZFRLNlZBUG5EV1FQTFMxbVg0aC1IMXBXRlloQVFqNUZ5WXl4Z1hzN2czYjVn0gHzAUFVX3lxTE1yVi1hRzJsanl2TkxDRFk5Q2ZRYUtwRllIVW4xUUh2YS0tb1JxUU9ETXhDaEl5ZkFJMzVxWm4tZmZRTFVZdU9aUHZuVkJqazU0NWJjUXZ4aVc3bjhhZVVDVENJYzRLZUR6ODRicW8tMC1VLU9WaHgyT2dfNU1reU5nQS1TbWhrN2Zhck9pOWtFd1gxUVFpb3VBTlNIbUJZWEdpYzBtNUlDRUxicXBVUmlabktaQ1pSSldCc2JVY1VxLWRzX085MHJpY29IazNFSzMtU2kzb3o1THRPVzF4cERNcWM3eTdvc1lISVVuMGxvTVBPNA?oc=5",
+   "enlaces": [
+    [
+     "Mysterious deafening blast-like noise lights up sky, rattles villages 35km from city (The Times of India)",
+     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYW8xNThCV1Y3ZjJYc2I5eFpzeVpJZFBiVnNHODBjeWdHVU0zamQya3JlLWFDR3IwZzhJcUhCZW8wMGIwQ2JCS3NMcEc5aTNhLVJlSnJnbklxS2FGbnVkQWlSUjFqVVBWOHdXUzI4VDlGSHZ1aC1CLWVkWDdoYnpEQlBfeFVFQUFLTTFhYk4ybmxKMTVSdjJlZEZ2Y2xGcktwamZXVmkyZ1dYbzQwQUUxSGZRMjdsVjNUdTM1MkxBUFM0ZFRLNlZBUG5EV1FQTFMxbVg0aC1IMXBXRlloQVFqNUZ5WXl4Z1hzN2czYjVn0gHzAUFVX3lxTE1yVi1hRzJsanl2TkxDRFk5Q2ZRYUtwRllIVW4xUUh2YS0tb1JxUU9ETXhDaEl5ZkFJMzVxWm4tZmZRTFVZdU9aUHZuVkJqazU0NWJjUXZ4aVc3bjhhZVVDVENJYzRLZUR6ODRicW8tMC1VLU9WaHgyT2dfNU1reU5nQS1TbWhrN2Zhck9pOWtFd1gxUVFpb3VBTlNIbUJZWEdpYzBtNUlDRUxicXBVUmlabktaQ1pSSldCc2JVY1VxLWRzX085MHJpY29IazNFSzMtU2kzb3o1THRPVzF4cERNcWM3eTdvc1lISVVuMGxvTVBPNA?oc=5"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Informa de un caso concreto de un fenómeno luminoso inusual (ruido y luz en el cielo).",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "faa-emite-advertencia-de-espacio-aereo-sobre-flori-20261230",
+   "titulo": "FAA emite advertencia de espacio aéreo sobre Florida por avistamientos de drones",
+   "resumen": "La FAA emitió una advertencia de espacio aéreo sobre Florida debido a los avistamientos de drones. Estos avistamientos ocurrieron después de un ataque a Cuba. La fuente es la FAA, y no se ha establecido la naturaleza de los objetos reportados.",
+   "lugar": "Florida, Estados Unidos",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-30T15:24:54Z",
+   "creado": "2026-12-31T03:47:11Z",
+   "clase": "oficial",
+   "estado": "FAA",
+   "agua": false,
+   "fuente": "AOL.com",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjdhY2M2eHRrb1F1RWkwQmtVdWhHeDBmNENqUWo3R1Vfcndlb0V1VEdJNllLdFA3U3Y1bDl4QkZkSUVyTzFYMl9QeloxUFJMZnlLOVNOV3pfb0RTckRlYlA3S1g2dktVRWRHQ3cwOFpEX0RRdXpBSUZURXg0bFR5dHRn?oc=5",
+   "enlaces": [
+    [
+     "FAA issues airspace warning over Florida over sightings of drones after Cuba strike (AOL.com)",
+     "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjdhY2M2eHRrb1F1RWkwQmtVdWhHeDBmNENqUWo3R1Vfcndlb0V1VEdJNllLdFA3U3Y1bDl4QkZkSUVyTzFYMl9QeloxUFJMZnlLOVNOV3pfb0RTckRlYlA3S1g2dktVRWRHQ3cwOFpEX0RRdXpBSUZURXg0bFR5dHRn?oc=5"
+    ]
+   ],
+   "lat": 27.7568,
+   "lon": -81.464,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "incursiones de drones no identificados",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "objeto-brillante-avistado-en-el-cielo-de-chinampa-20261231",
+   "titulo": "Objeto brillante avistado en el cielo de Chinampa de Gorostiza",
+   "resumen": "TV Azteca Veracruz reportó el avistamiento de un objeto brillante en el cielo de Chinampa de Gorostiza. El reporte plantea la duda sobre la naturaleza de este objeto. No se especifica la fecha del evento ni se ha establecido una explicación sobre lo que se vio.",
+   "lugar": "Chinampa de Gorostiza",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-31T01:23:07Z",
+   "creado": "2026-12-31T03:47:11Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "TV Azteca Veracruz",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMG5QaFFQWWJIanREdmthZXJvcEtSX2xLUkxtbUs0VmZ1QUQydUtyMzlyOTZzaWVrdDRJTVQ0TG0wemVFeVl5b3VLTmNjWHRNMDNsV1NOVFdXMDJoc3dQODNIVnZ6bG9MMl9nREJzNmxoN25iMU81LU9VMEZJRWZqNTBGWnowT3d1Q2VPYVBXc1UzQ3U3cVlqZi1QN255NkdDckdYM0xlWkVLTXBpMW9qZ0dDcDFfd1NjZnZueE1JRQ?oc=5",
+   "enlaces": [
+    [
+     "¿Qué era el objeto brillante que apareció en el cielo de Chinampa de Gorostiza? (TV Azteca Veracruz)",
+     "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMG5QaFFQWWJIanREdmthZXJvcEtSX2xLUkxtbUs0VmZ1QUQydUtyMzlyOTZzaWVrdDRJTVQ0TG0wemVFeVl5b3VLTmNjWHRNMDNsV1NOVFdXMDJoc3dQODNIVnZ6bG9MMl9nREJzNmxoN25iMU81LU9VMEZJRWZqNTBGWnowT3d1Q2VPYVBXc1UzQ3U3cVlqZi1QN255NkdDckdYM0xlWkVLTXBpMW9qZ0dDcDFfd1NjZnZueE1JRQ?oc=5"
+    ]
+   ],
+   "lat": 21.3744,
+   "lon": -97.6748,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de objeto brillante en el cielo",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "analisis-de-avistamiento-de-tripulacion-de-la-fuer-20261230",
+   "titulo": "Análisis de avistamiento de tripulación de la Fuerza Aérea de EE. UU. sobre UAP",
+   "resumen": "El medio Inside Outer Space publica un análisis sobre un avistamiento de UAP realizado por tripulación de la Fuerza Aérea de EE. UU. El texto se centra en el análisis de este evento. No se especifica la ubicación ni la fecha del avistamiento original.",
+   "lugar": "no declarado",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-30T22:52:42Z",
+   "creado": "2026-12-31T03:47:11Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "Inside Outer Space.",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1md2FkbllDQklCSXQ4dTJmellPYjRUNC1BYm96bFlqODlzN2NscGlpTGpyQmxJb28xQ2RiQWJtVGZrdzdIdGZ0VkV4b1VyVTZWNWYwVzctS1FxWG1NYjFWeC1RTXpyRW85Q3pIaWI3c1FjWUh0bEQxUDJhaU51Zw?oc=5",
+   "enlaces": [
+    [
+     "UAP Analysis of U.S. Air Force Crew Sighting – What’s the Flap? (Inside Outer Space.)",
+     "https://news.google.com/rss/articles/CBMifkFVX3lxTE1md2FkbllDQklCSXQ4dTJmellPYjRUNC1BYm96bFlqODlzN2NscGlpTGpyQmxJb28xQ2RiQWJtVGZrdzdIdGZ0VkV4b1VyVTZWNWYwVzctS1FxWG1NYjFWeC1RTXpyRW85Q3pIaWI3c1FjWUh0bEQxUDJhaU51Zw?oc=5"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "publicación de material oficial sobre UAP/ovnis",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
   }
  ],
  "vistos": {
@@ -1021,7 +1191,42 @@
   "captan foto de un extrano ojo rojo en catemaco tras asesinato del brujo mayor y su esposa": "2026-12-30",
   "gop congressman hires ufo adviser claiming levitating eggs and rodent injections experts r": "2026-12-30",
   "buscan comprender los misterios del espacio tampico sera sede del world ufo fest en 2027": "2026-12-30",
-  "el tiempo en zamora para hoy alerta amarilla por nieblas": "2026-12-30"
+  "el tiempo en zamora para hoy alerta amarilla por nieblas": "2026-12-30",
+  "critica de paul la amistad y la ciencia ficcion se encuentran en la carretera": "2026-12-31",
+  "milei trato de mentiroso a zamora por un video viejo y el senador se disculpo": "2026-12-31",
+  "cuando haremos contacto con los extraterrestres un reconocido cientifico dio una fecha": "2026-12-31",
+  "video de extrana luz naranja en el cielo de morelia causa curiosidad en redes sociales": "2026-12-31",
+  "supuesto video apolo 17 muestra encuentro con un vigia en la luna": "2026-12-31",
+  "avion de frontier airlines es vigilado en nueva york tras sospecha de bomba": "2026-12-31",
+  "de otro mundo captan supuestos humanoides luminosos en una carretera de mexico": "2026-12-31",
+  "preparate antes de salir conoce el pronostico del tiempo en avila": "2026-12-31",
+  "el destello que cruzo el cielo hacia el volcan de fuego durante una erupcion en guatemala": "2026-12-31",
+  "pentagon releases declassified ufo files from various federal agencies": "2026-12-31",
+  "video ufo caught on video during vancouver canadians baseball game": "2026-12-31",
+  "ufo files in 2027 will a democrat led congress help uncover america s long held ufo secret": "2026-12-31",
+  "give ai two views of a ufo hold back the third": "2026-12-31",
+  "a skier in austria photographs a sharp v of light hanging about 11 degrees above the sun a": "2026-12-31",
+  "cctv footage shows moment of us strikes on cuba": "2026-12-31",
+  "award winner asks james blunt to join rally": "2026-12-31",
+  "appeal for witnesses after fatal car crash near cawood": "2026-12-31",
+  "pedestrian dies after collision with car in colchester": "2026-12-31",
+  "motorcyclist dies and man seriously injured in crash in steyning": "2026-12-31",
+  "europe unmanned aerial vehicle uav market size share to 2034": "2026-12-31",
+  "revista ufo e veritas abrem arquivos de investigacao norte americana sobre episodio histor": "2026-12-31",
+  "mysterious meteor like object lights up sky alarms residents in khapa saoner": "2026-12-31",
+  "what are these mysterious lights illuminating the night sky footage shared on november 13 ": "2026-12-31",
+  "a video discusses a nighttime object recorded by a woman and her son in an el paso texas b": "2026-12-31",
+  "mysterious lights over chattanooga tennessee 2025 on october 5 2025 at 9 01 p m a witness ": "2026-12-31",
+  "mysterious deafening blast like noise lights up sky rattles villages 35km from city": "2026-12-31",
+  "faa issues airspace warning over florida over sightings of drones after cuba strike": "2026-12-31",
+  "video extrano objeto luminoso sorprende durante erupcion del volcan de fuego": "2026-12-31",
+  "enigma ovni la isla donde la noche no duerme aldo mx investiga el misterio de mezcala": "2026-12-31",
+  "an unidentified object was captured moving across the sky in broad daylight raising questi": "2026-12-31",
+  "que era el objeto brillante que aparecio en el cielo de chinampa de gorostiza": "2026-12-31",
+  "uap analysis of u s air force crew sighting": "2026-12-31",
+  "2026 the year everyone became a drone expert apparently owning a drone was optional": "2026-12-31",
+  "wild bison inside airport drone sent to track it crashed instead": "2026-12-31",
+  "video captan ovni en chinampa de gorostiza veracruz habitantes quedan impactados": "2026-12-31"
  },
  "historial": [
   {
@@ -1123,7 +1328,42 @@
    "id": "astronomo-explica-formacion-luminosa-en-san-antoni-20261230",
    "decision": "publicada automáticamente",
    "cuando": "2026-12-30T18:32:10Z"
+  },
+  {
+   "id": "imagenes-de-luces-misteriosas-en-el-cielo-y-un-sup-20261228",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-31T03:47:11Z"
+  },
+  {
+   "id": "video-muestra-objeto-nocturno-grabado-en-patio-tra-20261228",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-31T03:47:11Z"
+  },
+  {
+   "id": "luces-misteriosas-avistadas-sobre-chattanooga-tenn-20261228",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-31T03:47:11Z"
+  },
+  {
+   "id": "extrano-objeto-luminoso-captado-durante-la-erupcio-20261230",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-31T03:47:11Z"
+  },
+  {
+   "id": "investigan-sonidos-y-posibles-manifestaciones-en-l-20261230",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-31T03:47:11Z"
+  },
+  {
+   "id": "objeto-no-identificado-captado-moviendose-en-pleno-20261228",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-31T03:47:11Z"
+  },
+  {
+   "id": "captan-luz-misteriosa-en-chinampa-de-gorostiza-ver-20261230",
+   "decision": "publicada automáticamente",
+   "cuando": "2026-12-31T03:47:11Z"
   }
  ],
- "generado": "2026-12-30T18:32:10Z"
+ "generado": "2026-12-31T03:47:11Z"
 }

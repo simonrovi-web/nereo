@@ -15,6 +15,18 @@
   18.4352,
   -95.0094
  ],
+ "chattanooga, tennessee": [
+  35.0457,
+  -85.3095
+ ],
+ "chinampa de gorostiza": [
+  21.3744,
+  -97.6748
+ ],
+ "chinampa de gorostiza, veracruz": [
+  21.3744,
+  -97.6748
+ ],
  "costa rica": [
   10.2736,
   -84.0739
@@ -36,6 +48,10 @@
   51.4393,
   5.4786
  ],
+ "el paso, texas": [
+  31.7601,
+  -106.487
+ ],
  "estados unidos": [
   39.7837,
   -100.4459
@@ -50,6 +66,10 @@
   51.0,
   10.0
  ],
+ "florida, estados unidos": [
+  27.7568,
+  -81.464
+ ],
  "francia": [
   46.6034,
   1.8883
@@ -57,6 +77,10 @@
  "gales del norte": [
   34.7406,
   -76.9085
+ ],
+ "khapa, saoner": [
+  21.2933,
+  79.0784
  ],
  "king county, western washington": [
   47.6451,
@@ -72,6 +96,10 @@
  ],
  "mar amarillo, península coreana": null,
  "mar amarillo, península coreana, corea": null,
+ "mezcala, jalisco, méxico": [
+  20.3363,
+  -103.02
+ ],
  "new jersey, estados unidos": [
   40.0757,
   -74.4042
@@ -123,6 +151,10 @@
  "tangshan, china": [
   39.6296,
   118.1739
+ ],
+ "volcán de fuego, guatemala": [
+  14.4741,
+  -90.8807
  ],
  "washington": [
   38.8951,

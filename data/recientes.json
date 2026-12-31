@@ -1,6 +1,6 @@
 {
  "nota": "Instantánea del feed de NEREO generada por la tarea de vigilancia.",
- "generado": "2026-12-30T18:32:10Z",
+ "generado": "2026-12-31T03:47:11Z",
  "zonas": [
   {
    "n": "Chile central y sur",
@@ -11,6 +11,114 @@
  ],
  "alertas": [],
  "items": [
+  {
+   "id": "captan-luz-misteriosa-en-chinampa-de-gorostiza-ver-20261230",
+   "titulo": "Captan luz misteriosa en Chinampa de Gorostiza, Veracruz",
+   "resumen": "Un objeto brillante fue registrado en video en Chinampa de Gorostiza, Veracruz. El avistamiento ocurrió la noche del 28 de diciembre de 2026, en el Rancho El Porvenir. Los habitantes reportaron una luz que se desplazaba a gran velocidad. Hasta el momento, se desconoce la naturaleza del objeto.",
+   "lugar": "Chinampa de Gorostiza, Veracruz",
+   "fechaEvento": "2026-12-28",
+   "fechaPub": "2026-12-30T11:23:00Z",
+   "creado": "2026-12-31T03:47:11Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "TV Azteca Veracruz",
+   "url": "https://www.aztecaveracruz.com/tendencia/video-captan-ovni-en-chinampa-de-gorostiza-veracruz-habitantes-quedan-impactados/",
+   "enlaces": [
+    [
+     "VIDEO | Captan OVNI en Chinampa de Gorostiza, Veracruz; habitantes quedan impactados (TV Azteca Veracruz)",
+     "https://www.aztecaveracruz.com/tendencia/video-captan-ovni-en-chinampa-de-gorostiza-veracruz-habitantes-quedan-impactados/"
+    ]
+   ],
+   "lat": 21.3744,
+   "lon": -97.6748,
+   "descarte": [
+    {
+     "tipo": "starlink",
+     "detalle": "Falcon 9 Block 5 | Starlink Group 15-21 despegó 38 h antes del avistamiento desde Vandenberg SFB, CA, USA. Los trenes de satélites se ven como una fila de puntos durante las noches siguientes al lanzamiento, y a gran distancia del sitio de despegue, así que la lejanía no lo descarta.",
+     "fuente": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/"
+    }
+   ],
+   "descarteRevisado": true,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de luces u objetos no identificados en el cielo",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "extrano-objeto-luminoso-captado-durante-la-erupcio-20261230",
+   "titulo": "Extraño objeto luminoso captado durante la erupción del Volcán de Fuego",
+   "resumen": "Un objeto luminoso extraño fue captado durante la madrugada del miércoles 30 de diciembre de 2026, mientras el Volcán de Fuego presentaba actividad eruptiva. La grabación, hecha por cámaras de monitoreo de Afar TV, muestra la luz desplazándose por el cielo y desapareciendo en el volcán. Aunque algunos usuarios han planteado que podría tratarse de un meteorito, no existe una identificación oficial del objeto ni información que confirme que haya impactado contra el suelo.",
+   "lugar": "Volcán de Fuego, Guatemala",
+   "fechaEvento": "2026-12-30",
+   "fechaPub": "2026-12-30T10:18:00Z",
+   "creado": "2026-12-31T03:47:11Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "Publinews",
+   "url": "https://www.publinews.gt/tendencias/2026/12/30/video-extrano-objeto-luminoso-sorprende-durante-erupcion-del-volcan-de-fuego/",
+   "enlaces": [
+    [
+     "VIDEO. Extraño objeto luminoso sorprende durante erupción del Volcán de Fuego (Publinews)",
+     "https://www.publinews.gt/tendencias/2026/12/30/video-extrano-objeto-luminoso-sorprende-durante-erupcion-del-volcan-de-fuego/"
+    ]
+   ],
+   "lat": 14.4741,
+   "lon": -90.8807,
+   "descarte": [],
+   "descarteRevisado": true,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Informa de un avistamiento de un objeto luminoso no identificado en el cielo, asociado a un fenómeno natural (erupción volcánica).",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "investigan-sonidos-y-posibles-manifestaciones-en-l-20261230",
+   "titulo": "Investigan sonidos y posibles manifestaciones en la isla del Presidio, Mezcala",
+   "resumen": "Una visita nocturna a la isla del Presidio, en Mezcala, reportó sonidos extraños, inquietantes reacciones y posibles manifestaciones. El segmento fue investigado por Aldo MX. Aún falta establecer la naturaleza de estos fenómenos reportados.",
+   "lugar": "Mezcala, Jalisco, México",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-30T08:46:00Z",
+   "creado": "2026-12-31T03:47:11Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "TV Azteca Jalisco",
+   "url": "https://www.aztecajalisco.com/programas/enigma-ovni-la-isla-donde-la-noche-no-duerme-aldo-mx-investiga-el-misterio-de-mezcala/",
+   "enlaces": [
+    [
+     "ENIGMA OVNI | ¡La isla donde la noche no duerme! Aldo MX investiga el misterio de Mezcala (TV Azteca Jalisco)",
+     "https://www.aztecajalisco.com/programas/enigma-ovni-la-isla-donde-la-noche-no-duerme-aldo-mx-investiga-el-misterio-de-mezcala/"
+    ]
+   ],
+   "lat": 20.3363,
+   "lon": -103.02,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Reporte de investigación sobre posibles manifestaciones y fenómenos no identificados en un cuerpo de agua.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
   {
    "id": "astronomo-explica-formacion-luminosa-en-san-antoni-20261230",
    "titulo": "Astrónomo explica formación luminosa en San Antonio como estela de condensación de avión",
@@ -340,6 +448,142 @@
     "no_verificadas": []
    },
    "motivo": "Informa de un caso concreto de avistamiento de objetos no identificados (OVNIs) filmados en el cielo.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "imagenes-de-luces-misteriosas-en-el-cielo-y-un-sup-20261228",
+   "titulo": "Imágenes de luces misteriosas en el cielo y un supuesto paro de la FAA",
+   "resumen": "Se compartieron imágenes de luces inusuales que iluminan el cielo nocturno. El material fue compartido el 13 de noviembre, suscitando preguntas sobre estos fenómenos y un supuesto paro de la FAA. La conexión entre los luces y el paro de la FAA no ha sido verificada.",
+   "lugar": "no declarado",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-28T15:11:10Z",
+   "creado": "2026-12-31T03:47:11Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOMmFuQU1UaXJacHc3ZWdwVWpFWW42ajVxRHRlSjBMM0EwbnhCTFBxaGF3dmY0Q2tuejNKOGRCM1dKSm90ZzFYcXJWQmpQMmR6Vi1hMDlUVmJtcENHVHNUN25JdzFtLXlzOVRuRHRhS0N4OXF3Sm1qZHQ1eDI5dVpaVXp3Uklaazh1UmJfTDBldGJldTVCWGo4VVVGeEEtQlhNOVFGRGMtYnczOXNiVm1DOXlReXQwSFNSZDBfdnNQZUstODJGTDFxSy11TzB0VTRMZWttQ2RYM3h6VXF3M3Zid3NScGlEVXhHcy1VMHVHYzVwcW5iNE1qVExyRGozSERIQjJjSG1mZTV4XzB4amIwaEFuSkFtSUl6dllvVFdmQlJUV3owSElUV0FuZHZ4Mi1FcXd3Yk5SNzhTbGdKOXVTLU1TeTdaWXhEeEJIR3lSQW5RR1UxR2RjbW1PYUU4Z29YeTFDMmxYTkpSaHBpamxsOWlKbS16SWp6d3JjOHFWRFBpeFhXWWViYkd2LUtTMnB1VlNQTU9laFBFdEE?oc=5",
+   "enlaces": [
+    [
+     "What are these mysterious lights illuminating the night sky? Footage shared on November 13 raised questions about unusual lights and an alleged FAA ground stop, although any connection between the two remains unverified. Did an... (NewsBreak: Local News & Alerts)",
+     "https://news.google.com/rss/articles/CBMimwNBVV95cUxOMmFuQU1UaXJacHc3ZWdwVWpFWW42ajVxRHRlSjBMM0EwbnhCTFBxaGF3dmY0Q2tuejNKOGRCM1dKSm90ZzFYcXJWQmpQMmR6Vi1hMDlUVmJtcENHVHNUN25JdzFtLXlzOVRuRHRhS0N4OXF3Sm1qZHQ1eDI5dVpaVXp3Uklaazh1UmJfTDBldGJldTVCWGo4VVVGeEEtQlhNOVFGRGMtYnczOXNiVm1DOXlReXQwSFNSZDBfdnNQZUstODJGTDFxSy11TzB0VTRMZWttQ2RYM3h6VXF3M3Zid3NScGlEVXhHcy1VMHVHYzVwcW5iNE1qVExyRGozSERIQjJjSG1mZTV4XzB4amIwaEFuSkFtSUl6dllvVFdmQlJUV3owSElUV0FuZHZ4Mi1FcXd3Yk5SNzhTbGdKOXVTLU1TeTdaWXhEeEJIR3lSQW5RR1UxR2RjbW1PYUU4Z29YeTFDMmxYTkpSaHBpamxsOWlKbS16SWp6d3JjOHFWRFBpeFhXWWViYkd2LUtTMnB1VlNQTU9laFBFdEE?oc=5"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "avistamiento de luces u objetos no identificados en el cielo",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "video-muestra-objeto-nocturno-grabado-en-patio-tra-20261228",
+   "titulo": "Video muestra objeto nocturno grabado en patio trasero de El Paso, Texas",
+   "resumen": "Un video muestra un objeto nocturno grabado por una mujer y su hijo en un patio trasero de El Paso, Texas. El objeto fue descrito como un OVNI, pero el material sigue sin ser identificado. Se busca determinar qué explicación es la más plausible para el fenómeno.",
+   "lugar": "El Paso, Texas",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-28T15:10:46Z",
+   "creado": "2026-12-31T03:47:11Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPOXE0SFhjZU1ETkJqWnJ2dnUyaXAzSXVqZV9vV0NzNHZLM2tPaktUdEVGTWY0QlczU1E4Q3JVMjN5TkFxODNPWFA3S2hobEtNcEh2dU1DRjFVWFhlRmVSMktXd3BIVHM1SGEzQ0ZFUThCS09QR2VFUUhqRmp1RmFTZlZQUF9PWFBBbFRLa2ZhbjVydXROTFhUOGo4aTN4R3duTkxLdkdXX3ZFNVBDOGhKd2l1NXlHc0dKcVBZMEJISkJfWlZzTllMb2lFTkhfTlJsMTZ5Ny1DV0dsdjB2M2cxM0h5Qll6ZU4zOUdvNmRQcDZwVEZoOUQ0RmN2Y0txdHdHdGQ4N1dUSVp6OW5oNFlIdTR5LW95Yklzb3JWeS0ya054U2wxc1lkNHhoQm1KdlpKQ2JLX09qcGRYMnNtYmtFWE4zQWRhT2FrUVhnZE9Zc3Z4M0lrSlIxT2ZvNWRSNVg2UzhPMjlmRXdLUFIwd1lZTnE3VHp5N2dKaHRTeEhZdVBJZTNBMFRVV01QVzN3WElOMzd3THpua29qUQ?oc=5",
+   "enlaces": [
+    [
+     "A video discusses a nighttime object recorded by a woman and her son in an El Paso, Texas backyard and described as a UFO. The footage remains unidentified—what explanation seems most plausible? #UnidentifiedObject #NightSky #E... (NewsBreak: Local News & Alerts)",
+     "https://news.google.com/rss/articles/CBMimgNBVV95cUxPOXE0SFhjZU1ETkJqWnJ2dnUyaXAzSXVqZV9vV0NzNHZLM2tPaktUdEVGTWY0QlczU1E4Q3JVMjN5TkFxODNPWFA3S2hobEtNcEh2dU1DRjFVWFhlRmVSMktXd3BIVHM1SGEzQ0ZFUThCS09QR2VFUUhqRmp1RmFTZlZQUF9PWFBBbFRLa2ZhbjVydXROTFhUOGo4aTN4R3duTkxLdkdXX3ZFNVBDOGhKd2l1NXlHc0dKcVBZMEJISkJfWlZzTllMb2lFTkhfTlJsMTZ5Ny1DV0dsdjB2M2cxM0h5Qll6ZU4zOUdvNmRQcDZwVEZoOUQ0RmN2Y0txdHdHdGQ4N1dUSVp6OW5oNFlIdTR5LW95Yklzb3JWeS0ya054U2wxc1lkNHhoQm1KdlpKQ2JLX09qcGRYMnNtYmtFWE4zQWRhT2FrUVhnZE9Zc3Z4M0lrSlIxT2ZvNWRSNVg2UzhPMjlmRXdLUFIwd1lZTnE3VHp5N2dKaHRTeEhZdVBJZTNBMFRVV01QVzN3WElOMzd3THpua29qUQ?oc=5"
+    ]
+   ],
+   "lat": 31.7601,
+   "lon": -106.487,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de luces u objetos no identificados en el cielo",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "luces-misteriosas-avistadas-sobre-chattanooga-tenn-20261228",
+   "titulo": "Luces misteriosas avistadas sobre Chattanooga, Tennessee",
+   "resumen": "Un testigo reportó haber visto luces extrañas moviéndose en diferentes direcciones sobre las montañas y nubes en Chattanooga, Tennessee. El avistamiento ocurrió el 5 de octubre de 2025 a las 9:01 p.m., y el material fue capturado desde un balcón. No se ha establecido una explicación oficial para el fenómeno.",
+   "lugar": "Chattanooga, Tennessee",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-28T15:00:41Z",
+   "creado": "2026-12-31T03:47:11Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPRmhrRFhvM1JhNlg5MlYwUTZMOERuakZoUWtpWDQ2cW5UbTdrQ3JXY1lCMXRhdVNLM05IYnF4bmhBQjF3VG1nVmpPRnF2QTlGeDJWQnBsSGhCZ09CV1pKOXpqNUdlSUpocDN1b1NIbUp0Y0ZadktPWGlRREtjUTBHTUIwY2E2eHRjYVU0V3dJaVl3akZab3ZfWDloNHM1TVNXT0s2NnVKWDlBVHgyUlRXVjUzOURVbXZXeDJtQjBpSndqa1pKWUl3NmxkbHBLeDlGNDJtUWlLYl9ZNjY0QTNtMk5jT1RnT1B6SUZEbXNlSEtKa29LMnhCUVRLOXU1WnRROHR1M3A2enZrVENsWlRIQ09rVUR3UEZIZ3dkcUFDVFdJM3drTkxrT2Y2ekQxaXJiMU10cjVQQnlCdDZram5LQ1JKbi1QeE4zdUdEbU1IclFhWkRNZHRMVXN4WC16VmE0VDl6cXVTbVZvbmtRcUFPQUw3cjd3RlU1a2xoUXhlaEtFNFRwQ3lsRWpFNl9Ca0k?oc=5",
+   "enlaces": [
+    [
+     "Mysterious Lights Over Chattanooga, Tennessee | 2025 On October 5, 2025, at 9:01 p.m., a witness spotted strange lights moving in different directions above the mountains and clouds. The footage was captured from a balcony... (NewsBreak: Local News & Alerts)",
+     "https://news.google.com/rss/articles/CBMijwNBVV95cUxPRmhrRFhvM1JhNlg5MlYwUTZMOERuakZoUWtpWDQ2cW5UbTdrQ3JXY1lCMXRhdVNLM05IYnF4bmhBQjF3VG1nVmpPRnF2QTlGeDJWQnBsSGhCZ09CV1pKOXpqNUdlSUpocDN1b1NIbUp0Y0ZadktPWGlRREtjUTBHTUIwY2E2eHRjYVU0V3dJaVl3akZab3ZfWDloNHM1TVNXT0s2NnVKWDlBVHgyUlRXVjUzOURVbXZXeDJtQjBpSndqa1pKWUl3NmxkbHBLeDlGNDJtUWlLYl9ZNjY0QTNtMk5jT1RnT1B6SUZEbXNlSEtKa29LMnhCUVRLOXU1WnRROHR1M3A2enZrVENsWlRIQ09rVUR3UEZIZ3dkcUFDVFdJM3drTkxrT2Y2ekQxaXJiMU10cjVQQnlCdDZram5LQ1JKbi1QeE4zdUdEbU1IclFhWkRNZHRMVXN4WC16VmE0VDl6cXVTbVZvbmtRcUFPQUw3cjd3RlU1a2xoUXhlaEtFNFRwQ3lsRWpFNl9Ca0k?oc=5"
+    ]
+   ],
+   "lat": 35.0457,
+   "lon": -85.3095,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de luces u objetos no identificados en el cielo.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "objeto-no-identificado-captado-moviendose-en-pleno-20261228",
+   "titulo": "Objeto no identificado captado moviéndose en pleno día",
+   "resumen": "Un objeto no identificado fue captado moviéndose en el cielo durante el día. El material fue analizado mediante ampliación digital y reproducción en cámara lenta. La nota plantea preguntas sobre su apariencia y movimiento inusual. No se especifica la ubicación ni la naturaleza del objeto.",
+   "lugar": "no declarado",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-28T15:00:14Z",
+   "creado": "2026-12-31T03:47:11Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxON3I1UW80UkU3MjUxam5jZTFvbDNvTmdUcDRVSUcyUmRiMzNub0NpYWFKWWtTS3hnVmlUYmxPa3BfTlVqeWxzTHpYcWxJMVZDd3BsSUhWU1ctTktneGJCNTVnUTJaVmp1RkZ6eDdQVjBmMlR0b08zLVQ2MHJLYUlXT2FvOEt0Tm9BM1l2a09HNU9hUlpuLXlORWFLQ2tKVzF6aTlGZmhEbEtaZEhhcGZ4NWNDSDFyamhEUFF5OFhfdHZWU0FFMTVabC15Y1dZVlRnVC0wMXpERnpleFhld0s5dmhDT0VSTGprQi1RV0ZkWngxNFQ4azZJb0FDUTVZR0xfTzB0Zmp3VEd2TFgtaWdSazJhZTAtMWgwRUw3R2Nza29hVjZ2d1Q1d3VqdzEwZXRKb0dpWEJVY05mTDBXR2ljSFlzVE1MTUhueWV1VUh6eDFXc0JBekthaXEwc1FldEFWdG1XSGh2MXBaamozM1NoNXJlNFI2amhfV2p0V2VELU5UeGJpXzdWeUNvcm1HcFNpZ191TE1pejg?oc=5",
+   "enlaces": [
+    [
+     "An unidentified object was captured moving across the sky in broad daylight, raising questions about its unusual appearance and movement. Through digital enlargement, slow-motion replay, and closer visual analysis, we examine i... (NewsBreak: Local News & Alerts)",
+     "https://news.google.com/rss/articles/CBMimANBVV95cUxON3I1UW80UkU3MjUxam5jZTFvbDNvTmdUcDRVSUcyUmRiMzNub0NpYWFKWWtTS3hnVmlUYmxPa3BfTlVqeWxzTHpYcWxJMVZDd3BsSUhWU1ctTktneGJCNTVnUTJaVmp1RkZ6eDdQVjBmMlR0b08zLVQ2MHJLYUlXT2FvOEt0Tm9BM1l2a09HNU9hUlpuLXlORWFLQ2tKVzF6aTlGZmhEbEtaZEhhcGZ4NWNDSDFyamhEUFF5OFhfdHZWU0FFMTVabC15Y1dZVlRnVC0wMXpERnpleFhld0s5dmhDT0VSTGprQi1RV0ZkWngxNFQ4azZJb0FDUTVZR0xfTzB0Zmp3VEd2TFgtaWdSazJhZTAtMWgwRUw3R2Nza29hVjZ2d1Q1d3VqdzEwZXRKb0dpWEJVY05mTDBXR2ljSFlzVE1MTUhueWV1VUh6eDFXc0JBekthaXEwc1FldEFWdG1XSGh2MXBaamozM1NoNXJlNFI2amhfV2p0V2VELU5UeGJpXzdWeUNvcm1HcFNpZ191TE1pejg?oc=5"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de objeto no identificado en el cielo.",
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "rareza": "cielo",
    "aprobado": "automático"
@@ -2234,279 +2478,6 @@
    "resumen": "La Sección de Estudios de Fenómenos Aéreos Anómalos (SEFAA), dependiente de la Dirección General de Aeronáutica Civil de Chile, publicó a lo largo de 2026 un total de 174 expedientes de investigación sobre reportes de fenómenos aéreos inusuales, repartidos en doce boletines mensuales que van del 8 de enero al 4 de diciembre. Lo recogió el portal New Space Economy el 16 de diciembre a las 23:30 UTC, dentro de una serie elaborada con el UAP News Center, apoyándose en el recuento que la publicación chilena ANOMALÍAS compiló el 12 de diciembre: 121 casos resueltos y 53 cerrados. Cada expediente documenta el relato del testigo, el material aportado y la determinación de la SEFAA, y varios de los archivos públicos reproducen fotografías o fotogramas sueltos del video empleado en la evaluación; entre los ejemplos citados están una fotografía diurna en Cuesta Barriga (caso 1354), material revisado en Talca (caso 2305) y una grabación de teléfono en Rancagua (caso 2298). Algunos expedientes se refieren a observaciones que se remontan a 2020. Conviene anotar los límites de esta cobertura: la fuente consultada es un portal agregador y no la propia DGAC, no se nombra a ningún funcionario ni analista de la SEFAA, no se detalla qué criterio separa un caso «resuelto» de uno «cerrado» ni cuáles fueron las determinaciones concretas, y no queda establecido si alguno de los expedientes publica video completo y no solo fotogramas. Los boletines están alojados en el sitio de la SEFAA dentro del dominio de la DGAC, con archivo de 2026 y PDF individuales, y ANOMALÍAS los reunió en su propio sitio. No se asignan coordenadas porque los expedientes abarcan todo el país. Por tratarse de documentación institucional de archivo sin una fecha de evento única, no se cruzó con calendarios de lanzamientos, reentradas ni lluvias de meteoros.",
    "titulo": "La DGAC de Chile publica 174 expedientes de fenómenos aéreos anómalos en los doce boletines mensuales de 2026",
    "url": "https://newspaceeconomy.ca/2026/12/16/chile-sefaa-174-uap-case-files-2026/"
-  },
-  {
-   "id": "mar-cape-cod-calderones-20261216",
-   "agua": true,
-   "clase": "prensa",
-   "creado": "2026-12-18T00:54:03Z",
-   "descarte": [],
-   "descarteRevisado": false,
-   "enlaces": [
-    [
-     "Comunicado del IFAW sobre el varamiento masivo de calderones en Cape Cod y el operativo de rescate (no consultado en esta ejecución)",
-     "https://www.ifaw.org/press-releases/pilot-whale-stranding-cape-cod-december"
-    ],
-    [
-     "Al menos 159 tortugas marinas aparecen muertas en las costas de Romblon, Filipinas (entrada previa del feed)",
-     "https://oceanographicmagazine.com/news/scientists-mystified-as-nearly-160-sea-turtles-wash-up-dead-in-philippines/"
-    ]
-   ],
-   "estado": "especie identificada por el IFAW como calderón o ballena piloto; las necropsias descartan enfermedad y el varamiento se atribuye a las mareas y los bancos de arena de la bahía",
-   "fechaEvento": "2026-12-05",
-   "fechaPub": "2026-12-16T20:58:00Z",
-   "fuente": "The Vineyard Gazette (Charles Leitner), con datos del equipo de rescate de mamíferos marinos del International Fund for Animal Welfare (IFAW) y declaraciones de su director de programa, Brian Sharp",
-   "lat": 41.74,
-   "lon": -70.17,
-   "lugar": "Playas de Truro y Dennis, Cape Cod, Massachusetts, Estados Unidos (el rescate citado, en Cold Storage Beach, Dennis)",
-   "por": "tarea",
-   "rareza": "mar",
-   "resumen": "The Vineyard Gazette publicó el 16 de diciembre, con actualización a las 20:58 UTC y firma de Charles Leitner, el balance del varamiento masivo de 22 calderones o ballenas piloto en las playas de Truro y Dennis, en Cape Cod, Massachusetts. El rescate en Cold Storage Beach comenzó el 5 de diciembre y se prolongó varios días bajo la dirección del equipo de rescate de mamíferos marinos del International Fund for Animal Welfare (IFAW). Según la organización, solo seis de los 22 animales sobrevivieron. Las necropsias descartaron enfermedad: Brian Sharp, director del programa, atribuye el episodio a que las ballenas entraron en la bahía persiguiendo presas y quedaron atrapadas por las mareas y los bancos de arena, una trampa geográfica conocida en Cape Cod. Las ballenas liberadas se avistaron después al norte de Provincetown y dos hembras adultas con balizas de seguimiento regresaron a su hábitat habitual en la plataforma continental. Sobre el registro: la nota incluye dos fotografías acreditadas al IFAW, una de los animales en la arena y otra de los equipos de rescate, pero no menciona video. Las coordenadas anotadas son aproximadas y corresponden a la zona de Dennis; el varamiento abarcó playas de dos localidades, así que no hay un punto único. Por tratarse de un caso marino, no se cruzó con calendarios de lanzamientos, reentradas ni lluvias de meteoros.",
-   "titulo": "Veintidós calderones varan en las playas de Cape Cod y solo seis sobreviven al rescate del IFAW",
-   "url": "https://vineyardgazette.com/nature-science/2026/12/16/cape-cod-experiences-mass-pilot-whale-stranding/"
-  },
-  {
-   "id": "us-oklahoma-dl500-20261215",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-17T07:15:00Z",
-   "descarte": [
-    {
-     "detalle": "Revisado el calendario de lanzamientos de diciembre de 2026 de Starport: entre el 5 y el 17 de diciembre no figura ningún lanzamiento Starlink, y los siguientes son el grupo 15-21 el 19 de diciembre y el grupo 31-3 el 20. Es decir, no hubo un tren de satélites recién lanzado en las 72 horas previas al 15 de diciembre. Conviene precisar el alcance de este descarte: la hipótesis de Metabunk no habla de un tren reciente sino de destellos de satélites ya en órbita, que no dependen de un lanzamiento nuevo, de modo que el calendario no la descarta.",
-     "fuente": "https://starport.im/launches/december-2026",
-     "tipo": "starlink"
-    },
-    {
-     "detalle": "El mismo calendario registra en la ventana previa el Falcon 9 con la misión USSF-321 el 14 de diciembre a las 02:10 UTC desde Vandenberg, el Long March 12 con SatNet LEO Group 31 el 14 a las 07:25 UTC desde Wenchang y un Electron de Rocket Lab el 14 a las 12:34 UTC desde Mahia, Nueva Zelanda; el siguiente, el USSF-491, estaba previsto para el 17 a las 04:16 UTC. Ninguna fuente los vincula con este caso y la página no recoge avisos de reentrada en esas fechas.",
-     "fuente": "https://starport.im/launches/december-2026",
-     "tipo": "lanzamiento"
-    },
-    {
-     "detalle": "Revisado el calendario de lluvias de meteoros de diciembre de 2026 de Star Walk: el 15 de diciembre estaban activas las Gemínidas (4 al 20 de diciembre, máximo el 14, ZHR de 150), las Púpidas-Vélidas (del 1 al 15 aproximadamente), las Monocerótidas de diciembre (1 al 19, máximo el 9, ZHR de 3) y las sigma Hídridas (3 al 20, máximo del 8 al 10, ZHR de 7). La coincidencia de calendario es real, pero varias luces que se mantienen por encima de la altitud del avión describiendo círculos no corresponden al perfil de un meteoro, y ninguna fuente las atribuye a una lluvia.",
-     "fuente": "https://starwalk.space/ay/en/ms-dec",
-     "tipo": "meteoros"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "Military Sensor Recorded «Area of Contrast Resembling a Six-Pointed Star» Over Yellow Sea (IBTimes UK, 14 dic): cobertura del mismo medio sobre material oficial, consultada en esta ejecución y descartada por corresponder a la cuarta entrega de julio de 2026",
-     "https://www.ibtimes.co.uk/pentagon-footage-six-pointed-shape-yellow-sea-1838497"
-    ],
-    [
-     "Un controlador aéreo responde a un piloto cerca de Baltimore que «hemos tenido avistamientos de extraterrestres por allí» (entrada previa del feed, otro caso basado solo en audio de control aéreo)",
-     "https://www.ibtimes.co.uk/audio-captures-baltimore-atc-telling-american-airlines-flight-5432-we-have-had-alien-sightings-out-1834383"
-    ],
-    [
-     "Un piloto filma desde la cabina un punto luminoso que cruza el cielo en un vuelo hacia Natal, en el nordeste de Brasil (entrada previa del feed)",
-     "https://diariodopara.com.br/noticias/ovni-piloto-de-bell-marques-flagra-luz-misteriosa-durante-voo-noturno-para-natal-video/"
-    ]
-   ],
-   "estado": "sin verificar; el medio presenta el audio como no verificado de forma independiente, el video que circula es una reconstrucción animada y no imágenes de las luces, no hay pronunciamiento de la FAA ni de Delta, y la única explicación convencional —destellos de satélites Starlink— es una hipótesis de foro que la AARO no ha aplicado a este caso",
-   "fechaEvento": "2026-12-15",
-   "fechaPub": "2026-12-16T17:29:00Z",
-   "fuente": "International Business Times UK (River Geoff Jalalon) · audio y reconstrucción en 3D difundidos por Flightdrama en X · datos de localidad atribuidos al portal Above The Norm · hipótesis de un colaborador de Metabunk con la herramienta Sitrec",
-   "lat": 35.412,
-   "lon": -99.4043,
-   "lugar": "Cerca de Elk City, oeste de Oklahoma, Estados Unidos (punto no precisado por la fuente)",
-   "por": "tarea",
-   "resumen": "Según International Business Times UK, en una nota firmada por River Geoff Jalalon y publicada el 16 de diciembre a las 17:29 GMT, con actualización a las 22:37 UTC del mismo día, la tripulación del vuelo DL500 de Delta Air Lines, de Atlanta a Los Ángeles, reportó varias luces no identificadas por encima de su altitud mientras sobrevolaba el oeste de Oklahoma. El episodio se sitúa el 15 de diciembre de 2026 según registros de seguimiento de vuelos, y la localidad —cerca de Elk City— la aporta el portal Above The Norm, no una autoridad; la nota no da la hora. La transcripción que circula, tomada de los subtítulos del video, recoge que un piloto dice ver «multiple contacts on our nose, well above our altitude, that appear to be flying in circles» y pregunta qué pueden ser, que un interlocutor no identificado responde «Mystery to us, too. They are moving way too fast» y que un tripulante añade que «their rate of speed is way faster than any airplane»; la propia nota advierte que no están claramente identificados los hablantes y que no se incluyen las respuestas del control. Conviene ser estricto con el registro audiovisual, porque es el punto débil: lo difundido por la cuenta Flightdrama en X el 16 de diciembre no son imágenes de las luces sino una reconstrucción animada en tres dimensiones de la trayectoria del avión con el audio superpuesto, y una nota de la comunidad en esa misma publicación lo aclara; FlightDeck sostiene que el audio lo captó su propio receptor y que no está generado artificialmente, pero el medio presenta la grabación como no verificada de forma independiente. La única explicación convencional recogida es una hipótesis de internet: un colaborador del foro Metabunk, con la herramienta Sitrec, planteó que la aeronave volaba hacia destellos de satélites Starlink; el artículo recuerda que la AARO ha atribuido antes algunos reportes a ese tipo de reflejos, pero no ha identificado las luces del DL500. No hay declaración de la autoridad de aviación civil ni de Delta. Quedan sin establecer la hora y el punto exactos, la identidad de las luces y las circunstancias del intercambio. Las coordenadas corresponden a Elk City de manera aproximada, porque la fuente solo sitúa el hecho en sus cercanías.",
-   "titulo": "Los pilotos del vuelo DL500 de Delta reportan luces no identificadas sobre el oeste de Oklahoma y circula el audio del control aéreo",
-   "url": "https://ibtimes.co.uk/delta-pilots-unexplained-lights-over-oklahoma-1839228"
-  },
-  {
-   "id": "pursue-09-minot-email-20261216",
-   "agua": false,
-   "clase": "oficial",
-   "creado": "2026-12-17T07:15:00Z",
-   "descarte": [],
-   "descarteRevisado": false,
-   "enlaces": [
-    [
-     "Novena entrega de archivos UAP: 81 documentos, tres audios de 1952 y un memorando de la AARO sobre un caso de humo (entrada previa del feed, la misma entrega)",
-     "https://mlq.ai/news/pentagon-drops-81-uap-files-in-ninth-pursue-release-including-1952-dc-flap-audio-and-2026-aaro-memo/"
-    ],
-    [
-     "Pentagon UAP files part 9: 1952 flying saucer wave and more (EarthSky; no consultado en esta ejecución)",
-     "https://earthsky.org/human-world/pentagon-uap-files-part-9-washington-dc-1952/"
-    ],
-    [
-     "La octava entrega UAP incluye una traza de radar civil: ocho detecciones en 84 segundos a unos Mach 2,5 (entrada previa del feed)",
-     "https://earthsky.org/human-world/pentagon-uap-files-part-8-radar-track-analysis/"
-    ]
-   ],
-   "estado": "material oficial publicado; el contenido es un relato de segunda mano de los años sesenta recogido en un correo de 2006, el testigo no se identifica, la propia nota lo da por no verificado y no hay imagen ni video del hecho",
-   "fechaEvento": "",
-   "fechaPub": "2026-12-16T14:05:00Z",
-   "fuente": "Newsweek (Emma Marsden), reproducido por Yahoo News · correo DOW incluido en la novena entrega de archivos UAP del Department of War (PURSUE)",
-   "lat": null,
-   "lon": null,
-   "lugar": "Estados Unidos (zona de la base aérea de Minot, Dakota del Norte, cerca de la frontera con Canadá)",
-   "por": "tarea",
-   "resumen": "Newsweek publicó el 16 de diciembre a las 14:05 UTC, en una nota firmada por Emma Marsden y reproducida por Yahoo News, el contenido de un documento incluido en la novena entrega de archivos sobre fenómenos anómalos no identificados del Departamento de Guerra de Estados Unidos. Se trata de un correo electrónico fechado el 28 de marzo de 2006, enviado por Robert Biby a Kurt F. Schmid, funcionario que trabajaba con la Oficina de Política Nacional de Control de Drogas de la Casa Blanca, en el que Biby cuenta que un amigo suyo, empleado federal jubilado, vio a mediados de los años sesenta cómo se recuperaba el cuerpo de un extraterrestre de un «platillo volante» derribado cerca de la frontera con Canadá y de la base aérea de Minot, y que el cuerpo fue trasladado a la base. Biby describe el relato de su amigo como de primera mano y expresa plena certeza. Conviene ser explícito con lo que esto es y lo que no: el documento es auténtico y oficial en tanto está publicado dentro del sistema PURSUE, pero su contenido es un testimonio de segunda mano sobre un hecho de hace sesenta años, el testigo no se identifica y la propia nota señala que las afirmaciones no están verificadas. No hay registro audiovisual alguno: las imágenes del artículo son de archivo, un cartel de los Archivos Nacionales y una fotografía de 2016 de una instalación de alerta de misiles cerca de Minot, y el texto enlaza documentos del Proyecto Blue Book sin presentarlos como parte de este documento. La nota tampoco da la fecha de la novena entrega, que según la cobertura ya registrada en este feed fue el 11 de diciembre, ni indica el número de identificación del documento dentro del archivo, ni si el Departamento de Guerra acompaña el correo de alguna evaluación. No se asignan coordenadas porque el relato es indeterminado y solo menciona la zona de la base de Minot y la frontera canadiense. Por tratarse de documentación de archivo sin fecha de evento establecida, no se cruzó con calendarios de lanzamientos, reentradas ni lluvias de meteoros.",
-   "titulo": "Un correo de 2006 a un funcionario de la Casa Blanca, en la novena entrega de archivos UAP, relata de oídas la recuperación de un cuerpo cerca de la base de Minot",
-   "url": "https://yahoo.com/news/us/articles/ufo-files-reveal-white-house-140517355.html"
-  },
-  {
-   "id": "ar-santafe-code-20261210",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-16T22:55:00Z",
-   "descarte": [
-    {
-     "detalle": "Revisado el calendario de lluvias de meteoros de diciembre de 2026 de Star Walk: el 10 de diciembre estaban activas las Gemínidas (4 al 20 de diciembre, máximo el 14), las sigma Hídridas (3 al 20, máximo del 8 al 10, de 5 a 8 por hora), las Monocerótidas de diciembre (1 al 19, máximo alrededor del 9, 3 por hora), las Púpidas-Vélidas (aproximadamente del 1 al 15, máximo hacia el 7, unas 10 por hora) y las Comae Berenícidas (desde el 4 de diciembre). La coincidencia de calendario es real y el propio Coghlan incluye los meteoros entre las alternativas, pero un objeto registrado a las 7:24 de la mañana, con luz diurna, no corresponde al perfil habitual de un meteoro observable y ninguna fuente lo atribuye a una lluvia.",
-     "fuente": "https://starwalk.space/ay/en/ms-dec",
-     "tipo": "meteoros"
-    },
-    {
-     "detalle": "Revisado el calendario de lanzamientos de SpaceX de rocketlaunch.org el 16 de diciembre: no figura ningún lanzamiento entre el 10 y el 16 de diciembre de 2026, de modo que no consta un tren de satélites recién lanzado ni una reentrada asociada en esas fechas. Conviene anotar el límite de esa consulta: la página solo muestra lanzamientos próximos y no registra los pasados, por lo que no es concluyente por sí sola.",
-     "fuente": "https://rocketlaunch.org/launch-schedule/spacex",
-     "tipo": "lanzamiento"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "Nueve luces en figura triangular, quietas tres horas sobre la zona del aeropuerto de Trelew, en la Patagonia argentina (entrada previa del feed)",
-     "https://www.elchubut.com.ar/trelew/2026-11-26-19-2-0-avistaron-presuntos-ovni-suspendidos-varias-horas-en-la-zona-del-aeropuerto-de-trelew"
-    ],
-    [
-     "Un grupo de observadores difunde nuevas luces filmadas en Carmen de Patagones, Argentina (entrada previa del feed)",
-     "https://www.noticiasnet.com.ar/noticias/2026/11/22/236067-misterio-en-el-cielo-grabaron-nuevas-luces-sin-explicacion-cientifica"
-    ],
-    [
-     "Un destello recorre una calle de Ponta Grossa, en Brasil, doce minutos después de una alerta roja de tormenta (entrada previa del feed, otro registro de cámara fija sin identificar)",
-     "https://newsable.asianetnews.com/world/mysterious-blinding-light-streak-captured-on-cctv-in-brazil-ufo-the-flash-video-articleshow-28sc3om"
-    ]
-   ],
-   "estado": "sin identificar; Jorge Coghlan, del CODE, afirma que el video es borroso y que no hay otros testimonios, por lo que no puede establecerse una conclusión, y enumera causas convencionales posibles sin confirmar ninguna",
-   "fechaEvento": "2026-12-10",
-   "fechaPub": "2026-12-16T13:08:00Z",
-   "fuente": "AIRE de Santa Fe (Florencia Rosa) · video de las propias cámaras del medio · Jorge Coghlan, fundador y director del Centro de Observadores del Espacio (CODE)",
-   "lat": -31.6333,
-   "lon": -60.7,
-   "lugar": "Ciudad de Santa Fe, provincia de Santa Fe, Argentina (zona del Puente Colgante y la Costanera Este)",
-   "por": "tarea",
-   "resumen": "Las cámaras del medio santafesino AIRE registraron el 10 de diciembre, a las 7:24 de la mañana, un objeto oscuro que cruzó a gran velocidad el cielo de la ciudad de Santa Fe, en la zona del Puente Colgante y la Costanera Este, dejando aparentemente una estela oscura. El propio medio publicó el caso el 16 de diciembre a las 10:08, en una nota firmada por Florencia Rosa, y reconoce que las imágenes no tienen nitidez suficiente para confirmar qué era; no se identifica a ninguna persona como autora del registro, porque las cámaras son del medio. La valoración principal es la de Jorge Coghlan, fundador y director del Centro de Observadores del Espacio (CODE) de Santa Fe, y es expresamente cautelosa: sostiene que no se puede llegar a una conclusión exacta porque el video es borroso y no hay otros testimonios, y explica que los lentes y sensores de las cámaras, las bajas tasas de cuadros por segundo y la compresión pueden generar desenfoque y estelas falsas, y que la falta de puntos de referencia distorsiona el tamaño, la distancia y la velocidad aparentes. Entre las alternativas convencionales enumera insectos, aves, murciélagos, estelas de aeronaves, drones, globos, satélites, reentradas de basura espacial, meteoros y reflejos de luces urbanas sobre la laguna Setúbal, sin confirmar ninguna, y subraya que «ovni» significa no identificado y no extraterrestre. El caso queda por tanto sin explicación establecida. Quedan sin precisar la duración del clip, la cámara concreta que lo registró, la dirección del desplazamiento, el tamaño aparente y si existen otros registros del mismo momento; tampoco hay pronunciamiento de la ANAC, de la Fuerza Aérea Argentina ni del aeropuerto de Sauce Viejo. Las coordenadas corresponden al centro de la ciudad de Santa Fe de manera aproximada, porque la fuente sitúa el hecho en un sector de la costanera sin dar un punto.",
-   "titulo": "Un objeto oscuro cruza a gran velocidad el cielo de Santa Fe y el CODE dice que el video no permite identificarlo",
-   "url": "https://www.airedesantafe.com.ar/santa-fe/el-misterioso-objeto-que-cruzo-el-cielo-santa-fe-que-explico-un-especialista-del-code-el-video-aire-n680329"
-  },
-  {
-   "id": "ro-globos-f16-20261215",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-16T22:55:00Z",
-   "descarte": [
-    {
-     "detalle": "La naturaleza de los objetos no está en discusión en las fuentes: el Ministerio de Defensa rumano informó de que los pilotos de los F-16 los evaluaron como globos meteorológicos y el ministro Ștefan-Radu Oprea señaló que la televisión pública TVR identificó así ambos objetos. Lo que quedó sin establecer es su origen y su operador, y no consta que se recuperaran restos del globo derribado.",
-     "fuente": "https://www.aerotime.aero/articles/romanian-f-16-shoots-down-weather-balloon",
-     "tipo": "globo"
-    },
-    {
-     "detalle": "Revisado el calendario de lluvias de meteoros de diciembre de 2026 de Star Walk: el 15 de diciembre seguían activas las Gemínidas (4 al 20 de diciembre, máximo el 14, hasta 150 por hora en la noche del máximo), las Monocerótidas de diciembre (1 al 19, máximo alrededor del 9, 3 por hora), las sigma Hídridas (3 al 20, máximo del 8 al 10) y las Comae Berenícidas (desde el 4 de diciembre). La coincidencia de calendario es real, pero objetos seguidos por radar durante cinco horas y derribados con misil no corresponden al perfil de un meteoro.",
-     "fuente": "https://starwalk.space/ay/en/ms-dec",
-     "tipo": "meteoros"
-    },
-    {
-     "detalle": "Revisado el calendario de lanzamientos de SpaceX de rocketlaunch.org el 16 de diciembre: no figura ningún lanzamiento entre el 10 y el 16 de diciembre de 2026 y el primero listado es USSF-491, el 17 de diciembre a las 02:21 UTC desde Vandenberg. Conviene anotar el límite de esa consulta: la página solo muestra lanzamientos próximos y no registra los pasados, de modo que no es concluyente por sí sola para esas fechas. En todo caso, las propias autoridades rumanas describen globos y no fragmentos de cohete.",
-     "fuente": "https://rocketlaunch.org/launch-schedule/spacex",
-     "tipo": "lanzamiento"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "Romanian fighter jet shoots down suspicious weather balloon after airspace violation (Universul, Alison Mutler, 16 dic 13:15 UTC): la secuencia de alertas, los F-16 turcos y el estruendo sónico en Ploiești",
-     "https://universul.net/romanian-fighter-jet-shoots-down-suspicious-weather-balloon-after-airspace-violation/"
-    ],
-    [
-     "Jet fighters scrambled as weather balloons cross Romania's airspace from Ukraine; one shot down (Romania Insider, iulian ernst, 16 dic): versión que sitúa los objetos en Maramureș y Suceava y no menciona derribo",
-     "https://www.romania-insider.com/society/jet-fighters-scrambled-weather-balloons-cross-romanias-airspace"
-    ],
-    [
-     "Gökyüzündeki 2 cisim ülkeyi alarma geçirdi (Nefes Gazetesi con información de AA, 16 dic 15:33 hora de Turquía): los F-16 turcos, la base de Fetești y la detección en Maramureș y Suceava",
-     "https://www.nefes.com.tr/gokyuzundeki-2-cisim-ulkeyi-alarma-gecirdi-turk-f-16lar-havalandi-saniyeler-sonra-yanlarinda-bittiler-171506"
-    ],
-    [
-     "Un dron no identificado viola el espacio aéreo de Letonia y la OTAN responde con cazas y un dron interceptor (entrada previa del feed, caso comparable en el flanco oriental)",
-     "https://kfgo.com/2026/11/26/drone-briefly-violates-latvian-airspace-latvian-armed-forces-say/"
-    ]
-   ],
-   "estado": "identificados preliminarmente como globos meteorológicos por los pilotos de los F-16, según el Ministerio de Defensa rumano; el primero fue derribado con un misil y el segundo desapareció del radar sobre Caracal, sin que se haya establecido su origen ni su operador y sin que se haya publicado video o fotografía de los objetos",
-   "fechaEvento": "2026-12-15",
-   "fechaPub": "2026-12-16T12:00:00Z",
-   "fuente": "Aerotime (Clément Charpentreau), con datos del Ministerio de Defensa de Rumanía (MApN) y declaraciones del ministro Ștefan-Radu Oprea · Universul (Alison Mutler) · Romania Insider (iulian ernst) · agencia AA vía Nefes Gazetesi",
-   "lat": 44.05,
-   "lon": 23.05,
-   "lugar": "Cujmir, condado de Mehedinți, Rumanía (trayectoria desde la frontera con Ucrania; alertas en más de una docena de condados)",
-   "por": "tarea",
-   "resumen": "Un caza F-16 rumano derribó con un misil un globo en la noche del martes 15 de diciembre, a las 22:10 hora local, cerca de la aldea de Cujmir, en el condado de Mehedinți, después de que el objeto cruzara casi todo el país desde la frontera con Ucrania. Lo publicó Aerotime el 16 de diciembre a las 12:00 UTC, en una nota firmada por Clément Charpentreau, con datos atribuidos al Ministerio de Defensa de Rumanía (MApN): los pilotos tenían autorización para disparar pero esperaron hasta poder hacerlo sin riesgo para la población, lo que solo ocurrió cuando el globo se acercaba a la frontera búlgara. Hubo un segundo objeto, que nunca llegó a cumplir las condiciones de seguridad para ser atacado y desapareció del radar al este de Caracal, en el condado de Olt, a la 01:52 del 16 de diciembre. Según esa misma cobertura se enviaron mensajes RO-Alert a vecinos de nueve condados a lo largo de la trayectoria, entre las 19:44 y las 21:52, y el ministro de Defensa, Ștefan-Radu Oprea, afirmó que la población nunca estuvo en peligro y que la televisión pública TVR identificó ambos objetos como globos meteorológicos. La agencia rumana Universul, en una nota firmada por Alison Mutler publicada el 16 de diciembre a las 13:15 UTC, coincide en el derribo cerca de Cujmir y en la desaparición del segundo objeto sobre Caracal tras cruzar cinco condados, y añade la secuencia: el primer objeto entró por el noroeste cerca de la frontera ucraniana, despegaron dos F-16 rumanos y se alertó a vecinos de siete condados; después apareció un segundo objeto similar en el condado de Mureș y se enviaron dos F-16 turcos que cumplen misiones de vigilancia aérea de la OTAN en Rumanía; en las cinco horas siguientes las alertas se extendieron a más de una docena de condados, se activaron dos parejas más de cazas y un estruendo sónico hizo vibrar ventanas en Ploiești. La versión de la agencia turca AA, recogida por Nefes Gazetesi el 16 de diciembre a las 15:33 hora de Turquía, atribuye los estruendos a cazas F-16 que rompieron la barrera del sonido al despegar de la base de Fetești y sitúa la detección del primer objeto en la región de Maramureș y la del segundo en Suceava. Conviene anotar las contradicciones entre coberturas, porque son relevantes: Universul sitúa el segundo objeto en Mureș y la agencia turca en Suceava; Romania Insider, en una nota de iulian ernst del 16 de diciembre, sitúa los dos objetos en Maramureș y Suceava y no menciona ningún derribo; y la propia nota turca afirma que el primer objeto salió del espacio aéreo rumano tras un tiempo, lo que no concuerda con el derribo que describen las otras dos fuentes. Quedan además sin establecer el origen y el operador de los globos, el tipo y el tamaño de los aparatos, la hora exacta de entrada, el punto de caída de los restos del globo derribado y si se recuperó algo. No hay registro audiovisual de los objetos: las imágenes de las cuatro coberturas son fotografías de archivo de cazas F-16 y, en el caso de Aerotime, un mapa con las rutas aproximadas de ambos globos. Las coordenadas son aproximadas y corresponden a la zona de Cujmir, en el condado de Mehedinți, porque ninguna fuente da un punto exacto y la trayectoria abarcó buena parte del país.",
-   "titulo": "Dos globos cruzan Rumanía desde Ucrania, un F-16 derriba uno con misil y despegan también cazas turcos",
-   "url": "https://www.aerotime.aero/articles/romanian-f-16-shoots-down-weather-balloon"
-  },
-  {
-   "id": "montaje-nushki-ia-20261216",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-17T13:05:00Z",
-   "descarte": [],
-   "descarteRevisado": false,
-   "enlaces": [
-    [
-     "AFP: imágenes manipuladas vinculadas falsamente a los ataques entre Pakistán y Afganistán",
-     "https://www.yahoo.com/news/world/articles/manipulated-footage-falsely-linked-deadly-091109630.html"
-    ]
-   ],
-   "estado": "desmentido por AFP e iVerify Pakistan; señalado como generado con inteligencia artificial",
-   "fechaEvento": "",
-   "fechaPub": "2026-12-16T09:11:00Z",
-   "fuente": "AFP (vía Yahoo News)",
-   "lat": null,
-   "lon": null,
-   "lugar": "No declarado (atribuido falsamente a Nushki, Baluchistán, Pakistán)",
-   "por": "tarea",
-   "rareza": "montaje",
-   "resumen": "Un clip de catorce segundos y baja resolución circuló desde el 9 de diciembre en Facebook, X e Instagram presentado como las secuelas de un ataque afgano contra una instalación de inteligencia pakistaní en Nushki, Baluchistán. AFP comprobó que no corresponde al conflicto actual: una versión en alta resolución había sido publicada en Instagram el 1 de enero, atribuida a un ataque con cohetes contra el cuartel de Bannu. La verificación señala incoherencias visuales, como un hombre con un vendaje en la cabeza durante el ataque, una bandera distorsionada y uniformes que no coinciden con los de soldados pakistaníes, y varios detectores de manipulación dieron probabilidad alta de generación con inteligencia artificial. La organización iVerify Pakistan también lo desmintió.",
-   "titulo": "AFP desmiente el video del supuesto ataque afgano a una instalación del ISI en Pakistán: está hecho con IA",
-   "url": "https://www.yahoo.com/news/world/articles/manipulated-footage-falsely-linked-deadly-091109630.html"
-  },
-  {
-   "id": "mar-romblon-tortugas-20261216",
-   "agua": true,
-   "clase": "prensa",
-   "creado": "2026-12-17T07:15:00Z",
-   "descarte": [],
-   "descarteRevisado": false,
-   "enlaces": [
-    [
-     "Scientists mystified as 159 sea turtles wash up dead in Philippines (Oceanographic, 16 dic): la cobertura consultada",
-     "https://oceanographicmagazine.com/news/scientists-mystified-as-nearly-160-sea-turtles-wash-up-dead-in-philippines/"
-    ],
-    [
-     "140 dead turtles have washed ashore in the Philippines, and nobody knows why (The Washington Post, 15 dic; no consultado en esta ejecución)",
-     "https://www.washingtonpost.com/world/2026/12/15/140-dead-turtles-have-washed-ashore-philippines-nobody-knows-why/"
-    ],
-    [
-     "Dozens of sea turtles wash up dead on Philippine shores (Phys.org, 14 dic; no consultado en esta ejecución)",
-     "https://phys.org/news/2026-12-dozens-sea-turtles-dead-philippine.html"
-    ],
-    [
-     "Casi cuatro décadas de video submarino del MBARI y el JAMSTEC revelan posturas y conductas inéditas de los peces rape abisales (entrada previa del feed)",
-     "https://ecomagazine.com/news/research/mbari-video-archive-reveals-new-insights-into-deep-sea-anglerfish-behavior-and-range"
-    ]
-   ],
-   "estado": "en análisis; las necropsias son inconcluyentes —diez de doce ejemplares estaban demasiado descompuestos y los dos más frescos no tenían heridas externas pero contenían un material gelatinoso sin identificar—, se analizan tejidos en busca de metales pesados y biotoxinas con resultados previstos en una o dos semanas, y la gobernadora declara que no hay respuesta científicamente establecida",
-   "fechaEvento": "",
-   "fechaPub": "2026-12-16T00:00:00Z",
-   "fuente": "Oceanographic Magazine (Eva Cahill) · Departamento de Medio Ambiente y Recursos Naturales de Filipinas (DENR) y su Oficina de Gestión de la Biodiversidad · declaraciones del secretario Juan Miguel Cuna y de la gobernadora Trina Firmalo-Fabic · BFAR y Guardia Costera de Filipinas · reporte de un pescador recogido por el Philippine Daily Inquirer",
-   "lat": 12.5778,
-   "lon": 122.2695,
-   "lugar": "Provincia de Romblon, Filipinas (sobre todo la isla de Sibuyan; 71 casos en Magdiwang y 48 en torno a Romblon capital)",
-   "por": "tarea",
-   "rareza": "mar",
-   "resumen": "La revista Oceanographic publicó el 16 de diciembre, en una nota firmada por Eva Cahill, que al menos 159 tortugas marinas han aparecido muertas en la provincia filipina de Romblon, en el centro del país, desde que se reportaron los primeros cadáveres el 27 de noviembre. El recuento pasó de 85 el 13 de diciembre a casi el doble en los días siguientes según cifras provinciales, con registros en diez municipios: 71 solo en Magdiwang, en la isla de Sibuyan, donde se concentra la mayoría, y 48 en torno a la capital provincial, Romblon. Son sobre todo tortugas verdes, con ejemplares de carey —especie en peligro crítico según la UICN— y reportes aún no verificados de tortugas golfinas. Las necropsias no han cerrado el caso y ese es el dato central: de doce ejemplares examinados, diez estaban demasiado descompuestos para un análisis fiable, y los veterinarios describieron signos compatibles con ahogamiento o con trastornos gastrointestinales sin llegar a una conclusión; los dos ejemplares más frescos, revisados por la Oficina de Gestión de la Biodiversidad del Departamento de Medio Ambiente y Recursos Naturales, no presentaban heridas externas pero contenían un material gelatinoso que las autoridades intentan identificar. Se analizan tejidos en busca de metales pesados, biotoxinas marinas y daño tisular, con resultados previstos en una o dos semanas. El secretario de Medio Ambiente, Juan Miguel Cuna, declaró en una conferencia que «la ciencia debe guiar nuestras conclusiones y la evidencia debe guiar nuestras acciones», y la gobernadora de Romblon, Trina Firmalo-Fabic, dijo que «en este momento no tenemos una respuesta establecida científicamente»; un grupo de trabajo interinstitucional que incluye a la oficina de pesca BFAR y a la Guardia Costera reforzó los patrullajes con embarcaciones y drones, y el diputado Chel Diokno presentó una resolución para que la Cámara investigue. Entre las líneas de investigación abiertas, ninguna confirmada ni descartada, están el enredo en redes de pesca, la pesca con explosivos, una enfermedad, floraciones de algas nocivas y la contaminación; un pescador local reportó al Philippine Daily Inquirer redes extensas cerca de la isla de Burias a finales de noviembre. Conviene anotar el límite del registro: la nota no menciona video y sus fotografías, acreditadas a Gregory Piper y Olga Ga, no se presentan con claridad como imágenes de los cadáveres de Romblon. Las coordenadas corresponden al centro de la provincia de Romblon de manera aproximada, porque los hallazgos se reparten por diez municipios y la fuente no nombra playas concretas. Por tratarse de un caso de fauna marina en investigación institucional, no se cruzó con calendarios de lanzamientos, reentradas ni lluvias de meteoros.",
-   "titulo": "Al menos 159 tortugas marinas aparecen muertas en las costas de Romblon, en Filipinas, y las necropsias no dan una causa",
-   "url": "https://oceanographicmagazine.com/news/scientists-mystified-as-nearly-160-sea-turtles-wash-up-dead-in-philippines/"
   }
  ]
 }
