@@ -1019,6 +1019,72 @@
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "rareza": "cielo",
    "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "vuelos-desviados-de-riga-a-tallin-por-sospechas-de-20261230",
+   "titulo": "Vuelos desviados de Riga a Tallin por sospechas de drones",
+   "resumen": "Vuelos fueron desviados de Riga a Tallin debido a sospechas de la presencia de drones. La información fue reportada por Latvian Public Media. No se especifica la fecha exacta del incidente ni la naturaleza de los objetos.",
+   "lugar": "Riga, Tallin",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-30T20:38:57Z",
+   "creado": "2027-01-01T03:52:56Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "Latvian Public Media",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdTIyU04tRUttcmZaelpKYzV5WHJ2WmV1VGk0NjU1TGsyLUdRZ3kyRWtubzdGZ3NBUlZzTWlwTkVmVndjUTlyaHZVLV9XLW9ZajJpazlJd0I4RDk2WVRHYWR5RldBUXhydHN5cVpROUJtM1FDSjJWeFhVSHV4dy10ZzMyazlCU2NoUXVYSnloSml5c0NkZ3FqWG9fWDJodDFqcE1VbE9wVW5aWmFJSkE2cnJ1SDhJdVdESm9Nc0h6Z2NlSW5YLUNMakRWYkQ?oc=5",
+   "enlaces": [
+    [
+     "Flights diverted from Rīga to Tallinn over drone suspicions Tuesday / Article (Latvian Public Media)",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdTIyU04tRUttcmZaelpKYzV5WHJ2WmV1VGk0NjU1TGsyLUdRZ3kyRWtubzdGZ3NBUlZzTWlwTkVmVndjUTlyaHZVLV9XLW9ZajJpazlJd0I4RDk2WVRHYWR5RldBUXhydHN5cVpROUJtM1FDSjJWeFhVSHV4dy10ZzMyazlCU2NoUXVYSnloSml5c0NkZ3FqWG9fWDJodDFqcE1VbE9wVW5aWmFJSkE2cnJ1SDhJdVdESm9Nc0h6Z2NlSW5YLUNMakRWYkQ?oc=5"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Incursión de drones no identificados",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "fbi-busca-trio-de-drones-cerca-del-aeropuerto-naci-20261231",
+   "titulo": "FBI busca trío de drones cerca del Aeropuerto Nacional Reagan, Alexandria",
+   "resumen": "El FBI está buscando un trío de drones cerca del Aeropuerto Nacional Reagan, en Alexandria. La nota informa sobre la búsqueda de estos objetos. No se especifica la fecha del incidente ni más detalles sobre los drones.",
+   "lugar": "Alexandria",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-31T21:18:52Z",
+   "creado": "2027-01-01T03:52:56Z",
+   "clase": "prensa",
+   "estado": "FBI",
+   "agua": false,
+   "fuente": "Hoodline",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcTQtS083bXhKMW8xckVCN1A5UWZ2enc4alM4MklhRHgybEozdE00dG8yMExub0J5YnZvYnE1NmJua19Nd05ETzFOSGlzSG55X2dpY1NtY2NfSE1pejN6NjlTbmJzNVh1WHhTNXBnQlV1MDRjbkJhX0F0bE9zZDZqeWZwdXJCY1ozdkNLUi1iNHROeHB3NUd3Nm1wb0F6VkJ5d1lnejBsWEg2X3UwaHNB?oc=5",
+   "enlaces": [
+    [
+     "FBI Seeks Drone Trio Near Reagan National Airport, Alexandria (Hoodline)",
+     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcTQtS083bXhKMW8xckVCN1A5UWZ2enc4alM4MklhRHgybEozdE00dG8yMExub0J5YnZvYnE1NmJua19Nd05ETzFOSGlzSG55X2dpY1NtY2NfSE1pejN6NjlTbmJzNVh1WHhTNXBnQlV1MDRjbkJhX0F0bE9zZDZqeWZwdXJCY1ozdkNLUi1iNHROeHB3NUd3Nm1wb0F6VkJ5d1lnejBsWEg2X3UwaHNB?oc=5"
+    ]
+   ],
+   "lat": 44.835,
+   "lon": 8.745,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "incursiones de drones no identificados",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "espera": "la nota no menciona video ni grabación"
   }
  ],
  "vistos": {
@@ -1381,7 +1447,35 @@
   "trump promised to release the alien files the results have been pretty crappy": "2026-12-31",
   "released 90 s ufo video footage closeencounters closeupufo ovni ufo uap": "2026-12-31",
   "unexplained ufo sightings that will leave you speechless ll ufosighting paranormal": "2026-12-31",
-  "ufo sightings reported to police in northern ireland": "2026-12-31"
+  "ufo sightings reported to police in northern ireland": "2026-12-31",
+  "video barbara mori entra en trance y asegura tener contacto con extraterrestres": "2027-01-01",
+  "barbara mori asegura haber tenido contacto con extraterrestres y relata que vio": "2027-01-01",
+  "luto total muertes sacuden a mexico quienes eran": "2027-01-01",
+  "que sabia la mama del unicornio negro esto dijo tras su asesinato en catemaco": "2027-01-01",
+  "en video gigantesco ovni es captado en un desierto por varios soldados": "2027-01-01",
+  "museo ovni de la serena cierra un ano de consolidacion y proyecta un historico 2027": "2027-01-01",
+  "enero llega con la primer gran lluvia de estrellas cuadrantidas en 2027 fecha y estados de": "2027-01-01",
+  "us pilot shooting down ufo among most shocking declassified videos of 2026": "2027-01-01",
+  "pilot shooting down ufo among most shocking 2026 declassified vids": "2027-01-01",
+  "five silent white ufo orbs spotted above a hotel in seoul": "2027-01-01",
+  "fireworks light up sky over golden temple as thousands welcome new year 2027 in amritsar": "2027-01-01",
+  "biggest space stories of 2026 from artemis ii to voyager strange signals black holes and a": "2027-01-01",
+  "celestial events calendar how to watch eclipses supermoons and meteor showers in 2027": "2027-01-01",
+  "a gop congressman just hired a ufo adviser": "2027-01-01",
+  "a navy pilot shares his experience filming a ufo near san diego he discusses the footage g": "2027-01-01",
+  "snake ufo sighting filmed in scottsdale arizona a bright snake like object caught on camer": "2027-01-01",
+  "mystery drone sightings keep happening including in virginia here s what we know and don t": "2027-01-01",
+  "panico por ovnis filman desde la cabina objetos imposibles que disparan luz sobre vietnam": "2027-01-01",
+  "video ya se aproximan mhoni vidente predice acercamiento de extraterrestres a la tierra": "2027-01-01",
+  "nicko mcbrain s ufo sighting": "2027-01-01",
+  "flights diverted from riga to tallinn over drone suspicions tuesday article": "2027-01-01",
+  "video misterioso objeto es captado entrando al crater del volcan de fuego en plena erupcio": "2027-01-01",
+  "fbi seeks drone trio near reagan national airport alexandria": "2027-01-01",
+  "trump confirms he was briefed that cuban drones could target mar a lago": "2027-01-01",
+  "jake barber s ufo claims draw doubt and aaro has not met him in his new role": "2027-01-01",
+  "fbi hunts three men who flew drone over restricted airspace near reagan national": "2027-01-01",
+  "cuban drone trump cited as threat resembles model used for agricultural research": "2027-01-01",
+  "year in review energy crisis housing protests drones drought and a rare eclipse shape luxe": "2027-01-01"
  },
  "historial": [
   {
@@ -1548,7 +1642,47 @@
    "id": "gobierno-de-ee-uu-publica-nueve-tramos-de-archivos-20261229",
    "decision": "publicada automáticamente",
    "cuando": "2026-12-31T18:52:48Z"
+  },
+  {
+   "id": "congresista-republicano-de-missouri-nombra-a-aseso-20261231",
+   "decision": "publicada automáticamente",
+   "cuando": "2027-01-01T03:52:56Z"
+  },
+  {
+   "id": "piloto-de-la-marina-comparte-experiencia-al-filmar-20261229",
+   "decision": "publicada automáticamente",
+   "cuando": "2027-01-01T03:52:56Z"
+  },
+  {
+   "id": "objeto-brillante-con-forma-de-serpiente-filmado-so-20261229",
+   "decision": "publicada automáticamente",
+   "cuando": "2027-01-01T03:52:56Z"
+  },
+  {
+   "id": "avistamientos-de-drones-misteriosos-en-la-costa-es-20261229",
+   "decision": "publicada automáticamente",
+   "cuando": "2027-01-01T03:52:56Z"
+  },
+  {
+   "id": "objetos-que-disparan-luz-son-filmados-sobre-vietna-20261231",
+   "decision": "publicada automáticamente",
+   "cuando": "2027-01-01T03:52:56Z"
+  },
+  {
+   "id": "video-muestra-objeto-misterioso-entrando-al-crater-20270101",
+   "decision": "publicada automáticamente",
+   "cuando": "2027-01-01T03:52:56Z"
+  },
+  {
+   "id": "fbi-busca-a-tres-hombres-que-volaron-dron-en-espac-20261231",
+   "decision": "publicada automáticamente",
+   "cuando": "2027-01-01T03:52:56Z"
+  },
+  {
+   "id": "dron-cubano-citado-como-amenaza-por-trump-se-aseme-20261231",
+   "decision": "publicada automáticamente",
+   "cuando": "2027-01-01T03:52:56Z"
   }
  ],
- "generado": "2026-12-31T18:52:48Z"
+ "generado": "2027-01-01T03:52:56Z"
 }

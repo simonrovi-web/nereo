@@ -1,6 +1,6 @@
 {
  "nota": "Instantánea del feed de NEREO generada por la tarea de vigilancia.",
- "generado": "2026-12-31T18:52:48Z",
+ "generado": "2027-01-01T03:52:56Z",
  "zonas": [
   {
    "n": "Chile central y sur",
@@ -11,6 +11,74 @@
  ],
  "alertas": [],
  "items": [
+  {
+   "id": "video-muestra-objeto-misterioso-entrando-al-crater-20270101",
+   "titulo": "Video muestra objeto misterioso entrando al cráter del volcán de Fuego",
+   "resumen": "Un video reportado por Azteca Puebla muestra un objeto misterioso entrando al cráter del volcán de Fuego. El evento fue captado durante una erupción volcánica. Aún no se ha establecido la naturaleza del objeto ni se ha proporcionado una explicación oficial.",
+   "lugar": "Volcán de Fuego",
+   "fechaEvento": "",
+   "fechaPub": "2027-01-01T02:51:18Z",
+   "creado": "2027-01-01T03:52:56Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "Azteca Puebla",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORGo3SkM3UDhQY01wSVdxTnVkSDVWRGU5TWpENTVwV2IxeDR2dVdMTTBXVVZ2WERWbV9lRlg2eEppTTRMc3NuZ0x1RGs5NDNUMGRhZFN6UDVDVUNldGZhMkFFbDVBYVNVaUxEODRIT3RWZF9EUm1xRG4tU0hxSm91Nmhqb2dXTS03NDdDSjdhcml4STNTMnJVUTJlM3Zhdw?oc=5",
+   "enlaces": [
+    [
+     "VIDEO: Misterioso objeto es captado entrando al cráter del volcán de Fuego en plena erupción (Azteca Puebla)",
+     "https://news.google.com/rss/articles/CBMingFBVV95cUxORGo3SkM3UDhQY01wSVdxTnVkSDVWRGU5TWpENTVwV2IxeDR2dVdMTTBXVVZ2WERWbV9lRlg2eEppTTRMc3NuZ0x1RGs5NDNUMGRhZFN6UDVDVUNldGZhMkFFbDVBYVNVaUxEODRIT3RWZF9EUm1xRG4tU0hxSm91Nmhqb2dXTS03NDdDSjdhcml4STNTMnJVUTJlM3Zhdw?oc=5"
+    ]
+   ],
+   "lat": 14.4741,
+   "lon": -90.8807,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de objeto no identificado en el cielo",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "objetos-que-disparan-luz-son-filmados-sobre-vietna-20261231",
+   "titulo": "Objetos que disparan luz son filmados sobre Vietnam",
+   "resumen": "Se reporta la filmación de objetos imposibles que disparan luz sobre Vietnam. La información fue difundida por TV Azteca Guerrero. No se especifica la fecha del evento ni se ha establecido una explicación sobre estos avistamientos.",
+   "lugar": "Vietnam",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-31T21:29:00Z",
+   "creado": "2027-01-01T03:52:56Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "TV Azteca Guerrero",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWU5sQUV5bFh3SWtuMGF6WnAwUlpHc3ZHQk05X2x1TXJQNDNTZDFTMHlWZmIya1JFbnY0aXB1bVBJREhFckp3MV90T1ZILUFfRk1pTlpsZFJKTEtqRUJudm4zUFhFbG9zOVV3Z0JSVEtyWVZrZ1dwV3lwQmN5dW93QWFjZkxNdFBtSDRfOHE0VVdHNDNYTTlzTVlweDAxNl9jeGttcXRUaEVTZUhfTVdWNUpCbFh5N3ltSFFWVmpuM1RoMXVLWWxTZVFB?oc=5",
+   "enlaces": [
+    [
+     "¡PÁNICO POR OVNIS! Filman desde la cabina objetos imposibles que disparan luz sobre Vietnam (TV Azteca Guerrero)",
+     "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWU5sQUV5bFh3SWtuMGF6WnAwUlpHc3ZHQk05X2x1TXJQNDNTZDFTMHlWZmIya1JFbnY0aXB1bVBJREhFckp3MV90T1ZILUFfRk1pTlpsZFJKTEtqRUJudm4zUFhFbG9zOVV3Z0JSVEtyWVZrZ1dwV3lwQmN5dW93QWFjZkxNdFBtSDRfOHE0VVdHNDNYTTlzTVlweDAxNl9jeGttcXRUaEVTZUhfTVdWNUpCbFh5N3ltSFFWVmpuM1RoMXVLWWxTZVFB?oc=5"
+    ]
+   ],
+   "lat": 15.9267,
+   "lon": 107.9651,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "avistamiento de luces u objetos no identificados en el cielo o en el mar",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
   {
    "id": "misteriosas-luces-en-el-cielo-de-toluca-durante-an-20261231",
    "titulo": "Misteriosas luces en el cielo de Toluca durante Año Viejo",
@@ -43,6 +111,106 @@
    "motivo": "Avistamiento de luces u objetos no identificados en el cielo",
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "congresista-republicano-de-missouri-nombra-a-aseso-20261231",
+   "titulo": "Congresista republicano de Missouri nombra a asesor sobre fenómenos anómalos no identificados (UAP)",
+   "resumen": "El representante Eric Burlison de Missouri ha nombrado a Jake Barber, veterano de la Fuerza Aérea, como su asesor senior sobre fenómenos anómalos no identificados (UAP). Barber ha llamado a preservar registros gubernamentales relacionados con dos materiales supuestamente inusuales: Material Uno, con componentes biológicos, y Material Dos, capaz de hacer levitar objetos. Aunque el nombramiento busca asistir en investigaciones, Barber no ha proporcionado evidencia científica verificada de que estos materiales existan o tengan las propiedades descritas.",
+   "lugar": "Missouri, Washington",
+   "fechaEvento": "2026-11-18",
+   "fechaPub": "2026-12-31T14:00:00Z",
+   "creado": "2027-01-01T03:52:56Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": true,
+   "fuente": "Yahoo",
+   "url": "https://www.yahoo.com/news/politics/articles/gop-congressman-just-hired-ufo-220054550.html",
+   "enlaces": [
+    [
+     "A GOP congressman just hired a UFO adviser (Yahoo)",
+     "https://www.yahoo.com/news/politics/articles/gop-congressman-just-hired-ufo-220054550.html"
+    ]
+   ],
+   "lat": 37.956,
+   "lon": -90.8791,
+   "descarte": [],
+   "descarteRevisado": true,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Publicación de material oficial sobre UAP/ovnis (en el contexto de una acción política)",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "aprobado": "automático"
+  },
+  {
+   "id": "fbi-busca-a-tres-hombres-que-volaron-dron-en-espac-20261231",
+   "titulo": "FBI busca a tres hombres que volaron dron en espacio aéreo restringido cerca de Reagan National",
+   "resumen": "El FBI está buscando a tres hombres que supuestamente volaron un dron en espacio aéreo restringido cerca del Aeropuerto Reagan National. El incidente ocurrió en la Marina de Navegación de Washington en Daingerfield Island, Alexandria, Virginia, alrededor del 29 de octubre. La agencia investigadora busca información pública sobre los individuos, aunque no se han anunciado arrestos ni nombres.",
+   "lugar": "Alexandria, Virginia, Estados Unidos",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-31T13:15:00Z",
+   "creado": "2027-01-01T03:52:56Z",
+   "clase": "oficial",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "Hoodline",
+   "url": "https://hoodline.com/2026/12/fbi-hunts-three-men-who-flew-drone-over-restricted-airspace-near-reagan-national/",
+   "enlaces": [
+    [
+     "FBI Hunts Three Men Who Flew Drone Over Restricted Airspace Near Reagan National (Hoodline)",
+     "https://hoodline.com/2026/12/fbi-hunts-three-men-who-flew-drone-over-restricted-airspace-near-reagan-national/"
+    ]
+   ],
+   "lat": 38.8051,
+   "lon": -77.047,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "incursión de drones no identificados",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "dron-cubano-citado-como-amenaza-por-trump-se-aseme-20261231",
+   "titulo": "Dron cubano citado como amenaza por Trump se asemeja a modelo de investigación agrícola",
+   "resumen": "NBC News reporta que un dron cubano, citado por la administración Trump como amenaza, se asemeja a un modelo utilizado para investigación agrícola. La información proviene de fotografías históricas, registros comerciales y declaraciones de la empresa cubana AlaSoluciones. Aún falta establecer la naturaleza exacta del dron y su uso.",
+   "lugar": "Cuba",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-31T10:42:00Z",
+   "creado": "2027-01-01T03:52:56Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "NBC News",
+   "url": "https://www.nbcnews.com/tech/security/cuba-drones-photos-trade-data-show-commercial-roots-aircraft-cited-us-rcna616996",
+   "enlaces": [
+    [
+     "Cuban drone Trump cited as threat resembles model used for agricultural research (NBC News)",
+     "https://www.nbcnews.com/tech/security/cuba-drones-photos-trade-data-show-commercial-roots-aircraft-cited-us-rcna616996"
+    ]
+   ],
+   "lat": 23.0131,
+   "lon": -80.8329,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Incursión de drones no identificados",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "aprobado": "automático"
   },
   {
@@ -369,6 +537,74 @@
    "aprobado": "automático"
   },
   {
+   "id": "objeto-brillante-con-forma-de-serpiente-filmado-so-20261229",
+   "titulo": "Objeto brillante con forma de serpiente filmado sobre Scottsdale, Arizona",
+   "resumen": "Se reportó el avistamiento de un objeto brillante con forma de serpiente capturado en cámara. El fenómeno ocurrió sobre el cielo desértico de Scottsdale, Arizona, el 28 de marzo de 2024. El clip se presenta como material original sin ediciones. No se ha establecido la naturaleza del objeto.",
+   "lugar": "Scottsdale, Arizona",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-29T21:11:36Z",
+   "creado": "2027-01-01T03:52:56Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxNM3NOTzJWQ0ZEdEVEZV9iY3UwQW8xYk81ZHU5bkEyVzhZeVAtQWJobWd2ZmxGelByVTYwOWpuN2pULWN0QllfUGVrTDRBTlZaMkZOWk5TdEhXOVpacWZYOGRNbnFxNzFQVGR6V1BTR3BXVVhHRVpFNGFaNzd0M0FwUVhJdTNUdmVpM3BmZDZmaHV3QzBIOHZCOUJRaEZ6RERUM3M1QS1ibC1SYkltaHZXSlNSU1JBdV8za1BrUGZMa3ZIcmQwTWlpQmZZeXhsdVVRVVh3d0duN3hyMTRiRHJjUV81Tm5ySlBVODZoRjg3ZENtX1lpZEFKMEtiaFFQdmtIX000QUFIdjM4bjgtcmVwYjVhelBoejA5VDVGamtZVlZTREJfRjFGUHBnZHJJWVN1X2NIcmI4UW5iYXp0LXBzUnUtMlJqVld1dzhJY3MzTjNvVWhaampZTlRPYUd0SnJOTENOVnJiMVhXLUVYNF91VUZLVzM4ZGVCbUVPQWY0MER6TDNQa2tETnFYNzh6cUtKUHlvbw?oc=5",
+   "enlaces": [
+    [
+     "Snake UFO sighting filmed in Scottsdale, Arizona A bright, snake-like object caught on camera over the desert sky on March 28, 2024. This clip is straight from the original footage, no edits or cuts. Would you have filmed it ... (NewsBreak: Local News & Alerts)",
+     "https://news.google.com/rss/articles/CBMilANBVV95cUxNM3NOTzJWQ0ZEdEVEZV9iY3UwQW8xYk81ZHU5bkEyVzhZeVAtQWJobWd2ZmxGelByVTYwOWpuN2pULWN0QllfUGVrTDRBTlZaMkZOWk5TdEhXOVpacWZYOGRNbnFxNzFQVGR6V1BTR3BXVVhHRVpFNGFaNzd0M0FwUVhJdTNUdmVpM3BmZDZmaHV3QzBIOHZCOUJRaEZ6RERUM3M1QS1ibC1SYkltaHZXSlNSU1JBdV8za1BrUGZMa3ZIcmQwTWlpQmZZeXhsdVVRVVh3d0duN3hyMTRiRHJjUV81Tm5ySlBVODZoRjg3ZENtX1lpZEFKMEtiaFFQdmtIX000QUFIdjM4bjgtcmVwYjVhelBoejA5VDVGamtZVlZTREJfRjFGUHBnZHJJWVN1X2NIcmI4UW5iYXp0LXBzUnUtMlJqVld1dzhJY3MzTjNvVWhaampZTlRPYUd0SnJOTENOVnJiMVhXLUVYNF91VUZLVzM4ZGVCbUVPQWY0MER6TDNQa2tETnFYNzh6cUtKUHlvbw?oc=5"
+    ]
+   ],
+   "lat": 33.5967,
+   "lon": -111.891,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de objeto no identificado en el cielo",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "piloto-de-la-marina-comparte-experiencia-al-filmar-20261229",
+   "titulo": "Piloto de la Marina comparte experiencia al filmar objeto no identificado cerca de San Diego",
+   "resumen": "Un piloto de la Marina compartió su experiencia al filmar un objeto no identificado (UFO) cerca de San Diego. El piloto discutió el material grabado y las características misteriosas del objeto. La nota no especifica la fecha del evento ni proporciona una explicación oficial sobre el fenómeno.",
+   "lugar": "cerca de San Diego",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-29T20:50:35Z",
+   "creado": "2027-01-01T03:52:56Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNd3EtbDR4MWJJX0xiSzRrQ3dTaFRjLUJPV0ZhN09ZaGtTeHVLNkE4MVBUUExJUDZ3WmZUMWFRQXloUlZzSmxJb0stTXY3MkhkZ29RN1EzdHhycDNYU3haekFTZmxaSjZqMFpHbnFKaENZUzN2T2xrRFZzYlVIUm9WenJDM1pUc2dfbm0tUHVwSkFSbnJ2S3AwR3VPYl9qTzNRODRwU1BCT1hyeEhrT0ZBeWpqT1hCbUs0NHdwZHdTZk5JZTVJTlh5STBRb05fZkFaX0U3cGktdjM1WURJdDZqZWdyd01DY0o2NFUzcFZob3hhMy1KNE5aMzVJYU11Q2FrcTRYX3A3VjVZd1gzdEhpZnd6dTJLX3A0bmdvYzgzZjJVb3J0Q1FHNzk1TUxSYzVLMVh1VGxzUy1qc2txb2RBMGNjVmR5WnI0aUhIeEdzRHJkY0NaZVFTTzhLT2U0emNrcEhzdUppM1RFWlRzeGZCRG8wREpYREJoYTJaWHFka01TS1hIMmV0bGhVQXREejVQ?oc=5",
+   "enlaces": [
+    [
+     "A Navy pilot shares his experience filming a UFO near San Diego. He discusses the footage, government silence, and the object's mysterious features. What are your thoughts on UFO sightings? #UFO #UAP #NavyPilot #Aviation #Alien... (NewsBreak: Local News & Alerts)",
+     "https://news.google.com/rss/articles/CBMikANBVV95cUxNd3EtbDR4MWJJX0xiSzRrQ3dTaFRjLUJPV0ZhN09ZaGtTeHVLNkE4MVBUUExJUDZ3WmZUMWFRQXloUlZzSmxJb0stTXY3MkhkZ29RN1EzdHhycDNYU3haekFTZmxaSjZqMFpHbnFKaENZUzN2T2xrRFZzYlVIUm9WenJDM1pUc2dfbm0tUHVwSkFSbnJ2S3AwR3VPYl9qTzNRODRwU1BCT1hyeEhrT0ZBeWpqT1hCbUs0NHdwZHdTZk5JZTVJTlh5STBRb05fZkFaX0U3cGktdjM1WURJdDZqZWdyd01DY0o2NFUzcFZob3hhMy1KNE5aMzVJYU11Q2FrcTRYX3A3VjVZd1gzdEhpZnd6dTJLX3A0bmdvYzgzZjJVb3J0Q1FHNzk1TUxSYzVLMVh1VGxzUy1qc2txb2RBMGNjVmR5WnI0aUhIeEdzRHJkY0NaZVFTTzhLT2U0emNrcEhzdUppM1RFWlRzeGZCRG8wREpYREJoYTJaWHFka01TS1hIMmV0bGhVQXREejVQ?oc=5"
+    ]
+   ],
+   "lat": 32.7729,
+   "lon": -117.0725,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de luces u objetos no identificados en el cielo",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
    "id": "pilotos-de-air-france-observan-objeto-de-300-m-de-20261229",
    "titulo": "Pilotos de Air France observan objeto de 300 m de diámetro sobre Coulommiers en 1994",
    "resumen": "El 28 de enero de 1994, la tripulación de un vuelo de Air France sobre Coulommiers observó un objeto de 300 metros de diámetro. El objeto, descrito como de geometría variable, fue detectado por radares militares y por el Centro de Operaciones de Defensa Aérea (CODA). Investigadores de GEIPAN (CNES) estudiaron el evento, que fue registrado como el único caso oficial de UAP en Francia.",
@@ -400,6 +636,39 @@
    "motivo": "Publicación de material oficial sobre UAP/ovnis",
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "avistamientos-de-drones-misteriosos-en-la-costa-es-20261229",
+   "titulo": "Avistamientos de drones misteriosos en la Costa Este, incluyendo Virginia",
+   "resumen": "Se han reportado avistamientos recientes de drones misteriosos sobre la Costa Este, incluyendo Nueva Jersey y Virginia. Estos incidentes han generado especulación y han provocado investigaciones por parte de múltiples agencias. Aún no se ha establecido la naturaleza de estos objetos.",
+   "lugar": "Virginia, Nueva Jersey, Costa Este",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-29T16:00:00Z",
+   "creado": "2027-01-01T03:52:56Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "Richmond Times-Dispatch",
+   "url": "https://richmond.com/news/local/article_00e135b0-bb09-11ef-afeb-33d1f88560cc.html",
+   "enlaces": [
+    [
+     "Mystery drone sightings keep happening, including in Virginia. Here's what we know (and don't know) (Richmond Times-Dispatch)",
+     "https://richmond.com/news/local/article_00e135b0-bb09-11ef-afeb-33d1f88560cc.html"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "incursiones de drones no identificados",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "aprobado": "automático"
   },
   {
@@ -2154,310 +2423,6 @@
    "resumen": "El portal especializado Dronewatch Europe publicó el 18 de diciembre de 2026 el contenido de un documento del Ministerio de Defensa del Reino Unido, parcialmente censurado y obtenido mediante una solicitud de acceso a la información, sobre la respuesta militar a los avistamientos de drones que interrumpieron el tráfico aéreo en el aeropuerto de Jersey las noches del 30 y el 31 de octubre de 2026. El documento es una petición de asistencia militar a las autoridades civiles (Military Aid to the Civil Authorities, MACA) para que un avión de transporte A400M de la Real Fuerza Aérea llevara a la isla a agentes de policía del Ministerio del Interior británico junto con equipos de contramedidas antidrones (C-UAS); según el texto, la solicitud se cursó porque no quedaban vuelos programados ese día y para evitar un retraso de veinticuatro horas, y las autoridades consideraron que existía un riesgo creíble para la vida. El dato que corrige la versión que circulaba es cuál fue el apoyo prestado: se había dado por hecho que la RAF había desplegado en Jersey su sistema antidrones ORCUS, como en episodios anteriores en Europa, y el documento muestra que lo aportado fue transporte aéreo para la policía y su equipo, sin que se precise de qué equipo se trataba —una cuenta en X especuló con inhibidores, algo que el documento no confirma— ni cuánto costó la operación. Conviene anotar con precisión lo que no quedó establecido, que es lo esencial del caso. No hay registro audiovisual ni instrumental: Dronewatch señala que no se ha publicado ninguna prueba concluyente de la presencia de drones, ni fotografías, ni videos, ni datos de sensores, y la única ilustración de la nota es genérica. Las autoridades de Jersey se negaron a dar al propio portal más información sobre los incidentes y sobre la respuesta antidrones, alegando consideraciones de seguridad nacional, y la nota no recoge declaraciones públicas de la policía ni del gobierno insular. Tampoco se publican las horas de los cierres, el número total de vuelos desviados, retrasados o cancelados, el número de aparatos avistados, ni identificación alguna de operadores. El documento lo obtuvo y difundió en X el analista de drones Ian Hudson. Las coordenadas corresponden al aeropuerto de Jersey de manera aproximada, porque la fuente nombra el aeropuerto y no un punto de los avistamientos.",
    "titulo": "Un documento del Ministerio de Defensa británico revela que la RAF trasladó a Jersey policías y equipos antidrones durante los cierres del aeropuerto en octubre",
    "url": "https://www.dronewatch.eu/jersey-drone-scare-prompted-urgent-military-airlift-foia-document-reveals/"
-  },
-  {
-   "id": "mx-xoxtla-luces-20261127",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-18T13:10:00Z",
-   "descarte": [],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "Al menos quince esferas luminosas filmadas a plena luz del día junto al aeropuerto de Toluca (entrada previa del feed, otro caso mexicano reciente)",
-     "https://tocana.jp/2026/12/post_302725_entry.html"
-    ],
-    [
-     "Las luces misteriosas sobre Nishinomiya resultaron ser los focos de un circo (entrada previa del feed, caso en que luces girando en el cielo se explicaron por reflectores de espectáculo)",
-     "https://nishi2.jp/350434/"
-    ],
-    [
-     "Calendario de lluvias de meteoros 2026/2027 de la American Meteor Society, consultado para el descarte",
-     "https://amsmeteors.org/calendar/"
-    ]
-   ],
-   "estado": "sin verificar; el propio medio señala que no hay información técnica que determine el origen y no cita a ninguna autoridad ni especialista; las únicas lecturas son la de Jaime Maussan, que habla de patrones repetitivos de luces, y las de usuarios en redes, que proponen reflectores, láseres sobre nubes bajas o aeronaves",
-   "fechaEvento": "2026-11-27",
-   "fechaPub": "2026-12-17T23:04:00Z",
-   "fuente": "Periódico Realidades (firma «Arcelia»), México · video de un vecino no identificado · interpretación del divulgador Jaime Maussan",
-   "lat": 19.1667,
-   "lon": -98.3167,
-   "lugar": "San Miguel Xoxtla, Puebla, México (punto no precisado por la fuente)",
-   "por": "tarea",
-   "rareza": null,
-   "resumen": "El Periódico Realidades publicó el 17 de diciembre de 2026 a las 23:04 UTC, en una nota firmada «Arcelia», el video que un habitante de la comunidad de San Miguel Xoxtla, en Puebla, grabó con su teléfono desde la azotea de su casa la noche del 27 de noviembre. En las imágenes se ven varias luces parpadeantes que recorren el cielo aparentemente a gran velocidad siguiendo trayectorias circulares; el testigo, al que el medio no identifica, se escucha decir «ahí se ven bien clarito las luces que giran en círculos, estoy en la azotea de la casa». El caso es débil en verificación: el propio medio señala que no se ha presentado información técnica que determine el origen de las luces, no cita a ninguna autoridad aeronáutica, militar ni a ningún especialista independiente, y no da la hora del avistamiento, la duración del video ni el número de luces. Las lecturas disponibles son dos y ninguna está respaldada: el divulgador Jaime Maussan lo relacionó con los llamados «racing tracks», patrones de luces que describen recorridos repetitivos, y los usuarios en redes propusieron reflectores de espectáculos, láseres proyectados sobre nubes bajas o aeronaves en maniobras nocturnas. Sobre el descarte: revisado el calendario de lluvias de meteoros 2026/2027 de la American Meteor Society, el 27 de noviembre de 2026 no figura ninguna lluvia activa —las Gemínidas empiezan el 4 de diciembre y las Úrsidas el 17—, de modo que no hay coincidencia de calendario que anotar; en todo caso, luces que giran en círculos durante un rato no corresponden al perfil de un meteoro. Las coordenadas corresponden a San Miguel Xoxtla de manera aproximada, porque la fuente solo nombra la comunidad.",
-   "titulo": "Un vecino de San Miguel Xoxtla, en Puebla, filma luces que giran en círculos y el video se difunde tres semanas después",
-   "url": "https://periodicorealidades.com/index.php/2026/12/17/ovnis-en-puebla-captan-misteriosas-luces-que-giran-en-circulos-sobre-san-miguel-xoxtla/"
-  },
-  {
-   "id": "cl-puerto-montt-tornado-20261217",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-18T07:00:00Z",
-   "descarte": [],
-   "descarteRevisado": false,
-   "enlaces": [
-    [
-     "VIDEOS: Reportan eventual tornado en Puerto Montt (24 Horas, 17 dic): la hora de las 14:20, el sector Mirasol junto a la Ruta 5 Sur y los videos de RedMeteo y de la Red Geocientífica de Chile",
-     "https://24horas.cl/regiones/zona-sur/los-lagos/videos-reportan-eventual-tornado-en-puerto-montt"
-    ],
-    [
-     "Tres lesionados y 81 viviendas afectadas: Senapred actualiza balance tras tornado en Puerto Montt (PAUTA, 17 dic)",
-     "https://www.pauta.cl/actualidad/2026/12/17/tres-lesionados-y-81-viviendas-afectadas-senapred-actualiza-balance-tras-tornado-en-puerto-montt.html"
-    ],
-    [
-     "Tornado deja al menos 37 viviendas con daños y a una persona lesionada en Puerto Montt (Biobío Chile, 17 dic; no consultado en esta ejecución)",
-     "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/17/reportan-presunto-tornado-en-puerto-montt-al-menos-tres-casas-resultaron-afectadas.shtml"
-    ],
-    [
-     "Senapred declara Alerta Roja para la comuna de Puerto Montt por tornado (VLN Radio, 17 dic; no consultado en esta ejecución)",
-     "https://www.vlnradio.cl/noticias/nacional/region-de-los-lagos/2026/12/17/senapred-declara-alerta-roja-para-la-comuna-de-puerto-montt-por-tornado/"
-    ],
-    [
-     "Una tromba marina frente a Lárnaca, en Chipre, queda grabada en video en plena tormenta (entrada previa del feed, otro fenómeno de rotación filmado)",
-     "https://www.politis.com.cy/politis-news/koinonia/1076319/katarraktwdeis-vrokhes-stin-eparkhia-ammokhwstoy-dromoi-metatrapikan-se-potamia-i-pirosvestiki-antapokrinetai-se-plimmyres-ydrostrovilos-sti-thalassa-tis-larnakas-vinteo"
-    ]
-   ],
-   "estado": "confirmado de forma preliminar como tornado EF-0 por la Dirección Meteorológica de Chile, con vientos de 105 a 137 km/h; Senapred declaró alerta roja para la comuna de Puerto Montt",
-   "fechaEvento": "2026-12-17",
-   "fechaPub": "2026-12-17T19:59:00Z",
-   "fuente": "El Contraste (Chile), con la clasificación preliminar de la Dirección Meteorológica de Chile · 24 Horas, con el video de Guillermo Santana (RedMeteo) y material de la Red Geocientífica de Chile · PAUTA y Radio Agricultura, con el balance actualizado del Senapred · Canal ViaX",
-   "lat": -41.4717,
-   "lon": -72.9369,
-   "lugar": "Sectores Mirasol y Puerta Sur, Puerto Montt, región de Los Lagos, Chile",
-   "por": "tarea",
-   "rareza": "natural",
-   "resumen": "Un tornado tocó tierra en Puerto Montt, en la región de Los Lagos, la tarde del jueves 17 de diciembre de 2026, y quedó registrado en video desde varios puntos de la ciudad. El canal 24 Horas publicó ese mismo día que el fenómeno se produjo hacia las 14:20 hora local en el sector Mirasol, junto a la Ruta 5 Sur, y recogió la grabación de Guillermo Santana, integrante de RedMeteo, difundida por la cuenta Red MeteoAficionada, además de material de la Red Geocientífica de Chile y el testimonio de una vecina que dijo que el tornado pasó a unos cien metros de su casa. La identificación institucional llegó horas después y es el punto fuerte del caso: según El Contraste, publicado a las 19:59 UTC, la Dirección Meteorológica de Chile clasificó el episodio de forma preliminar como un tornado EF-0 en la escala de Fuji mejorada, con vientos de entre 105 y 137 kilómetros por hora, y situó la hora en torno a las 14:00 del jueves en los sectores Puerta Sur y Mirasol. El balance de daños creció a lo largo de la tarde: El Contraste y Canal ViaX citaban al Senapred con al menos 37 viviendas afectadas —26 en Puerta Sur y 11 en Mirasol— y una persona lesionada, mientras que la actualización publicada por PAUTA y Radio Agricultura eleva la cifra a 81 viviendas afectadas, dos de ellas completamente destruidas, con cinco de daño mayor y 48 de daño menor en Mirasol y dos de daño mayor y 24 menor en Puerta Sur, y tres personas lesionadas atendidas en el lugar por el SAMU. Senapred declaró alerta roja para la comuna. Las cifras de clientes sin electricidad también difieren entre coberturas, entre unos 250 según el último balance y unos 5.000 a 7.500 hogares por un corte preventivo según las primeras notas, de modo que conviene tomarlas como provisionales. Conviene anotar los límites de lo publicado: la clasificación EF-0 es preliminar y la propia nota de 24 Horas advertía por la tarde que las autoridades aún no confirmaban las características ni la extensión del fenómeno; no se publica una trayectoria, una duración ni un ancho de la tromba, y ninguna de las coberturas consultadas nombra al meteorólogo de la DMC que firma la evaluación. Las coordenadas anotadas corresponden al centro de Puerto Montt y son aproximadas: las fuentes nombran dos sectores de la ciudad y no un punto. Por tratarse de un fenómeno meteorológico identificado por el servicio meteorológico nacional, y no de una luz sin identificar, no se cruzó con los calendarios de lanzamientos, reentradas ni lluvias de meteoros.",
-   "titulo": "La Dirección Meteorológica de Chile confirma un tornado EF-0 en Puerto Montt, filmado por vecinos y por la red de aficionados RedMeteo",
-   "url": "https://elcontraste.cl/nacional/2026/12/17/confirman-tornado-en-puerto-montt-con-vientos-de-hasta-137-km-h-y-decenas-de-viviendas-afectadas/"
-  },
-  {
-   "id": "mar-jones-beach-ballena-20261217",
-   "agua": true,
-   "clase": "prensa",
-   "creado": "2026-12-18T18:50:00Z",
-   "descarte": [],
-   "descarteRevisado": false,
-   "enlaces": [
-    [
-     "Biologists probe death of 20-foot humpback whale found at Jones Beach (1010 WINS, vía Audacy): cobertura en video del mismo caso, no consultada en esta ejecución, que da una medida distinta de la del artículo revisado",
-     "https://audacy.com/1010wins/video/biologists-probe-death-of-20-foot-humpback-whale-found-at-jones-beach-xc5yppm"
-    ],
-    [
-     "Veintidós calderones varan en las playas de Cape Cod y solo seis sobreviven al rescate del IFAW (entrada previa del feed, otro caso de mamíferos marinos en la misma costa atlántica)",
-     "https://vineyardgazette.com/nature-science/2026/12/16/cape-cod-experiences-mass-pilot-whale-stranding/"
-    ],
-    [
-     "Cámaras pegadas a diez ballenas jorobadas filman por dentro su migración por la costa este de Australia (entrada previa del feed, la misma especie y la cuestión de los enredos en artes de pesca)",
-     "https://www.discoverwildlife.com/animal-facts/marine-animals/humpack-whale-migration-camera-australia"
-    ]
-   ],
-   "estado": "especie identificada por AMSEAS como ballena jorobada, una hembra de unos 8,2 metros; la causa de la muerte sigue sin determinarse y la organización anunció que publicará los resultados de la necropsia cuando estén disponibles",
-   "fechaEvento": "2026-12-15",
-   "fechaPub": "2026-12-17T19:29:00Z",
-   "fuente": "Fox Weather, difundido por Yahoo News · equipo de rescate marino AMSEAS, que practica la necropsia junto con la Oficina Estatal de Parques de Nueva York, NOAA Fisheries Nueva Inglaterra/Atlántico medio y el Departamento de Conservación Ambiental del estado",
-   "lat": 40.5962,
-   "lon": -73.5126,
-   "lugar": "Jones Beach, Long Island, estado de Nueva York, Estados Unidos",
-   "por": "tarea",
-   "rareza": "mar",
-   "resumen": "Una ballena jorobada apareció muerta en la rompiente de Jones Beach, en la costa sur de Long Island, estado de Nueva York. Lo publicó Fox Weather, en una nota difundida por Yahoo News el jueves 17 de diciembre de 2026 a las 19:29 UTC: la organización de rescate marino AMSEAS fue avisada del hallazgo el martes por la tarde y encontró al animal en la orilla; según la actualización del miércoles se trata de una hembra de 27 pies, unos 8,2 metros. La necropsia la realiza AMSEAS junto con la Oficina Estatal de Parques, Recreación y Preservación Histórica de Nueva York, la oficina de pesca de la NOAA para Nueva Inglaterra y el Atlántico medio y el Departamento de Conservación Ambiental del estado, y la organización anunció que publicará los resultados cuando estén disponibles. El dato central es que la causa de la muerte sigue sin determinarse: ninguna de las instituciones citadas adelanta una hipótesis, y la nota no menciona heridas, enredos en artes de pesca ni colisión con embarcaciones. Conviene anotar los límites de la cobertura. El registro es fotográfico y no hay video: la imagen del operativo lleva el pie «AMSEAS responding to the stranded humpback whale», sin crédito de autor, y las otras dos fotografías son de archivo, una de una ballena saltando ante el perfil de Nueva York y otra de Jones Beach de 2019. La propia nota llama a la organización «Atlantic Marine Conservancy Society», un nombre que no coincide con el de AMSEAS, y no cita a ningún biólogo ni portavoz por su nombre. La fecha del hallazgo tampoco se publica como tal: la fuente dice solo «el martes», que respecto de su publicación del jueves 17 corresponde al 15 de diciembre, y así se registra aquí. Las coordenadas corresponden a Jones Beach de manera aproximada, porque la fuente nombra la playa y no un punto. Por tratarse de un caso de fauna marina, no se cruzó con calendarios de lanzamientos, reentradas ni lluvias de meteoros.",
-   "titulo": "Una ballena jorobada hembra de más de ocho metros aparece muerta en Jones Beach, en Long Island, y le practican la necropsia",
-   "url": "https://www.yahoo.com/news/science/articles/see-dead-humpback-whale-washes-192958391.html"
-  },
-  {
-   "id": "bd-meherpur-dron-20261217",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-18T18:50:00Z",
-   "descarte": [
-    {
-     "detalle": "La naturaleza del objeto no está en discusión en la fuente: la propia Guardia Fronteriza de Bangladesh lo describe como un dron detectado por su personal de guardia al entrar desde el lado indio, y la respuesta fue un disparo para intentar derribarlo. Lo que quedó sin establecer es el tipo del aparato, su operador y su origen; no se recuperó nada y no hay respuesta de la BSF india.",
-     "fuente": "https://www.tbsnews.net/bangladesh/bgb-fires-drone-spotted-entering-bangladeshi-airspace-indian-territory-1636336",
-     "tipo": "dron"
-    },
-    {
-     "detalle": "Revisado el pronóstico de actividad de meteoros del 12 al 18 de diciembre de 2026 de la American Meteor Society: el 17 de diciembre seguían activas las Gemínidas (1 al 24 de diciembre, máximo el 14), las Úrsidas (13 al 24, máximo el 22, menos de una por hora), las Monocerótidas, las sigma y eta Hídridas, las Comae Berenícidas, las chi Virgínidas de diciembre y las alfa Boótidas de diciembre. La coincidencia de calendario es real, pero un aparato detectado a baja altura por centinelas fronterizos, que cruza la frontera y regresa, no corresponde al perfil de un meteoro y ninguna fuente lo atribuye a una lluvia.",
-     "fuente": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/",
-     "tipo": "meteoros"
-    },
-    {
-     "detalle": "Revisado el calendario de lanzamientos para la ventana del 14 al 19 de diciembre de 2026: figuran lanzamientos desde Vandenberg, Wenchang, Mahia, Haiyang, Wallops y Taiyuan, y ningún lanzamiento Starlink en el periodo —los siguientes son el 20 de diciembre—, de modo que se descarta un tren de satélites recién lanzado. La página no recoge avisos de reentrada en esas fechas. En todo caso, la propia BGB describe un dron y no un fenómeno de origen espacial.",
-     "fuente": "https://orbitalradar.com/launch-schedule",
-     "tipo": "lanzamiento"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "BGB fires at drone spotted entering Bangladeshi airspace from Indian territory (The Business Standard, 18 dic 00:45 hora de Bangladesh): la cobertura consultada, con el hito 136/4, el disparo del nayek Mamunur Rashid y el anuncio de la carta de protesta a la BSF",
-     "https://www.tbsnews.net/bangladesh/bgb-fires-drone-spotted-entering-bangladeshi-airspace-indian-territory-1636336"
-    ],
-    [
-     "Un dron no identificado viola el espacio aéreo de Letonia y la OTAN responde con cazas y un dron interceptor (entrada previa del feed, caso comparable de incursión fronteriza sin aparato recuperado)",
-     "https://kfgo.com/2026/11/26/drone-briefly-violates-latvian-airspace-latvian-armed-forces-say/"
-    ],
-    [
-     "Estados Unidos dice haber repelido unos seis drones sobre la base aérea de Lakenheath, en Inglaterra, sin recuperar ninguno (entrada previa del feed)",
-     "https://dronexl.co/2026/11/28/lakenheath-six-drones-repelled-not-recovered-ft/"
-    ],
-    [
-     "Meteor Activity Outlook for December 12-18, 2026 (American Meteor Society), consultado para el descarte",
-     "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/"
-    ],
-    [
-     "Calendario de lanzamientos consultado para el descarte, con los lanzamientos del 14 al 19 de diciembre de 2026",
-     "https://orbitalradar.com/launch-schedule"
-    ]
-   ],
-   "estado": "sin identificar; la BGB lo describe como un dron llegado desde territorio indio, pero no se estableció su tipo, su tamaño ni su operador, no se recuperó ningún aparato ni resto, no consta que el disparo lo alcanzara y no hay pronunciamiento de la Fuerza de Seguridad Fronteriza de India; tampoco se publicó imagen ni video del objeto",
-   "fechaEvento": "2026-12-17",
-   "fechaPub": "2026-12-17T18:45:00Z",
-   "fuente": "The Business Standard (Bangladesh), con declaraciones del teniente coronel Rashed Kamal Rony, comandante del 47.º Batallón de la Guardia Fronteriza de Bangladesh (BGB) en Kushtia, y de fuentes de la propia BGB",
-   "lat": 23.78,
-   "lon": 88.78,
-   "lugar": "Frontera de Gangni, distrito de Meherpur, Bangladesh (hito subsidiario 136/4 del sector de Rangmahal, en la frontera con India)",
-   "por": "tarea",
-   "resumen": "Un dron no identificado cruzó la frontera hacia el espacio aéreo de Bangladesh desde el lado indio la tarde del 17 de diciembre de 2026, hacia las 19:45 hora local, cerca del hito fronterizo subsidiario 136/4 del sector de Rangmahal, y un soldado de la Guardia Fronteriza de Bangladesh (BGB) disparó un tiro para intentar derribarlo; el aparato regresó hacia India y desapareció. Lo publicó el diario The Business Standard el 18 de diciembre a las 00:45 hora de Bangladesh (18:45 UTC del 17), con una última modificación a las 02:07 de esa madrugada. Las declaraciones son de mandos nombrados, lo que es el punto fuerte del caso: el teniente coronel Rashed Kamal Rony, comandante del 47.º Batallón de la BGB con sede en Kushtia, afirmó que el dron fue visto entrar desde el lado indio y anunció que se enviará una carta de protesta a la Fuerza de Seguridad Fronteriza (BSF) de India; el disparo lo efectuó el nayek Mamunur Rashid, y fuentes de la BGB señalaron que el personal de guardia detectó el aparato y avisó a sus superiores. Conviene anotar con precisión lo que no quedó establecido, que es casi todo lo material. No hay registro audiovisual: la nota no publica imágenes ni video del dron, y la única fotografía es una imagen genérica de la frontera indo-bangladesí acreditada solo como «Photo: Collected». El aparato no fue identificado en tipo, modelo, tamaño ni operador, no se recuperó nada, no consta que fuera alcanzado por el disparo y no hay pronunciamiento del lado indio ni de la BSF. Hay además una imprecisión geográfica en la propia cobertura que conviene dejar dicha: el texto sitúa el hecho en la frontera de Gangni, en el distrito de Meherpur, mientras el batallón que responde tiene su sede en Kushtia, un distrito vecino, y la nota no aclara la relación entre ambos datos. Las coordenadas corresponden al upazila de Gangni, en Meherpur, de manera aproximada, porque la fuente nombra un hito fronterizo pero no publica una posición.",
-   "titulo": "La guardia fronteriza de Bangladesh dispara contra un dron no identificado que entró desde territorio indio y anuncia una protesta formal",
-   "url": "https://www.tbsnews.net/bangladesh/bgb-fires-drone-spotted-entering-bangladeshi-airspace-indian-territory-1636336"
-  },
-  {
-   "id": "us-midway-wn247-20261216",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-17T18:49:30Z",
-   "descarte": [],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "Southwest pilots spot \"rather large object\" in landing lights while approaching Chicago Midway Airport (CBS News Chicago)",
-     "https://www.cbsnews.com/chicago/news/southwest-rather-large-object-approaching-chicago-midway-airport/"
-    ],
-    [
-     "Southwest 737 Pilots Glimpse 'Rather Large' Mystery Object In Landing Lights Near Chicago (Simple Flying)",
-     "https://simpleflying.com/southwest-airlines-boeing-737-pilots-mystery-object-landing-lights-chicago/"
-    ],
-    [
-     "Southwest 737 Crew Reports Passing 'Rather Large' Unidentified Object on Approach to Chicago Midway",
-     "https://avi-go.com/news/articles/cd33c789e58bfb52516ebde1bb5e1eff"
-    ]
-   ],
-   "estado": "sin verificar; sin respuesta de Southwest ni de la FAA",
-   "fechaEvento": "2026-12-16",
-   "fechaPub": "2026-12-17T17:31:00Z",
-   "fuente": "CBS News Chicago",
-   "lat": 41.7868,
-   "lon": -87.7522,
-   "lugar": "Aproximación al Aeropuerto Internacional Midway, Chicago, Illinois, Estados Unidos (punto de la trayectoria no precisado por la fuente)",
-   "por": "tarea",
-   "resumen": "El miércoles 16 de diciembre de 2026, poco antes de las 19:00 hora local, la tripulación del vuelo 247 de Southwest, llegado desde Atlanta, avisó por radio al control de tráfico aéreo: «We just passed something. I don't believe we hit it», y agregó que «era bastante grande y lo vimos muy rápido con las luces de aterrizaje». Uno de los pilotos dijo no tener idea de qué era. El avión aterrizó sin novedad, sin heridos ni daños reportados. CBS News Chicago publicó el audio de la radio del control de tráfico aéreo junto con un video de 21 segundos; la nota no menciona ningún dron ni globo, y ni Southwest ni la FAA han respondido.",
-   "titulo": "Los pilotos de un Boeing 737 de Southwest dicen haber pasado junto a un objeto «bastante grande» al aproximarse a Chicago Midway",
-   "url": "https://www.cbsnews.com/chicago/news/southwest-rather-large-object-approaching-chicago-midway-airport/"
-  },
-  {
-   "id": "br-tres-lagoas-luz-20261216",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-18T00:54:03Z",
-   "descarte": [
-    {
-     "detalle": "Las Gemínidas seguían activas en la madrugada del 16 de diciembre según el pronóstico de actividad de la IMO para el periodo del 12 al 18 de diciembre, con el pico el día 14. No se afirma que el objeto filmado fuera un meteoro: la nota no describe desplazamiento ni estela.",
-     "fuente": "https://www.imo.net/",
-     "tipo": "meteoros"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "International Meteor Organization: pronóstico de actividad de meteoros del 12 al 18 de diciembre de 2026",
-     "https://www.imo.net/"
-    ],
-    [
-     "Un piloto filma desde la cabina un punto luminoso en un vuelo hacia Natal (entrada previa del feed, Brasil)",
-     "https://diariodopara.com.br/noticias/ovni-piloto-de-bell-marques-flagra-luz-misteriosa-durante-voo-noturno-para-natal-video/"
-    ]
-   ],
-   "estado": "sin verificar",
-   "fechaEvento": "2026-12-16",
-   "fechaPub": "2026-12-17T17:30:00Z",
-   "fuente": "Diário Digital (Mato Grosso do Sul), con el video de un vecino y atribución al sitio TL Notícias",
-   "lat": -20.75,
-   "lon": -51.68,
-   "lugar": "Três Lagoas, Mato Grosso do Sul, Brasil (cruce de la Avenida Capitão Olinto Mancini con la Rua Duque de Caxias)",
-   "por": "tarea",
-   "resumen": "El Diário Digital publicó el jueves 17 de diciembre a las 13:30 hora de Brasil (17:30 UTC) el video que un vecino grabó con su teléfono en la madrugada del miércoles 16 en Três Lagoas, Mato Grosso do Sul. El testigo pasaba por el cruce de la Avenida Capitão Olinto Mancini con la Rua Duque de Caxias cuando vio la luz en el cielo, la filmó y envió el material a la prensa local; la fuente original citada es el sitio TL Notícias. El propio medio es cauto: no ofrece ninguna explicación confirmada, recuerda que luces nocturnas como esa pueden deberse a satélites, aviones, drones o fenómenos astronómicos, y aclara que «ovni» solo significa un objeto volador de origen no identificado y no implica una nave extraterrestre. Quedan varios vacíos que conviene anotar: la nota no da la hora exacta del avistamiento, no describe la trayectoria ni si el objeto se desplazaba, no recoge la opinión de astrónomos ni de autoridades aeronáuticas, y no indica cuánto duró la grabación. Las coordenadas anotadas son aproximadas y corresponden al centro de la ciudad, no al cruce citado. Sobre el descarte: las Gemínidas seguían activas en esa fecha según el pronóstico de la IMO para el 12 al 18 de diciembre, y esa es la única coincidencia de calendario que pudo confirmarse con fuente en esta ejecución; los calendarios de lanzamientos y reentradas de mediados de diciembre no pudieron consultarse desde aquí, así que no se afirma ni se descarta ninguna coincidencia con ellos.",
-   "titulo": "Un vecino de Três Lagoas, en Mato Grosso do Sul, filma una luz inmóvil de madrugada y la prensa local difunde el video",
-   "url": "https://www.diariodigital.com.br/geral/luz-misteriosa-no-ceu-intriga-moradores-de-cidade-de-ms"
-  },
-  {
-   "id": "ru-ekaterimburgo-bolido-20261216",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-17T13:05:00Z",
-   "descarte": [
-    {
-     "detalle": "Las Gemínidas seguían activas del 4 al 17 de diciembre de 2026, con máximo el 13-14, según el calendario de la American Meteor Society",
-     "fuente": "https://amsmeteors.org/calendar/",
-     "tipo": "meteoros"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "Fontanka: un meteoro sobre Ekaterimburgo, en video de testigos",
-     "https://www.fontanka.ru/2026/12/17/76839670/"
-    ],
-    [
-     "Calendario de lluvias de meteoros de la American Meteor Society",
-     "https://amsmeteors.org/calendar/"
-    ]
-   ],
-   "estado": "explicado como bólido por un ingeniero del observatorio docente de la Universidad Federal de los Urales",
-   "fechaEvento": "2026-12-16",
-   "fechaPub": "2026-12-17T11:13:00Z",
-   "fuente": "Fontanka.ru",
-   "lat": 56.8389,
-   "lon": 60.6057,
-   "lugar": "Ekaterimburgo, óblast de Sverdlovsk, Rusia (visto también desde el pueblo de Kashino)",
-   "por": "tarea",
-   "resumen": "La tarde del 16 de diciembre, hacia las 18:15 hora local, un objeto luminoso que descendía rápidamente cruzó el cielo de Ekaterimburgo y también se vio desde el pueblo de Kashino. Vecinos lo filmaron y enviaron sus videos al portal E1.RU, que publicó Fontanka: una testigo resumió que «pasó en un segundo». Vladilen Sanakoev, ingeniero del observatorio docente de la Universidad Federal de los Urales, lo describió como un bólido, es decir un meteoro especialmente brillante, y calculó que el cuerpo original tendría entre el tamaño de una naranja y el de un balón de fútbol, con un posible fragmento final del tamaño de una nuez. Las coordenadas corresponden al centro de Ekaterimburgo y son aproximadas: la fuente no precisa el punto del cielo ni la trayectoria.",
-   "titulo": "Un bólido cruza el cielo de Ekaterimburgo y queda grabado por vecinos de los Urales",
-   "url": "https://www.fontanka.ru/2026/12/17/76839670/"
-  },
-  {
-   "id": "mar-jeju-cangrejo-topo-20261217",
-   "agua": true,
-   "clase": "prensa",
-   "creado": "2026-12-19T01:10:00Z",
-   "descarte": [],
-   "descarteRevisado": false,
-   "enlaces": [
-    [
-     "«What on Earth Is This?» on Jeju's Seashore… A Bizarre Creature Discovered for the First Time in Korea (EDAILY, 17 dic): el anuncio del instituto, la identificación por morfología y genética y la hembra con huevos",
-     "https://en.edaily.co.kr/news/eda202612175207/"
-    ],
-    [
-     "Un pez erizo tropical aparece muerto en una playa del estado de Washington, muy al norte de su área de distribución (entrada previa del feed, otro caso de especie cálida fuera de su rango habitual)",
-     "https://www.yahoo.com/news/science/articles/tropical-porcupinefish-found-dead-ocean-003255147.html"
-    ],
-    [
-     "Una serpiente marina de vientre amarillo aparece viva en una playa del sur de California y se la lleva el museo de San Diego (entrada previa del feed)",
-     "https://yahoo.com/news/science/articles/highly-venomous-predator-washes-california-171526455.html"
-    ]
-   ],
-   "estado": "especie identificada por el Instituto Nacional de Recursos Biológicos como Hippa truncatifrons, primer registro del cangrejo topo tropical en Corea del Sur, confirmado por morfología y análisis genético; no se publicó video y el equipo investigador no está identificado",
-   "fechaEvento": "",
-   "fechaPub": "2026-12-17T10:04:00Z",
-   "fuente": "EDAILY, edición en inglés · anuncio del Instituto Nacional de Recursos Biológicos (NIBR), Ministerio de Clima, Energía y Medio Ambiente de Corea del Sur · declaración de su director, Yoo Ho",
-   "lat": 33.2545,
-   "lon": 126.3758,
-   "lugar": "Costa de Andeok-myeon, Seogwipo, isla de Jeju, Corea del Sur",
-   "por": "tarea",
-   "rareza": "mar",
-   "resumen": "El Instituto Nacional de Recursos Biológicos de Corea del Sur, dependiente del Ministerio de Clima, Energía y Medio Ambiente, anunció el hallazgo de un cangrejo topo tropical en la costa de Andeok-myeon, en la ciudad de Seogwipo, en la isla de Jeju, el primer registro de esta especie de crustáceo en el país. Lo publicó la edición en inglés del diario económico EDAILY el 17 de diciembre de 2026. El animal, identificado provisionalmente como Hippa truncatifrons, carece de pinzas y tiene las patas anchas y aplanadas para enterrarse en la arena de la zona de rompiente; el equipo investigador confirmó su identidad por morfología y análisis genético. El interés del caso es de distribución: la especie vive en costas tropicales y subtropicales y está confirmada también en Japón y Taiwán, y entre los ejemplares apareció una hembra con huevos, lo que abre la posibilidad de que llegue a reproducirse y establecerse en aguas coreanas, aunque la propia nota señala que hacen falta más estudios y que no queda establecido si el cambio climático explica su llegada. Yoo Ho, director del instituto, es la única voz citada y se refiere en general al aumento de especies tropicales y subtropicales que aparecen en Corea. Conviene anotar los límites de la cobertura: no hay video, solo dos fotografías acreditadas al instituto, una de una hembra mostrando las patas y otra del cangrejo; el equipo investigador no está identificado; el hallazgo no es reciente, porque la nota lo sitúa en julio pasado sin dar día; y no se publica el punto concreto de la costa. La página muestra la hora de publicación 10:04 sin declarar la zona horaria y aquí se registra esa hora tal cual. Las coordenadas corresponden a Andeok-myeon de manera aproximada. Por tratarse de un caso de fauna marina, no se cruzó con calendarios de lanzamientos, reentradas ni lluvias de meteoros.",
-   "titulo": "Hallan en una playa de Jeju un cangrejo topo tropical, primer registro de la especie en Corea del Sur",
-   "url": "https://en.edaily.co.kr/news/eda202612175207/"
   }
  ]
 }

@@ -3,6 +3,14 @@
   34.6008,
   32.9562
  ],
+ "alexandria": [
+  44.835,
+  8.745
+ ],
+ "alexandria, virginia, estados unidos": [
+  38.8051,
+  -77.047
+ ],
  "burgas, bulgaria": [
   42.4937,
   27.4721
@@ -14,6 +22,10 @@
  "catemaco": [
   18.4352,
   -95.0094
+ ],
+ "cerca de san diego": [
+  32.7729,
+  -117.0725
  ],
  "chattanooga, tennessee": [
   35.0457,
@@ -100,6 +112,10 @@
   20.3363,
   -103.02
  ],
+ "missouri, washington": [
+  37.956,
+  -90.8791
+ ],
  "nagpur, india": [
   21.1498,
   79.0821
@@ -128,6 +144,7 @@
   54.7024,
   -3.2766
  ],
+ "riga, tallin": null,
  "río de janeiro, são paulo, brasil": [
   -23.4461,
   -46.536
@@ -147,6 +164,10 @@
  "san martín, mendoza, argentina": [
   -33.0804,
   -68.4705
+ ],
+ "scottsdale, arizona": [
+  33.5967,
+  -111.891
  ],
  "seattle": [
   47.6038,
@@ -171,6 +192,15 @@
  "toluca": [
   19.2925,
   -99.6569
+ ],
+ "vietnam": [
+  15.9267,
+  107.9651
+ ],
+ "virginia, nueva jersey, costa este": null,
+ "volcán de fuego": [
+  14.4741,
+  -90.8807
  ],
  "volcán de fuego, guatemala": [
   14.4741,
