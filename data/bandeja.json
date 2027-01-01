@@ -1085,6 +1085,73 @@
    "motivo": "incursiones de drones no identificados",
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "piloto-de-la-fuerza-aerea-de-ee-uu-reporta-orden-d-20270101",
+   "titulo": "Piloto de la Fuerza Aérea de EE. UU. reporta orden de disparar misiles a objeto no identificado en 1957",
+   "resumen": "En mayo de 1957, dos aviones de combate de la Fuerza Aérea de EE. UU. fueron enviados a interceptar un objeto no identificado sobre la campiña inglesa. El piloto Milton Torres reportó que se le ordenó disparar una salva de 24 cohetes a un objetivo de radar descrito como un",
+   "lugar": "RAF Station Manston, Inglaterra",
+   "fechaEvento": "",
+   "fechaPub": "2027-01-01T00:11:00Z",
+   "creado": "2027-01-01T18:54:55Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": true,
+   "fuente": "EurAsian Times",
+   "url": "https://www.eurasiantimes.com/u-s-fighter-pilot-ordered-to-fire-24-rockets-at-ufo-what-happened-to-flying-aircraft-carrier-over-britain/",
+   "enlaces": [
+    [
+     "U.S. Fighter Pilot Ordered to Fire 24 Rockets at UFO! What Happened to ‘Flying Aircraft Carrier’ Over Britain? (EurAsian Times)",
+     "https://www.eurasiantimes.com/u-s-fighter-pilot-ordered-to-fire-24-rockets-at-ufo-what-happened-to-flying-aircraft-carrier-over-britain/"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Reporte de un caso concreto y antiguo de avistamiento de objeto no identificado (UAP) que sigue sin explicación.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "dron-cubano-de-supuesta-sofisticacion-enfrenta-esc-20261230",
+   "titulo": "Dron cubano de supuesta sofisticación enfrenta escrutinio sobre modelos comerciales",
+   "resumen": "Un dron cubano, que ha sido descrito como 'increíblemente sofisticado', está siendo objeto de escrutinio. El debate se centra en la comparación de sus capacidades con los modelos comerciales disponibles. No se especifica la ubicación ni la fecha del incidente.",
+   "lugar": "no declarado",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-30T06:53:19Z",
+   "creado": "2027-01-01T18:54:55Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "www.techtimes.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQURrMUYtczM0eXRCX0t5cTFXNTBSM3A3RWxGS2t5TDFVQkdDU2lOVHJtZ1JfWHhQWVBQZGd1Nmw3S3hOcVk1TWFoRWNRV1JVTm50SjBnOFRUNTZxSXNPMWJVcjdwbnFMbUo2NDBRRHZjM1JTdHJNbktVMjJwRnk1WXVfb0c?oc=5",
+   "enlaces": [
+    [
+     "Trump's 'Unbelievably Sophisticated' Cuban Drone Claims Face Scrutiny Over Cheap Commercial Models (www.techtimes.co.uk)",
+     "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQURrMUYtczM0eXRCX0t5cTFXNTBSM3A3RWxGS2t5TDFVQkdDU2lOVHJtZ1JfWHhQWVBQZGd1Nmw3S3hOcVk1TWFoRWNRV1JVTm50SjBnOFRUNTZxSXNPMWJVcjdwbnFMbUo2NDBRRHZjM1JTdHJNbktVMjJwRnk1WXVfb0c?oc=5"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Incursión de drones no identificados (discusión sobre la tecnología y las afirmaciones de un dron)",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "espera": "la nota no menciona video ni grabación"
   }
  ],
  "vistos": {
@@ -1475,7 +1542,43 @@
   "jake barber s ufo claims draw doubt and aaro has not met him in his new role": "2027-01-01",
   "fbi hunts three men who flew drone over restricted airspace near reagan national": "2027-01-01",
   "cuban drone trump cited as threat resembles model used for agricultural research": "2027-01-01",
-  "year in review energy crisis housing protests drones drought and a rare eclipse shape luxe": "2027-01-01"
+  "year in review energy crisis housing protests drones drought and a rare eclipse shape luxe": "2027-01-01",
+  "lideres religiosos alertan sobre una profecia que podria cumplirse en 2027": "2027-01-01",
+  "crimen de salazar un video y la despedida de su novia tambien policia": "2027-01-01",
+  "teorias que exploran la posibilidad de vida extraterrestre": "2027-01-01",
+  "a los 92 anos monica cahen d anvers despidio el ano desde la campina": "2027-01-01",
+  "captan a agente policial llevandose canasta de pan": "2027-01-01",
+  "mujer sale de prision y roba camioneta minutos despues": "2027-01-01",
+  "accidente de autobus deja 23 muertos y 25 heridos tras caer a un barranco": "2027-01-01",
+  "tragedia asesinan a nina de 9 anos frente a sus padres familia habia denunciado amenazas d": "2027-01-01",
+  "revelan detalles del velorio esposa de julian quinones esto se sabe": "2027-01-01",
+  "ano nuevo chino 2027 que significa la cabra de fuego": "2027-01-01",
+  "que ocurrio durante un bautismo que casi termina con una mujer arrastrada por el rio": "2027-01-01",
+  "a quien va dirigida la advertencia de dona martha molina tras el caso del brujo mayor de c": "2027-01-01",
+  "j balvin avista ovni en ny y publica el video en sus redes": "2027-01-01",
+  "video una bola de fuego se apaga sobre albacete en plena nochevieja": "2027-01-01",
+  "eclipses superlunas y lluvias de estrellas en 2027 las fechas clave y que se podra ver des": "2027-01-01",
+  "el pleno de torrevieja asume las competencias para construir el colegio maestro lafuente p": "2027-01-01",
+  "chile": "2027-01-01",
+  "m1 northbound closed near st albans after serious collision": "2027-01-01",
+  "using ai to dissect uap videos": "2027-01-01",
+  "powerful new telescopes are raising questions about avi loeb s galileo project": "2027-01-01",
+  "they detect a mysterious radio signal 11 5 light years from earth that could reveal the ex": "2027-01-01",
+  "james webb telescope spots two mysterious red eyes hiding in a galaxy from early universe": "2027-01-01",
+  "storm eric brings new year s day snow and wind warnings for parts of uk": "2027-01-01",
+  "video massive fireball erupts as ecuador military plane crashes into buildings at cuenca a": "2027-01-01",
+  "alien romulus sequel incerto nova sequencia com david": "2027-01-01",
+  "captan dos ovnis en los cielos de usulutan en la madrugada de este 1 de enero": "2027-01-01",
+  "un espectacular bolido ilumino el cielo en nochevieja y fue captado desde un municipio de ": "2027-01-01",
+  "u s fighter pilot ordered to fire 24 rockets at ufo what happened to flying aircraft carri": "2027-01-01",
+  "what is this ring of lights over the airport recent uap footage reveals a mysterious ring ": "2027-01-01",
+  "organisers of hartenbos fireworks to explore drone effects in future": "2027-01-01",
+  "ovnis y pruebas nucleares 85 anos de vigilancia segun un estudio": "2027-01-01",
+  "del movil del presidente a los ovnis lo que la administracion no quiso contar en 2026": "2027-01-01",
+  "mysterious flash of light captured during eruption of the fuego volcano in guatemala": "2027-01-01",
+  "what is that netizens left baffled after spotting nathan smith pass mysterious object to d": "2027-01-01",
+  "world ufo fest 2027 el sur de tamaulipas sera sede de un encuentro internacional sobre ovn": "2027-01-01",
+  "trump s unbelievably sophisticated cuban drone claims face scrutiny over cheap commercial ": "2027-01-01"
  },
  "historial": [
   {
@@ -1682,7 +1785,27 @@
    "id": "dron-cubano-citado-como-amenaza-por-trump-se-aseme-20261231",
    "decision": "publicada automáticamente",
    "cuando": "2027-01-01T03:52:56Z"
+  },
+  {
+   "id": "dos-luces-no-identificadas-son-captadas-en-los-cie-20270101",
+   "decision": "publicada automáticamente",
+   "cuando": "2027-01-01T18:54:55Z"
+  },
+  {
+   "id": "espectacular-bolido-ilumino-el-cielo-en-nochevieja-20270101",
+   "decision": "publicada automáticamente",
+   "cuando": "2027-01-01T18:54:55Z"
+  },
+  {
+   "id": "anillo-de-luces-misterioso-observado-sobre-el-aero-20261229",
+   "decision": "publicada automáticamente",
+   "cuando": "2027-01-01T18:54:55Z"
+  },
+  {
+   "id": "flash-misterioso-capturado-durante-la-erupcion-del-20261230",
+   "decision": "publicada automáticamente",
+   "cuando": "2027-01-01T18:54:55Z"
   }
  ],
- "generado": "2027-01-01T03:52:56Z"
+ "generado": "2027-01-01T18:54:55Z"
 }

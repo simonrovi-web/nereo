@@ -1,6 +1,6 @@
 {
  "nota": "Instantánea del feed de NEREO generada por la tarea de vigilancia.",
- "generado": "2027-01-01T03:52:56Z",
+ "generado": "2027-01-01T18:54:55Z",
  "zonas": [
   {
    "n": "Chile central y sur",
@@ -9,8 +9,97 @@
    "lon": -72
   }
  ],
- "alertas": [],
+ "alertas": [
+  {
+   "id": "oleada-fuego-guatemala-20261230",
+   "lugar": "Fuego, Guatemala",
+   "n": 4,
+   "km": 300.0,
+   "ventana": "48 h",
+   "lat": 14.192,
+   "lon": -90.27,
+   "creado": "2027-01-01T12:00:00Z",
+   "resumen": "4 registros del feed a menos de 300 km entre sí en 48 h: Flash misterioso capturado durante la erupción del volcán Fuego en Guatemala; Extraño objeto luminoso captado durante la erupción del Volcán de Fuego; Video muestra objeto misterioso entrando al cráter del volcán de Fuego; Dos luces no identificadas son captadas en los cielos de Usulután",
+   "descarte": [],
+   "descarteRevisado": true,
+   "ids": [
+    "flash-misterioso-capturado-durante-la-erupcion-del-20261230",
+    "extrano-objeto-luminoso-captado-durante-la-erupcio-20261230",
+    "video-muestra-objeto-misterioso-entrando-al-crater-20270101",
+    "dos-luces-no-identificadas-son-captadas-en-los-cie-20270101"
+   ],
+   "por": "vigilancia-ia"
+  }
+ ],
  "items": [
+  {
+   "id": "espectacular-bolido-ilumino-el-cielo-en-nochevieja-20270101",
+   "titulo": "Espectacular bólido iluminó el cielo en Nochevieja desde Alicante",
+   "resumen": "Un espectacular bólido iluminó el cielo en Nochevieja. El fenómeno fue captado desde un municipio de Alicante y atravesó la comarca valenciana de La Costera hasta Almansa, en Albacete. La información fue reportada por INFORMACION. No se especifica la causa del fenómeno.",
+   "lugar": "Municipio de Alicante, comarca valenciana de La Costera, Almansa, Albacete",
+   "fechaEvento": "2026-12-31",
+   "fechaPub": "2027-01-01T09:39:00Z",
+   "creado": "2027-01-01T18:54:55Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "INFORMACION",
+   "url": "https://www.informacion.es/vega-baja/2027/01/01/bolido-nochevieja-2026-daya-vieja-alicante-cielo-137977944.html",
+   "enlaces": [
+    [
+     "Un espectacular bólido iluminó el cielo en Nochevieja y fue captado desde un municipio de Alicante (INFORMACION)",
+     "https://www.informacion.es/vega-baja/2027/01/01/bolido-nochevieja-2026-daya-vieja-alicante-cielo-137977944.html"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": true,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "bólido",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "dos-luces-no-identificadas-son-captadas-en-los-cie-20270101",
+   "titulo": "Dos luces no identificadas son captadas en los cielos de Usulután",
+   "resumen": "Un video viralizado en redes sociales muestra dos luces de color rojo en el cielo de Usulután. Los objetos fueron captados en la madrugada del 1 de enero. Según el autor del video, las luces se movieron y se separaron, y una de ellas salió del encuadre. Aún falta establecer la naturaleza de los objetos.",
+   "lugar": "Usulután, departamento de Usulután",
+   "fechaEvento": "2027-01-01",
+   "fechaPub": "2027-01-01T07:46:00Z",
+   "creado": "2027-01-01T18:54:55Z",
+   "clase": "redes",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "El Blog",
+   "url": "https://elblog.com/captan-dos-ovnis-en-los-cielos-de-usulutan-en-la-madrugada-de-este-1-de-enero/",
+   "enlaces": [
+    [
+     "Captan dos OVNIS en los cielos de Usulután en la madrugada de este 1 de enero (El Blog)",
+     "https://elblog.com/captan-dos-ovnis-en-los-cielos-de-usulutan-en-la-madrugada-de-este-1-de-enero/"
+    ]
+   ],
+   "lat": 13.3438,
+   "lon": -88.4382,
+   "descarte": [],
+   "descarteRevisado": true,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de luces u objetos no identificados en el cielo",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
   {
    "id": "video-muestra-objeto-misterioso-entrando-al-crater-20270101",
    "titulo": "Video muestra objeto misterioso entrando al cráter del volcán de Fuego",
@@ -268,6 +357,40 @@
    ],
    "lat": 21.1498,
    "lon": 79.0821,
+   "descarte": [],
+   "descarteRevisado": true,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de luces u objetos no identificados en el cielo.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "flash-misterioso-capturado-durante-la-erupcion-del-20261230",
+   "titulo": "Flash misterioso capturado durante la erupción del volcán Fuego en Guatemala",
+   "resumen": "Un objeto luminoso fue capturado cruzando el cielo sobre el volcán Fuego en Guatemala el miércoles 30 de diciembre. El fenómeno fue grabado por usuarios en redes sociales mientras el volcán presentaba actividad eruptiva. Las autoridades científicas no han confirmado la naturaleza del objeto ni su relación con la actividad volcánica.",
+   "lugar": "Fuego, Guatemala",
+   "fechaEvento": "2026-12-30",
+   "fechaPub": "2026-12-30T14:01:00Z",
+   "creado": "2027-01-01T18:54:55Z",
+   "clase": "redes",
+   "estado": "sin verificar · redacción automática",
+   "agua": true,
+   "fuente": "deultimominuto",
+   "url": "https://deultimominuto.com/en/world/mysterious-flash-of-light-captured-during-eruption-of-the-fuego-volcano-in-guatemala/",
+   "enlaces": [
+    [
+     "Mysterious flash of light captured during eruption of the Fuego volcano in Guatemala (deultimominuto)",
+     "https://deultimominuto.com/en/world/mysterious-flash-of-light-captured-during-eruption-of-the-fuego-volcano-in-guatemala/"
+    ]
+   ],
+   "lat": 14.4741,
+   "lon": -90.8807,
    "descarte": [],
    "descarteRevisado": true,
    "por": "vigilancia-ia",
@@ -566,6 +689,40 @@
     "no_verificadas": []
    },
    "motivo": "Avistamiento de objeto no identificado en el cielo",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "anillo-de-luces-misterioso-observado-sobre-el-aero-20261229",
+   "titulo": "Anillo de luces misterioso observado sobre el Aeropuerto Tweed New Haven",
+   "resumen": "Reciente material de UAP reporta un misterioso anillo de luces suspendido sobre el Aeropuerto Tweed New Haven. La captura muestra nueve orbes brillantes suspendidos en la niebla. El fenómeno es reportado como material de UAP, pero no se ha establecido una explicación oficial.",
+   "lugar": "Tweed New Haven Airport",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-29T20:52:25Z",
+   "creado": "2027-01-01T18:54:55Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxPMmZzcEgzWVllaUI3N3gzbFdXRUZOQk03VnhfQjZiSHdFdmlERXZxVFN4aHJkcVE4WktCSkRMSjBPZmd0XzBxa2M3ckdXaW9mLV9lNVBaYW9KWEhsOEFwa1Q5dXBXaXhmZkVJTEo1VmlhcXpYYk1LSEt0T0RqbVZEQ2wzV0NlVV9SYmU1endIVFhHaFlmbWJWRFFkWXJSZDlXUGIyZGVwWmtXM1h0Z1RhV3djRFZ4bV9ub0VDVjdwWnNhTVVMbVdZY1ByUmVFWUlTVTNqNE5KWmxRbE1QSG5BVGVzMmtuaFBHbzlMdGVjcEF3YjEyVTNjbkgyMlZpdDRJWlpjTzlOd2tkd2ZTZks2bWJYcW5GZU5rUjVsMmxYelVWN1VyYzdkLXNFQllwRm9VYzNBLWV6UWt6ZlBVaE04TTN5Q1ljV1czRnhXakZqWl8zUzV6S1oxdFlnSlIwNHRfb2d5NjZRLUFJcUNEenVqUXRMeEcza3pWRzhyTnJEV3U2RXRHNkQtbmlPNFN5aXE2QjdoMg?oc=5",
+   "enlaces": [
+    [
+     "What Is This Ring of Lights Over The Airport? ~ Recent UAP footage reveals a mysterious ring of lights hovering over Tweed New Haven Airport. This clear capture shows nine glowing orbs suspended in the fog above a stationary ... (NewsBreak: Local News & Alerts)",
+     "https://news.google.com/rss/articles/CBMilANBVV95cUxPMmZzcEgzWVllaUI3N3gzbFdXRUZOQk03VnhfQjZiSHdFdmlERXZxVFN4aHJkcVE4WktCSkRMSjBPZmd0XzBxa2M3ckdXaW9mLV9lNVBaYW9KWEhsOEFwa1Q5dXBXaXhmZkVJTEo1VmlhcXpYYk1LSEt0T0RqbVZEQ2wzV0NlVV9SYmU1endIVFhHaFlmbWJWRFFkWXJSZDlXUGIyZGVwWmtXM1h0Z1RhV3djRFZ4bV9ub0VDVjdwWnNhTVVMbVdZY1ByUmVFWUlTVTNqNE5KWmxRbE1QSG5BVGVzMmtuaFBHbzlMdGVjcEF3YjEyVTNjbkgyMlZpdDRJWlpjTzlOd2tkd2ZTZks2bWJYcW5GZU5rUjVsMmxYelVWN1VyYzdkLXNFQllwRm9VYzNBLWV6UWt6ZlBVaE04TTN5Q1ljV1czRnhXakZqWl8zUzV6S1oxdFlnSlIwNHRfb2d5NjZRLUFJcUNEenVqUXRMeEcza3pWRzhyTnJEV3U2RXRHNkQtbmlPNFN5aXE2QjdoMg?oc=5"
+    ]
+   ],
+   "lat": 41.2626,
+   "lon": -72.8856,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de luces u objetos no identificados en el cielo",
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "rareza": "cielo",
    "aprobado": "automático"
@@ -2228,201 +2385,6 @@
    "resumen": "El portal de divulgación Mundo Misterioso publicó el 18 de diciembre de 2026 a las 11:15 hora de Europa central (10:15 UTC) un video atribuido al 15 de diciembre, hacia el mediodía, en el distrito de Niibo, en la ciudad de Sado, prefectura de Niigata. Según el texto, un objeto oscuro y alargado, con forma de cigarro o de disco visto de canto, cruza a baja altura sobre las viviendas, a gran velocidad y en silencio, sin alas visibles ni motor convencional, y sería el mismo objeto filmado en otras ocasiones en la isla. El caso es muy débil en verificación y conviene tomarlo como lo que es: el autor del video no está identificado —el propio portal reconoce que su identidad no está acreditada—, el material circuló a través de una cuenta agregadora en X y las únicas fuentes citadas son esa publicación y el agregador UFO Sightings Daily; no aparece ningún medio japonés, ni la Agencia Meteorológica de Japón, ni la autoridad de aviación civil, ni la Fuerza Aérea de Autodefensa, ni ningún astrónomo. La única lectura alternativa recogida es la de críticos sin nombre que plantean una bandada de aves migratorias en formación, que de lejos daría la ilusión de un cuerpo sólido. Quedan sin establecer la hora exacta, la duración del video, la dirección del desplazamiento, la altura y el tamaño aparentes, y el punto desde el que se grabó. Las coordenadas corresponden a la ciudad de Sado de manera aproximada, porque la fuente solo nombra el distrito de Niibo.",
    "titulo": "Circula un video de un objeto oscuro con forma de cigarro cruzando a baja altura la isla de Sado, en Japón",
    "url": "https://mundomisterioso.net/2026/12/ovni-cigarro-isla-sado-japon.html"
-  },
-  {
-   "id": "cielo-israel-estela-cohete-20261218",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-18T13:10:00Z",
-   "descarte": [
-    {
-     "detalle": "La coincidencia es real y es la explicación del caso: el Ministerio de Defensa de Israel anunció el mismo 18 de diciembre por la mañana una prueba de lanzamiento de un sistema de propulsión de cohete desde una base del centro del país, planificada con antelación y ejecutada según lo previsto. Según el diario turco Mersin Haber el anuncio se hizo a las 07:48, sin que la nota declare la zona horaria. No se publicó la designación del sistema ni la base.",
-     "fuente": "https://thedefensepost.com/2026/12/18/israel-rocket-propulsion-test/",
-     "tipo": "lanzamiento"
-    },
-    {
-     "detalle": "Revisado el pronóstico de actividad de meteoros del 12 al 18 de diciembre de 2026 de la American Meteor Society: en esas fechas siguen activas las Gemínidas (1 al 24 de diciembre, máximo el 14, unas 25 por hora en el hemisferio norte), las Monocerótidas (23 de noviembre al 24 de diciembre), las sigma y eta Hídridas, las Comae Berenícidas, las chi Virgínidas de diciembre, las alfa Boótidas de diciembre y las Úrsidas (13 al 24 de diciembre, menos de una por hora). La coincidencia de calendario es real, pero una estela persistente visible simultáneamente desde cuatro países al amanecer no corresponde al perfil de un meteoro y la explicación oficial es la prueba israelí.",
-     "fuente": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/",
-     "tipo": "meteoros"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "Israeli missile test visible across Cyprus and Lebanon (Sigmalive, 18 dic 06:58 UTC): los avistamientos en Chipre y Líbano y la alarma inicial en el centro de Israel",
-     "https://en.sigmalive.com/israeli-missile-test-visible-across-cyprus-and-lebanon/"
-    ],
-    [
-     "Israel Confirms Missile Propulsion Test Behind Light Display Over Cyprus (Politis en inglés, 18 dic): la hora de las 6:28 atribuida al sitio de meteorología Kitasweather",
-     "https://en.politis.com.cy/news/cy-news/1085966/israel-confirms-missile-propulsion-test-behind-light-display-over-cyprus"
-    ],
-    [
-     "Mersin Bozyazi'da görülen parlak cismin sirri çözüldü (Mersin Haber, 18 dic 12:36 hora de Turquía): el objeto brillante sobre el mar hacia las 7:30 y el anuncio israelí",
-     "https://www.mersinhaber.com/haber-mersin-bozyazida-gorulen-parlak-cismin-sirri-cozuldu/877667"
-    ],
-    [
-     "Mersin'de denizin üzerinde beliren parlak cisim: ayni iz Kibris ve Lübnan'dan da görüldü (Haberler, 18 dic 15:13 hora de Turquía)",
-     "https://www.haberler.com/dunya/mersinde-denizin-uzerinde-beliren-parlak-cisim-20539047-haberi/"
-    ],
-    [
-     "Izmir, Aydin ve Mugla'da gizemli olay (Nefes Gazetesi, 18 dic 13:30 hora de Turquía): las provincias turcas donde se vio la traza blanca y la explicación de «medusa espacial» sin fuente nombrada",
-     "https://www.nefes.com.tr/izmir-aydin-ve-muglada-gizemli-olay-gokyuzune-bakanlar-telefona-sarildi-beyaz-iz-birakarak-kayboldu-171957"
-    ],
-    [
-     "Una espiral azul sobre Hawái explicada como el vaciado de combustible de un Falcon 9 (entrada previa del feed, otro fenómeno luminoso de origen espacial)",
-     "https://www.hawaiinewsnow.com/2026/12/12/blue-spiral-lights-up-hawaii-sky-heres-what-caused-it/"
-    ]
-   ],
-   "estado": "explicado como una prueba de lanzamiento de un sistema de propulsión de cohete, confirmada el mismo día por el Ministerio de Defensa de Israel, que no identificó el sistema, la base ni el propósito de la prueba",
-   "fechaEvento": "2026-12-18",
-   "fechaPub": "2026-12-18T09:27:00Z",
-   "fuente": "The Defense Post (News Desk), con el comunicado del Ministerio de Defensa de Israel · Sigmalive, Chipre · Politis en inglés, Chipre, con la hora de Kitasweather · Mersin Haber y Haberler (Turquía) · Nefes Gazetesi · referencias a Ynet para los avistamientos en Israel",
-   "lat": null,
-   "lon": null,
-   "lugar": "Centro de Israel (base no identificada); estela vista desde Israel, Líbano, Chipre y el sur y oeste de Turquía",
-   "por": "tarea",
-   "rareza": "cielo",
-   "resumen": "La madrugada del viernes 18 de diciembre de 2026 una estela luminosa muy visible apareció en el cielo del Mediterráneo oriental y se grabó con teléfonos móviles en cuatro países. En Chipre el sitio de meteorología Kitasweather la situó hacia las 6:28 de la mañana hora local y en el distrito de Bozyazí, en la provincia turca de Mersin, los vecinos la vieron sobre el mar hacia las 7:30 hora de Turquía, es decir alrededor de las 04:30 UTC en ambos casos; también se vio en Izmir (Ödemis, Menderes y Torbali), Aydin (Kusadasi y Söke) y Mugla, en Líbano, donde fue fotografiada, y en el centro de Israel y las estribaciones de Judea, donde según Ynet algunos vecinos temieron al principio un incidente de seguridad. La explicación es oficial y llegó el mismo día: el Ministerio de Defensa de Israel anunció que había realizado «a test launch of a rocket propulsion system from a base in central Israel», una prueba «planificada con antelación por la institución de defensa y llevada a cabo según lo previsto». Conviene marcar con precisión lo que ese comunicado no dice, porque es casi todo lo técnico: no identifica el sistema probado, no declara el propósito del lanzamiento y no nombra la base; The Defense Post recuerda que el ministerio ensaya a veces desde la base aérea de Palmachim según The Times of Israel, pero no confirma que fuera allí, y apunta como contexto que hace poco se anunció el primer vuelo de prueba del interceptor Arrow 4 y que en enero de 2020 hubo un anuncio similar igualmente escueto. El registro audiovisual es abundante pero está mal acreditado: ninguna de las coberturas consultadas identifica a quienes grabaron los videos en Turquía ni a quienes tomaron las fotografías en Líbano y Chipre, y las imágenes que ilustran las notas son de archivo —The Defense Post publica una foto de un Arrow 4 en un vuelo de prueba anterior y su propio pie aclara que no corresponde a este lanzamiento—. También hay una atribución floja que conviene señalar: el diario turco Nefes explica el fenómeno como una «medusa espacial» producida por los gases de escape de un cohete a gran altitud, pero escribe que «se supo» sin citar a ningún científico ni organismo. Tampoco consta ninguna declaración de las autoridades turcas o chipriotas sobre el fenómeno. No se asignan coordenadas porque la estela se vio en una franja amplia de cuatro países y ninguna fuente publica la trayectoria ni el punto de lanzamiento.",
-   "titulo": "Una estela luminosa al amanecer sobre Israel, Líbano, Chipre y el sur de Turquía resulta ser una prueba de propulsión de cohete del Ministerio de Defensa israelí",
-   "url": "https://thedefensepost.com/2026/12/18/israel-rocket-propulsion-test/"
-  },
-  {
-   "id": "kr-daegu-ala-volante-20261217",
-   "agua": false,
-   "clase": "redes",
-   "creado": "2026-12-18T07:00:00Z",
-   "descarte": [
-    {
-     "detalle": "La hipótesis principal del propio medio es una aeronave: primero se discutió el bombardero B-2 Spirit y después el medio propuso un dron furtivo de reconocimiento RQ-170 Sentinel o RQ-180 por la forma del ala. Contra esa lectura, las autoridades militares confirmaron al diario JoongAng Ilbo que ese día no hubo operaciones de vuelo de las Fuerzas de Estados Unidos en Corea en la zona de Daegu, y el USFK dijo que no confirma la operación ni el despliegue de sus medios. No hay por tanto identificación establecida.",
-     "fuente": "https://en.koreadaily.com/rq-170-daegu-sky-stealth-drone/",
-     "tipo": "avion"
-    },
-    {
-     "detalle": "Revisado el calendario de lanzamientos de diciembre de 2026 de Starport: en la ventana del 14 al 18 de diciembre figuran el Falcon 9 con USSF-321 el 14 a las 02:10 UTC y con USSF-491 el 17 a las 06:19 UTC desde Vandenberg, el Long March 12 con SatNet LEO Group 31 el 14 a las 07:25 UTC desde Wenchang, un Electron el 14 a las 12:34 UTC desde Mahia y otro el 16 a las 20:39 UTC desde Wallops, y un Kinetica 1 el 16 a las 03:21 UTC desde Haiyang. No figura ningún lanzamiento Starlink en la ventana —los siguientes son el 20 de diciembre— ni avisos de reentrada. Ninguna fuente vincula estos lanzamientos con el video, y una silueta de ala volante con planta definida no corresponde al perfil de una etapa de cohete ni de un tren de satélites.",
-     "fuente": "https://starport.im/launches/december-2026",
-     "tipo": "lanzamiento"
-    },
-    {
-     "detalle": "Revisado el pronóstico de actividad de meteoros del 12 al 18 de diciembre de 2026 de la American Meteor Society: en esas fechas siguen activas las Gemínidas (1 al 24 de diciembre, máximo el 14, unos 25 por hora en el hemisferio norte y ya en descenso), las Monocerótidas (23 de noviembre al 24 de diciembre), las sigma Hídridas y eta Hídridas (22 de noviembre al 31 de diciembre), las Comae Berenícidas (5 de diciembre al 4 de febrero), las chi Virgínidas de diciembre, las alfa Boótidas de diciembre (11 al 20) y las Úrsidas (13 al 24 de diciembre, máximo el 22, menos de 1 por hora). La coincidencia de calendario es real, pero un objeto con forma de ala definida que cruza el cielo no corresponde al perfil de un meteoro y ninguna fuente lo atribuye a una lluvia.",
-     "fuente": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/",
-     "tipo": "meteoros"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "Mystery aircraft over Daegu sparks RQ-170 stealth drone speculation (Korea JoongAng Daily, 18 dic 17:14 hora de Corea): la ausencia de coordinación previa para un vuelo de B-2 desde Whiteman y el contexto del ejercicio Buddy Squadron en Kunsan",
-     "https://www.koreajoongangdaily.com/korea/a-ufo-over-daegu-video-of-mystery-aircraft-sparks-speculation/13030485"
-    ],
-    [
-     "Dae-gu haneul heun-deun UFO? SNS-seo peojin '17-cho yeongsang' hwaginhaetdeoni (Maeil Shinmun, Kim Yu-jin, 18 dic 20:50 hora de Corea): la verificación del diario local, que considera improbable el B-2 y deja el objeto sin identificar",
-     "https://www.imaeil.com/page/view/2026121818181046615"
-    ],
-    [
-     "Los pilotos de un Boeing 737 de Southwest dicen haber pasado junto a un objeto «bastante grande» al aproximarse a Chicago Midway (entrada previa del feed)",
-     "https://www.cbsnews.com/chicago/news/southwest-rather-large-object-approaching-chicago-midway-airport/"
-    ],
-    [
-     "Un dibujante de manga filma 36 segundos de un objeto luminoso sobre Hanno, en Saitama (entrada previa del feed, otro caso asiático difundido desde una comunidad en línea y sin pronunciamiento oficial)",
-     "https://encount.press/archives/1105485/"
-    ],
-    [
-     "Calendario de lanzamientos de diciembre de 2026 de Starport, consultado para el descarte",
-     "https://starport.im/launches/december-2026"
-    ]
-   ],
-   "estado": "sin verificar; el tipo de aparato sigue sin confirmarse. Las autoridades militares surcoreanas dijeron que ninguna aeronave de la Fuerza Aérea de EE. UU. estacionada en Corea sobrevoló la zona de Daegu ese día y que no hubo ninguna solicitud de coordinación para que un B-2 entrara en el espacio aéreo surcoreano desde la base de Whiteman, lo que vuelve improbable esa hipótesis; el USFK declaró que no confirma operaciones ni despliegues concretos, y la atribución a un dron furtivo RQ-170 o RQ-180 sigue siendo una lectura de medios y usuarios",
-   "fechaEvento": "2026-12-17",
-   "fechaPub": "2026-12-18T06:43:00Z",
-   "fuente": "Korea Daily, edición en inglés · video anónimo publicado en la comunidad DogDrip · declaraciones militares y del USFK atribuidas al diario JoongAng Ilbo",
-   "lat": 35.8714,
-   "lon": 128.6014,
-   "lugar": "Daegu, Corea del Sur (punto no precisado por la fuente)",
-   "por": "tarea",
-   "resumen": "La edición en inglés de Korea Daily publicó el 17 de diciembre de 2026, a las 22:43 hora del Pacífico (06:43 UTC del 18), un video de unos diecisiete segundos grabado aparentemente con teléfono móvil en el que un objeto oscuro de silueta de ala volante cruza el cielo de Daegu, en el sureste de Corea del Sur. El material se subió de forma anónima a la comunidad DogDrip y el medio no identifica a su autor; de hecho la propia página no reproduce el video, sino una imagen fija extraída de él con el aparato señalado en un círculo rojo. La discusión en redes apuntó primero al bombardero B-2 Spirit, pero el propio medio sostiene que la forma del ala se parece más a la de un dron furtivo de reconocimiento, el RQ-170 Sentinel o el RQ-180 White Bat, y conviene subrayar que esa es una lectura del medio y no una identificación oficial. Lo que sí hay de institucional apunta en sentido contrario y es lo que mantiene el caso abierto: según el diario JoongAng Ilbo, citado por Korea Daily, las autoridades militares confirmaron que ese día no hubo operaciones de vuelo de las Fuerzas de Estados Unidos en Corea en la zona de Daegu, y el propio USFK declaró que no confirma de forma individual la operación ni el despliegue de sus medios. Quedan sin establecer la hora de la grabación, el punto desde el que se filmó, la altitud y el rumbo del objeto, la dirección del desplazamiento, cualquier análisis de imagen independiente y la identidad del autor del video; tampoco consta pronunciamiento de la Fuerza Aérea de Corea del Sur ni de la autoridad de aviación civil. Las coordenadas corresponden al centro de Daegu de manera aproximada, porque la fuente solo nombra la ciudad.",
-   "titulo": "Un video de diecisiete segundos grabado sobre Daegu, en Corea del Sur, muestra un objeto de ala volante y los militares dicen que no hubo vuelos estadounidenses en la zona ese día",
-   "url": "https://en.koreadaily.com/rq-170-daegu-sky-stealth-drone/"
-  },
-  {
-   "id": "montaje-inza-cauca-drones-20261218",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-20T01:05:00Z",
-   "descarte": [],
-   "descarteRevisado": false,
-   "enlaces": [
-    [
-     "Detector: este video de drones en atentado de Inzá, Cauca, fue hecho con IA (La Silla Vacía, 18 dic): el desmentido de la funcionaria municipal, la marca de agua de Grok, las anomalías visuales y los cuatro detectores con sus porcentajes",
-     "https://www.lasillavacia.com/detector-de-mentiras/falso/detector-este-video-de-drones-en-atentado-de-inza-cauca-fue-hecho-con-ia/"
-    ],
-    [
-     "AFP desmiente el video del supuesto ataque afgano a una instalación del ISI en Pakistán: está hecho con IA (entrada previa del feed, otro video bélico atribuido a un hecho real y señalado como generado con IA)",
-     "https://www.yahoo.com/news/world/articles/manipulated-footage-falsely-linked-deadly-091109630.html"
-    ],
-    [
-     "Desmienten el video viral de una erupción volcánica «masiva» en Indonesia: está hecho con inteligencia artificial (entrada previa del feed, con el mismo método de anomalías visuales más detectores)",
-     "https://english.factcrescendo.com/2026/12/15/ai-generated-video-goes-viral-as-volcanic-eruption-in-indonesia"
-    ],
-    [
-     "Desmienten el video del derrumbe de un edificio en el sismo de Lima: las imágenes son del terremoto de Colombia de agosto (entrada previa del feed, otro caso latinoamericano del mismo tipo)",
-     "https://larepublica.pe/verificador/2026/11/28/es-falso-que-el-video-muestre-el-colapso-de-un-edificio-durante-el-reciente-sismo-en-lima-las-imagenes-son-de-un-terremoto-en-colombia-1021748"
-    ]
-   ],
-   "estado": "calificado de falso por el Detector de Mentiras de La Silla Vacía: el ataque del 15 de diciembre en Inzá ocurrió y dos de los tres fragmentos del video son reales, pero la secuencia de los drones está generada con inteligencia artificial, con marca de agua de Grok localizada en versiones anteriores y desmentida por la oficina de gobierno del municipio, que afirma que ni siquiera muestra la plaza de Inzá",
-   "fechaEvento": "",
-   "fechaPub": "2026-12-18T00:00:00Z",
-   "fuente": "Detector de Mentiras de La Silla Vacía (Santiago Amaya Barrantes), Colombia · declaración de Erika Pencue Alfaro, de la oficina de gobierno de Inzá · detectores Diopter, InVID-WeVerify, Hive y GODDS (Universidad Northwestern)",
-   "lat": null,
-   "lon": null,
-   "lugar": "No declarado (atribuido falsamente a la plaza de Inzá, Cauca, Colombia)",
-   "por": "tarea",
-   "rareza": "montaje",
-   "resumen": "El Detector de Mentiras de La Silla Vacía concluyó el 18 de diciembre de 2026, en una verificación firmada por Santiago Amaya Barrantes, que es falso un video difundido en redes sociales como registro del ataque con drones contra la feria de Inzá, en el departamento del Cauca, en la madrugada del 15 de diciembre. El clip está montado con tres grabaciones: un cantante en una tarima, una plaza nocturna donde unos drones dejan caer explosivos y personas heridas huyendo. Cinco publicaciones lo compartieron y suman más de 2,2 millones de reproducciones. La distinción que hace la verificación es la relevante y conviene mantenerla: el ataque ocurrió y las grabaciones del cantante y de los heridos son reales; lo que está generado con inteligencia artificial es la secuencia de los drones. La evidencia se sostiene en tres patas. La primera es institucional y local: Erika Pencue Alfaro, de la oficina de gobierno de Inzá, dijo al Detector que ese fragmento era un montaje y que ni siquiera muestra la plaza del municipio. La segunda es visual: las letras de un edificio aparecen distorsionadas y unas figuras policiales se difuminan y aparecen y desaparecen de golpe. La tercera es de trazabilidad: una búsqueda inversa localizó versiones más largas y nítidas del mismo clip con la marca de agua de Grok en el extremo inferior derecho. Como apoyo, no como prueba, la verificación añade cuatro detectores con resultados desiguales que conviene citar con sus cifras: Diopter dio 82 % de probabilidad de generación con IA, el complemento InVID-WeVerify 86 %, Hive un 59,4 % para el clip completo y un 99,5 % para regiones concretas, y GODDS, el sistema de detección de la Universidad Northwestern que combina modelos automáticos con análisis de especialistas, concluyó que el video probablemente fue manipulado con IA. El peso del veredicto recae por tanto en el desmentido de la funcionaria, la marca de agua de Grok y las anomalías visuales, y no en los porcentajes. Quedan sin establecer la cuenta que difundió primero el material, la fecha en que empezó a circular, la duración del clip y cualquier pronunciamiento de la Policía o del Ejército colombianos sobre el video. No se asignan coordenadas porque el fragmento desmentido no documenta ningún hecho real y, según la propia funcionaria, no corresponde a la plaza de Inzá.",
-   "titulo": "Desmienten el video de drones bombardeando la feria de Inzá, en el Cauca: la secuencia de los drones está hecha con inteligencia artificial",
-   "url": "https://www.lasillavacia.com/detector-de-mentiras/falso/detector-este-video-de-drones-en-atentado-de-inza-cauca-fue-hecho-con-ia/"
-  },
-  {
-   "id": "uk-jersey-drones-foia-20261218",
-   "agua": false,
-   "clase": "prensa",
-   "creado": "2026-12-19T06:55:00Z",
-   "descarte": [
-    {
-     "detalle": "La única explicación alternativa documentada es aeronáutica y la recoge la propia fuente: colaboradores de la plataforma Metabunk analizaron datos públicos de seguimiento de vuelos y hallaron que parte de los avistamientos de aquellas noches coincide con aviones que sobrevolaban la isla a altitud, de modo que los testigos podrían haber confundido aeronaves con drones. No es una identificación oficial y ninguna autoridad la ha asumido. Conviene marcar el alcance de este descarte: los calendarios de lanzamientos, reentradas y lluvias de meteoros para el 30 y el 31 de octubre de 2026 no pudieron consultarse en esta ejecución, y en todo caso no corresponden al perfil de un cierre de aeropuerto por avistamiento de drones a baja altura.",
-     "fuente": "https://www.dronewatch.eu/jersey-drone-scare-prompted-urgent-military-airlift-foia-document-reveals/",
-     "tipo": "avion"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "Jersey drone sightings prompted RAF airlift, FOIA document reveals (Dronewatch Europe, 18 dic): el documento MACA, el A400M, los agentes del Ministerio del Interior, el equipo C-UAS y la negativa de las autoridades de Jersey a dar detalles",
-     "https://www.dronewatch.eu/jersey-drone-scare-prompted-urgent-military-airlift-foia-document-reveals/"
-    ],
-    [
-     "Estados Unidos dice haber repelido unos seis drones sobre la base aérea de Lakenheath, en Inglaterra, sin recuperar ninguno (entrada previa del feed, otro caso británico sin aparato recuperado ni imágenes)",
-     "https://dronexl.co/2026/11/28/lakenheath-six-drones-repelled-not-recovered-ft/"
-    ],
-    [
-     "Un dron no identificado cierra dos horas y media el aeropuerto de Colonia-Bonn, en Alemania (entrada previa del feed, cierre de aeropuerto por avistamiento sin identificación)",
-     "https://en.apa.az/europe/drone-sighting-temporarily-halts-flights-at-germanys-cologne-bonn-airport-539038"
-    ],
-    [
-     "Los informes del FBI y la AFOSI sobre los drones de Wright-Patterson se cierran sin identificar a ningún operador (entrada previa del feed, otro expediente oficial obtenido por acceso a la información)",
-     "https://dronexl.co/2026/11/27/fbi-files-wright-patterson-drone-incursions-cases-closed-no-operator/"
-    ]
-   ],
-   "estado": "sin identificar; no se publicó ninguna prueba concluyente de la presencia de drones —ni fotografía, ni video, ni datos de sensores—, las autoridades de Jersey se negaron a dar detalles alegando seguridad nacional y colaboradores de Metabunk sostienen que parte de los avistamientos coincide con aviones que sobrevolaban la isla a altitud",
-   "fechaEvento": "2026-10-30",
-   "fechaPub": "2026-12-18T00:00:00Z",
-   "fuente": "Dronewatch Europe (dronewatch.eu) · documento MACA del Ministerio de Defensa del Reino Unido, parcialmente censurado, obtenido por acceso a la información y difundido en X por el analista de drones Ian Hudson · análisis de datos de vuelo de colaboradores de la plataforma Metabunk",
-   "lat": 49.2079,
-   "lon": -2.1955,
-   "lugar": "Aeropuerto de Jersey, bailía de Jersey, Islas del Canal (dependencia de la Corona británica)",
-   "por": "tarea",
-   "resumen": "El portal especializado Dronewatch Europe publicó el 18 de diciembre de 2026 el contenido de un documento del Ministerio de Defensa del Reino Unido, parcialmente censurado y obtenido mediante una solicitud de acceso a la información, sobre la respuesta militar a los avistamientos de drones que interrumpieron el tráfico aéreo en el aeropuerto de Jersey las noches del 30 y el 31 de octubre de 2026. El documento es una petición de asistencia militar a las autoridades civiles (Military Aid to the Civil Authorities, MACA) para que un avión de transporte A400M de la Real Fuerza Aérea llevara a la isla a agentes de policía del Ministerio del Interior británico junto con equipos de contramedidas antidrones (C-UAS); según el texto, la solicitud se cursó porque no quedaban vuelos programados ese día y para evitar un retraso de veinticuatro horas, y las autoridades consideraron que existía un riesgo creíble para la vida. El dato que corrige la versión que circulaba es cuál fue el apoyo prestado: se había dado por hecho que la RAF había desplegado en Jersey su sistema antidrones ORCUS, como en episodios anteriores en Europa, y el documento muestra que lo aportado fue transporte aéreo para la policía y su equipo, sin que se precise de qué equipo se trataba —una cuenta en X especuló con inhibidores, algo que el documento no confirma— ni cuánto costó la operación. Conviene anotar con precisión lo que no quedó establecido, que es lo esencial del caso. No hay registro audiovisual ni instrumental: Dronewatch señala que no se ha publicado ninguna prueba concluyente de la presencia de drones, ni fotografías, ni videos, ni datos de sensores, y la única ilustración de la nota es genérica. Las autoridades de Jersey se negaron a dar al propio portal más información sobre los incidentes y sobre la respuesta antidrones, alegando consideraciones de seguridad nacional, y la nota no recoge declaraciones públicas de la policía ni del gobierno insular. Tampoco se publican las horas de los cierres, el número total de vuelos desviados, retrasados o cancelados, el número de aparatos avistados, ni identificación alguna de operadores. El documento lo obtuvo y difundió en X el analista de drones Ian Hudson. Las coordenadas corresponden al aeropuerto de Jersey de manera aproximada, porque la fuente nombra el aeropuerto y no un punto de los avistamientos.",
-   "titulo": "Un documento del Ministerio de Defensa británico revela que la RAF trasladó a Jersey policías y equipos antidrones durante los cierres del aeropuerto en octubre",
-   "url": "https://www.dronewatch.eu/jersey-drone-scare-prompted-urgent-military-airlift-foia-document-reveals/"
   }
  ]
 }
