@@ -1,5 +1,5 @@
 {
-  "obtenido": "2027-01-01T13:55:09Z",
+  "obtenido": "2027-01-02T12:36:12Z",
   "fuente": "https://ll.thespacedevs.com/2.3.0/launches/previous/?ordering=-net&limit=100&include_suborbital=false",
   "lanzamientos": [
     {
@@ -595,7 +595,7 @@
       "cohete": "Starship V3",
       "sitio": "SpaceX Starbase, TX, USA",
       "pais": "USA",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0f867f0c-5422-4d44-93b8-d7faaae7019b/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0f867f0c-5422-4d44-93b8-d7faaae7019b/?format=json",
       "lat": 25.99677,
       "lon": -97.15799,
       "starlink": true
