@@ -281,3 +281,112 @@ def test_informe_ordena_zona_primero_y_cuenta():
 def test_informe_semana_vacia():
     _, cuerpo = informe.armar({"items": [], "alertas": []}, AHORA)
     assert "Sin registros nuevos ni alertas" in cuerpo and "simonrovi-web.github.io/nereo" in cuerpo
+
+
+# ───────────────────────────────────────────────────────── calidad (primera ejecución real, 28 dic 2026)
+from pathlib import Path
+
+from vigilancia import geo
+
+REALES = json.loads((Path(__file__).parent / "casos_reales.json").read_text(encoding="utf-8"))
+
+
+def test_duplicados_reales_de_la_entrega_del_pentagono():
+    """Tres medios contaron la misma entrega de videos; las otras cuatro entradas son casos distintos."""
+    vistos, dups = [], []
+    for it in REALES:
+        if bandeja.duplicado(it, vistos, AHORA):
+            dups.append(it["id"])
+        else:
+            vistos.append(it)
+    assert sorted(dups) == sorted(["pentagono-revela-archivos-de-fenomenos-anomalos-no-20261225",
+                                   "departamento-de-defensa-de-ee-uu-publica-materiale-20261225"])
+
+
+PERU = {"lat": "-6.44", "lon": "-77.08", "place_rank": 8, "display_name": "San Martín, Perú"}
+MENDOZA = {"lat": "-33.08", "lon": "-68.47", "place_rank": 12,
+           "display_name": "Departamento San Martín, Mendoza, Argentina"}
+CAROLINA = {"lat": "34.74", "lon": "-76.9", "place_rank": 16,
+            "display_name": "North, Craven County, Carolina del Norte, Estados Unidos"}
+CANADA = {"lat": "61.06", "lon": "-107.99", "place_rank": 4, "display_name": "Canadá"}
+
+
+def test_geocodificacion_exige_coherencia_y_precision():
+    assert geo.elegir("departamento de San Martín, Mendoza", [PERU, MENDOZA])["lat"] == -33.08
+    assert geo.elegir("Gales del Norte", [CAROLINA]) is None
+    assert geo.elegir("Canadá", [CANADA]) is None                 # centro de un país: no dice dónde
+    assert geo.coherente("Tangshan, China", "Tangshan, Hebei, China")
+    madrid = {"lat": "40.40", "lon": "-3.67", "place_rank": 22, "display_name": "Pacífico, Retiro, Madrid, España"}
+    assert geo.elegir("Pacífico", [madrid]) is None                # nombre suelto: ambiguo
+    assert geo.elegir("Pacífico, España", [madrid]) is None        # barrio: demasiado fino para fiarse
+    tang = {"lat": "39.63", "lon": "118.17", "place_rank": 16, "display_name": "Tangshan, Hebei, China"}
+    assert geo.elegir("Tangshan, China", [tang])["lat"] == 39.63
+
+
+def test_cache_antigua_sin_controles_se_descarta(tmp_path):
+    c = tmp_path / "g.json"
+    c.write_text(json.dumps({"gales del norte": [34.7, -76.9],
+                             "arica, chile": {"lat": -18.4, "lon": -70.3, "nombre": "Arica"}}))
+    g = geo.Geocodificador(cache=c)
+    assert "gales del norte" not in g.cache and g("Arica, Chile") == (-18.4, -70.3)
+
+
+def test_estado_que_no_describe_verificacion_se_normaliza():
+    assert criba.estado_valido("Estado") == "sin verificar"
+    assert criba.estado_valido("UK UFO Database") == "sin verificar"
+    assert criba.estado_valido("Departamento de Defensa de EE. UU. (DoD)") == "sin verificar"
+    assert criba.estado_valido("material oficial publicado por el Departamento de Defensa") .startswith("material oficial")
+    assert criba.estado_valido("explicado como bólido según el IMO").startswith("explicado")
+
+
+# ───────────────────────────────────────────────────────── saneo de lo ya publicado
+def _geo_fijo(lugar):
+    tabla = {"san martín, mendoza, argentina": (-33.08, -68.47)}
+    return tabla.get(lugar.lower(), (None, None)) if len(geo._partes(lugar)) >= 2 else (None, None)
+
+
+def test_sanear_retira_duplicados_corrige_estado_y_coordenadas():
+    items = [{**r, "por": "vigilancia-ia", "estado": "Estado · redacción automática", "lat": 34.7, "lon": -76.9,
+              "clase": "prensa"} for r in REALES]
+    feed, b = {"items": items, "alertas": []}, {"pendientes": [], "historial": []}
+    c = bandeja.sanear(feed, b, _geo_fijo, AHORA)
+    assert len(c["retiradas"]) == 2 and len(feed["items"]) == 5
+    assert all(i["estado"] == "sin verificar · redacción automática" for i in feed["items"])
+    assert all(i["lat"] is None for i in feed["items"])        # ninguno de esos lugares pasa los controles
+    assert bandeja.sanear(feed, b, _geo_fijo, AHORA) == {"estado": 0, "coordenadas": 0, "retiradas": []}
+
+
+def test_la_nota_que_explica_reemplaza_a_la_del_avistamiento():
+    viejo = {"id": "destellos", "por": "vigilancia-ia", "titulo": "Avistamiento de destellos luminosos en San Martín",
+             "lugar": "San Martín, Mendoza, Argentina", "resumen": "Un video muestra destellos sobre un techo.",
+             "estado": "sin verificar · redacción automática", "fechaPub": "2026-12-26T10:00:00Z"}
+    nuevo = {"id": "iss", "por": "vigilancia-ia",
+             "titulo": "La luz extraña en San Martín es identificada como la Estación Espacial Internacional",
+             "lugar": "San Martín, Mendoza, Argentina", "resumen": "Un asesor analizó el video viral.",
+             "estado": "Licenciado Walter Elías · redacción automática", "fechaPub": "2026-12-27T10:00:00Z"}
+    feed, b = {"items": [viejo, nuevo], "alertas": []}, {"pendientes": [], "historial": []}
+    c = bandeja.sanear(feed, b, _geo_fijo, AHORA)
+    assert c["retiradas"] == ["destellos"] and [i["id"] for i in feed["items"]] == ["iss"]
+    assert feed["items"][0]["estado"].startswith("con explicación propuesta en la nota")
+    assert feed["items"][0]["lat"] == -33.08
+
+
+def test_no_identificado_no_es_una_explicacion():
+    assert not bandeja.resuelto({"titulo": "Más de 30 avistamientos de objetos no identificados"})
+    assert criba.estado_valido("objeto no identificado") == "sin verificar"
+    assert bandeja.resuelto({"titulo": "Luz identificada como la ISS"})
+
+
+def test_busqueda_reemplaza_el_avistamiento_por_la_nota_que_lo_explica(tmp_path, monkeypatch):
+    viejo = {"id": "phoenix-luces", "por": "vigilancia-ia", "titulo": "Luces sobre Phoenix filmadas por vecinos",
+             "lugar": "Phoenix, Arizona, Estados Unidos", "resumen": "Vecinos filmaron luces.", "clase": "prensa",
+             "estado": "sin verificar · redacción automática", "fechaPub": "2026-12-26T10:00:00Z", "url": "https://v"}
+    bp, fp = tmp_path / "bandeja.json", tmp_path / "recientes.json"
+    fp.write_text(json.dumps({"items": [viejo], "zonas": [], "alertas": []}))
+    red = _red(titulo="Las luces de Phoenix son identificadas como bengalas militares",
+               resumen=LARGO, estado="explicado como bengalas según la Guardia Nacional")
+    monkeypatch.setattr(criba, "_ollama", lambda nota, texto, sesion=None: red)
+    r = bandeja.buscar(Sesion(), usar_modelo=True, ahora=AHORA, bandeja_p=bp, feed_p=fp,
+                       geo=lambda l: (None, None), cal=CAL, autopublicar=True)
+    ids = [i["id"] for i in json.loads(fp.read_text())["items"]]
+    assert r["reemplazos"] == ["phoenix-luces"] and "phoenix-luces" not in ids and len(ids) == 1

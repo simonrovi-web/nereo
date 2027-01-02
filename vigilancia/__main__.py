@@ -88,6 +88,11 @@ def main(argv: list[str]) -> int:
         print(f"Motor: {r['motor']} · notas {r['notas']} · nuevas {r['nuevas']} · al modelo {r['al_modelo']} · "
               f"publicadas {len(r['publicadas'])} · a la bandeja {len(r['agregadas'])} · no pertinentes {r['rechazadas']} · caducadas {len(r['caducadas'])}"
               f" · sin tiempo {r['sin_tiempo']}")
+        sa = r["saneo"]
+        print(f"Saneo de lo ya publicado: {sa['estado']} estados y {sa['coordenadas']} coordenadas corregidos · "
+              f"{len(sa['retiradas'])} duplicados retirados")
+        for i in sa["retiradas"]:
+            print("  retirada por duplicado:", i)
         for i in r["publicadas"]:
             print("  publicada:", i["id"])
         for i in r["agregadas"]:
