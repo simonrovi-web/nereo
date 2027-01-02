@@ -1152,6 +1152,73 @@
    "motivo": "Incursión de drones no identificados (discusión sobre la tecnología y las afirmaciones de un dron)",
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "se-podria-buscar-ayuda-de-isro-para-desentranar-el-20270102",
+   "titulo": "Se podría buscar ayuda de ISRO para desentrañar el misterio de un bólido nocturno",
+   "resumen": "Se reportó un misterio de un bólido en el cielo nocturno. El medio The Times of India informa que se podría buscar la ayuda de ISRO para intentar desentrañar este fenómeno. No se especifica la ubicación ni la fecha del avistamiento.",
+   "lugar": "no declarado",
+   "fechaEvento": "",
+   "fechaPub": "2027-01-02T00:25:00Z",
+   "creado": "2027-01-02T03:32:36Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTE5EdS1mWTVxNm05OXdlb3VHNnBod21DTUx1UE9WTVNzUjFjR2lmWnVXN01helJrWXJMdHZiVWozWEhWbEszMlJLZDF0aVVXN3Z5azRCV2Z5WjlsM3RzY1RfOERPMWVyX3dYVUR5NTJPMFBXUUZHQ3RDdVE0SVYwbUJsMUdSUUpoWXlKYkliOWZiVWhyUk9HekVfT2duMEZod1p4dGhJcFZXS2t0NkgyX3EwUUVhRXQxUnA5c01zVWRkU2JUVEo1RTBTUldiYmN00gHWAUFVX3lxTE5TbUxoblc3bUlIYUpvcER1VnpCTVVxdm5NdnZON0ttbWxBUHQ3eEg2NVVZVXU0YWIxTUFTR3hWOExWYk5GZjJlVWkxc2lRaC1EUnpPVFRGMGdaNkEtTUZyV0RSaHBvWDc4YWFvN2Zxc1JaaXVpM0d4MlNzTGVLMGpvMHZZa1liZ1BCTXQyRmc3amxiYWhpLUc4cXlrTEE2RjhIaUhPdGxQUGlueTZQTmJZVE51cEw3NTM3OFVuUTYyR1pDUEV0bzhEcHl6ZWpyMjVPcWpmUlE?oc=5",
+   "enlaces": [
+    [
+     "Isro help may be sought to unravel night-sky fireball mystery (The Times of India)",
+     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTE5EdS1mWTVxNm05OXdlb3VHNnBod21DTUx1UE9WTVNzUjFjR2lmWnVXN01helJrWXJMdHZiVWozWEhWbEszMlJLZDF0aVVXN3Z5azRCV2Z5WjlsM3RzY1RfOERPMWVyX3dYVUR5NTJPMFBXUUZHQ3RDdVE0SVYwbUJsMUdSUUpoWXlKYkliOWZiVWhyUk9HekVfT2duMEZod1p4dGhJcFZXS2t0NkgyX3EwUUVhRXQxUnA5c01zVWRkU2JUVEo1RTBTUldiYmN00gHWAUFVX3lxTE5TbUxoblc3bUlIYUpvcER1VnpCTVVxdm5NdnZON0ttbWxBUHQ3eEg2NVVZVXU0YWIxTUFTR3hWOExWYk5GZjJlVWkxc2lRaC1EUnpPVFRGMGdaNkEtTUZyV0RSaHBvWDc4YWFvN2Zxc1JaaXVpM0d4MlNzTGVLMGpvMHZZa1liZ1BCTXQyRmc3amxiYWhpLUc4cXlrTEE2RjhIaUhPdGxQUGlueTZQTmJZVE51cEw3NTM3OFVuUTYyR1pDUEV0bzhEcHl6ZWpyMjVPcWpmUlE?oc=5"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "avistamiento de bólido/fenómeno luminoso",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "destello-y-fuerte-estruendo-sacuden-150-pueblos-en-20270101",
+   "titulo": "Destello y fuerte estruendo sacuden 150 pueblos en Nagpur y Seoni",
+   "resumen": "Un destello y un fuerte estruendo sacudieron 150 pueblos en Nagpur y Seoni. El evento se vincula a la lluvia de meteoros Quadrantid, aunque se cuestiona si fue un bólido o un fenómeno distinto. La información fue reportada por The Times of India.",
+   "lugar": "Nagpur, Seoni",
+   "fechaEvento": "",
+   "fechaPub": "2027-01-01T00:29:00Z",
+   "creado": "2027-01-02T03:32:36Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQR3RVOVE0XzV3dUlCc1ljLVBvZEVGZllOM1M3SWs4M09VUXJ3RUlxZC1tZUFiMW94emJtc3ZUc2RkMV9HMXdtaXV4aEtDUGVYbkZObEJ1WXppNTY4RnJuVzF6bzV0a1B0TWVEcmpNOXA4N0VXclB4Z1dtMVV4QjZib3RYUGpwa1VrcTIwWEJkT1lVdnJaSkZBX0ZhMFg4RnRla09aSjFUOThfUndJVkNZVDdxQ1lFZk45RXp6WGhWNnk2QnpzTzYtaUViR3JudVF6RkR2N0k4SVcxd0Q2ekp0T1JNanppMEllZUZsRXhFV1dZN3gzal9kdEg5M2NsZS1H0gGGAkFVX3lxTE5PbEpYMmVROEJ4emtlZ3A4UVBOcWJpVzJxcHpKeHVneFZrY1ZrR1RLOHlzbnNPTTR3a1I5dVN4b2VJVDBMcjJxYVJ2X0RHOGF2TmRHQkw1bjlVajNyTFNVQ3poandjRkRRY2xhS2VaTW1XNUxXeFEwVHowRHpOQ2txanFCR3pNOTJyX216eFBaVGdKNmhidDQxamJEaHRDWEphc3o4Nlpsc3VPWVZLbTRIQ0hyanlNaVVxVjZwXy1KV1VPYzVLR0w0WGJCeGpXQjlhaW9ENVlFamMzZ2pONm5tTUVuU3FnZUN5NlFHUWo0czVoMGk1alVfZ1JrSjRfWHA0eF9YQUE?oc=5",
+   "enlaces": [
+    [
+     "Quadrantid Meteor Shower Link To Fireball? Flash and Loud Boom Rattle 150 Villages in Nagpur, Seoni (The Times of India)",
+     "https://news.google.com/rss/articles/CBMigAJBVV95cUxQR3RVOVE0XzV3dUlCc1ljLVBvZEVGZllOM1M3SWs4M09VUXJ3RUlxZC1tZUFiMW94emJtc3ZUc2RkMV9HMXdtaXV4aEtDUGVYbkZObEJ1WXppNTY4RnJuVzF6bzV0a1B0TWVEcmpNOXA4N0VXclB4Z1dtMVV4QjZib3RYUGpwa1VrcTIwWEJkT1lVdnJaSkZBX0ZhMFg4RnRla09aSjFUOThfUndJVkNZVDdxQ1lFZk45RXp6WGhWNnk2QnpzTzYtaUViR3JudVF6RkR2N0k4SVcxd0Q2ekp0T1JNanppMEllZUZsRXhFV1dZN3gzal9kdEg5M2NsZS1H0gGGAkFVX3lxTE5PbEpYMmVROEJ4emtlZ3A4UVBOcWJpVzJxcHpKeHVneFZrY1ZrR1RLOHlzbnNPTTR3a1I5dVN4b2VJVDBMcjJxYVJ2X0RHOGF2TmRHQkw1bjlVajNyTFNVQ3poandjRkRRY2xhS2VaTW1XNUxXeFEwVHowRHpOQ2txanFCR3pNOTJyX216eFBaVGdKNmhidDQxamJEaHRDWEphc3o4Nlpsc3VPWVZLbTRIQ0hyanlNaVVxVjZwXy1KV1VPYzVLR0w0WGJCeGpXQjlhaW9ENVlFamMzZ2pONm5tTUVuU3FnZUN5NlFHUWo0czVoMGk1alVfZ1JrSjRfWHA0eF9YQUE?oc=5"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "bólido, reentrada de restos espaciales o fenómeno luminoso inusual",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "espera": "la nota no menciona video ni grabación"
   }
  ],
  "vistos": {
@@ -1578,7 +1645,24 @@
   "mysterious flash of light captured during eruption of the fuego volcano in guatemala": "2027-01-01",
   "what is that netizens left baffled after spotting nathan smith pass mysterious object to d": "2027-01-01",
   "world ufo fest 2027 el sur de tamaulipas sera sede de un encuentro internacional sobre ovn": "2027-01-01",
-  "trump s unbelievably sophisticated cuban drone claims face scrutiny over cheap commercial ": "2027-01-01"
+  "trump s unbelievably sophisticated cuban drone claims face scrutiny over cheap commercial ": "2027-01-01",
+  "video como en gta mujer sale de prision y roba camioneta minutos despues": "2027-01-02",
+  "se trago una cucaracha por accidente y termino intoxicada tras usar insecticida": "2027-01-02",
+  "que fue la sombra que se aparecio en el lugar donde fallecio el unicornio negro y su espos": "2027-01-02",
+  "inquietante bruja lanza fuerte advertencia tras el asesinato del brujo mayor de catemaco a": "2027-01-02",
+  "ni un cohete ni un planeta ni una mision espacial que muestra la primera foto de la nasa e": "2027-01-02",
+  "could these petroglyphs be the key to the skinwalker ranch mystery": "2027-01-02",
+  "original sound": "2027-01-02",
+  "the matchday experience begins on the train with kenya railways offering fans convenient t": "2027-01-02",
+  "that s not man made wyoming rancher sees nightly lights blue orb in corral": "2027-01-02",
+  "all ages evening planetarium show on the aurora": "2027-01-02",
+  "mera death the strange love between me and the reaper": "2027-01-02",
+  "jetblue flight lands with front landing gear up at fort lauderdale airport": "2027-01-02",
+  "sexiest movie alien": "2027-01-02",
+  "isro help may be sought to unravel night sky fireball mystery": "2027-01-02",
+  "us urgently testing lasers to defend nuclear sites after flurry of drone sightings but wea": "2027-01-02",
+  "previsoes para 2027 citam apagao de 72 horas no brasil e crise de alimentos nostradamus ve": "2027-01-02",
+  "quadrantid meteor shower link to fireball flash and loud boom rattle 150 villages in nagpu": "2027-01-02"
  },
  "historial": [
   {
@@ -1807,5 +1891,5 @@
    "cuando": "2027-01-01T18:54:55Z"
   }
  ],
- "generado": "2027-01-01T18:54:55Z"
+ "generado": "2027-01-02T03:32:36Z"
 }
