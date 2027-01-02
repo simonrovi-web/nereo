@@ -11,6 +11,7 @@
   38.8051,
   -77.047
  ],
+ "brown mountain, linville gorge, carolina del norte": null,
  "burgas, bulgaria": [
   42.4937,
   27.4721
@@ -18,6 +19,10 @@
  "canadá": [
   61.0667,
   -107.9917
+ ],
+ "castellón, rossell": [
+  40.6183,
+  0.2214
  ],
  "catemaco": [
   18.4352,
@@ -106,12 +111,20 @@
   42.587,
   20.9021
  ],
+ "leipzig/halle airport": [
+  51.4212,
+  12.2296
+ ],
  "los vilos": [
   -31.9122,
   -71.5139
  ],
  "mar amarillo, península coreana": null,
  "mar amarillo, península coreana, corea": null,
+ "mercer county": [
+  41.3335,
+  -80.3014
+ ],
  "mezcala, jalisco, méxico": [
   20.3363,
   -103.02
@@ -188,6 +201,11 @@
   40.2581,
   -109.888
  ],
+ "southeastern england, north sea, britain": null,
+ "tan son nhat airport": [
+  10.816,
+  106.6668
+ ],
  "tandil": [
   -37.3283,
   -59.1357
@@ -220,6 +238,10 @@
  "volcán de fuego, guatemala": [
   14.4741,
   -90.8807
+ ],
+ "volcán mayon": [
+  13.2558,
+  123.6858
  ],
  "washington": [
   38.8951,

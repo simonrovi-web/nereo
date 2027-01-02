@@ -1219,6 +1219,210 @@
    "motivo": "bólido, reentrada de restos espaciales o fenómeno luminoso inusual",
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "avistamiento-de-dron-sospechoso-y-objeto-anomalo-e-20270102",
+   "titulo": "Avistamiento de dron sospechoso y objeto anómalo en Aeropuerto de Leipzig/Halle",
+   "resumen": "Se reportó un avistamiento de un dron sospechoso y un objeto anómalo en el Aeropuerto de Leipzig/Halle. Este incidente provocó la desviación de vuelos, incluyendo un avión de pasajeros. La información fue publicada por Avi-Go, y no se han establecido detalles adicionales sobre el objeto o el dron.",
+   "lugar": "Leipzig/Halle Airport",
+   "fechaEvento": "",
+   "fechaPub": "2027-01-02T05:26:30Z",
+   "creado": "2027-01-02T17:28:01Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "Avi-Go",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9veEpVNWtReENCNEFlS3YzUzJfS2I2ajFXdUVRcWdDX0pkQ1VtU2QwUXUzemNQWnpmTmVqdXJ0TVNNaEthZzhzcE1qYWlYWUwzZl9NS19SWnRqLVlUQmcwTGc3amtFc3FWNTZlRlQ1QTRkQnM?oc=5",
+   "enlaces": [
+    [
+     "Suspected Drone Sighting and Suspicious Object at Leipzig/Halle Airport Divert Flights, Including a Passenger Plane (Avi-Go)",
+     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9veEpVNWtReENCNEFlS3YzUzJfS2I2ajFXdUVRcWdDX0pkQ1VtU2QwUXUzemNQWnpmTmVqdXJ0TVNNaEthZzhzcE1qYWlYWUwzZl9NS19SWnRqLVlUQmcwTGc3amtFc3FWNTZlRlQ1QTRkQnM?oc=5"
+    ]
+   ],
+   "lat": 51.4212,
+   "lon": 12.2296,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "incursiones de drones no identificados",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "avistamientos-de-drones-misteriosos-reportados-sob-20270102",
+   "titulo": "Avistamientos de drones misteriosos reportados sobre Mercer County",
+   "resumen": "Se reportaron avistamientos de drones misteriosos sobre los cielos de Mercer County. La nota informa sobre estos avistamientos, pero no especifica la fecha del evento ni proporciona una explicación sobre la naturaleza de los objetos. El estado de los avistamientos es sin verificar.",
+   "lugar": "Mercer County",
+   "fechaEvento": "",
+   "fechaPub": "2027-01-02T15:15:48Z",
+   "creado": "2027-01-02T17:28:01Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "Mercer County Outlook",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNak9vSW1SM053UFF0a09hQWVLd3dkWW1KVUdyX0hVS3JfWl9fUGpWdHJEdnpxd1BJcHBUbTRQb3g1d0JaRzduWHpLYXBxLWZUMHpXNng4N1NSU2UyMmswM1djNDdXbm1BbHNXMi1RY3lObVpJc09uUEdKQVpockR6Z0JHU2ZMSWdROGZRcjhSMXZzNVJXVXp3ZlJjYjA0QV8wdVRjSWdwZw?oc=5",
+   "enlaces": [
+    [
+     "Mysterious Drone Sightings Reported Over Mercer County Skies (Mercer County Outlook)",
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNak9vSW1SM053UFF0a09hQWVLd3dkWW1KVUdyX0hVS3JfWl9fUGpWdHJEdnpxd1BJcHBUbTRQb3g1d0JaRzduWHpLYXBxLWZUMHpXNng4N1NSU2UyMmswM1djNDdXbm1BbHNXMi1RY3lObVpJc09uUEdKQVpockR6Z0JHU2ZMSWdROGZRcjhSMXZzNVJXVXp3ZlJjYjA0QV8wdVRjSWdwZw?oc=5"
+    ]
+   ],
+   "lat": 41.3335,
+   "lon": -80.3014,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "incursiones de drones no identificados",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "avistamientos-de-drones-en-aeropuerto-tan-son-nhat-20270102",
+   "titulo": "Avistamientos de drones en Aeropuerto Tan Son Nhat interrumpen más de 100 vuelos",
+   "resumen": "Se reportaron avistamientos de drones en el Aeropuerto Tan Son Nhat. Estos avistamientos causaron la interrupción de más de 100 vuelos en dos oleadas el 11 de agosto. La información fue publicada por Avi-Go.",
+   "lugar": "Tan Son Nhat Airport",
+   "fechaEvento": "",
+   "fechaPub": "2027-01-02T05:26:32Z",
+   "creado": "2027-01-02T17:28:01Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "Avi-Go",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nZ2pqanBjcmdBY0ptZS0tLUk4X2VvMEhHV05oeFlhNHZMczg2T0FaRzZyWE11SnhuY2hrRmo3S1JJazNhWFByVk45U0tXVFlhaXVDUm5sMm5kS3Z3bzN3clpSMmU4Sy1VekRxbjNHdWZuTTA?oc=5",
+   "enlaces": [
+    [
+     "Drone Sightings at Tan Son Nhat Airport Disrupt Over 100 Flights in Two Waves on August 11 (Avi-Go)",
+     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nZ2pqanBjcmdBY0ptZS0tLUk4X2VvMEhHV05oeFlhNHZMczg2T0FaRzZyWE11SnhuY2hrRmo3S1JJazNhWFByVk45U0tXVFlhaXVDUm5sMm5kS3Z3bzN3clpSMmU4Sy1VekRxbjNHdWZuTTA?oc=5"
+    ]
+   ],
+   "lat": 10.816,
+   "lon": 106.6668,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Incursiones de drones no identificados",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "piloto-de-ee-uu-recibio-ordenes-de-disparar-24-coh-20270101",
+   "titulo": "Piloto de EE. UU. recibió órdenes de disparar 24 cohetes contra un objeto misterioso sobre Gran Bretaña",
+   "resumen": "Un piloto de la Fuerza Aérea de EE. UU. reportó haber recibido órdenes de disparar 24 cohetes contra un objetivo de radar no identificado sobre Gran Bretaña. El incidente ocurrió el 20 de mayo de 1957, cuando el objeto se movió a una velocidad extraordinaria antes de desaparecer. El piloto, Milton Torres, nunca disparó sus armas. El encuentro sigue sin resolverse.",
+   "lugar": "Southeastern England, North Sea, Britain",
+   "fechaEvento": "",
+   "fechaPub": "2027-01-01T08:34:00Z",
+   "creado": "2027-01-02T17:28:01Z",
+   "clase": "prensa",
+   "estado": "Milton Torres",
+   "agua": false,
+   "fuente": "The Asia Live",
+   "url": "https://theasialive.com/us-pilot-ordered-to-fire-24-rockets-at-giant-ufo-how-a-mysterious-flying-object-vanished-over-britain/",
+   "enlaces": [
+    [
+     "US Pilot Ordered to Fire 24 Rockets at Giant UFO: How a Mysterious Flying Object Vanished Over Britain (The Asia Live)",
+     "https://theasialive.com/us-pilot-ordered-to-fire-24-rockets-at-giant-ufo-how-a-mysterious-flying-object-vanished-over-britain/"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Informa de un caso concreto y reciente (en el contexto de la discusión moderna sobre UAP) de un avistamiento de objeto no identificado en el cielo.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "luz-misteriosa-avistada-en-chinampa-de-gorostiza-20261231",
+   "titulo": "Luz misteriosa avistada en Chinampa de Gorostiza",
+   "resumen": "Se reportó la presencia de una luz misteriosa en Chinampa de Gorostiza. La Agencia 6 Noticias informa sobre el avistamiento. Aún no se ha establecido la naturaleza del fenómeno, que podría ser un OVNI o algo más.",
+   "lugar": "Chinampa de Gorostiza",
+   "fechaEvento": "",
+   "fechaPub": "2026-12-31T19:00:58Z",
+   "creado": "2027-01-02T17:28:01Z",
+   "clase": "prensa",
+   "estado": "sin verificar",
+   "agua": false,
+   "fuente": "Agencia 6 Noticias",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbnRCd3d4bXltTkR1WktHeGhPZHY5ZWJhaHRRaGhubE90LVlSNVRKZmJ6UmdyX2pDN1c5VHFJNTBFOVFSQUN3YXFyUW04eG9qbm9TVGxUU2FVbnV2UFhuazNtbXVsWDFtMEFscWV1UHBEbXBNZTh2NTZUc3lDdGgxYUk5M3lqbTBNUUVncWdR?oc=5",
+   "enlaces": [
+    [
+     "Una luz misteriosa sacude Chinampa de Gorostiza: ¿OVNI o algo más? (Agencia 6 Noticias)",
+     "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbnRCd3d4bXltTkR1WktHeGhPZHY5ZWJhaHRRaGhubE90LVlSNVRKZmJ6UmdyX2pDN1c5VHFJNTBFOVFSQUN3YXFyUW04eG9qbm9TVGxUU2FVbnV2UFhuazNtbXVsWDFtMEFscWV1UHBEbXBNZTh2NTZUc3lDdGgxYUk5M3lqbTBNUUVncWdR?oc=5"
+    ]
+   ],
+   "lat": 21.3744,
+   "lon": -97.6748,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Avistamiento de luces u objetos no identificados en el cielo.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
+  },
+  {
+   "id": "luces-fantasma-esporadicas-en-brown-mountain-y-lin-20270102",
+   "titulo": "Luces fantasma esporádicas en Brown Mountain y Linville Gorge",
+   "resumen": "Un geólogo rastreó muchas de las luces de Brown Mountain hasta faros de automóviles en 1922. El sitio turístico estatal aún las considera inexplicables. Los avistamientos se reportaron en el área de Brown Mountain y Linville Gorge, Carolina del Norte. A pesar de los estudios, no se ha establecido una explicación probada.",
+   "lugar": "Brown Mountain, Linville Gorge, Carolina del Norte",
+   "fechaEvento": "",
+   "fechaPub": "2027-01-02T03:52:00Z",
+   "creado": "2027-01-02T17:28:01Z",
+   "clase": "prensa",
+   "estado": "George Rogers Mansfield",
+   "agua": false,
+   "fuente": "Earth.com",
+   "url": "https://www.earth.com/earth-science/brown-mountain-lights-north-carolina/",
+   "enlaces": [
+    [
+     "Inside the mystery of the sporadic ghost lights around Brown Mountain and Linville Gorge (Earth.com)",
+     "https://www.earth.com/earth-science/brown-mountain-lights-north-carolina/"
+    ]
+   ],
+   "lat": null,
+   "lon": null,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Informa de un caso concreto de avistamiento de luces en el cielo, con análisis histórico y mención de que el fenómeno sigue sin explicación probada.",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "espera": "la nota no menciona video ni grabación"
   }
  ],
  "vistos": {
@@ -1662,7 +1866,38 @@
   "isro help may be sought to unravel night sky fireball mystery": "2027-01-02",
   "us urgently testing lasers to defend nuclear sites after flurry of drone sightings but wea": "2027-01-02",
   "previsoes para 2027 citam apagao de 72 horas no brasil e crise de alimentos nostradamus ve": "2027-01-02",
-  "quadrantid meteor shower link to fireball flash and loud boom rattle 150 villages in nagpu": "2027-01-02"
+  "quadrantid meteor shower link to fireball flash and loud boom rattle 150 villages in nagpu": "2027-01-02",
+  "el sorprendente relato de una mujer de rosario que asegura haber conocido distintas razas ": "2027-01-02",
+  "j balvin graba un supuesto ovni sobre nueva york y lo vuelve viral": "2027-01-02",
+  "videos y misterios escalofriantes de la luna que te erizaran la piel y te haran creer en e": "2027-01-02",
+  "inflacion en peru 2026 por que los precios superaron la proyeccion del bcrp": "2027-01-02",
+  "elizondo says millions of ufo files await release the official page lists 602": "2027-01-02",
+  "tr 3b black manta how a secret aircraft legend was linked to sightings over iran and argen": "2027-01-02",
+  "what s up in the sky the return of the dragon": "2027-01-02",
+  "you ve never seen a marina quite as strange as this one in alabama": "2027-01-02",
+  "auckland sydney first major cities to welcome 2027 as fireworks light up the sky": "2027-01-02",
+  "faa lists ground stop for arriving flights at houston s george bush intercontinental airpo": "2027-01-02",
+  "faa halts some arrivals at los angeles international airport over staffing shortage at rad": "2027-01-02",
+  "extreme heat at salt lake city international airport cuts aircraft performance and prompts": "2027-01-02",
+  "delta flight 868 slides off taxiway at minneapolis st paul airport after snowstorm no inju": "2027-01-02",
+  "snow disrupts seattle area hundreds of sea tac flights cancelled power outages and road cl": "2027-01-02",
+  "estonia s foreign ministry advises against travel to cuba and urges confirming flights bef": "2027-01-02",
+  "nigerian court forfeits bombardier global 6000 over n1 04 billion unpaid duty jet now j ba": "2027-01-02",
+  "iraqi pm visit prompts midday airspace closure at reagan national airport disrupting fligh": "2027-01-02",
+  "publicis sapient s chris russo iran us conflict and refinery limits expose airlines to jet": "2027-01-02",
+  "workers strike disrupts flights at nairobi s jkia stranding passengers on second day": "2027-01-02",
+  "suspected drone sighting and suspicious object at leipzig halle airport divert flights inc": "2027-01-02",
+  "mysterious drone sightings reported over mercer county skies": "2027-01-02",
+  "drone sightings at tan son nhat airport disrupt over 100 flights in two waves on august 11": "2027-01-02",
+  "us pilot ordered to fire 24 rockets at giant ufo how a mysterious flying object vanished o": "2027-01-02",
+  "meteor fireball passes behind mayon volcano during eruption": "2027-01-02",
+  "una luz misteriosa sacude chinampa de gorostiza ovni o algo mas": "2027-01-02",
+  "un espectacular bolido ilumina el cielo de castellon y su desintegracion queda captada des": "2027-01-02",
+  "danger laid bare of serious security threat at airports from drones": "2027-01-02",
+  "chester county town listed among most ufo sightings in pennsylvania": "2027-01-02",
+  "drone operators reminded of rules and regulations": "2027-01-02",
+  "inside the mystery of the sporadic ghost lights around brown mountain and linville gorge": "2027-01-02",
+  "how to watch the fireball quadrantids meteor shower new year s weekend": "2027-01-02"
  },
  "historial": [
   {
@@ -1889,7 +2124,17 @@
    "id": "flash-misterioso-capturado-durante-la-erupcion-del-20261230",
    "decision": "publicada automáticamente",
    "cuando": "2027-01-01T18:54:55Z"
+  },
+  {
+   "id": "bolido-de-meteorito-pasa-detras-del-volcan-mayon-d-20270101",
+   "decision": "publicada automáticamente",
+   "cuando": "2027-01-02T17:28:01Z"
+  },
+  {
+   "id": "bolido-ilumina-el-cielo-de-castellon-y-su-desinteg-20270102",
+   "decision": "publicada automáticamente",
+   "cuando": "2027-01-02T17:28:01Z"
   }
  ],
- "generado": "2027-01-02T03:32:36Z"
+ "generado": "2027-01-02T17:28:01Z"
 }

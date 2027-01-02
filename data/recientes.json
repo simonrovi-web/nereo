@@ -1,6 +1,6 @@
 {
  "nota": "Instantánea del feed de NEREO generada por la tarea de vigilancia.",
- "generado": "2027-01-01T18:54:55Z",
+ "generado": "2027-01-02T17:28:01Z",
  "zonas": [
   {
    "n": "Chile central y sur",
@@ -32,6 +32,40 @@
   }
  ],
  "items": [
+  {
+   "id": "bolido-ilumina-el-cielo-de-castellon-y-su-desinteg-20270102",
+   "titulo": "Bólido ilumina el cielo de Castellón y su desintegración es captada desde Rossell",
+   "resumen": "Un espectacular bólido iluminó el cielo de Castellón. Su desintegración fue captada desde Rossell. La información fue reportada por Castellón Diario. No se han establecido detalles adicionales sobre el fenómeno.",
+   "lugar": "Castellón, Rossell",
+   "fechaEvento": "",
+   "fechaPub": "2027-01-02T12:50:06Z",
+   "creado": "2027-01-02T17:28:01Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "Castellón Diario",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY1VxR0VDWk1aMmFFMW0tSUFrcExVaFBrbDhndzVvOWtRMGZod2p1a0hMYk1hRGJQNTd4QjhCQXNXcDNCQlBRX1dwaXcxOS1kdGdBbGk3NWFPMF9aUVhCRFNqSnZEbHNjYWQ5aGZJRjZCSnh1V3UxeVlNSWF0eDFZRDU4TndpNEhYeWhOWkxRVmxMaHF6a2lqU3hoY3A4d2ZBY01tRGVxelpTd0xjNHhmbWh0NUtSYkFkY2hxMUlmT3NtTW5GU1FKbg?oc=5",
+   "enlaces": [
+    [
+     "Un espectacular bólido ilumina el cielo de Castellón y su desintegración queda captada desde Rossell (Castellón Diario)",
+     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY1VxR0VDWk1aMmFFMW0tSUFrcExVaFBrbDhndzVvOWtRMGZod2p1a0hMYk1hRGJQNTd4QjhCQXNXcDNCQlBRX1dwaXcxOS1kdGdBbGk3NWFPMF9aUVhCRFNqSnZEbHNjYWQ5aGZJRjZCSnh1V3UxeVlNSWF0eDFZRDU4TndpNEhYeWhOWkxRVmxMaHF6a2lqU3hoY3A4d2ZBY01tRGVxelpTd0xjNHhmbWh0NUtSYkFkY2hxMUlmT3NtTW5GU1FKbg?oc=5"
+    ]
+   ],
+   "lat": 40.6183,
+   "lon": 0.2214,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "Bólido/Fenómeno luminoso inusual",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
   {
    "id": "espectacular-bolido-ilumino-el-cielo-en-nochevieja-20270101",
    "titulo": "Espectacular bólido iluminó el cielo en Nochevieja desde Alicante",
@@ -96,6 +130,40 @@
     "no_verificadas": []
    },
    "motivo": "Avistamiento de luces u objetos no identificados en el cielo",
+   "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
+   "rareza": "cielo",
+   "aprobado": "automático"
+  },
+  {
+   "id": "bolido-de-meteorito-pasa-detras-del-volcan-mayon-d-20270101",
+   "titulo": "Bólido de meteorito pasa detrás del Volcán Mayon durante la erupción",
+   "resumen": "Un bólido de meteorito fue capturado en video cruzando el cielo nocturno sobre el Volcán Mayon mientras este estaba en erupción. La grabación muestra la estela brillante del objeto detrás del volcán activo. La información fue reportada por AfarTV on MSN.",
+   "lugar": "Volcán Mayon",
+   "fechaEvento": "",
+   "fechaPub": "2027-01-01T06:56:51Z",
+   "creado": "2027-01-02T17:28:01Z",
+   "clase": "prensa",
+   "estado": "sin verificar · redacción automática",
+   "agua": false,
+   "fuente": "afarTV on MSN",
+   "url": "https://www.msn.com/en-us/video/other/meteor-fireball-passes-behind-mayon-volcano-during-eruption/vi-AA25SmfQ",
+   "enlaces": [
+    [
+     "Meteor fireball passes behind Mayon Volcano during eruption (afarTV on MSN)",
+     "https://www.msn.com/en-us/video/other/meteor-fireball-passes-behind-mayon-volcano-during-eruption/vi-AA25SmfQ"
+    ]
+   ],
+   "lat": 13.2558,
+   "lon": 123.6858,
+   "descarte": [],
+   "descarteRevisado": false,
+   "por": "vigilancia-ia",
+   "motor": "ollama",
+   "modelo": "gemma4:e4b",
+   "verificacion": {
+    "no_verificadas": []
+   },
+   "motivo": "bólido/fenómeno luminoso inusual",
    "nota_ia": "Entrada redactada automáticamente por un modelo abierto a partir de una sola nota. Las coordenadas, si las hay, son las de la localidad nombrada.",
    "rareza": "cielo",
    "aprobado": "automático"
@@ -2291,100 +2359,6 @@
    "resumen": "El Ministerio de Defensa de Rumanía informó el viernes 18 de diciembre de 2026 de dos nuevas entradas de objetos no identificados en su espacio aéreo sobre el mar Negro, en una jornada en la que ya había hecho despegar cazas por otro objeto aéreo. Según The Romania Journal, publicado ese día a las 14:35 UTC, a las 13:14 dos «blancos aéreos» detectados al este de la isla de las Serpientes entraron en el espacio aéreo nacional, en el límite exterior de las aguas territoriales, y desaparecieron del radar poco después; despegaron entonces dos F-16 de la Fuerza Aérea turca en misión de policía aérea desde la base 86 de Fetești. Hacia las 15:02 el radar detectó dos nuevos contactos a unos 90 kilómetros de la isla de las Serpientes y despegaron dos F-16 rumanos de la misma base. El Centro Nacional de Mando Militar pidió al Inspectorado General para Situaciones de Emergencia activar los avisos a la población y a las 15:26 se envió un mensaje RO-Alert al este del condado de Tulcea. Ninguna de las dos coberturas iniciales dice qué eran los objetos, si fueron identificados, interceptados o derribados, y ninguna publica imagen o video; la información procede de un comunicado del Ministerio de Defensa en X recogido por European Pravda y reproducido por Yahoo News el 18 de diciembre a las 16:51 UTC. Tampoco se declara la zona horaria de las horas citadas, presumiblemente locales. Actualización de la ejecución del 19 de diciembre por la tarde, con dos añadidos sustanciales. El primero es que la jornada del 18 fue más densa de lo que recogía la cobertura inicial: según Israel Noticias, publicado el 19 de diciembre con datos atribuidos al Ministerio de Defensa Nacional rumano (MApN), al medio Informat y al Ministerio de Defensa turco, hubo cuatro despegues de cazas ese día y no dos. Por la mañana, con un RO-Alert activo entre las 10:01 y las 10:42, dos F-16 rumanos despegaron de Fetești de forma preventiva por un blanco situado al norte de Chilia que seguía en espacio aéreo ucraniano, sin que se reportara violación ni intervención. Después vinieron los dos episodios ya registrados de las 13:14 y las 15:02, este último con RO-Alert entre las 15:26 y las 16:54. Y hacia las 18:12 el radar detectó otros dos contactos al este de la isla de las Serpientes, con el despegue de dos F-16 turcos desde la misma base. Citando a Informat, esa cobertura añade que las autoridades creen que podrían haber sido drones que cayeron al mar Negro o en territorio ucraniano, lo que no es una identificación y no va acompañado de ningún hallazgo. El segundo añadido cambia la lectura del caso: ese mismo 18 de diciembre, drones atacaron tres buques mercantes en aguas territoriales rumanas, y el 19 de diciembre, hacia las cuatro de la tarde hora local, cazas F-16 rumanos derribaron un dron que había entrado en el espacio aéreo nacional sobre el mar Negro, según anunció el MApN en X y recogió The Sofia Globe el 19 de diciembre a las 16:09 UTC. Conviene marcar con precisión los límites también de ese derribo: no se publica el tipo, el modelo ni el operador del aparato, no se dan coordenadas, no se menciona recuperación de restos y la única imagen de la nota es una fotografía de archivo de un F-16 rumano acreditada al MApN y a Laurențiu Turoi, que no muestra el dron. La atribución que circula es política y de boca del jefe del Estado: el presidente Nicușor Dan afirmó el 19 de diciembre que no hay «ninguna duda» de que los drones que atacan a los buques comerciales son rusos, y el Ministerio de Exteriores, sin portavoz nombrado, declaró que «Rusia continúa su guerra de agresión contra Ucrania»; ninguna fuente aporta evidencia material de esa atribución para los objetos concretos del 18 de diciembre. Como contexto, The Sofia Globe recuerda que en octubre de 2026 cazas rumanos ya derribaron dos drones. Este feed registra además, como caso distinto y sin relación establecida, el episodio del 15 de diciembre en que un F-16 rumano derribó con misil un globo llegado desde Ucrania. Las coordenadas corresponden a la ciudad de Tulcea de manera aproximada, porque las fuentes nombran el condado y la zona marítima al este de la isla de las Serpientes y no dan un punto.",
    "titulo": "Rumanía hace despegar cazas cuatro veces en un día por objetos llegados del mar Negro y al día siguiente derriba un dron sobre su espacio aéreo",
    "url": "https://www.romaniajournal.ro/society-people/romania-scrambles-f-16s-after-two-airspace-violations/"
-  },
-  {
-   "id": "us-lake-winnebago-nuforc-20261218",
-   "agua": false,
-   "clase": "redes",
-   "creado": "2026-12-20T12:50:20Z",
-   "descarte": [
-    {
-     "detalle": "Coincidencia de calendario real: la noche del 8 de diciembre de 2026 las Gemínidas estaban activas —del 1 al 24 de diciembre, con máximo el 14— junto con las Monocerótidas, que tuvieron su máximo el 10 de diciembre, y las sigma y eta Hídridas. Aun así, una formación fija de veinte a treinta luces que se desplaza en bloque de sur a norte no corresponde al perfil de una lluvia de meteoros, y ninguna fuente lo atribuye a eso.",
-     "fuente": "https://emeteornews.net/2026/12/18/meteor-activity-outlook-for-19-25-december-2026",
-     "tipo": "meteoros"
-    },
-    {
-     "detalle": "El propio testigo de Greenwood dice descartar Starlink. Revisado el resumen semanal de KeepTrack para el 7 al 13 de diciembre de 2026: en esa semana no figura ningún lanzamiento Starlink, de modo que no había un tren de satélites recién desplegado sobre Estados Unidos esa noche. El lanzamiento más cercano fue el Falcon 9 con OneWeb L21, 32 satélites, el 7 de diciembre a las 15:50 UTC desde Vandenberg, un despliegue cuyo tren también puede verse en las noches siguientes y que conviene dejar anotado como coincidencia real sin que ninguna fuente lo vincule al caso.",
-     "fuente": "https://keeptrack.space/week-in-review/week-in-review-2026-12-13",
-     "tipo": "starlink"
-    },
-    {
-     "detalle": "Revisados los lanzamientos de la semana en el mismo resumen: Falcon 9 con OneWeb L21 el 7 de diciembre a las 15:50 UTC desde Vandenberg y Long March 4B con los Yaogan 56-22 a 56-27 el 9 de diciembre a las 23:27 UTC desde Jiuquan. Ninguno ocurrió en las horas del avistamiento del 8 de diciembre ni sobre Norteamérica, y la página no recoge reentradas notables esa semana.",
-     "fuente": "https://keeptrack.space/week-in-review/week-in-review-2026-12-13",
-     "tipo": "lanzamiento"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "Missouri Witnesses Report Mysterious Lights Near Lake Winnebago (100.9 The Eagle, 18 dic): los dos testimonios, los números de expediente de NUFORC y el video del reporte de Raymore",
-     "https://101theeagle.com/lake-winnebago-missouri-strange-lights/"
-    ],
-    [
-     "Meteor Activity Outlook for December 12-18, 2026 (American Meteor Society), consultado para el descarte del periodo inmediato posterior",
-     "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/"
-    ],
-    [
-     "Week in Review (KeepTrack, semana del 7 al 13 de diciembre de 2026), consultado para el descarte de lanzamientos de la semana del evento",
-     "https://keeptrack.space/week-in-review/week-in-review-2026-12-13"
-    ]
-   ],
-   "estado": "sin verificar; los dos expedientes están en la base de NUFORC sin explicación oficial y el medio tampoco propone una causa",
-   "fechaEvento": "2026-12-08",
-   "fechaPub": "2026-12-18T12:00:00Z",
-   "fuente": "National UFO Reporting Center (NUFORC), expedientes 203269 y 203264 · 100.9 The Eagle (Doc Holliday), Misuri",
-   "lat": null,
-   "lon": null,
-   "lugar": "Greenwood y Raymore, cerca de Lake Winnebago, área metropolitana de Kansas City, Misuri, Estados Unidos",
-   "por": "tarea",
-   "resumen": "El National UFO Reporting Center recibió dos reportes independientes de la noche del 8 de diciembre de 2026 en localidades vecinas del área de Kansas City, Misuri, separadas por unos quince minutos de camino. En Greenwood, un testigo que estaba en un jacuzzi al aire libre describió entre veinte y treinta luces en una formación irregular que no cambió de configuración y que se desplazaba a gran velocidad de sur a norte; dice descartar aves, aviones, satélites Starlink y drones. En Raymore, otro testigo reportó varias luces de distintos colores en el cielo al sur de la ciudad, que parecían aparecer sobre una línea de árboles, y de este segundo caso sí existe un video que muestra las luces de colores. Los expedientes figuran en la base de NUFORC con los números 203269 (Greenwood) y 203264 (Raymore). La emisora local 100.9 The Eagle los recogió el 18 de diciembre en una nota firmada por Doc Holliday. Ni NUFORC ni el medio proponen una explicación. Son dos reportes y no tres, de modo que no alcanzan el umbral de concentración que esta vigilancia usa para abrir una alerta de oleada, pero quedan registrados como un caso con registro audiovisual y expediente abierto. No se asignan coordenadas porque los reportes nombran las dos localidades sin precisar puntos de observación.",
-   "titulo": "Dos reportes a NUFORC describen luces en formación y luces de colores la misma noche cerca de Lake Winnebago, en el área de Kansas City",
-   "url": "https://101theeagle.com/lake-winnebago-missouri-strange-lights/"
-  },
-  {
-   "id": "jp-sado-cigarro-20261215",
-   "agua": false,
-   "clase": "redes",
-   "creado": "2026-12-18T13:10:00Z",
-   "descarte": [
-    {
-     "detalle": "Revisado el pronóstico de actividad de meteoros del 12 al 18 de diciembre de 2026 de la American Meteor Society: el 15 de diciembre seguían activas las Gemínidas (1 al 24 de diciembre, máximo el 14, unas 25 por hora en el hemisferio norte), las Monocerótidas (23 de noviembre al 24 de diciembre), las sigma y eta Hídridas (22 de noviembre al 31 de diciembre), las Comae Berenícidas, las chi Virgínidas de diciembre (máximo el 15) y las alfa Boótidas de diciembre (11 al 20). La coincidencia de calendario es real, pero un objeto oscuro y opaco que cruza a baja altura sobre las casas al mediodía no corresponde al perfil de un meteoro y ninguna fuente lo atribuye a una lluvia.",
-     "fuente": "https://www.amsmeteors.org/2026/12/meteor-activity-outlook-for-december-12-18-2026/",
-     "tipo": "meteoros"
-    },
-    {
-     "detalle": "Revisada la previsión de lanzamientos de la semana del 14 de diciembre de 2026 publicada por Space Launch Schedule a partir de NASASpaceflight: para esa semana figuran dos misiones Starlink, el grupo 15-21 en un Falcon 9 y el grupo 31-3 en el vuelo 16 de Starship, pero la página no publica fechas ni horas, de modo que no puede afirmarse que hubiera un tren de satélites recién lanzado sobre Japón el 15 de diciembre. En todo caso, un objeto oscuro a baja altura a plena luz del día no corresponde al perfil de un tren de satélites.",
-     "fuente": "https://www.spacelaunchschedule.com/space-news/launch-preview-missions-for-satnet-starlink-and-amazon-leo-scheduled-during-busy-launch-week/",
-     "tipo": "starlink"
-    }
-   ],
-   "descarteRevisado": true,
-   "enlaces": [
-    [
-     "Long Dark Cigar UFO Crosses Low Over Sado Island Japan Again (UFO Sightings Daily, 15 dic): el agregador citado como fuente por el portal, no consultado en esta ejecución",
-     "https://www.ufosightingsdaily.com/2026/12/long-dark-cigar-ufo-crosses-low-over.html"
-    ],
-    [
-     "Un dibujante de manga filma 36 segundos de un objeto luminoso sobre Hanno, en Saitama (entrada previa del feed, otro caso japonés difundido desde redes y sin pronunciamiento oficial)",
-     "https://encount.press/archives/1105485/"
-    ],
-    [
-     "Una cámara de detección de meteoros en Hokkaido registra un objeto que se fragmenta y parece quedar suspendido (entrada previa del feed)",
-     "https://togetter.com/li/2784407"
-    ]
-   ],
-   "estado": "sin verificar; sin fuente primaria japonesa, sin autor identificado y sin pronunciamiento de ninguna institución; la única explicación convencional recogida, una bandada de aves en formación, procede de críticos a los que el portal no nombra",
-   "fechaEvento": "2026-12-15",
-   "fechaPub": "2026-12-18T10:15:00Z",
-   "fuente": "Mundo Misterioso (mundomisterioso.net, sin firma personal) · video de un testigo no identificado difundido en X por una cuenta agregadora · reporte del agregador UFO Sightings Daily",
-   "lat": 38.0186,
-   "lon": 138.3681,
-   "lugar": "Distrito de Niibo, ciudad de Sado, prefectura de Niigata, Japón (punto no precisado por la fuente)",
-   "por": "tarea",
-   "rareza": null,
-   "resumen": "El portal de divulgación Mundo Misterioso publicó el 18 de diciembre de 2026 a las 11:15 hora de Europa central (10:15 UTC) un video atribuido al 15 de diciembre, hacia el mediodía, en el distrito de Niibo, en la ciudad de Sado, prefectura de Niigata. Según el texto, un objeto oscuro y alargado, con forma de cigarro o de disco visto de canto, cruza a baja altura sobre las viviendas, a gran velocidad y en silencio, sin alas visibles ni motor convencional, y sería el mismo objeto filmado en otras ocasiones en la isla. El caso es muy débil en verificación y conviene tomarlo como lo que es: el autor del video no está identificado —el propio portal reconoce que su identidad no está acreditada—, el material circuló a través de una cuenta agregadora en X y las únicas fuentes citadas son esa publicación y el agregador UFO Sightings Daily; no aparece ningún medio japonés, ni la Agencia Meteorológica de Japón, ni la autoridad de aviación civil, ni la Fuerza Aérea de Autodefensa, ni ningún astrónomo. La única lectura alternativa recogida es la de críticos sin nombre que plantean una bandada de aves migratorias en formación, que de lejos daría la ilusión de un cuerpo sólido. Quedan sin establecer la hora exacta, la duración del video, la dirección del desplazamiento, la altura y el tamaño aparentes, y el punto desde el que se grabó. Las coordenadas corresponden a la ciudad de Sado de manera aproximada, porque la fuente solo nombra el distrito de Niibo.",
-   "titulo": "Circula un video de un objeto oscuro con forma de cigarro cruzando a baja altura la isla de Sado, en Japón",
-   "url": "https://mundomisterioso.net/2026/12/ovni-cigarro-isla-sado-japon.html"
   }
  ]
 }
